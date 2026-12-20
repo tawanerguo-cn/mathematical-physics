@@ -1,0 +1,5 @@
+The EERAD3 archive reference/eerad.tar.gz is the unmodified GitLab source distribution at commit 36ebb48299a6f8299d7eb9ccdc3a9b4ac7d1efe9. Its COPYING is included in the archive. Source and SHA-256 are specified in src/reference_run.sh. The custom observables are separate files.
+
+The files mcfm/Wbb/fpp.f, mcfm/Wbb/fpm.f and mcfm/Wbb/fsl.f are the unmodified corresponding source files from MCFM 10.3.1, with original notices and mcfm/LICENSE. The GPL text is included as mcfm/gpl-3.0.txt. The full distribution is at https://mcfm.fnal.gov/downloads/MCFM-10.3.1.tar.gz (SHA-256 db52a8d824309b3573eca3bcfc46016a076092bca31068ceabd63f026b4913fd). Download to refs/mcfm.tar.gz for the optional compiled cross-check of the box. Both codes are used under the GNU GPL v3 or later. Code combining these routines is supplied under the same terms. No warranty is made.
+
+Paper-source archives are optional public downloads. The three-body singlet equation is extracted from hep-ph/0112081 by src/amplitude_qqg.py. A machine-readable table of the equation is supplied for offline use. Cross-checks on the original sources use arXiv source downloads and check their hashes.

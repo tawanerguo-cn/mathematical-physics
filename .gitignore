@@ -1,0 +1,5 @@
+eec_nnlo/build/
+**/__pycache__/
+*.pyc
+.venv/
+.tmp/

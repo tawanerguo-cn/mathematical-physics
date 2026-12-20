@@ -1,0 +1,21 @@
+{
+ "N": [
+  0,
+  5,
+  15
+ ],
+ "E": [
+  13
+ ],
+ "ids": [
+  502,
+  583,
+  612,
+  732,
+  868
+ ],
+ "plan": null,
+ "limit": -1,
+ "terms": [],
+ "reason": "The explicit mass T3 power cannot reach the requested negative z order."
+}

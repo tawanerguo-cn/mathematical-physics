@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/endpoints_contact.py", line 106, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/endpoints_contact.py", line 102, in main
+    row=contacts(exe,*params)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/endpoints_contact.py", line 47, in contacts
+    ps=mixed(exe,zvals,m,r)
+       ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/endpoints_contact.py", line 18, in mixed
+    raw=subprocess.run([exe,str(n),str(p)],input=inputs,text=True,capture_output=True,check=True).stdout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/tmp/tmpvh7qd_il/ps', '54', '6']' died with <Signals.SIGABRT: 6>.

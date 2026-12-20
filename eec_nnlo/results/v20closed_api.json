@@ -1,0 +1,362 @@
+{
+  "basis": {
+    "FFF": "CF**3",
+    "FFA": "CA*CF**2",
+    "FAA": "CA**2*CF",
+    "FFf": "CF**2*F",
+    "FAf": "CA*CF*F",
+    "Fff": "CF*F**2",
+    "S": "S"
+  },
+  "scheme": "a=alpha_s/(2*pi), L=log(mu^2/Q^2)",
+  "v19_reference": [
+    "endpoints.json",
+    "moments_contacts.json",
+    "moments_v0.json",
+    "nf2_distribution.json",
+    "endpoints_contact.json"
+  ],
+  "v19_limit": "Five forward contacts require a new J3q. Fff and S have independent v19 forward values.",
+  "scale_method": "Symbolic beta recursion on each order, followed by series division at fixed scale.",
+  "projection_method": "Beta-function derivatives on z^0 through z^6. R2 and R6 are synthetic test inputs.",
+  "substitution": {
+    "CF": "4/3",
+    "CA": "3",
+    "F": "5/2",
+    "S": "40/99"
+  },
+  "tests": {
+    "Born": {
+      "FFF": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 0,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "FFA": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 1,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "FAA": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 2,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "FFf": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 1,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "FAf": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 2,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "Fff": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 2,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "S": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 0,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "nf5": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 2,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      }
+    },
+    "total_normalized": {
+      "FFF": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 0,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "FFA": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 1,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "FAA": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 2,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "FFf": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 1,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "FAf": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 2,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "Fff": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 2,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "S": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 0,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      },
+      "nf5": {
+        "endpoint_coefficients": 14,
+        "max_scale_degree": 2,
+        "polynomial_degrees": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "sum_rules": [
+          0,
+          1
+        ],
+        "exact_residual": 0
+      }
+    }
+  },
+  "Born_nf5": {
+    "v0": "6877*L**2/1296 - 833001803*L/17496000 - 253*pi**4*L/1215 - 18653*pi**2*L/9720 + 368*L*zeta(3)/9 - 2296748359*pi**2/64152000 - 1133822530943/3499200000 - 455483*zeta(5)/1782 - 148*zeta(3)**2/27 - 8*pi**6/25515 + 8578187*zeta(3)/1069200 + 93793*pi**2*zeta(3)/10692 + 253769*pi**4/35640",
+    "v1": "-1058*L**2/27 - 529*pi**2*L**2/162 - 18004*L/81 + 92*pi**4*L/81 + 3112*pi**2*L/243 + 1886*L*zeta(3)/9 - 566000*zeta(5)/891 - 3959*pi**2*zeta(3)/81 - 345409/891 - 1727*pi**6/17010 - 1628*zeta(3)**2/27 - 54727*pi**4/320760 + 316802*pi**2/8019 + 1056793*zeta(3)/1782",
+    "total": "529*L**2/18 - 2116*L*zeta(3)/9 + 2071*L/6 - 351262*zeta(3)/297 - 529*pi**2/54 + 2300*zeta(5)/9 + 372901/324",
+    "mu0": "529*pi**2*L**2/162 + 81995*L**2/1296 - 4370*L*zeta(3)/9 - 105827*pi**2*L/9720 - 1127*pi**4*L/1215 + 10760901803*L/17496000 - 1907197187*zeta(3)/1069200 - 101327*pi**4/14580 - 288706547*pi**2/21384000 + 592*zeta(3)**2/9 + 5197*pi**6/51030 + 428795*pi**2*zeta(3)/10692 + 226987*zeta(5)/198 + 71694355440373/38491200000",
+    "mu1": "529*L**2/18 + 529*pi**2*L**2/162 - 2392*L*zeta(3)/9 - 92*pi**4*L/81 + 142*pi**2*L/9 + 12120937*L/72900 - 9026381*zeta(3)/8910 - 196247*pi**4/53460 + 1628*zeta(3)**2/27 + 1727*pi**6/17010 + 393356399*pi**2/19245600 + 3342428508533/11547360000 + 337*pi**2*zeta(3)/9 + 566330*zeta(5)/891"
+  },
+  "total_normalized_nf5": {
+    "v0": "-12167*L**2/1296 - 3681123803*L/17496000 - 253*pi**4*L/1215 - 18653*pi**2*L/9720 + 1426*L*zeta(3)/9 - 2866053897743/3499200000 - 683183*zeta(5)/1782 - 1950406759*pi**2/64152000 - 148*zeta(3)**2/27 - 8*pi**6/25515 + 93793*pi**2*zeta(3)/10692 + 575707787*zeta(3)/1069200 + 17047*pi**4/2376",
+    "v1": "-5819*L**2/108 - 529*pi**2*L**2/162 - 109717*L/324 + 92*pi**4*L/81 + 3940*pi**2*L/243 + 2944*L*zeta(3)/9 - 679850*zeta(5)/891 - 5190631/7128 - 4511*pi**2*zeta(3)/81 - 1727*pi**6/17010 - 1628*zeta(3)**2/27 - 149767*pi**4/320760 + 1573613*pi**2/32076 + 1758139*zeta(3)/1782",
+    "total": "0",
+    "mu0": "529*pi**2*L**2/162 + 81995*L**2/1296 - 4370*L*zeta(3)/9 - 138947*pi**2*L/9720 - 1127*pi**4*L/1215 + 9605841803*L/17496000 - 1630591187*zeta(3)/1069200 - 97799*pi**4/14580 - 398939747*pi**2/21384000 + 592*zeta(3)**2/9 + 5197*pi**6/51030 + 501659*pi**2*zeta(3)/10692 + 226987*zeta(5)/198 + 59556000275173/38491200000",
+    "mu1": "529*L**2/18 + 529*pi**2*L**2/162 - 2392*L*zeta(3)/9 - 92*pi**4*L/81 + 334*pi**2*L/27 + 9885337*L/72900 - 7862141*zeta(3)/8910 - 180407*pi**4/53460 + 160270799*pi**2/19245600 + 1628*zeta(3)**2/27 + 1727*pi**6/17010 + 2010662450933/11547360000 + 1195*pi**2*zeta(3)/27 + 566330*zeta(5)/891"
+  },
+  "nf5_aggregates_checked": [
+    "X",
+    "J3q",
+    "W"
+  ],
+  "ff_alias": true,
+  "nf5_explicit_scales": [
+    "Q/2",
+    "Q",
+    "2Q"
+  ],
+  "Fff_v19_quadrature": {
+    "grid": {
+      "n_z": 64,
+      "p_z": 7,
+      "n_ps": 126,
+      "p_ps": 8
+    },
+    "exact_minus_grid": {
+      "v0": "1.1275886828836447446e-14",
+      "v1": "2.5374735131452350923e-15",
+      "mu0": "-1.3813360354116811356e-14",
+      "mu1": "-2.5374735176015036286e-15"
+    }
+  },
+  "status": "pass"
+}

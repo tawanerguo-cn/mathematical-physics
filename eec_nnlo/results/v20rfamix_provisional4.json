@@ -1,0 +1,18 @@
+{
+ "N": 1,
+ "color": 4,
+ "scope": "K in b=-epsilon. Original I=(7,13,15^k), direct/S/J contributions included. Independent sum before full all-color assembly.",
+ "inputs": [
+  "v20rfamix_high4",
+  "v20rfnative_1_{direct,S}",
+  "v20rfthirteen_summary.tables.{direct,S}",
+  "v20rfseven_mix_S",
+  "v20rfseven_blocks_direct c=4 (6 groups, 380 rows)"
+ ],
+ "b": {
+  "0": "-20853402315709/396900000 + 138800*zeta(5) + 1763053*zeta(3)/50 + 187784629*pi**2/54000 - 15920*pi**2*zeta(3)/3 - 39059*pi**4/36",
+  "-3": "53173/450 - 12*pi**2",
+  "-2": "-2195597/2700 + 1424*zeta(3) - 4093*pi**2/45",
+  "-1": "739382683/113400 + 162716*zeta(3)/15 - 3141019*pi**2/5400 - 2123*pi**4/15"
+ }
+}

@@ -1,0 +1,130 @@
+v20rfthirteen_test
+Star (4, 1, 0, 2) False 60 {'rays': 13, 'unregulated': []}
+stage 4 1 3 [60] [[(0, 1)], [(1, 1)]] 0.98
+stage 1 2 3 [148] [[(0, 1)], [(1, 1)]] 1.03
+stage 0 4 3 [53] [[(0, 1)], [(1, 1)]] 1.09
+stage 2 8 2 [12] [[(0, 1)]] 1.14
+matched ((13, 15), (0,), (5, 5, 13)) Star [(0, 7)]
+pair (4, 1, 0, 2) False 31 {'rays': 14, 'unregulated': []}
+stage 4 1 3 [31] [[(0, 1)], [(1, 1)]] 1.38
+stage 1 2 3 [186] [[(0, 1)], [(1, 1)]] 1.41
+stage 0 4 3 [44] [[(0, 1)], [(1, 1)]] 1.48
+stage 2 8 2 [13] [[(0, 1)]] 1.51
+matched ((13, 15), (4,), (5, 13, 13)) pair []
+Star (4, 1, 0) False 5 {'rays': 9, 'unregulated': []}
+stage 4 1 3 [5] [[(0, 1)], [(1, 1)]] 2.33
+stage 1 2 3 [30] [[(0, 1)], [(1, 1)]] 2.33
+stage 0 4 2 [7] [[(0, 1)]] 2.34
+matched ((13, 15), (), (12, 12, 13)) Star [(2, 3)]
+pair (4, 1, 0) False 17 {'rays': 9, 'unregulated': []}
+stage 4 1 3 [17] [[(0, 1)], [(1, 1)]] 2.38
+stage 1 2 3 [50] [[(0, 1)], [(1, 1)]] 2.39
+stage 0 4 2 [13] [[(0, 1)]] 2.42
+matched ((13, 15), (4,), (12, 12, 13)) pair [(2, 3)]
+v20rfthirteen_tri_test
+moving-pole integral check 1.7964e-48
+homogeneity insertion matched for no, simple and double moving poles
+old w moments, angular recurrence, N=0 id=111 all equal 608
+v20rfthirteen_single_test
+begin positive 18 0 ((13, 15), (1,), (3, 3))
+system 3 () 0 6 4 0 0 [[(0, 1)], [(2, 1)], [(1, 1)]]
+system 3 () 1 18 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 3 () 2 54 3 1 0 [[(0, -1), (1, 1)]]
+integrate 0 6 1286
+integrate 1 18 158
+integrate 2 54 15
+words 160 Counter({0: 231, 2: 231})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+letters (0, -1) crossing checks 0
+single confirmed 18 0 0 78 78
+begin positive 96 0 ((13, 15), (0,), (6, 6))
+system 6 () 0 6 4 0 0 [[(0, 1)], [(1, 1), (2, 1)]]
+system 6 () 1 18 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 6 () 2 52 3 2 0 [[(0, -1), (1, 1)]]
+integrate 0 6 2087
+integrate 1 18 417
+integrate 2 52 22
+words 262 Counter({0: 412, 2: 279, 1: 150})
+letters (0, 1, -1) crossing checks 30
+single confirmed 96 0 0 78 78
+begin positive 208 0 ((13, 15), (1,), (6, 13, 13))
+system 106 () 0 6 4 0 0 [[(0, 1), (1, 1)], [(2, 1)]]
+system 106 () 1 18 3 1 0 [[(0, 1), (1, 1)]]
+system 106 () 2 36 3 1 0 [[(0, -1), (1, 1)]]
+integrate 0 6 7422
+integrate 1 18 98
+integrate 2 36 19
+words 71 Counter({0: 79, 2: 79})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+letters (0, -1) crossing checks 0
+single confirmed 208 0 6 139 278
+begin positive 208 0 ((13, 15), (1,), (7, 13, 13))
+system 107 () 0 6 5 0 0 [[(0, 1), (1, 1), (2, 1), (3, 1)]]
+system 107 () 1 24 4 0 0 [[(0, 1), (1, 1)], [(2, 1)]]
+system 107 () 2 72 3 2 0 [[(0, -1), (1, 1)]]
+integrate 0 6 7497
+integrate 1 24 293
+integrate 2 72 20
+words 99 Counter({0: 118, 2: 86, 1: 37})
+letters (0, 1, -1) crossing checks 11
+single confirmed 208 0 7 139 417
+begin positive 221 0 ((13, 15), (2,), (14,))
+system 14 () 0 6 5 0 0 [[(0, 1), (2, 1)], [(3, 1)], [(1, 1)]]
+system 14 () 1 24 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 14 () 2 72 3 1 1 [[(0, -1), (1, 1)]]
+integrate 0 6 1077
+integrate 1 24 334
+integrate 2 72 21
+words 198 Counter({0: 265, 2: 265, 1: 72})
+letters (0, 1, -1) crossing checks 12
+single confirmed 221 0 0 148 148
+v20rfthirteen_mv_test
+system 14 () 0 12 5 0 0 [[(0, 1), (2, 1)], [(3, 1)], [(1, 1)]]
+system 14 () 1 48 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 14 () 2 144 3 1 1 [[(0, -1), (1, 1)]]
+integrate 0 12 2587
+integrate 1 48 226
+integrate 2 144 16
+words 263 Counter({0: 412, 2: 279, 1: 150})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+letters (0, 1, -1) crossing checks 30
+S14/S14 exact, 57 original records, 171 inserted records {'-3': '5926/45 - 40*pi**2/3', '-2': '-48731699/27000 - 328*pi**2/15 + 1680*zeta(3)', '-1': '-1616*pi**4/9 - 487043*pi**2/900 + 13776*zeta(3)/5 + 15817364843/810000', '0': '-3721366597531/19440000 - 21500*pi**2*zeta(3)/3 - 66256*pi**4/225 + 9736421*zeta(3)/450 + 276838663*pi**2/36000 + 195960*zeta(5)'}
+v20rfthirteen_fan_test
+{'i': 21, 'color': 0, 'n': 3, 'first_shells': ['4409/2477260800*x^4 + 5479/2359296000*x^5 + O(x^6)', '1131917861/245806202880000*x^4 + 19799985126871/2529345827635200000*x^5 + O(x^6)'], 'partial': {-5: '0', -4: '0', -3: '0', -2: '0', -1: '784700443/15362887680000', 0: '-784700443*log(2)/960180480000 - 784700443*log(21)/5120962560000 - 45547026023923/632336456908800000 + 784700443*log(7)/3840721920000'}}
+v20rfthirteen_primitive_test
+exact transfer primitive weights 196
+v20rfthirteen_moving_test
+ParentFraction (3, 11, 4, 9, 0, 1) True 905 {'rays': 19, 'unregulated': []}
+stage 3 1 3 [464] [[(0, 1), (1, 1)]] 1.84
+stage 11 2 3 [2684] [[(0, 1)], [(1, 1)]] 3.08
+stage 4 4 4 [3812] [[(0, 1)], [(1, 1), (2, 1)]] 6.73
+stage 9 14 4 [3767] [[(0, 1), (1, 1), (2, 1)]] 16.34
+stage 0 50 4 [252] [[(1, 1)], [(0, 1), (2, 1)]] 23.41
+stage 1 150 3 [21] [[(0, -1), (1, 1)]] 26.66
+words 233 Counter({0: 354, 2: 275, 1: 96})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+letters (0, 1, -1) crossing checks 12
+projective comparison ((13, 15), (2, 4), (6,)) 46 ParentFraction equal
+chain (11, 3, 2, 4, 0, 9) True 905 {'rays': 17, 'unregulated': []}
+stage 11 1 3 [464] [[(0, 1), (1, 1)]] 29.05
+stage 3 2 3 [418] [[(0, 1), (1, 1)]] 29.19
+stage 2 4 4 [2894] [[(0, 1)], [(1, 1), (2, 1)]] 31.59
+stage 4 12 4 [1565] [[(0, 1), (1, 1), (2, 1)]] 38.52
+stage 0 40 4 [269] [[(0, 1)], [(1, 1), (2, 1)]] 44.62
+stage 9 120 3 [20] [[(0, -1), (1, 1)]] 47.58
+words 57 Counter({2: 85, 0: 57})
+letters (0, -1) crossing checks 0
+projective comparison ((13, 15), (2, 4), (7,)) 46 chain equal
+v20rfthirteen_ledger_test
+{'native': 247, 'from checkpoints': 194, 'independent branches': 276, 'shared numerators': 3}

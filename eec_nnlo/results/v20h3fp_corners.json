@@ -1,0 +1,106 @@
+{
+ "convention": "F(Y,Z) ~ P(log Y,log Z)/(Y Z) for Y,Z to zero at fixed positive ratio.",
+ "row_counts": [
+  "soft_gluon",
+  "soft_quark",
+  "qqbar_edge"
+ ],
+ "checks": {
+  "FFF": {
+   "candidate_rows": [
+    664,
+    88,
+    8
+   ],
+   "soft_gluon_polynomial": "-23*pi**2/3 - 24*zeta(3) + 22*pi**4/15",
+   "soft_quark_leading": 0,
+   "qqbar_residue": 0,
+   "omitted_letter_row_counts": [
+    75,
+    189,
+    327,
+    284
+   ]
+  },
+  "FFA": {
+   "candidate_rows": [
+    768,
+    88,
+    8
+   ],
+   "soft_gluon_polynomial": "-10*LY*LZ + 2*pi**2*LY*LZ/3 - 931*pi**2/54 - pi**4/30 + 18*zeta(3) + 743/6",
+   "soft_quark_leading": 0,
+   "qqbar_residue": 0,
+   "omitted_letter_row_counts": [
+    78,
+    208,
+    359,
+    404
+   ]
+  },
+  "FAA": {
+   "candidate_rows": [
+    712,
+    77,
+    8
+   ],
+   "soft_gluon_polynomial": "LY**2*LZ**2 + 11*LY**2*LZ/6 - pi**2*LY**2/6 + 11*LY*LZ**2/6 - 67*LY*LZ/3 + pi**2*LY*LZ - 11*pi**2*LY/6 - LY/3 + 10*LY*zeta(3)/3 - pi**2*LZ**2/6 - 11*pi**2*LZ/6 - LZ/3 + 10*LZ*zeta(3)/3 - 925*pi**2/54 + 11*zeta(3)/3 + 7*pi**4/9 + 36433/324",
+   "soft_quark_leading": 0,
+   "qqbar_residue": 0,
+   "omitted_letter_row_counts": [
+    71,
+    192,
+    304,
+    288
+   ]
+  },
+  "FFf": {
+   "candidate_rows": [
+    152,
+    0,
+    0
+   ],
+   "soft_gluon_polynomial": "-347/6 + 8*zeta(3) + 134*pi**2/27",
+   "soft_quark_leading": 0,
+   "qqbar_residue": 0,
+   "omitted_letter_row_counts": [
+    29,
+    74,
+    71,
+    18
+   ]
+  },
+  "FAf": {
+   "candidate_rows": [
+    224,
+    0,
+    0
+   ],
+   "soft_gluon_polynomial": "-2*LY**2*LZ/3 - 2*LY*LZ**2/3 + 22*LY*LZ/3 + 2*LY/3 + 2*pi**2*LY/3 + 2*LZ/3 + 2*pi**2*LZ/3 - 7210/81 - 28*zeta(3)/3 + 158*pi**2/27",
+   "soft_quark_leading": 0,
+   "qqbar_residue": 0,
+   "omitted_letter_row_counts": [
+    41,
+    101,
+    104,
+    24
+   ]
+  },
+  "Fff": {
+   "candidate_rows": [
+    4,
+    0,
+    0
+   ],
+   "soft_gluon_polynomial": "1360/81 - 16*pi**2/27",
+   "soft_quark_leading": 0,
+   "qqbar_residue": 0,
+   "omitted_letter_row_counts": [
+    4,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "scope": "ordinary x^2 coefficient of Q, b=-epsilon, G3 and external factors excluded",
+ "rows": [
+  {
+   "i": 626,
+   "e": [
+    13,
+    13,
+    15,
+    29
+   ],
+   "n": 2,
+   "c": 2,
+   "records": 60,
+   "nonzero": 60,
+   "gauge": 2,
+   "retain_singletons": false,
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   "source_monomials": 14917,
+   "keys": 14917,
+   "poles_removed": 0,
+   "ray_count": 11,
+   "unregulated": [],
+   "b": {
+    "-1": "-4423563/80 + 11205*pi**2/2",
+    "0": "-504225*zeta(3) + 195538569/2240 + 210267*pi**2/4"
+   }
+  }
+ ]
+}

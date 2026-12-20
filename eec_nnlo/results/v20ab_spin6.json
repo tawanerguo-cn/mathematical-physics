@@ -1,0 +1,189 @@
+{
+  "interpolation_z": [
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95
+  ],
+  "independent_z": [
+    0.01,
+    0.99
+  ],
+  "verified_by_integer_cross_product": true,
+  "input_columns": [
+    {
+      "name": "gpJ3141",
+      "terms": 5341,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        5341,
+        5341
+      ]
+    },
+    {
+      "name": "gpJ3142",
+      "terms": 526,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        526,
+        526
+      ]
+    },
+    {
+      "name": "gpJ3241",
+      "terms": 1253,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        1253,
+        1253
+      ]
+    },
+    {
+      "name": "gpJ4161",
+      "terms": 4810,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        4810,
+        4810
+      ]
+    },
+    {
+      "name": "gpL23",
+      "terms": 1585,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        1585,
+        1585
+      ]
+    },
+    {
+      "name": "gpL24",
+      "terms": 4749,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        4749,
+        4749
+      ]
+    },
+    {
+      "name": "gpL26",
+      "terms": 4093,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        4093,
+        4093
+      ]
+    },
+    {
+      "name": "gpL27",
+      "terms": 1435,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        1435,
+        1435
+      ]
+    },
+    {
+      "name": "gpS4",
+      "terms": 794,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        794,
+        794
+      ]
+    },
+    {
+      "name": "gpS6",
+      "terms": 11362,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        11362,
+        11362
+      ]
+    },
+    {
+      "name": "gpct",
+      "terms": 48777,
+      "Z_degree": 6,
+      "Q": 3,
+      "held_out_terms": [
+        48777,
+        48777
+      ]
+    },
+    {
+      "name": "qpJ4161",
+      "terms": 6042,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        6042,
+        6042
+      ]
+    },
+    {
+      "name": "qpL24",
+      "terms": 3987,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        3987,
+        3987
+      ]
+    },
+    {
+      "name": "qpL26",
+      "terms": 3511,
+      "Z_degree": 6,
+      "Q": 1,
+      "held_out_terms": [
+        3511,
+        3511
+      ]
+    },
+    {
+      "name": "qpS4",
+      "terms": 29440,
+      "Z_degree": 6,
+      "Q": 2,
+      "held_out_terms": [
+        29440,
+        29440
+      ]
+    },
+    {
+      "name": "qpS6",
+      "terms": 50871,
+      "Z_degree": 6,
+      "Q": 8,
+      "held_out_terms": [
+        50871,
+        50871
+      ]
+    },
+    {
+      "name": "qpconst",
+      "terms": 150836,
+      "Z_degree": 6,
+      "Q": 15,
+      "held_out_terms": [
+        150836,
+        150836
+      ]
+    }
+  ],
+  "compressed_size": 8966147
+}

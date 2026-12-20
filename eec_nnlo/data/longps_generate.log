@@ -1,0 +1,6 @@
+a-reduction 0 4
+w-reduction 0 32 4
+a-reduction 1 15
+w-reduction 1 126 28
+weight stage 0 raw 2 HPL 3
+weight stage 1 raw 21 HPL 29

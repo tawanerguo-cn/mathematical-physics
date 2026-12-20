@@ -1,0 +1,14 @@
+4 legs 11 nontrivial subsets 4 bound products; least angular margin 1/16
+5 legs 26 nontrivial subsets 40 bound products; least angular margin 1/24
+Hall inequalities 3276
+radiative decay trace (16*U**2 + 16*U*X + 16*U*Y + 8*X**2 + 8*Y**2)/(X*Y)
+exact x=a=b=t {'real': {'exponent': 1, 'coefficient': '323324/1125', 'known_below_order': 14}, 'soft': {'exponent': 2, 'coefficient': '17187/4', 'known_below_order': 16}, 'diff': {'exponent': 1, 'coefficient': '323324/1125', 'known_below_order': 14}, 'bare': {'exponent': 0, 'coefficient': '80831/270', 'known_below_order': 14}, 'bare_soft': {'exponent': 0, 'coefficient': '5729/16', 'known_below_order': 16}}
+soft last rel 2.6766535396584e-9 log-bin 1.976531151247057e-8 last power 0.99999998
+soft+g1 last rel 6.5988182530985e-10 log-bin 1.067196016861476e-18 last power 2.0
+soft+12 last rel 3.4085038463822 log-bin -3.770333391370648e-19 last power 2.0
+soft+12+34 last rel 2824410708.1388 log-bin 1.065244791077648e-48 last power 5.0
+soft+12+g1 last rel 1.0784530465704e-9 log-bin 2.902002127907131e-29 last power 3.0
+soft+q1 last rel 28379585112.71 log-bin 3.933807912334757e-29 last power 3.0
+soft+34soft last rel 143.66938540591 log-bin 2.292528792159356e-48 last power 5.0
+12+34 last rel 8.5260465152646e+36 log-bin 1.897235661240346e-21 last power 2.0000001
+hardg+12+g1 last rel 1.5211799285444 log-bin -2.415066440200506e-20 last power 2.0

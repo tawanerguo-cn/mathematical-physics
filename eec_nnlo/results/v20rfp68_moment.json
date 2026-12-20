@@ -1,0 +1,61 @@
+{
+ "checks": [
+  {
+   "column": 0,
+   "n": -1,
+   "pair": 1,
+   "individual": true,
+   "points": 4,
+   "from_pentagon": false
+  },
+  {
+   "column": 0,
+   "n": -1,
+   "pair": 0,
+   "individual": true,
+   "points": 4,
+   "from_pentagon": false
+  },
+  {
+   "column": 2,
+   "n": 0,
+   "pair": 1,
+   "individual": false,
+   "points": 4,
+   "from_pentagon": false
+  },
+  {
+   "column": 6,
+   "n": 0,
+   "pair": 1,
+   "individual": false,
+   "points": 4,
+   "from_pentagon": false
+  },
+  {
+   "column": 1,
+   "n": -1,
+   "pair": 1,
+   "individual": false,
+   "points": 4,
+   "from_pentagon": false
+  },
+  {
+   "column": 1,
+   "n": 0,
+   "pair": 0,
+   "individual": false,
+   "points": 2,
+   "from_pentagon": true
+  },
+  {
+   "column": 1,
+   "n": 0,
+   "pair": 1,
+   "individual": false,
+   "points": 2,
+   "from_pentagon": true
+  }
+ ],
+ "through": 6
+}

@@ -1,0 +1,20 @@
+{'nodes_each': 18, 'k': 3, 'inclusive': '12.718745540211050544', 'delta0': '6.04552199431516629', 'z(1-z)': '-0.072997484310265491536', 'gap_JMS': '13.50461141145414504748372143363579968849271'} 4.633239748998676
+{'nodes_each': 28, 'k': 3, 'inclusive': '14.14741353693480158', 'delta0': '6.7168107646360935034', 'z(1-z)': '-0.072991942605304238046', 'gap_JMS': '14.93327940817789608348372143363579968849271'} 16.612525104999804
+{'nodes_each': 42, 'k': 3, 'inclusive': '15.4685820274569553094', 'delta0': '7.3375939191704060813', 'z(1-z)': '-0.07299194369078760756', 'gap_JMS': '16.25444789870004981288372143363579968849271'} 50.904854974000045
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/amplitude_qqg_checks.py", line 60, in dalitz_moments
+    tot,self_weight,zz=dalitz(n,k)
+                       ^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/amplitude_qqg_checks.py", line 51, in dalitz
+    v=G20(y,w,nmax=nmax)
+      ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/amplitude_qqg.py", line 205, in G20
+    
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/amplitude_qqg.py", line 184, in pointF
+    t+=delta
+       ^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/amplitude_qqg.py", line 146, in gpl_numeric
+    def gpl_numeric(x,b,kind=1,nmax=75,f=LD,channel='S'):
+                                                   ^^^^^^^
+ValueError: unphysical endpoint

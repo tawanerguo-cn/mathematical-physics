@@ -1,0 +1,57 @@
+begin positive 18 0 ((13, 15), (1,), (3, 3))
+system 3 () 0 6 4 0 0 [[(0, 1)], [(2, 1)], [(1, 1)]]
+system 3 () 1 18 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 3 () 2 54 3 1 0 [[(0, -1), (1, 1)]]
+integrate 0 6 1286
+integrate 1 18 158
+integrate 2 54 15
+words 160 Counter({0: 231, 2: 231})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+letters (0, -1) crossing checks 0
+single confirmed 18 0 0 78 78
+begin positive 96 0 ((13, 15), (0,), (6, 6))
+system 6 () 0 6 4 0 0 [[(0, 1)], [(1, 1), (2, 1)]]
+system 6 () 1 18 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 6 () 2 52 3 2 0 [[(0, -1), (1, 1)]]
+integrate 0 6 2087
+integrate 1 18 417
+integrate 2 52 22
+words 262 Counter({0: 412, 2: 279, 1: 150})
+letters (0, 1, -1) crossing checks 30
+single confirmed 96 0 0 78 78
+begin positive 208 0 ((13, 15), (1,), (6, 13, 13))
+system 106 () 0 6 4 0 0 [[(0, 1), (1, 1)], [(2, 1)]]
+system 106 () 1 18 3 1 0 [[(0, 1), (1, 1)]]
+system 106 () 2 36 3 1 0 [[(0, -1), (1, 1)]]
+integrate 0 6 7422
+integrate 1 18 98
+integrate 2 36 19
+words 71 Counter({0: 79, 2: 79})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+letters (0, -1) crossing checks 0
+single confirmed 208 0 6 139 278
+begin positive 208 0 ((13, 15), (1,), (7, 13, 13))
+system 107 () 0 6 5 0 0 [[(0, 1), (1, 1), (2, 1), (3, 1)]]
+system 107 () 1 24 4 0 0 [[(0, 1), (1, 1)], [(2, 1)]]
+system 107 () 2 72 3 2 0 [[(0, -1), (1, 1)]]
+integrate 0 6 7497
+integrate 1 24 293
+integrate 2 72 20
+words 99 Counter({0: 118, 2: 86, 1: 37})
+letters (0, 1, -1) crossing checks 11
+single confirmed 208 0 7 139 417
+begin positive 221 0 ((13, 15), (2,), (14,))
+system 14 () 0 6 5 0 0 [[(0, 1), (2, 1)], [(3, 1)], [(1, 1)]]
+system 14 () 1 24 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 14 () 2 72 3 1 1 [[(0, -1), (1, 1)]]
+integrate 0 6 1077
+integrate 1 24 334
+integrate 2 72 21
+words 198 Counter({0: 265, 2: 265, 1: 72})
+letters (0, 1, -1) crossing checks 12
+single confirmed 221 0 0 148 148

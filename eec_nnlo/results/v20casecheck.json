@@ -1,0 +1,290 @@
+{
+ "scope": "Windows case-fold checkpoint audit. These checks validate file identities and joins, not omitted numerical errors or the physics of self-consistent inputs.",
+ "old_tri": [
+  {
+   "path": "FFF_0.gz",
+   "name_in_gz": "FFf_0",
+   "member_rows": 3144,
+   "member_sha256": "37ac98b813d1885b6d5d66b93c4ec7495de4bfb29d42f8e83ea5010923690d3c",
+   "trailing_bytes": 86639,
+   "file_sha256": "f53406068e6a53a5464ce146ff4ecc0ad463a7d2410183e8965d5d59c5f183a0",
+   "0_FFF": {
+    "rows": 12793,
+    "same_member": false,
+    "sha256": "57b91332590bdc69a75053226f078d2bebeb58431de5b8414341a802714210ab"
+   },
+   "3_FFf": {
+    "rows": 3144,
+    "same_member": true,
+    "sha256": "37ac98b813d1885b6d5d66b93c4ec7495de4bfb29d42f8e83ea5010923690d3c"
+   }
+  },
+  {
+   "path": "FFF_1.gz",
+   "name_in_gz": "FFf_1",
+   "member_rows": 1996,
+   "member_sha256": "0dacfc9a643cbf1f3f712d75ccfb32db8bfd2da2750a727d0d9f1b96eea270af",
+   "trailing_bytes": 75425,
+   "file_sha256": "3e5bb646158525809db88d6d9b29aad55b46b062c3a9bde0f05609bed35812d0",
+   "0_FFF": {
+    "rows": 10910,
+    "same_member": false,
+    "sha256": "a27fc601dcfc6798bee3dc5b1fd652c7d37b67e94ac3d9017854c3cd0028b9af"
+   },
+   "3_FFf": {
+    "rows": 1996,
+    "same_member": true,
+    "sha256": "0dacfc9a643cbf1f3f712d75ccfb32db8bfd2da2750a727d0d9f1b96eea270af"
+   }
+  },
+  {
+   "path": "FFF_2.gz",
+   "name_in_gz": "FFf_2",
+   "member_rows": 4322,
+   "member_sha256": "e3d321d39dacc55e9bb4a3290c5ac1e707e0af698b2beef84191332c4babb75b",
+   "trailing_bytes": 101807,
+   "file_sha256": "314bc208753382e2857709996b6157142209eff302a27354396d374ef25f1a1b",
+   "0_FFF": {
+    "rows": 16052,
+    "same_member": false,
+    "sha256": "953e42a3aad340f1c2668896f78b4906cb28be38335a0b5a132b8b811b9e2d84"
+   },
+   "3_FFf": {
+    "rows": 4322,
+    "same_member": true,
+    "sha256": "e3d321d39dacc55e9bb4a3290c5ac1e707e0af698b2beef84191332c4babb75b"
+   }
+  }
+ ],
+ "current_tri": {
+  "keys": 18,
+  "oriented_rows": 249246,
+  "reduced_tables_compared": 18
+ },
+ "current_low": {
+  "nl": {
+   "keys": 129,
+   "present": 129,
+   "groups": 43,
+   "former_alias_groups": 18,
+   "former_alias_slots": 39,
+   "duplicate_contents": 0,
+   "receipt_rows": 159,
+   "terms": 30,
+   "checks": 0
+  },
+  "lp": {
+   "keys": 105,
+   "present": 105,
+   "groups": 35,
+   "former_alias_groups": 12,
+   "former_alias_slots": 27,
+   "duplicate_contents": 0,
+   "receipt_rows": 123,
+   "terms": 26,
+   "checks": 83
+  }
+ },
+ "aggregated": {
+  "r11box_lp": {
+   "unique_components": 21,
+   "nonzero_terms": 18
+  },
+  "r11box_sum": {
+   "unique_components": 27,
+   "nonzero_terms": 22
+  },
+  "r11low_sum": {
+   "unique_components": 43,
+   "nonzero_terms": 30
+  },
+  "r11low_lp_sum": {
+   "unique_components": 35,
+   "nonzero_terms": 26
+  },
+  "r11tri_sum": {
+   "unique_components": 78,
+   "nonzero_terms": 26
+  },
+  "rfone_answer": {
+   "entries": 42
+  }
+ },
+ "closed": {
+  "counts": {
+   "FFF": {
+    "tree": 26580,
+    "loop": 134
+   },
+   "FFA": {
+    "tree": 48833,
+    "loop": 209
+   },
+   "FAA": {
+    "tree": 64774,
+    "loop": 209
+   },
+   "FFf": {
+    "tree": 6394,
+    "loop": 17
+   },
+   "FAf": {
+    "tree": 15844,
+    "loop": 52
+   },
+   "Fff": {
+    "tree": 0,
+    "loop": 3
+   },
+   "S": {
+    "tree": 0,
+    "loop": 0
+   }
+  },
+  "columns": 147,
+  "primary_RV_families": 552,
+  "mixed7": 1324,
+  "rejected": [
+   "FFF on FFf",
+   "Fff on FFf",
+   "wrong mask",
+   "join FFf",
+   "double FFf"
+  ],
+  "tree": 162425,
+  "loop": 624
+ },
+ "cli": [
+  {
+   "module": "v20jetjoin",
+   "argv": [
+    "FFF",
+    "FFf"
+   ],
+   "diagnostic": "v20jetjoin.py: error: Allowed q->4 joins: FFF, FFA, FAA, FAf. For FFf run v20jetledger.py. Fff and S have no q->4 tree rows."
+  },
+  {
+   "module": "v20jetjoin",
+   "argv": [
+    "Fff"
+   ],
+   "diagnostic": "v20jetjoin.py: error: Allowed q->4 joins: FFF, FFA, FAA, FAf. For FFf run v20jetledger.py. Fff and S have no q->4 tree rows."
+  },
+  {
+   "module": "v20jetdbl_exact",
+   "argv": [
+    "3"
+   ],
+   "diagnostic": "v20jetdbl_exact.py: error: Only 0=FFF, 1=FFA, 2=FAA, 4=FAf have records for I=(7,11,15^k)."
+  },
+  {
+   "module": "v20jetdbl_exact",
+   "argv": [
+    "5",
+    "reverse"
+   ],
+   "diagnostic": "v20jetdbl_exact.py: error: Only 0=FFF, 1=FFA, 2=FAA, 4=FAf have records for I=(7,11,15^k)."
+  },
+  {
+   "module": "v20jetline",
+   "argv": [
+    "7",
+    "-1"
+   ],
+   "diagnostic": "v20jetline.py: error: argument col: invalid choice: '-1' (choose from 0, 1, 2, 3, 4, 5, 6)"
+  }
+ ],
+ "numeric": {
+  "filename_config_counts": {
+   "v20rv_bpoints": 21,
+   "v20rv_fppoints": 21,
+   "v20rv_mpoints": 23,
+   "v20rv_points": 23,
+   "v20rv_wpoints": 21,
+   "v20rvjet_eikpts": 16,
+   "v20rvjet_linepts": 21,
+   "v20rvjet_mixpts": 21,
+   "v20rvjet_points": 21,
+   "v20rvjet_rotpts": 21
+  },
+  "filename_config_mismatches": [],
+  "RR_SU3_entries": 100,
+  "RR_max_relative_gap": "5.940575332892232546389498750736505481241715798160723520E-24",
+  "H3_open_angles": 9,
+  "threepoint_color_slots": 21,
+  "threepoint_input_hashes": 35,
+  "threepoint_changed_inputs": []
+ },
+ "inventory": {
+  "files": {
+   "src": 1373,
+   "tests": 298,
+   "derivations": 183,
+   "results": 4945,
+   "build": 2232,
+   "data": 13
+  },
+  "counts": {
+   "literal_sources": 1854,
+   "r_sources": 477,
+   "gzip": 2596,
+   "small_json": 3097,
+   "large_json_skipped": 122,
+   "gzip_with_name": 909,
+   "label_in_prefix": 38
+  },
+  "color_named": {
+   "FFf": 46,
+   "FFF": 228,
+   "Fff": 6
+  },
+  "prefix_mismatch": [],
+  "actual_duplicate_paths": [],
+  "literal_case_variants": [
+   [
+    "v20sing_Bqq",
+    "v20sing_bqq"
+   ]
+  ],
+  "gzip_header_conflicts": [
+   [
+    "build/v20r11tri/FFF_0.gz",
+    "FFf_0"
+   ],
+   [
+    "build/v20r11tri/FFF_1.gz",
+    "FFf_1"
+   ],
+   [
+    "build/v20r11tri/FFF_2.gz",
+    "FFf_2"
+   ]
+  ],
+  "comparison": {
+   "multicolor_objects": 2569,
+   "compared_pairs": 4139
+  },
+  "repeated_nonzero_arrays": []
+ },
+ "sha256": {
+  "v20casecheck.py": "9033b33892178836edef10f979e675573cdfcf1054c6508fad2c61a7793f59e4",
+  "v20jetline.py": "3b6743286893a71a55ce9de890e830a90d94a2b42d4cf949347b9d42d6476c3f",
+  "v20jetjoin.py": "9261918461a02710ec12397888357dc1d04edf84050a8a7c7a5bececa514a296",
+  "v20jetdbl_exact.py": "ae46772e9d9544a707249e8b2ec90b0a6017d615cd73a5b33265d1fde26c64aa",
+  "v20jetdbl_all.py": "6ad360defbddea1502e44434d12d70646a71310446dabaa813d57f82b57c7145",
+  "v20jetledger.py": "740766d1d9b453f77c7c5c9a7c2699849c41220172e6c90900a1fed63ae422ac",
+  "v20closed.py": "8d8e5f4c121da6d99a252901e95c76dcd7f691d33001ee9b253e933f471a082f",
+  "v20r11low_eik.py": "55369abb14d873bfeab2094a7ed3365098e7cce876fdac3d94ba919352451d40",
+  "v20r11tri.py": "b3e1fec74125e3d7d4c06c1be2aa59e40ef588fbbe2e83d6e2d4427ddb4ca411",
+  "v20rfone_orders.py": "c3096d6d95873682231fbe1324360b4c9fa2aff9275fbe09dcab6a79ddd54bd3",
+  "v20closed.json": "ffc6e11f7f2f55020948c037404ecceb1c6dcb9efd9fd0c016161a1b3af46f2c",
+  "v20threepoints.json": "b0290a985476c5a5bf6b21846fddbd8a65c34667f26e786c11f8b31e4cfbc2fc",
+  "v20jetline_7_FFf.json": "f6d1d8c02dfc255f10c9ffa27c34a84bdf037967ae08a4e5162e9f58a0ff0f09",
+  "v20jetledger_FFf.json": "b5153e3ec60f3d107803a547b8351398d7585c69283a9a5658a9c712691f1b75",
+  "v20jetjoin_FFF.json": "ff6df36d4f9e84ce79ce85267a95bb130437800d466259f3fde40f141c2eab4a",
+  "v20rvjet_audit.json": "d7fdc267f9d7fa765b4b72f9ec84fd5e1196f98239c0bbb95bf7f560e96e9f14",
+  "v20r11tri_sum.json": "fa3557c63f9ede0de6b25f5502081c9dabf1f2e19f78a74a386010b0d7eddf5c",
+  "v20r11low_sum.json": "6cd57fe1c906c8808646eafe3b5d2dedee2928b26440a3b7490bda63544c95ed",
+  "v20r11low_lp_sum.json": "395a93bdba35f6e217f81ea65b6488ae4a3560aa941c558a5b85c546c8215feb"
+ }
+}

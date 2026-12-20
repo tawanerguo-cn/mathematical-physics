@@ -1,0 +1,1 @@
+{"verified":295,"raw_independent_subset":true,"primitive_rank":true,"source_terms":{"6":31702,"7":280388},"degree_bound":{"5":67800,"6":98027,"7":83857,"8":47243,"4":1833,"9":12674,"10":656},"residual_dimensions":[[6,0,114],[7,0,156],[7,2,9],[7,3,16]],"nonzero_source":[[6,0,25],[7,-2,21],[7,-1,23],[7,0,10]],"upper_order":8,"zeros":84}

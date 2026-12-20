@@ -1,0 +1,44 @@
+{
+  "RVs": {
+    "densities": 36,
+    "pair_sectors": 36,
+    "size": {
+      "6": 6,
+      "7": 24,
+      "8": 6
+    },
+    "union_max": 8,
+    "max_input_power": 4,
+    "zero_after_ibp": 0
+  },
+  "RVq": {
+    "densities": 540,
+    "pair_sectors": 120,
+    "size": {
+      "10": 162,
+      "6": 47,
+      "8": 119,
+      "4": 7,
+      "9": 80,
+      "5": 41,
+      "7": 84
+    },
+    "union_max": 10,
+    "max_input_power": 5,
+    "zero_after_ibp": 0
+  },
+  "RVg": {
+    "densities": 960,
+    "pair_sectors": 432,
+    "size": {
+      "4": 39,
+      "6": 210,
+      "5": 204,
+      "7": 384,
+      "8": 123
+    },
+    "union_max": 8,
+    "max_input_power": 5,
+    "zero_after_ibp": 0
+  }
+}

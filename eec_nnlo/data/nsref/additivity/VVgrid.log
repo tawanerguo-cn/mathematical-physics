@@ -1,0 +1,66 @@
+
+ **************************************************************
+ *     ________________  ___    ____ _____                    *
+ *    / ____/ ____/ __ \/   |  / __ \__  /                    *
+ *   / __/ / __/ / /_/ / /| | / / / //_ <                     *
+ *  / /___/ /___/ _, _/ ___ |/ /_/ /__/ /                     *
+ * /_____/_____/_/ |_/_/  |_/_____/____/  v2.0.0              *
+ *                                                            *
+ * Authors:                                                   *
+ * B. Campillo, A. Gehrmann-De Ridder, T. Gehrmann,           *
+ * N. Glover, G. Heinrich, C.T. Preuss                        *
+ *                                                            *
+ * Please cite:                                               *
+ * arXiv:2503.20610 [hep-ph]                                  *
+ *                                                            *
+ * EERAD3 is released under the GNU General Public License    *
+ * version 3. It comes with ABSOLUTELY NO WARRANTY.           *
+ *                                                            *
+ * Please report bugs to                                      *
+ * gitlab.com/eerad-team/releases/issues                      *
+ *                                                            *
+ **************************************************************
+ 
+ **************************************************************
+ *                                                            *
+ * Process:                                                   *
+ *                                                            *
+ *  Z -> 3j [VV]                                              *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Input technical parameters:                                *
+ *                                                            *
+ *  y0                   =   9.9999999999999995E-007          *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Phase-space weighting:                                     *
+ *                                                            *
+ *  weighted by variable:  0                                  *
+ *  moment:                1                                  *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * VEGAS settings:                                            *
+ *                                                            *
+ *  warmup steps:          1                                  *
+ *  grid run only, no production                              *
+ *  nshot3               =          80                        *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Output filenames:  Zqq.3j.3701.VV.0                        *
+ *                                                            *
+ **************************************************************
+
+ >> Starting warmup run...
+
+ Iteration  1
+ Writing vegas grid to Zqq.3j.VV.0.v3a.A  
+ Sweep 3 parton           955.903     +-    148.977    
+ Total result             955.903     +-    148.977    
+ 
+
+ CPU time:  0.011 s
+

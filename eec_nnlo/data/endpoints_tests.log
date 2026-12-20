@@ -1,0 +1,15 @@
+test_back_kernel (__main__.TestEndpoint.test_back_kernel) ... ok
+test_dmz_28_printed (__main__.TestEndpoint.test_dmz_28_printed) ... ok
+test_emv_tables (__main__.TestEndpoint.test_emv_tables) ... ok
+test_precision (__main__.TestEndpoint.test_precision) ... ok
+test_scale (__main__.TestEndpoint.test_scale) ... ok
+test_singlet (__main__.TestEndpoint.test_singlet) ... ok
+test_timelike_moments_direct (__main__.TestEndpoint.test_timelike_moments_direct) ... ok
+test_top_flavor (__main__.TestEndpoint.test_top_flavor) ... ok
+test_total_normalization (__main__.TestEndpoint.test_total_normalization) ... ok
+test_unknown_forward_contact (__main__.TestEndpoint.test_unknown_forward_contact) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.378s
+
+OK

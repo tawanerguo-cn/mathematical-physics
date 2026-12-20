@@ -1,0 +1,14 @@
+[
+  {
+    "z": "1/4",
+    "columns": 10,
+    "pieces": 5,
+    "max_scaled_error": 5.6761251435140065e-11
+  },
+  {
+    "z": "3/4",
+    "columns": 10,
+    "pieces": 5,
+    "max_scaled_error": 3.4720175006417825e-11
+  }
+]

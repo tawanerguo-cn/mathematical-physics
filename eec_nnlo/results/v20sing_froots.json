@@ -1,0 +1,20 @@
+{
+ "square_norms_times_D": {
+  "a": "h*x - h*v + y*v - v",
+  "b": "h*x - h*v - x^2 - x*y + x*v + v",
+  "c": "h*y - h*v + x*v - v",
+  "d": "h*y - h*v - x*y - y^2 + y*v + v",
+  "h14": "h*x^2 + h*x*y - h*x - h*v - x*v + v",
+  "h23": "h*x*y + h*y^2 - h*y - h*v - x^2*y - 2*x*y^2 + x*y + x*v - y^3 + y^2 + 2*y*v - v"
+ },
+ "quadratic_norms_times_D": {
+  "12_t4": "h^2*x^2 - 2*h^2*x*v + h^2*v^2 + 2*h*x^2*v + 4*h*x*y*v - 2*h*x*v^2 - 2*h*x*v - 2*h*v^2 + x^2*v^2 - 2*x*v^2 + v^2",
+  "12_t1": "h^2*y^2 - 2*h^2*y*v + h^2*v^2 + 2*h*x^2*y + 2*h*x^2*v + 2*h*x*y^2 - 2*h*x*y - 2*h*x*v^2 - 6*h*x*v - 2*h*y^2 + 2*h*v^2 + 4*h*v + x^4 + 2*x^3*y - 2*x^3*v - 2*x^3 + x^2*y^2 - 2*x^2*y*v - 4*x^2*y + x^2*v^2 + x^2 - 2*x*y^2 + 2*x*y + 2*x*v^2 + 6*x*v + y^2 + 2*y*v - 3*v^2 - 4*v",
+  "34_t4": "h^2*x^2 - 2*h^2*x*v + h^2*v^2 - 2*h*x^3 - 4*h*x^2*y + 4*h*x^2*v + 2*h*x^2 - 2*h*x*y^2 + 4*h*x*y*v + 2*h*x*y - 2*h*x*v^2 - 2*h*y^2*v + 6*h*y*v - 2*h*v^2 - 4*h*v + x^4 + 4*x^3*y - 2*x^3*v - 2*x^3 + 6*x^2*y^2 - 4*x^2*y*v - 6*x^2*y + x^2*v^2 + x^2 + 4*x*y^3 - 2*x*y^2*v - 6*x*y^2 - 6*x*y*v + 2*x*y + 2*x*v^2 + 6*x*v + y^4 - 2*y^3 - 6*y^2*v + y^2 + 4*y*v^2 + 10*y*v - 3*v^2 - 4*v",
+  "34_t1": "h^2*y^2 - 2*h^2*y*v + h^2*v^2 - 2*h*x*y^2 - 2*h*x*v^2 - 2*h*y^3 + 2*h*y^2*v + 2*h*y*v + 2*h*v^2 + x^2*y^2 + 2*x^2*y*v + x^2*v^2 + 2*x*y^3 + 2*x*y^2*v - 2*x*y*v - 2*x*v^2 + y^4 - 2*y^2*v - 4*y*v^2 + v^2"
+ },
+ "lsm1": [
+  "lsm1:s12,t4,s23,t4",
+  "lsm1:s34,t1,s23,t1"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "source": "https://arxiv.org/src/1708.04093",
+  "figure_sha256": "91464462c80abb46dd02a726867b0ab58adb5482a459657e230c88e379f82145",
+  "description": "Low precision digitization only, not exact data. No MC statistical error bars given. Curves in 1/radian, coefficients averaged over the corresponding z bins. Charge decomposition unavailable.",
+  "count_Cbar": 96,
+  "count_C": 95,
+  "max_relative_ratio_check": 6.751271373417467e-05,
+  "median_relative_A_error": 4.1658263259636286e-05,
+  "median_relative_B_error": 0.001831011117232162,
+  "median_relative_C_AF_diff": 0.06137967965004654
+}

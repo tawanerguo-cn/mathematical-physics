@@ -1,0 +1,15 @@
+d=5 projected in 32600 at 16.148
+d=5 projected to 0 logarithmic forms after 237926 total steps at 16.575
+4 n=5 records 1588 candidates 1644559 written 1036216
+0:0 reducing 0 at 22.414
+ -> 0 after 0 steps at 22.414
+0:1 reducing 0 at 22.415
+ -> 0 after 0 steps at 22.415
+d=5 projected in 28444 at 22.415
+d=5 projected to 16 logarithmic forms after 407303 total steps at 22.759
+1:0 reducing 16 at 22.759
+ -> 38 after 60 steps at 22.76
+1:1 reducing 38 at 22.76
+ -> 25 after 66 steps at 22.761
+1:2 reducing 25 at 22.761
+ -> 13 after 23 steps at 22.761

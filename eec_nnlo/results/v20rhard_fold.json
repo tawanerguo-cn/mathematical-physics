@@ -1,0 +1,3889 @@
+{
+ "summary": {
+  "MZV": 118
+ },
+ "rows": {
+  "220": {
+   "masks": [
+    5,
+    5,
+    13,
+    15,
+    21,
+    23
+   ],
+   "count": 2474,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 21,
+    "sign": 12
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    },
+    {
+     "knots": [
+      13,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 8
+     }
+    },
+    {
+     "knots": [
+      15,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    }
+   ]
+  },
+  "222": {
+   "masks": [
+    5,
+    5,
+    13,
+    15,
+    24,
+    26
+   ],
+   "count": 690,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 22,
+    "sign": 23,
+    "size": 1
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 12
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 9,
+      "roots": 1
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 12
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "284": {
+   "masks": [
+    5,
+    6,
+    13,
+    15,
+    22,
+    23
+   ],
+   "count": 2715,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 9
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    },
+    {
+     "knots": [
+      13,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 8
+     }
+    },
+    {
+     "knots": [
+      15,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    }
+   ]
+  },
+  "407": {
+   "masks": [
+    5,
+    9,
+    13,
+    15,
+    20,
+    22
+   ],
+   "count": 2740,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 22,
+    "sign": 23,
+    "size": 1
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 12
+     }
+    },
+    {
+     "knots": [
+      13,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    },
+    {
+     "knots": [
+      15,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 12
+     }
+    },
+    {
+     "knots": [
+      15,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 10
+     }
+    }
+   ]
+  },
+  "409": {
+   "masks": [
+    5,
+    9,
+    13,
+    15,
+    21,
+    23
+   ],
+   "count": 2918,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 21,
+    "sign": 12
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    },
+    {
+     "knots": [
+      13,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 8
+     }
+    },
+    {
+     "knots": [
+      15,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    }
+   ]
+  },
+  "433": {
+   "masks": [
+    5,
+    9,
+    20,
+    22,
+    24,
+    26
+   ],
+   "count": 2730,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 52,
+    "roots": 10
+   },
+   "fold": [
+    {
+     "knots": [
+      20,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      20,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 8
+     }
+    },
+    {
+     "knots": [
+      22,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      22,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    }
+   ]
+  },
+  "436": {
+   "masks": [
+    5,
+    9,
+    21,
+    23,
+    25,
+    27
+   ],
+   "count": 3384,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 28,
+    "sign": 16
+   },
+   "fold": [
+    {
+     "knots": [
+      21,
+      25
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      21,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 8
+     }
+    },
+    {
+     "knots": [
+      23,
+      25
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      23,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    }
+   ]
+  },
+  "455": {
+   "masks": [
+    5,
+    10,
+    13,
+    15,
+    26,
+    27
+   ],
+   "count": 1779,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 9
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 9,
+      "roots": 1
+     }
+    },
+    {
+     "knots": [
+      13,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 8,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      15,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 9,
+      "roots": 1
+     }
+    }
+   ]
+  },
+  "490": {
+   "masks": [
+    5,
+    10,
+    21,
+    23,
+    26,
+    27
+   ],
+   "count": 1135,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 12,
+    "sign": 12
+   },
+   "fold": [
+    {
+     "knots": [
+      21,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      21,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 8
+     }
+    },
+    {
+     "knots": [
+      23,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    },
+    {
+     "knots": [
+      23,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10
+     }
+    }
+   ]
+  },
+  "508": {
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    21,
+    23
+   ],
+   "count": 2918,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 17,
+    "size": 3,
+    "sign": 19
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 24
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 28
+     }
+    },
+    {
+     "knots": [
+      13,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    },
+    {
+     "knots": [
+      13,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 8
+     }
+    },
+    {
+     "knots": [
+      15,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 19
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 3,
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "510": {
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    24,
+    26
+   ],
+   "count": 2740,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 48,
+    "sign": 59,
+    "size": 6
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 30
+     }
+    },
+    {
+     "knots": [
+      12,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 24,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 12
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 9,
+      "roots": 1
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 29
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 19,
+      "roots": 5
+     }
+    }
+   ]
+  },
+  "520": {
+   "masks": [
+    5,
+    12,
+    14,
+    15,
+    21,
+    23
+   ],
+   "count": 3391,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 14,
+    "size": 2,
+    "sign": 19
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 24
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 28
+     }
+    },
+    {
+     "knots": [
+      14,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    },
+    {
+     "knots": [
+      14,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 8
+     }
+    },
+    {
+     "knots": [
+      15,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 19
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 3,
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "522": {
+   "masks": [
+    5,
+    12,
+    14,
+    15,
+    24,
+    26
+   ],
+   "count": 2883,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 29,
+    "sign": 37,
+    "size": 3,
+    "nonlinear": 2
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 30
+     }
+    },
+    {
+     "knots": [
+      12,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 24,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      14,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 12
+     }
+    },
+    {
+     "knots": [
+      14,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 9,
+      "roots": 1
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 29
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 19,
+      "roots": 5
+     }
+    }
+   ]
+  },
+  "524": {
+   "masks": [
+    5,
+    12,
+    14,
+    21,
+    23,
+    30
+   ],
+   "count": 3870,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 63,
+    "sign": 74,
+    "size": 3
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 25
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 22
+     }
+    },
+    {
+     "knots": [
+      14,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 4,
+      "sign": 26
+     }
+    },
+    {
+     "knots": [
+      14,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 7,
+      "sign": 23
+     }
+    }
+   ]
+  },
+  "526": {
+   "masks": [
+    5,
+    12,
+    14,
+    24,
+    26,
+    30
+   ],
+   "count": 2250,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 131,
+    "size": 1,
+    "roots": 72
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 30
+     }
+    },
+    {
+     "knots": [
+      12,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 27
+     }
+    },
+    {
+     "knots": [
+      14,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 29
+     }
+    },
+    {
+     "knots": [
+      14,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 27,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "542": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    25,
+    27
+   ],
+   "count": 4027,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 19,
+    "size": 2
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 17,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      13,
+      25
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 9,
+      "roots": 1
+     }
+    },
+    {
+     "knots": [
+      13,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 24,
+      "roots": 5
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 29
+     }
+    },
+    {
+     "knots": [
+      15,
+      25
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      15,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 27,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "544": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    26,
+    27
+   ],
+   "count": 2206,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 20,
+    "size": 2
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 17,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 9,
+      "roots": 1
+     }
+    },
+    {
+     "knots": [
+      13,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 24,
+      "roots": 5
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 29
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 10,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      15,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 27,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "545": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    26,
+    30
+   ],
+   "count": 2206,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 44,
+    "sign": 75,
+    "size": 3
+   },
+   "fold": [
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 19,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 18,
+      "roots": 4
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 19,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 6,
+      "sign": 19
+     }
+    }
+   ]
+  },
+  "604": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    21,
+    23
+   ],
+   "count": 3384,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 39,
+    "size": 8,
+    "sign": 47
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      12,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 24
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 28
+     }
+    },
+    {
+     "knots": [
+      13,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 17
+     }
+    },
+    {
+     "knots": [
+      13,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    },
+    {
+     "knots": [
+      13,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 24
+     }
+    },
+    {
+     "knots": [
+      15,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      15,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 19
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 3,
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "605": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    21,
+    29
+   ],
+   "count": 2103,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 58,
+    "sign": 162,
+    "size": 20,
+    "nonlinear": 8
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 120
+     }
+    },
+    {
+     "knots": [
+      12,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 8,
+      "sign": 73
+     }
+    },
+    {
+     "knots": [
+      13,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      13,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 3,
+      "sign": 28
+     }
+    },
+    {
+     "knots": [
+      15,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 8,
+      "sign": 48
+     }
+    },
+    {
+     "knots": [
+      15,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 72,
+     "roots": [
+      2,
+      3,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      5,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 17,
+      "sign": 41,
+      "nonlinear": 1,
+      "size": 2
+     }
+    }
+   ]
+  },
+  "606": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    22,
+    23
+   ],
+   "count": 3644,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 39,
+    "size": 6,
+    "sign": 53
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      12,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 24
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 28
+     }
+    },
+    {
+     "knots": [
+      13,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 17
+     }
+    },
+    {
+     "knots": [
+      13,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 1,
+      "sign": 9
+     }
+    },
+    {
+     "knots": [
+      13,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 24
+     }
+    },
+    {
+     "knots": [
+      15,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      15,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 19
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 3,
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "607": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    22,
+    30
+   ],
+   "count": 3391,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 130,
+    "sign": 226,
+    "size": 13
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 120
+     }
+    },
+    {
+     "knots": [
+      12,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 8,
+      "sign": 73
+     }
+    },
+    {
+     "knots": [
+      13,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 19
+     }
+    },
+    {
+     "knots": [
+      13,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 4,
+      "sign": 18
+     }
+    },
+    {
+     "knots": [
+      15,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 8,
+      "sign": 48
+     }
+    },
+    {
+     "knots": [
+      15,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 72,
+     "roots": [
+      2,
+      3,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      5,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 17,
+      "sign": 41,
+      "nonlinear": 1,
+      "size": 2
+     }
+    }
+   ]
+  },
+  "612": {
+   "masks": [
+    12,
+    13,
+    20,
+    22,
+    29,
+    30
+   ],
+   "count": 2715,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 239,
+    "sign": 377,
+    "size": 7
+   },
+   "fold": [
+    {
+     "knots": [
+      12,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "sign": 120
+     }
+    },
+    {
+     "knots": [
+      12,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 6,
+      "sign": 82
+     }
+    },
+    {
+     "knots": [
+      13,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 54
+     }
+    },
+    {
+     "knots": [
+      13,
+      22
+     ],
+     "kind": "MZV",
+     "cost": 72,
+     "roots": [
+      2,
+      3,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "unfuse_H",
+     "stops": {
+      "size": 3,
+      "roots": 19,
+      "sign": 50
+     }
+    }
+   ]
+  }
+ }
+}

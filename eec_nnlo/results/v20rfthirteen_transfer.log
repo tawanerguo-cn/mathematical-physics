@@ -1,0 +1,71 @@
+start 157 ((13, 15), (1, 2), (7, 7))
+system 107 () 3 6 4 1 1 [[(0, 1), (1, 1), (2, 1)]]
+system 107 () 0 24 5 0 0 [[(0, 1), (1, 1), (2, 1), (3, 1)]]
+system 107 () 1 96 4 0 0 [[(0, 1), (1, 1)], [(2, 1)]]
+system 107 () 2 288 3 3 0 [[(0, -1), (1, 1)]]
+shift 3 6 5818
+shift 0 24 3803
+shift 1 96 200
+shift 2 288 16
+words 90 Counter({0: 100, 2: 84, 1: 36})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+letters (0, 1, -1) crossing checks 11
+system 107 () 0 6 5 0 0 [[(0, 1), (1, 1), (2, 1), (3, 1)]]
+system 107 () 1 24 4 0 0 [[(0, 1), (1, 1)], [(2, 1)]]
+system 107 () 2 72 3 2 0 [[(0, -1), (1, 1)]]
+integrate 0 6 1366
+integrate 1 24 184
+integrate 2 72 16
+words 83 Counter({0: 87, 2: 84, 1: 23})
+letters (0, 1, -1) crossing checks 6
+done 157 ((7, 7), 0)
+shift 3 6 10057
+shift 0 24 4571
+shift 1 96 215
+shift 2 288 17
+words 102 Counter({0: 122, 2: 88, 1: 39})
+letters (0, 1, -1) crossing checks 12
+integrate 0 6 2178
+integrate 1 24 200
+integrate 2 72 17
+words 83 Counter({0: 87, 2: 84, 1: 23})
+letters (0, 1, -1) crossing checks 6
+done 157 ((7, 7), 2)
+start 227 ((13, 15), (1, 2), (14, 14))
+system 14 () 3 6 4 1 1 [[(0, 1), (1, 1), (2, 1)]]
+system 14 () 0 24 5 0 0 [[(0, 1), (2, 1)], [(3, 1)], [(1, 1)]]
+system 14 () 1 96 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 14 () 2 288 3 2 0 [[(0, -1), (1, 1)]]
+shift 3 6 8364
+shift 0 24 4034
+shift 1 96 240
+shift 2 288 16
+words 174 Counter({0: 256, 2: 232, 1: 47})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+letters (0, 1, -1) crossing checks 19
+system 14 () 0 6 5 0 0 [[(0, 1), (2, 1)], [(3, 1)], [(1, 1)]]
+system 14 () 1 24 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 14 () 2 72 3 1 0 [[(0, -1), (1, 1)]]
+integrate 0 6 1644
+integrate 1 24 181
+integrate 2 72 15
+words 145 Counter({0: 215, 2: 202, 1: 26})
+letters (0, 1, -1) crossing checks 14
+done 227 ((14, 14), 0)
+shift 3 6 13181
+shift 0 24 4829
+shift 1 96 256
+shift 2 288 17
+words 191 Counter({0: 285, 2: 245, 1: 55})
+letters (0, 1, -1) crossing checks 20
+integrate 0 6 2306
+integrate 1 24 197
+integrate 2 72 16
+words 157 Counter({0: 235, 2: 228, 1: 26})
+letters (0, 1, -1) crossing checks 14
+done 227 ((14, 14), 2)

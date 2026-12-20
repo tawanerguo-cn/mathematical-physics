@@ -1,0 +1,13 @@
+{
+ "shifts": {
+  "input_rows": 125923,
+  "shift_checks_N0_to_N4": 200,
+  "comparisons_N1": 56
+ },
+ "alternate": {
+  "i": 146,
+  "c": 3,
+  "nperiods": 4,
+  "match": "exact rational jets through b^5"
+ }
+}

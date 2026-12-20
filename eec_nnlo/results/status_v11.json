@@ -1,0 +1,17 @@
+{
+ "version":11,
+ "complete":false,
+ "scheme":"Born CDR dz alpha_s/(2pi) mu=Q",
+ "C_point":null,
+ "open_interval_complete":["Fff"],
+ "new_symbolic_pole_sum":{"FFF":[0,0,0,0]},
+ "pole_powers":[-4,-3,-2,-1],
+ "shared_transfer":"D4 cancels by construction, checked separately by power variation and NLO",
+ "unmatched_low_poles":["FFA","FAA","FFf","FAf"],
+ "superseded":"v10match plus v11residual is not the physical RR through the two low poles, see v11inclusive",
+ "weight_columns":["FFF","FFA","FAA","FFf","FAf"],
+ "angular_average":"one fixed Dalitz configuration, no outer integration",
+ "Cpar":{"physical_estimate":null,"external_gap_resolved":false,"old_A5_ordinary_mean":false,"repair":"D40 inverse mapped mass group only, h<=2xi, spectator average before cut"},
+ "next":"python src/v11inclusive.py && python src/v11identity.py && python src/v11assemble.py",
+ "unresolved":["ordered qg and gg overlap including spin","subtracted finite remainders","outer angular integrations","A40 and iterated antennae, D5 tail","singlet, all-color endpoints and external validation"]
+}

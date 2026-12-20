@@ -1,0 +1,7 @@
+{
+  "seed": 837601,
+  "sample": 32,
+  "scale": "max(abs(x-y)/(1+abs(y)))",
+  "trace_vs_spinor_5": 1.3815259453818403e-13,
+  "weight_4": 9.015440674870926e-14
+}

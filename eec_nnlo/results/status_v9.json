@@ -1,0 +1,29 @@
+{
+ "version": 9,
+ "complete": false,
+ "C_point": null,
+ "scheme": "Born CDR dz alpha_s/(2pi) mu=Q",
+ "open_interval_complete": [
+  "Fff"
+ ],
+ "extensions_only": [
+  "v9dipole.json",
+  "v9tc_check.json",
+  "v9cone_integrated.json"
+ ],
+ "Cpar": {
+  "cuts": {
+   "A4": 1e-08,
+   "A5": 1e-10,
+   "B4": 1e-08,
+   "B5": 1e-08,
+   "D5": 1e-08
+  },
+  "direct": 3357.6625215185986,
+  "pool": 3400.5630582785866,
+  "calibrated_error": null,
+  "external_gap_resolved": false
+ },
+ "next": "python src/v9tc.py && python src/v9tc_check.py",
+ "unresolved": "joint overlap subtraction, lower poles, finite angle, endpoints"
+}

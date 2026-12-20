@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/pure5_archive.py", line 73, in <module>
+    K,sig=kernels()
+          ^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/pure5_archive.py", line 46, in kernels
+    c=int(c)
+      ^^^^^^
+ValueError: invalid literal for int() with base 10: '-y14'

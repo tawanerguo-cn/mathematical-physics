@@ -1,0 +1,6 @@
+0.01 -1.23827797901861089015162 147 78 2.78737e-9
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/soft_dual_gpl.py", line 98, in <module>
+    assert err<mp.mpf('1e-20')
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError

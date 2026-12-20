@@ -1,0 +1,22 @@
+{
+ "projected_table_sizes": [
+  22498,
+  10770,
+  362,
+  160664
+ ],
+ "angle_sector_pairs": 18,
+ "independent_face_maxabs": 1.1368683772161603e-13,
+ "local_points": 36,
+ "full_sparse_maxabs": {
+  "e": 0.0,
+  "m": 0.0,
+  "q": 0.0
+ },
+ "original_quad_scaled": 1.582967004887326e-16,
+ "H4": {
+  "0.25": 12.067209811854397,
+  "0.5": -43.7771479614908,
+  "0.75": -91.60270815786
+ }
+}

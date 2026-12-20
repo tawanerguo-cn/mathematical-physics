@@ -1,0 +1,53 @@
+{
+ "scope": "UV family 0, source partition 0, all its cones combined, [b^0] E. Not a full color coefficient.",
+ "r0": "1/8",
+ "d": "1/3",
+ "coefficient_arrays": "exact rational, two log levels",
+ "input_integrals": 0,
+ "rows": [
+  {
+   "z": "1/4",
+   "bits": 496,
+   "N": 64,
+   "M": 80,
+   "w": "[0.240408205773457521 +/- 4.43e-19]",
+   "local_error_after_transport": "[3.4679634144333e-25 +/- 2.47e-39]",
+   "disk_tail": "[4.7808492946529e-26 +/- 3.38e-40]",
+   "value": "[-0.170718366108174272731303 +/- 8.66e-25]",
+   "check": "overlaps independent dilog enclosure"
+  },
+  {
+   "z": "1/2",
+   "bits": 784,
+   "N": 136,
+   "M": 160,
+   "w": "[0.477592250072517115 +/- 2.96e-20]",
+   "local_error_after_transport": "[2.3532879499171e-28 +/- 4.67e-42]",
+   "disk_tail": "[2.1549184807766e-26 +/- 2.61e-40]",
+   "value": "[-0.0760148316236604634776525 +/- 4.13e-26]",
+   "check": "overlaps independent dilog enclosure"
+  },
+  {
+   "z": "3/4",
+   "bits": 1264,
+   "N": 256,
+   "M": 336,
+   "w": "[0.660958305602925548 +/- 1.40e-19]",
+   "local_error_after_transport": "[5.3148212452318e-27 +/- 2.09e-41]",
+   "disk_tail": "[1.0291993892706e-25 +/- 1.96e-39]",
+   "value": "[-0.049838389583096942390067 +/- 1.66e-25]",
+   "check": "overlaps independent dilog enclosure"
+  },
+  {
+   "z": "19/20",
+   "bits": 3088,
+   "N": 712,
+   "M": 1040,
+   "w": "[0.849949297934596650 +/- 3.25e-19]",
+   "local_error_after_transport": "[3.5879099958634e-26 +/- 4.09e-40]",
+   "disk_tail": "[4.7703682113783e-25 +/- 7.05e-40]",
+   "value": "[-0.04105974017727186237460 +/- 2.10e-24]",
+   "check": "overlaps independent dilog enclosure"
+  }
+ ]
+}

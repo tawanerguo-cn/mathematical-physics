@@ -1,0 +1,53 @@
+[
+ {
+  "cluster": 2,
+  "count": {
+   "requiring_cancellation": 1804,
+   "common_denominator": 70
+  },
+  "jets": {
+   "('FAA', True)": 4,
+   "('FAA', False)": 16,
+   "('FAf', True)": 3,
+   "('FAf', False)": 12,
+   "('FFA', True)": 4,
+   "('FFA', False)": 16,
+   "('FFf', True)": 3,
+   "('FFf', False)": 12
+  },
+  "failed": []
+ },
+ {
+  "cluster": 3,
+  "count": {
+   "requiring_cancellation": 1215,
+   "already_safe": 1305,
+   "common_denominator": 144
+  },
+  "jets": {
+   "('FAA', True)": 18,
+   "('FAA', False)": 54,
+   "('FAf', True)": 15,
+   "('FAf', False)": 45,
+   "('FFf', True)": 9,
+   "('FFf', False)": 27
+  },
+  "failed": []
+ },
+ {
+  "cluster": 4,
+  "count": {
+   "already_safe": 19398,
+   "requiring_cancellation": 6012,
+   "common_denominator": 636
+  },
+  "jets": {
+   "('FAA', True)": 180,
+   "('FAf', True)": 48,
+   "('FFA', True)": 180,
+   "('FFF', True)": 180,
+   "('S', True)": 108
+  },
+  "failed": []
+ }
+]

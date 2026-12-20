@@ -1,0 +1,23 @@
+d=5 projected in 35658 at 3.12
+d=5 projected to 0 logarithmic forms after 155367 total steps at 3.397
+d=5 projected in 35605 at 6.104
+d=5 projected to 0 logarithmic forms after 448161 total steps at 6.802
+d=5 projected in 32526 at 9.637
+d=5 projected to 0 logarithmic forms after 828742 total steps at 10.53
+d=5 projected in 34656 at 13.887
+d=5 projected to 0 logarithmic forms after 1211885 total steps at 14.782
+d=5 projected in 33050 at 17.676
+d=5 projected to 0 logarithmic forms after 1573654 total steps at 18.518
+12 n=5 records 2035 candidates 3263875 written 2568170
+0:0 reducing 0 at 19.523
+ -> 0 after 0 steps at 19.523
+0:1 reducing 0 at 19.529
+ -> 0 after 0 steps at 19.529
+d=5 projected in 17706 at 19.529
+d=5 projected to 20 logarithmic forms after 1770055 total steps at 19.957
+1:0 reducing 20 at 19.957
+ -> 33 after 52 steps at 19.957
+1:1 reducing 33 at 19.958
+ -> 18 after 39 steps at 19.958
+1:2 reducing 18 at 19.958
+ -> 16 after 22 steps at 19.958

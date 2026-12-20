@@ -1,0 +1,607 @@
+[
+ {
+  "id": 0,
+  "file": "v20rmv_pen_00.jsonl.gz",
+  "det": 0,
+  "neg": [],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 6958,
+   "FFA": 6488,
+   "FFF": 4770
+  }
+ },
+ {
+  "id": 1,
+  "file": "v20rmv_pen_01.jsonl.gz",
+  "det": 0,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   0
+  ],
+  "counts": {
+   "FAA": 2990,
+   "FAf": 328,
+   "FFA": 463,
+   "FFF": 320
+  }
+ },
+ {
+  "id": 2,
+  "file": "v20rmv_pen_02.jsonl.gz",
+  "det": 0,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   1
+  ],
+  "counts": {
+   "FAA": 3143,
+   "FFA": 3139,
+   "FFF": 675,
+   "S": 33
+  }
+ },
+ {
+  "id": 3,
+  "file": "v20rmv_pen_03.jsonl.gz",
+  "det": 0,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   2
+  ],
+  "counts": {
+   "FAA": 4463,
+   "FFA": 4461,
+   "FFF": 3215,
+   "S": 33
+  }
+ },
+ {
+  "id": 4,
+  "file": "v20rmv_pen_04.jsonl.gz",
+  "det": 0,
+  "neg": [],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 8323,
+   "FAf": 884,
+   "FFA": 7964,
+   "FFF": 6556
+  }
+ },
+ {
+  "id": 5,
+  "file": "v20rmv_pen_05.jsonl.gz",
+  "det": 0,
+  "neg": [
+   1
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 4911,
+   "FFA": 4911,
+   "FFF": 2507
+  }
+ },
+ {
+  "id": 6,
+  "file": "v20rmv_pen_06.jsonl.gz",
+  "det": 0,
+  "neg": [
+   1
+  ],
+  "k": 0,
+  "Z": [
+   1
+  ],
+  "counts": {
+   "FAA": 3116,
+   "FFA": 3116,
+   "FFF": 641
+  }
+ },
+ {
+  "id": 7,
+  "file": "v20rmv_pen_07.jsonl.gz",
+  "det": 0,
+  "neg": [
+   1
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 3729,
+   "FFA": 3731,
+   "FFF": 2736
+  }
+ },
+ {
+  "id": 8,
+  "file": "v20rmv_pen_08.jsonl.gz",
+  "det": 0,
+  "neg": [
+   1,
+   2
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 741,
+   "FFA": 741
+  }
+ },
+ {
+  "id": 9,
+  "file": "v20rmv_pen_09.jsonl.gz",
+  "det": 0,
+  "neg": [
+   1,
+   2
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 593,
+   "FFA": 593
+  }
+ },
+ {
+  "id": 10,
+  "file": "v20rmv_pen_10.jsonl.gz",
+  "det": 0,
+  "neg": [
+   2
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 4474,
+   "FFA": 3025,
+   "FFF": 2472
+  }
+ },
+ {
+  "id": 11,
+  "file": "v20rmv_pen_11.jsonl.gz",
+  "det": 0,
+  "neg": [
+   2
+  ],
+  "k": 0,
+  "Z": [
+   0
+  ],
+  "counts": {
+   "FAA": 6763,
+   "FAf": 348,
+   "FFA": 522,
+   "FFF": 362
+  }
+ },
+ {
+  "id": 12,
+  "file": "v20rmv_pen_12.jsonl.gz",
+  "det": 0,
+  "neg": [
+   2
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 7704,
+   "FAf": 634,
+   "FFA": 3302,
+   "FFF": 2872
+  }
+ },
+ {
+  "id": 13,
+  "file": "v20rmv_pen_13.jsonl.gz",
+  "det": 1,
+  "neg": [],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 7928,
+   "FFA": 7661,
+   "FFF": 4569
+  }
+ },
+ {
+  "id": 14,
+  "file": "v20rmv_pen_14.jsonl.gz",
+  "det": 1,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   0
+  ],
+  "counts": {
+   "FAA": 3043,
+   "FAf": 315,
+   "FFA": 463,
+   "FFF": 320
+  }
+ },
+ {
+  "id": 15,
+  "file": "v20rmv_pen_15.jsonl.gz",
+  "det": 1,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   1
+  ],
+  "counts": {
+   "FAA": 6291,
+   "FFA": 6287,
+   "FFF": 1298,
+   "S": 33
+  }
+ },
+ {
+  "id": 16,
+  "file": "v20rmv_pen_16.jsonl.gz",
+  "det": 1,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   2
+  ],
+  "counts": {
+   "FAA": 2026,
+   "FFA": 2030,
+   "FFF": 1890,
+   "S": 33
+  }
+ },
+ {
+  "id": 17,
+  "file": "v20rmv_pen_17.jsonl.gz",
+  "det": 1,
+  "neg": [],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 8029,
+   "FAf": 902,
+   "FFA": 7849,
+   "FFF": 6462
+  }
+ },
+ {
+  "id": 18,
+  "file": "v20rmv_pen_18.jsonl.gz",
+  "det": 1,
+  "neg": [
+   0
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 4000,
+   "FFA": 3802,
+   "FFF": 2478
+  }
+ },
+ {
+  "id": 19,
+  "file": "v20rmv_pen_19.jsonl.gz",
+  "det": 1,
+  "neg": [
+   0
+  ],
+  "k": 0,
+  "Z": [
+   2
+  ],
+  "counts": {
+   "FAA": 2357,
+   "FFA": 2350,
+   "FFF": 1258
+  }
+ },
+ {
+  "id": 20,
+  "file": "v20rmv_pen_20.jsonl.gz",
+  "det": 1,
+  "neg": [
+   0
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 4132,
+   "FFA": 3953,
+   "FFF": 2711
+  }
+ },
+ {
+  "id": 21,
+  "file": "v20rmv_pen_21.jsonl.gz",
+  "det": 1,
+  "neg": [
+   0,
+   2
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 940,
+   "FFA": 538,
+   "FFF": 538
+  }
+ },
+ {
+  "id": 22,
+  "file": "v20rmv_pen_22.jsonl.gz",
+  "det": 1,
+  "neg": [
+   0,
+   2
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 550,
+   "FFA": 478,
+   "FFF": 478
+  }
+ },
+ {
+  "id": 23,
+  "file": "v20rmv_pen_23.jsonl.gz",
+  "det": 1,
+  "neg": [
+   2
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 4257,
+   "FFA": 3235,
+   "FFF": 1932
+  }
+ },
+ {
+  "id": 24,
+  "file": "v20rmv_pen_24.jsonl.gz",
+  "det": 1,
+  "neg": [
+   2
+  ],
+  "k": 0,
+  "Z": [
+   0
+  ],
+  "counts": {
+   "FAA": 6753,
+   "FAf": 343,
+   "FFA": 522,
+   "FFF": 362
+  }
+ },
+ {
+  "id": 25,
+  "file": "v20rmv_pen_25.jsonl.gz",
+  "det": 1,
+  "neg": [
+   2
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 7746,
+   "FAf": 633,
+   "FFA": 3421,
+   "FFF": 2398
+  }
+ },
+ {
+  "id": 26,
+  "file": "v20rmv_pen_26.jsonl.gz",
+  "det": 2,
+  "neg": [],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 7598,
+   "FFA": 6151,
+   "FFF": 4575
+  }
+ },
+ {
+  "id": 27,
+  "file": "v20rmv_pen_27.jsonl.gz",
+  "det": 2,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   0
+  ],
+  "counts": {
+   "FAA": 9737,
+   "FAf": 663,
+   "FFA": 985,
+   "FFF": 682
+  }
+ },
+ {
+  "id": 28,
+  "file": "v20rmv_pen_28.jsonl.gz",
+  "det": 2,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   1
+  ],
+  "counts": {
+   "FAA": 3237,
+   "FFA": 3233,
+   "FFF": 675,
+   "S": 33
+  }
+ },
+ {
+  "id": 29,
+  "file": "v20rmv_pen_29.jsonl.gz",
+  "det": 2,
+  "neg": [],
+  "k": 0,
+  "Z": [
+   2
+  ],
+  "counts": {
+   "FAA": 2043,
+   "FFA": 2047,
+   "FFF": 1905,
+   "S": 33
+  }
+ },
+ {
+  "id": 30,
+  "file": "v20rmv_pen_30.jsonl.gz",
+  "det": 2,
+  "neg": [],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 11883,
+   "FAf": 1534,
+   "FFA": 7419,
+   "FFF": 6609
+  }
+ },
+ {
+  "id": 31,
+  "file": "v20rmv_pen_31.jsonl.gz",
+  "det": 2,
+  "neg": [
+   0
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 4000,
+   "FFA": 3401,
+   "FFF": 2508
+  }
+ },
+ {
+  "id": 32,
+  "file": "v20rmv_pen_32.jsonl.gz",
+  "det": 2,
+  "neg": [
+   0
+  ],
+  "k": 0,
+  "Z": [
+   2
+  ],
+  "counts": {
+   "FAA": 2364,
+   "FFA": 2357,
+   "FFF": 1263
+  }
+ },
+ {
+  "id": 33,
+  "file": "v20rmv_pen_33.jsonl.gz",
+  "det": 2,
+  "neg": [
+   0
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 4255,
+   "FFA": 4002,
+   "FFF": 2782
+  }
+ },
+ {
+  "id": 34,
+  "file": "v20rmv_pen_34.jsonl.gz",
+  "det": 2,
+  "neg": [
+   0,
+   1
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 956,
+   "FFA": 956,
+   "FFF": 529
+  }
+ },
+ {
+  "id": 35,
+  "file": "v20rmv_pen_35.jsonl.gz",
+  "det": 2,
+  "neg": [
+   0,
+   1
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 448,
+   "FFA": 448,
+   "FFF": 420
+  }
+ },
+ {
+  "id": 36,
+  "file": "v20rmv_pen_36.jsonl.gz",
+  "det": 2,
+  "neg": [
+   1
+  ],
+  "k": 0,
+  "Z": [],
+  "counts": {
+   "FAA": 4730,
+   "FFA": 4730,
+   "FFF": 2023
+  }
+ },
+ {
+  "id": 37,
+  "file": "v20rmv_pen_37.jsonl.gz",
+  "det": 2,
+  "neg": [
+   1
+  ],
+  "k": 0,
+  "Z": [
+   1
+  ],
+  "counts": {
+   "FAA": 3159,
+   "FFA": 3159,
+   "FFF": 640
+  }
+ },
+ {
+  "id": 38,
+  "file": "v20rmv_pen_38.jsonl.gz",
+  "det": 2,
+  "neg": [
+   1
+  ],
+  "k": 1,
+  "Z": [],
+  "counts": {
+   "FAA": 3897,
+   "FFA": 3899,
+   "FFF": 2331
+  }
+ }
+]

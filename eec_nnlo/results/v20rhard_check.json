@@ -1,0 +1,62 @@
+{
+ "support": {
+  "scaleless": 132,
+  "direct": 342,
+  "folded": 23,
+  "separate": 70,
+  "fused": 48,
+  "direct_unit_letters": 3157,
+  "folded_unit_letters": 912,
+  "auxiliary_unit_letters": 402
+ },
+ "inverse_laplace_identities": 99,
+ "source_tests": [
+  {
+   "i": 187,
+   "masks": [
+    5,
+    5,
+    7,
+    24,
+    24,
+    26
+   ],
+   "records": 94,
+   "max_n": 1,
+   "points": 2,
+   "exact": true
+  },
+  {
+   "i": 510,
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    24,
+    26
+   ],
+   "records": 966,
+   "max_n": 0,
+   "points": 2,
+   "exact": true
+  },
+  {
+   "i": 626,
+   "masks": [
+    13,
+    13,
+    15,
+    29
+   ],
+   "records": 60,
+   "max_n": 2,
+   "points": 2,
+   "exact": true
+  }
+ ],
+ "complete_rows": 13,
+ "samples_sha256": "edb71bb7a49d3785d325c12f3261189c75e2bd025c7c263ead6301b963f394fc",
+ "n2_sha256": "9988c9b826deebeff39887b15c962a60f9143167a809daa5c315459e919ef919",
+ "crosschecks": 8
+}

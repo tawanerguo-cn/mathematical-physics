@@ -1,0 +1,21 @@
+{
+ "scope": "Aggregate reallocations, Born C moment, stripped colours. No new physical term or independent closure test.",
+ "FFf": {
+  "source": "v20cmab_total.json",
+  "base": -1.7212107231637557,
+  "H": 34.80929015194463,
+  "real_with_mass_conversion": 121.26421253477822,
+  "H3": 114.73494995257454,
+  "H4": 256.23474778895337,
+  "shift_to_real": -337.88161831274704,
+  "H5_by_reallocation": -216.61740577796883,
+  "complete": 154.35229196355908,
+  "caution": "Diagnostic depends on the H4 grid. Use complete alone for the physical total."
+ },
+ "S": {
+  "H4_local": 0.0948315970331659,
+  "H4_global": 0.10135872056367633,
+  "change_H4_to_global": 0.00652712353051043,
+  "change_H5_to_global": -0.00652712353051043
+ }
+}

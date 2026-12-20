@@ -1,0 +1,42 @@
+{
+  "color": "FAf",
+  "scope": "Exact rational factors times common gamma function. Checked through b^1.",
+  "common": "-4133*pi**4*b**4/480 + 227*b**3*zeta(3) - 17*pi**2*b**2/4 + 1",
+  "parts": [
+    {
+      "p": [
+        4
+      ],
+      "terms": 97,
+      "rational": "(6*b + 1)*(26*b**2 + 29*b + 7)/(2*b**3*(8*b + 1)**2*(8*b + 3)**2*(8*b + 5))",
+      "checked": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ]
+    },
+    {
+      "p": [
+        2,
+        4
+      ],
+      "terms": 167,
+      "rational": "-(6*b + 1)*(48*b**3 + 64*b**2 + 29*b + 5)/(2*b**3*(2*b + 1)*(8*b + 1)**2*(8*b + 3)**2*(8*b + 5))",
+      "checked": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ]
+    }
+  ],
+  "rational": "(6*b + 1)*(2*b**3 + 10*b**2 + 7*b + 1)/(b**3*(2*b + 1)*(8*b + 1)**2*(8*b + 3)**2*(8*b + 5))",
+  "all_colours_readded": true
+}

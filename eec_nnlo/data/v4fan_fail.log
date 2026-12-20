@@ -1,0 +1,4 @@
+First recursive two-ray cuts (largest positive against largest negative):
+job 4_01200112_1111_1, 619331 cones, max det 14008691812500000, max L1 203596.
+Subsequent jobs reached a failed integer divisibility check in det*abs(diff)/gcd.
+All initial fan totals discarded. Replacement uses double description followed by pulling triangulation, with a fresh determinant at every leaf.

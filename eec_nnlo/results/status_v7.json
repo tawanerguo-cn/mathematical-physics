@@ -1,0 +1,96 @@
+{
+  "stage": 7,
+  "full_C": false,
+  "endpoint_distribution_complete": false,
+  "all_cut_Laurent_cancelled": false,
+  "convention": "Born, alpha_s/(2pi), Q=mu, CDR MSbar",
+  "color_status": {
+    "FFF": "signed windows and conditional integrals",
+    "FFA": "mixed cuts, finite DAK correction",
+    "FAA": "mixed cuts, finite DAK correction",
+    "FFf": "numerical open-angle studies, analytical completion missing",
+    "FAf": "D5 mixed cut, conditional PP sum only",
+    "Fff": "analytic and distributed",
+    "S": "all cuts numerically studied, no complete analytic sum"
+  },
+  "conditional_not_global": {
+    "v_basis_bound": {
+      "RR": 22,
+      "RV": 10,
+      "UV": 8
+    },
+    "RV_blocks": 1536,
+    "phase_test": "v7phase.json",
+    "curve": "v7curve.json",
+    "geometrically_simple_specialization": true,
+    "global_genus_required": null,
+    "GM": "v7gm.json",
+    "PP_FAf_RR": {
+      "n": 118,
+      "Laurent": 112,
+      "unresolved": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "common_basis": 42
+    }
+  },
+  "true_moment": {
+    "complete": false,
+    "order": "a^3",
+    "observable": "C_parameter_first_moment",
+    "normalization": "Born",
+    "Nc": 3,
+    "nf": 5,
+    "three_charges": [
+      2,
+      -1,
+      -1,
+      2,
+      -1
+    ],
+    "soft_cut": "none for finite difference",
+    "v6": 3235.1290155546358,
+    "soft": 116.07039009261459,
+    "A5": 206.50640753953746,
+    "A4": -75.9281620451357,
+    "estimate": 3481.777651141652,
+    "stat": 60.112211454489106,
+    "stat_with_soft_correlation_bound": 60.1299275779069,
+    "linear_stat": 99.61952400206613,
+    "A4_extra_shift": -17.502954150740713,
+    "A4_A5_low": 3464.2746969909113,
+    "A4_A5_low_stat": 60.16820171275023,
+    "value_minus_3525": -43.22234885834814,
+    "external_table": [
+      3525,
+      3
+    ],
+    "caveat": "Statistical uncertainty only. Mixed cuts, rare peaks and subtraction systematics unquantified. Reference not used in assembly."
+  },
+  "point_value_available": false,
+  "table": "EEC_NNLO_v7.csv",
+  "recovery": "bash tests/resume.sh"
+}

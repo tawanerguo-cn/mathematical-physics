@@ -1,0 +1,238 @@
+guard 950 True (15.51171875, 8.22265625) 15.070293426513672
+free cross 1 0
+0 n=2 records 125 candidates 141 written 73
+d=4 projected in 2 at 0.021
+d=4 projected to 1 logarithmic forms after 18 total steps at 0.021
+0:0 reducing 1 at 0.021
+ -> 1 after 3 steps at 0.021
+0:1 reducing 1 at 0.021
+ -> 1 after 3 steps at 0.021
+d=5 projected in 49 at 0.021
+d=5 projected to 23 logarithmic forms after 1551 total steps at 0.024
+1:0 reducing 23 at 0.024
+ -> 60 after 107 steps at 0.024
+1:1 reducing 60 at 0.024
+ -> 45 after 90 steps at 0.024
+1:2 reducing 45 at 0.024
+ -> 29 after 50 steps at 0.024
+1 n=2 records 243 candidates 337 written 204
+d=4 projected in 13 at 0.009
+d=4 projected to 4 logarithmic forms after 78 total steps at 0.009
+0:0 reducing 4 at 0.009
+ -> 4 after 10 steps at 0.009
+0:1 reducing 4 at 0.009
+ -> 3 after 8 steps at 0.009
+d=5 projected in 155 at 0.01
+d=5 projected to 49 logarithmic forms after 4020 total steps at 0.019
+1:0 reducing 49 at 0.019
+ -> 128 after 231 steps at 0.019
+1:1 reducing 128 at 0.019
+ -> 106 after 194 steps at 0.019
+1:2 reducing 106 at 0.019
+ -> 63 after 126 steps at 0.02
+2 n=2 records 219 candidates 251 written 145
+d=4 projected in 15 at 0.008
+d=4 projected to 4 logarithmic forms after 129 total steps at 0.008
+0:0 reducing 4 at 0.008
+ -> 4 after 10 steps at 0.008
+0:1 reducing 4 at 0.008
+ -> 3 after 8 steps at 0.008
+d=5 projected in 100 at 0.008
+d=5 projected to 72 logarithmic forms after 3434 total steps at 0.017
+1:0 reducing 72 at 0.017
+ -> 159 after 285 steps at 0.017
+1:1 reducing 159 at 0.017
+ -> 140 after 262 steps at 0.017
+1:2 reducing 140 at 0.017
+ -> 84 after 171 steps at 0.018
+3 n=2 records 19 candidates 46 written 26
+0:0 reducing 0 at 0.007
+ -> 0 after 0 steps at 0.008
+0:1 reducing 0 at 0.008
+ -> 0 after 0 steps at 0.008
+d=5 projected in 26 at 0.008
+d=5 projected to 10 logarithmic forms after 686 total steps at 0.009
+1:0 reducing 10 at 0.009
+ -> 21 after 33 steps at 0.009
+1:1 reducing 21 at 0.009
+ -> 13 after 35 steps at 0.009
+1:2 reducing 13 at 0.009
+ -> 7 after 11 steps at 0.009
+free cross 2 35
+0 n=3 records 193 candidates 2634 written 764
+d=4 projected in 23 at 0.058
+d=4 projected to 4 logarithmic forms after 222 total steps at 0.059
+0:0 reducing 4 at 0.059
+ -> 4 after 10 steps at 0.059
+0:1 reducing 4 at 0.059
+ -> 3 after 8 steps at 0.059
+d=5 projected in 300 at 0.059
+d=5 projected to 58 logarithmic forms after 5820 total steps at 0.073
+1:0 reducing 58 at 0.073
+ -> 117 after 211 steps at 0.073
+1:1 reducing 117 at 0.073
+ -> 113 after 218 steps at 0.073
+1:2 reducing 113 at 0.073
+ -> 84 after 159 steps at 0.073
+1 n=3 records 369 candidates 6014 written 2435
+d=4 projected in 97 at 0.067
+d=4 projected to 4 logarithmic forms after 588 total steps at 0.069
+0:0 reducing 4 at 0.069
+ -> 4 after 10 steps at 0.069
+0:1 reducing 4 at 0.069
+ -> 3 after 8 steps at 0.069
+d=5 projected in 1033 at 0.069
+d=5 projected to 89 logarithmic forms after 18156 total steps at 0.112
+1:0 reducing 89 at 0.112
+ -> 181 after 328 steps at 0.112
+1:1 reducing 181 at 0.112
+ -> 155 after 294 steps at 0.112
+1:2 reducing 155 at 0.112
+ -> 92 after 185 steps at 0.112
+2 n=3 records 344 candidates 5729 written 2013
+d=4 projected in 114 at 0.057
+d=4 projected to 4 logarithmic forms after 647 total steps at 0.059
+0:0 reducing 4 at 0.059
+ -> 4 after 10 steps at 0.06
+0:1 reducing 4 at 0.06
+ -> 3 after 8 steps at 0.06
+d=5 projected in 901 at 0.06
+d=5 projected to 87 logarithmic forms after 17153 total steps at 0.101
+1:0 reducing 87 at 0.101
+ -> 177 after 321 steps at 0.101
+1:1 reducing 177 at 0.101
+ -> 150 after 286 steps at 0.102
+1:2 reducing 150 at 0.102
+ -> 92 after 185 steps at 0.102
+3 n=3 records 19 candidates 140 written 68
+0:0 reducing 0 at 0.011
+ -> 0 after 0 steps at 0.011
+0:1 reducing 0 at 0.011
+ -> 0 after 0 steps at 0.012
+d=5 projected in 57 at 0.012
+d=5 projected to 10 logarithmic forms after 1125 total steps at 0.013
+1:0 reducing 10 at 0.013
+ -> 21 after 33 steps at 0.013
+1:1 reducing 21 at 0.013
+ -> 13 after 35 steps at 0.014
+1:2 reducing 13 at 0.014
+ -> 7 after 11 steps at 0.014
+free cross 3 35
+0 n=4 records 197 candidates 10177 written 2791
+d=4 projected in 58 at 0.285
+d=4 projected to 4 logarithmic forms after 380 total steps at 0.286
+0:0 reducing 4 at 0.286
+ -> 4 after 10 steps at 0.286
+0:1 reducing 4 at 0.286
+ -> 3 after 8 steps at 0.286
+d=5 projected in 853 at 0.286
+d=5 projected to 75 logarithmic forms after 11877 total steps at 0.305
+1:0 reducing 75 at 0.305
+ -> 145 after 261 steps at 0.305
+1:1 reducing 145 at 0.305
+ -> 131 after 260 steps at 0.306
+1:2 reducing 131 at 0.306
+ -> 92 after 173 steps at 0.306
+1 n=4 records 381 candidates 22955 written 7621
+d=4 projected in 205 at 0.378
+d=4 projected to 4 logarithmic forms after 1212 total steps at 0.381
+0:0 reducing 4 at 0.381
+ -> 4 after 10 steps at 0.381
+0:1 reducing 4 at 0.381
+ -> 3 after 8 steps at 0.381
+d=5 projected in 2382 at 0.381
+d=5 projected to 91 logarithmic forms after 34975 total steps at 0.464
+1:0 reducing 91 at 0.464
+ -> 181 after 330 steps at 0.465
+1:1 reducing 181 at 0.465
+ -> 155 after 294 steps at 0.465
+1:2 reducing 155 at 0.465
+ -> 92 after 185 steps at 0.465
+2 n=4 records 356 candidates 23671 written 7140
+d=4 projected in 224 at 0.324
+d=4 projected to 4 logarithmic forms after 1436 total steps at 0.328
+0:0 reducing 4 at 0.328
+ -> 4 after 10 steps at 0.328
+0:1 reducing 4 at 0.328
+ -> 3 after 8 steps at 0.328
+d=5 projected in 2253 at 0.328
+d=5 projected to 88 logarithmic forms after 37954 total steps at 0.415
+1:0 reducing 88 at 0.415
+ -> 179 after 324 steps at 0.415
+1:1 reducing 179 at 0.415
+ -> 154 after 292 steps at 0.415
+1:2 reducing 154 at 0.415
+ -> 92 after 185 steps at 0.415
+3 n=4 records 19 candidates 234 written 68
+0:0 reducing 0 at 0.054
+ -> 0 after 0 steps at 0.054
+0:1 reducing 0 at 0.054
+ -> 0 after 0 steps at 0.054
+d=5 projected in 57 at 0.054
+d=5 projected to 10 logarithmic forms after 1125 total steps at 0.057
+1:0 reducing 10 at 0.057
+ -> 21 after 33 steps at 0.057
+1:1 reducing 21 at 0.057
+ -> 13 after 35 steps at 0.057
+1:2 reducing 13 at 0.057
+ -> 7 after 11 steps at 0.057
+free cross 4 35
+0 n=5 records 197 candidates 17720 written 5511
+d=4 projected in 92 at 2.488
+d=4 projected to 4 logarithmic forms after 477 total steps at 2.489
+0:0 reducing 4 at 2.489
+ -> 4 after 10 steps at 2.489
+0:1 reducing 4 at 2.489
+ -> 3 after 8 steps at 2.489
+d=5 projected in 1611 at 2.489
+d=5 projected to 77 logarithmic forms after 18744 total steps at 2.524
+1:0 reducing 77 at 2.524
+ -> 151 after 271 steps at 2.525
+1:1 reducing 151 at 2.525
+ -> 131 after 260 steps at 2.525
+1:2 reducing 131 at 2.525
+ -> 92 after 173 steps at 2.525
+1 n=5 records 381 candidates 39897 written 14140
+d=4 projected in 296 at 3.736
+d=4 projected to 4 logarithmic forms after 1489 total steps at 3.739
+0:0 reducing 4 at 3.739
+ -> 4 after 10 steps at 3.739
+0:1 reducing 4 at 3.739
+ -> 3 after 8 steps at 3.739
+d=5 projected in 4129 at 3.739
+d=5 projected to 91 logarithmic forms after 59237 total steps at 3.886
+1:0 reducing 91 at 3.886
+ -> 181 after 330 steps at 3.886
+1:1 reducing 181 at 3.886
+ -> 155 after 294 steps at 3.887
+1:2 reducing 155 at 3.887
+ -> 92 after 185 steps at 3.887
+2 n=5 records 356 candidates 41614 written 13409
+d=4 projected in 313 at 3.195
+d=4 projected to 4 logarithmic forms after 1772 total steps at 3.199
+0:0 reducing 4 at 3.199
+ -> 4 after 10 steps at 3.199
+0:1 reducing 4 at 3.199
+ -> 3 after 8 steps at 3.199
+d=5 projected in 3917 at 3.2
+d=5 projected to 88 logarithmic forms after 67347 total steps at 3.377
+1:0 reducing 88 at 3.377
+ -> 179 after 324 steps at 3.378
+1:1 reducing 179 at 3.378
+ -> 154 after 292 steps at 3.378
+1:2 reducing 154 at 3.378
+ -> 92 after 185 steps at 3.378
+3 n=5 records 19 candidates 328 written 68
+0:0 reducing 0 at 0.608
+ -> 0 after 0 steps at 0.608
+0:1 reducing 0 at 0.608
+ -> 0 after 0 steps at 0.608
+d=5 projected in 57 at 0.608
+d=5 projected to 10 logarithmic forms after 1124 total steps at 0.61
+1:0 reducing 10 at 0.61
+ -> 21 after 33 steps at 0.61
+1:1 reducing 21 at 0.61
+ -> 13 after 35 steps at 0.61
+1:2 reducing 13 at 0.61
+ -> 7 after 11 steps at 0.61
+free cross 5 35

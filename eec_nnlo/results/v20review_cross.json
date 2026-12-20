@@ -1,0 +1,96 @@
+{
+  "face": {
+    "cut": "RV",
+    "family": 87,
+    "cone": 2773,
+    "source": 237842,
+    "color": "FFA",
+    "w": 2,
+    "degree": 4,
+    "derivative_terms": 55,
+    "b_polynomial_degrees": [
+      9,
+      9
+    ],
+    "equal_over_Qb": true
+  },
+  "tail": {
+    "ordinary": {
+      "N": 344,
+      "difference_and_bound": {
+        "-1": [
+          "[+/- 2.38e-66]",
+          "[1.2795042e-15 +/- 2.77e-23]"
+        ],
+        "0": [
+          "[5.3947844e-44 +/- 1.39e-52]",
+          "[1.0236034e-14 +/- 1.80e-22]"
+        ],
+        "1": [
+          "[5.0560330e-44 +/- 1.02e-52]",
+          "[8.1888271e-14 +/- 4.34e-22]"
+        ]
+      }
+    },
+    "mapped": {
+      "N": 165,
+      "difference_and_bound": {
+        "-1": [
+          "[+/- 1.35e-64]",
+          "[8.0976438e-16 +/- 1.01e-24]"
+        ],
+        "0": [
+          "[+/- 1.27e-63]",
+          "[6.4781150e-15 +/- 4.81e-23]"
+        ],
+        "1": [
+          "[+/- 6.03e-63]",
+          "[5.1824920e-14 +/- 3.85e-22]"
+        ]
+      }
+    }
+  },
+  "strip": {
+    "v20degrees_point_RR": {
+      "n": 15698,
+      "lower": "1"
+    },
+    "v20degrees_point_RV": {
+      "n": 26132,
+      "lower": "1"
+    },
+    "v20degrees_point_UV": {
+      "n": 506,
+      "lower": "1"
+    },
+    "v20degrees_mellin_RR": {
+      "n": 17417,
+      "lower": "1"
+    },
+    "v20degrees_mellin_RV": {
+      "n": 29271,
+      "lower": "1"
+    },
+    "v20degrees_mellin_UV": {
+      "n": 559,
+      "lower": "1"
+    }
+  },
+  "secondary_support": {
+    "11": {
+      "rays": 13,
+      "cones": 64,
+      "forward_ids": [
+        12
+      ]
+    },
+    "17": {
+      "rays": 16,
+      "cones": 134,
+      "forward_ids": [
+        2,
+        15
+      ]
+    }
+  }
+}

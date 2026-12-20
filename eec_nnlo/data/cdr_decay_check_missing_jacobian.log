@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/cdr_decay_check.py", line 91, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/cdr_decay_check.py", line 78, in run
+    assert np.max(abs(E/ref-1))<1.e-10
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

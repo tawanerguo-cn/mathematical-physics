@@ -1,0 +1,14 @@
+{
+ "qq_model_minus_inclusive": [
+  "0",
+  "0",
+  "2*CA*Z2 + 4*CA - 4*CF*Z2 + 5*CF",
+  "-(3*CA*Z2 - 16*CA*Z3 - 21*CA + 12*CF*Z2 + 48*CF*Z3 - 57*CF)/2"
+ ],
+ "FFF_model_minus_matched": [
+  "0",
+  "0",
+  "5 - 4*Z2",
+  "(16*Z2*logH - 12*Z2 - 48*Z3 - 10*logH + 57)/2"
+ ]
+}

@@ -1,0 +1,739 @@
+{
+  "scheme": "N=5 RR m=2, b=-epsilon; three-gluon directions only, no unfinished group is included.",
+  "complete": 43,
+  "total": 171,
+  "missing": 128,
+  "rows": 101229,
+  "other_colours": [
+    "FFf",
+    "FAf",
+    "Fff",
+    "S"
+  ],
+  "groups": [
+    {
+      "id": 10,
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "expected": 20,
+      "complete": [
+        {
+          "group": 0,
+          "rows": 4656,
+          "out": "v20rpair_job5_10_0_d333a3cf38615003_support.out",
+          "terminal": 99,
+          "log": "v20rpair_job5_10_0_d333a3cf38615003_support.log",
+          "log_sha256": "6ccc179136e68d203a65a202fc690adb8c7c277d36a97666a3fda2ea369ffc01",
+          "candidates": 8687823,
+          "accepted": 3171105
+        },
+        {
+          "group": 1,
+          "rows": 4442,
+          "out": "v20rpair_job5_10_1_8872dbdc1e9f33a0_support.out",
+          "terminal": 95,
+          "log": "v20rpair_job5_10_1_8872dbdc1e9f33a0_support.log",
+          "log_sha256": "a862b9ce025e4ca839e8f220d3712d924e08ebc3705b5ebc8baee806aaf55556",
+          "candidates": 47196258,
+          "accepted": 14279790
+        },
+        {
+          "group": 2,
+          "rows": 5203,
+          "out": "v20rpair_job5_10_2_b8a5a6bffdc3a349_support.out",
+          "terminal": 154,
+          "log": "v20rpair_job5_10_2_b8a5a6bffdc3a349_support.log",
+          "log_sha256": "92cbc01fc2ac5b4a48c6b76bf9c72cd985c8355239d183874a791472800db96e",
+          "candidates": 59824925,
+          "accepted": 17623263
+        }
+      ],
+      "missing": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "id": 11,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "expected": 31,
+      "complete": [],
+      "missing": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": 12,
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "expected": 78,
+      "complete": [
+        {
+          "group": 0,
+          "rows": 1860,
+          "out": "v20rpair_job5_12_0_bde0908ec54c2f60_support.out",
+          "terminal": 15,
+          "log": "v20rpair_job5_12_0_bde0908ec54c2f60_support.log",
+          "log_sha256": "8343d2da33f92f74000cb343b6c1dbf69a9625667b8167b123699482bdb427a0",
+          "candidates": 5959786,
+          "accepted": 4071960
+        },
+        {
+          "group": 1,
+          "rows": 2118,
+          "out": "v20rpair_job5_12_1_617cf39e25fd9a7e_support.out",
+          "terminal": 6,
+          "log": "v20rpair_job5_12_1_617cf39e25fd9a7e_support.log",
+          "log_sha256": "5cd929e32239218f7795d2703d69cc2d7e7883e0f600d126eff01a463a04ba8c",
+          "candidates": 2124992,
+          "accepted": 1372498
+        },
+        {
+          "group": 2,
+          "rows": 1794,
+          "out": "v20rpair_job5_12_2_260b2253ca41522c_support.out",
+          "terminal": 6,
+          "log": "v20rpair_job5_12_2_260b2253ca41522c_support.log",
+          "log_sha256": "05d7f67118ce6e9385f095e2747a81fd598b0a2adf5e89d98bbcdf9f637b7a71",
+          "candidates": 1586507,
+          "accepted": 1262959
+        },
+        {
+          "group": 3,
+          "rows": 2640,
+          "out": "v20rpair_job5_12_3_ffce6525b259aa97_support.out",
+          "terminal": 11,
+          "log": "v20rpair_job5_12_3_ffce6525b259aa97_support.log",
+          "log_sha256": "5895ed5e7df43a4a259b1692988888e065c9c2b0fb7eeee5ec0ab297af95d9dd",
+          "candidates": 7084765,
+          "accepted": 5376608
+        },
+        {
+          "group": 4,
+          "rows": 3222,
+          "out": "v20rpair_job5_12_4_ba227777fb6577f9_support.out",
+          "terminal": 20,
+          "log": "v20rpair_job5_12_4_ba227777fb6577f9_support.log",
+          "log_sha256": "09849ce0ad1c7d860bde2a8827bae62dde72bad5f0dff95a1b03bd8bfe6091c7",
+          "candidates": 9660239,
+          "accepted": 5101875
+        },
+        {
+          "group": 5,
+          "rows": 2035,
+          "out": "v20rpair_job5_12_5_63029b99fc85c991_support.out",
+          "terminal": 16,
+          "log": "v20rpair_job5_12_5_63029b99fc85c991_support.log",
+          "log_sha256": "cb282b771574756d0e8041231fd9958169a42b9ed5a6831e851cef8948a6d1a0",
+          "candidates": 3263875,
+          "accepted": 2568170
+        },
+        {
+          "group": 6,
+          "rows": 1557,
+          "out": "v20rpair_job5_12_6_d66445284b30a52d_support.out",
+          "terminal": 6,
+          "log": "v20rpair_job5_12_6_d66445284b30a52d_support.log",
+          "log_sha256": "c91783f08565747e4760ae21667d669f3ff31508f4b04d2022a5ab8583831150",
+          "candidates": 609814,
+          "accepted": 454336
+        },
+        {
+          "group": 7,
+          "rows": 1705,
+          "out": "v20rpair_job5_12_7_79be027105c4495a_support.out",
+          "terminal": 12,
+          "log": "v20rpair_job5_12_7_79be027105c4495a_support.log",
+          "log_sha256": "b1cb30ac4ee3f928a27ffabd6139e6962168a17e3730b00ee36f5128d7e52828",
+          "candidates": 7564143,
+          "accepted": 5417474
+        },
+        {
+          "group": 8,
+          "rows": 1120,
+          "out": "v20rpair_job5_12_8_daa5bfe26f40e38b_support.out",
+          "terminal": 2,
+          "log": "v20rpair_job5_12_8_daa5bfe26f40e38b_support.log",
+          "log_sha256": "59a7a6ce74f82a8ad4325e6fb0903e0ea1b2ccfb8e6cdd4c713eb1927f3e01df",
+          "candidates": 3880718,
+          "accepted": 2717745
+        },
+        {
+          "group": 9,
+          "rows": 1190,
+          "out": "v20rpair_job5_12_9_a3912dc3a0d37953_support.out",
+          "terminal": 3,
+          "log": "v20rpair_job5_12_9_a3912dc3a0d37953_support.log",
+          "log_sha256": "0fad192075a541be2355a1e8b2bb290b3bbf762c400d0e2bb9d1ed20b7bd4429",
+          "candidates": 2708892,
+          "accepted": 637341
+        },
+        {
+          "group": 10,
+          "rows": 910,
+          "out": "v20rpair_job5_12_10_127bf6e825fff526_support.out",
+          "terminal": 3,
+          "log": "v20rpair_job5_12_10_127bf6e825fff526_support.log",
+          "log_sha256": "fa6b37fee33c5041f99c4dba77da2df7cf0c0912f019444c3126ea0dcbe9868b",
+          "candidates": 2379028,
+          "accepted": 1324488
+        },
+        {
+          "group": 11,
+          "rows": 1225,
+          "out": "v20rpair_job5_12_11_96ce931609bb8caf_support.out",
+          "terminal": 3,
+          "log": "v20rpair_job5_12_11_96ce931609bb8caf_support.log",
+          "log_sha256": "3bd11167c62284ebdaa0f52be679a1ea545bcf516589ab74fb85eaf6395fbe2f",
+          "candidates": 4194181,
+          "accepted": 2237434
+        },
+        {
+          "group": 12,
+          "rows": 2450,
+          "out": "v20rpair_job5_12_12_f875dab6977332dc_support.out",
+          "terminal": 3,
+          "log": "v20rpair_job5_12_12_f875dab6977332dc_support.log",
+          "log_sha256": "f5274ef2ccc0902ce5f516e1b5b56f24e18d5a449676834590c9eb678a71e762",
+          "candidates": 20932929,
+          "accepted": 12953607
+        },
+        {
+          "group": 13,
+          "rows": 1260,
+          "out": "v20rpair_job5_12_13_fe74fb846343956f_support.out",
+          "terminal": 3,
+          "log": "v20rpair_job5_12_13_fe74fb846343956f_support.log",
+          "log_sha256": "7aba9c625a8e9e65c3394e4ec7c107185d1e1f1f304b6a53643d261341dc8091",
+          "candidates": 2642503,
+          "accepted": 1328041
+        },
+        {
+          "group": 14,
+          "rows": 876,
+          "out": "v20rpair_job5_12_14_6da4b324884ec9a1_support.out",
+          "terminal": 2,
+          "log": "v20rpair_job5_12_14_6da4b324884ec9a1_support.log",
+          "log_sha256": "5871409d61dd80771a1b8f5be1e00ad52bb18c12e5cd616147ae2cadade913f2",
+          "candidates": 804087,
+          "accepted": 549869
+        },
+        {
+          "group": 15,
+          "rows": 1930,
+          "out": "v20rpair_job5_12_15_b6feec9515064466_support.out",
+          "terminal": 7,
+          "log": "v20rpair_job5_12_15_b6feec9515064466_support.log",
+          "log_sha256": "7c282c7c062eab88b0aefde7b6151d61f32d7c4eefcd1895643cc5ffde1e0491",
+          "candidates": 6258766,
+          "accepted": 2867283
+        },
+        {
+          "group": 16,
+          "rows": 2643,
+          "out": "v20rpair_job5_12_16_3d40d8bd19456e10_support.out",
+          "terminal": 34,
+          "log": "v20rpair_job5_12_16_3d40d8bd19456e10_support.log",
+          "log_sha256": "1fe23721c8cd5ebd5edc99198ee60607d67bd7a2840cb4be863b62f952d1484c",
+          "candidates": 15254254,
+          "accepted": 9263878
+        },
+        {
+          "group": 17,
+          "rows": 1690,
+          "out": "v20rpair_job5_12_17_ad0890c2f5ddb55a_support.out",
+          "terminal": 15,
+          "log": "v20rpair_job5_12_17_ad0890c2f5ddb55a_support.log",
+          "log_sha256": "65398135a1c20b490ce7be319ff296c13c08c20fa4ceb21fd1547e21d9f96671",
+          "candidates": 6402344,
+          "accepted": 3945086
+        },
+        {
+          "group": 18,
+          "rows": 2974,
+          "out": "v20rpair_job5_12_18_91c54ab4597feea9_support.out",
+          "terminal": 68,
+          "log": "v20rpair_job5_12_18_91c54ab4597feea9_support.log",
+          "log_sha256": "89b266b3923f36a2605d564d0a91113a6ebf97afa8be839f0157d34b4c571c78",
+          "candidates": 11248873,
+          "accepted": 4261466
+        },
+        {
+          "group": 19,
+          "rows": 2941,
+          "out": "v20rpair_job5_12_19_3dcc61e1d274c125_support.out",
+          "terminal": 73,
+          "log": "v20rpair_job5_12_19_3dcc61e1d274c125_support.log",
+          "log_sha256": "1fe2b959129544fd0ba01abc353fb78c00a28a6672637ceee8082823d3190716",
+          "candidates": 13889944,
+          "accepted": 7800155
+        },
+        {
+          "group": 20,
+          "rows": 1844,
+          "out": "v20rpair_job5_12_20_571e2973ab46cf74_support.out",
+          "terminal": 15,
+          "log": "v20rpair_job5_12_20_571e2973ab46cf74_support.log",
+          "log_sha256": "8b53511dc158e1c7948ff065340a71b7e14e03e99b17097bb6af40c9ad384972",
+          "candidates": 6463413,
+          "accepted": 3708290
+        },
+        {
+          "group": 21,
+          "rows": 3363,
+          "out": "v20rpair_job5_12_21_c7f4f771a283d868_support.out",
+          "terminal": 40,
+          "log": "v20rpair_job5_12_21_c7f4f771a283d868_support.log",
+          "log_sha256": "0044d079a4d381bcea6d2689e7c911dc4b1ab719f6aeed14bb492b03dfef3331",
+          "candidates": 11014703,
+          "accepted": 3424497
+        },
+        {
+          "group": 22,
+          "rows": 1364,
+          "out": "v20rpair_job5_12_22_128e779259a6c54a_support.out",
+          "terminal": 43,
+          "log": "v20rpair_job5_12_22_128e779259a6c54a_support.log",
+          "log_sha256": "f1a560b8d20db22a7fdae152464757f58c452cb36b2ed4ddeac22647d70b56a1",
+          "candidates": 2567974,
+          "accepted": 1290449
+        },
+        {
+          "group": 23,
+          "rows": 1811,
+          "out": "v20rpair_job5_12_23_ff2f23be2441dfda_support.out",
+          "terminal": 21,
+          "log": "v20rpair_job5_12_23_ff2f23be2441dfda_support.log",
+          "log_sha256": "cc897edb046ffa3e85f61c93a57af2b9292b09adf7e76f5070f0c294be857d0a",
+          "candidates": 4804393,
+          "accepted": 2259783
+        },
+        {
+          "group": 24,
+          "rows": 1974,
+          "out": "v20rpair_job5_12_24_90c75c945f64f21a_support.out",
+          "terminal": 23,
+          "log": "v20rpair_job5_12_24_90c75c945f64f21a_support.log",
+          "log_sha256": "b6c43a799c465a7446a7487fbb9593d49d0f0260decad4c79a7dd888426ff1f0",
+          "candidates": 10597068,
+          "accepted": 6246183
+        },
+        {
+          "group": 25,
+          "rows": 3574,
+          "out": "v20rpair_job5_12_25_73e137ff7ceeecc5_support.out",
+          "terminal": 21,
+          "log": "v20rpair_job5_12_25_73e137ff7ceeecc5_support.log",
+          "log_sha256": "adba5a278a76706c576ed511c14b5aecc38eefa699233c294c825db0c9ebfca9",
+          "candidates": 21972972,
+          "accepted": 11917554
+        },
+        {
+          "group": 26,
+          "rows": 3580,
+          "out": "v20rpair_job5_12_26_5fd1be44d86a3708_support.out",
+          "terminal": 48,
+          "log": "v20rpair_job5_12_26_5fd1be44d86a3708_support.log",
+          "log_sha256": "864af4d8967f8ff9b04d19d02dacbff8648627780279a48d6007a6023a5e2bae",
+          "candidates": 24148738,
+          "accepted": 10684057
+        },
+        {
+          "group": 27,
+          "rows": 1700,
+          "out": "v20rpair_job5_12_27_b20a5d1e58e6a5e2_support.out",
+          "terminal": 21,
+          "log": "v20rpair_job5_12_27_b20a5d1e58e6a5e2_support.log",
+          "log_sha256": "8a86814b4dbae0322ed0a06f0ae107572e343d0026a79a91d475b0554df320bd",
+          "candidates": 1461935,
+          "accepted": 390733
+        },
+        {
+          "group": 28,
+          "rows": 3159,
+          "out": "v20rpair_job5_12_28_1d89eabc407df7aa_support.out",
+          "terminal": 48,
+          "log": "v20rpair_job5_12_28_1d89eabc407df7aa_support.log",
+          "log_sha256": "c937c0044d93255c70e16f8fc0e22ed593bf805fd21e161ff716a16142c4d2f9",
+          "candidates": 13446056,
+          "accepted": 7307832
+        },
+        {
+          "group": 29,
+          "rows": 2713,
+          "out": "v20rpair_job5_12_29_b4a2bb9cbb8d623d_support.out",
+          "terminal": 51,
+          "log": "v20rpair_job5_12_29_b4a2bb9cbb8d623d_support.log",
+          "log_sha256": "025a3f7dd66eca7b886173695eb2c1cc7d82a74664d5f4a98f07785388450d44",
+          "candidates": 17719519,
+          "accepted": 8893887
+        },
+        {
+          "group": 30,
+          "rows": 1806,
+          "out": "v20rpair_job5_12_30_6dfb79f84c19fe84_support.out",
+          "terminal": 20,
+          "log": "v20rpair_job5_12_30_6dfb79f84c19fe84_support.log",
+          "log_sha256": "66d88d744607c9fc3c662f098ceb9f4020e857513b4dec5af9933e12f0bbf92e",
+          "candidates": 6890302,
+          "accepted": 3575530
+        },
+        {
+          "group": 31,
+          "rows": 3494,
+          "out": "v20rpair_job5_12_31_3f229946a8655938_support.out",
+          "terminal": 20,
+          "log": "v20rpair_job5_12_31_3f229946a8655938_support.log",
+          "log_sha256": "3f5b9283a6059babc4dab1d4a1500146aabe18a46890a245c7a109d8920f44b9",
+          "candidates": 33351639,
+          "accepted": 20614337
+        },
+        {
+          "group": 32,
+          "rows": 3476,
+          "out": "v20rpair_job5_12_32_a10acf89fbd03a98_support.out",
+          "terminal": 40,
+          "log": "v20rpair_job5_12_32_a10acf89fbd03a98_support.log",
+          "log_sha256": "0b764773ac4bb524c0e133ede5718969eaa7b584324d3dbd59c818895a553d01",
+          "candidates": 38783095,
+          "accepted": 18192340
+        },
+        {
+          "group": 33,
+          "rows": 1633,
+          "out": "v20rpair_job5_12_33_a2853d48bb37ae90_support.out",
+          "terminal": 58,
+          "log": "v20rpair_job5_12_33_a2853d48bb37ae90_support.log",
+          "log_sha256": "6d08e46c4a6a697a0dfbf5237be6175b2634ce6a84c9d8619b758992db6502c8",
+          "candidates": 20779005,
+          "accepted": 8978287
+        },
+        {
+          "group": 34,
+          "rows": 1833,
+          "out": "v20rpair_job5_12_34_4581e966f327f0d7_support.out",
+          "terminal": 34,
+          "log": "v20rpair_job5_12_34_4581e966f327f0d7_support.log",
+          "log_sha256": "c7b63eba82e17eaa17ad629edb7b6fed27d11cc153a8423772205523dcd990a5",
+          "candidates": 8214924,
+          "accepted": 4189953
+        },
+        {
+          "group": 35,
+          "rows": 3614,
+          "out": "v20rpair_job5_12_35_f4a9ade5c95c3e9c_support.out",
+          "terminal": 34,
+          "log": "v20rpair_job5_12_35_f4a9ade5c95c3e9c_support.log",
+          "log_sha256": "26ed2d18f789cca38b6b6ecb0a5e620fa1ae5a08a6a08d7285918c8ad91e2cfc",
+          "candidates": 38916215,
+          "accepted": 22298520
+        },
+        {
+          "group": 36,
+          "rows": 2864,
+          "out": "v20rpair_job5_12_36_808409f8f863ed85_support.out",
+          "terminal": 76,
+          "log": "v20rpair_job5_12_36_808409f8f863ed85_support.log",
+          "log_sha256": "f9e1762279879428a2ccf6e21d70e71eb28ddae1a9a6ca60f6afc7c0dc8fc001",
+          "candidates": 30486213,
+          "accepted": 12938583
+        },
+        {
+          "group": 37,
+          "rows": 1421,
+          "out": "v20rpair_job5_12_37_12b28b094b7d35e8_support.out",
+          "terminal": 76,
+          "log": "v20rpair_job5_12_37_12b28b094b7d35e8_support.log",
+          "log_sha256": "be4ad74b979dea5e59ef8ae21e7e4943386115d7dd956c869545fbec8eae6c7a",
+          "candidates": 16240563,
+          "accepted": 6722756
+        },
+        {
+          "group": 38,
+          "rows": 1165,
+          "out": "v20rpair_job5_12_38_f3e91f6eba1f4179_support.out",
+          "terminal": 13,
+          "log": "v20rpair_job5_12_38_f3e91f6eba1f4179_support.log",
+          "log_sha256": "0a302c597c2c608aa614de295a74752d1266ad60093ebe2afa91f7fcd9771116",
+          "candidates": 1833935,
+          "accepted": 1193024
+        },
+        {
+          "group": 39,
+          "rows": 2400,
+          "out": "v20rpair_job5_12_39_acf22d181b8ade4c_support.out",
+          "terminal": 124,
+          "log": "v20rpair_job5_12_39_acf22d181b8ade4c_support.log",
+          "log_sha256": "799c3a11d58342efbdcb14d0c7767a8ab32276d9883b46501272b7f3335b08bb",
+          "candidates": 6836893,
+          "accepted": 3228633
+        }
+      ],
+      "missing": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    },
+    {
+      "id": 13,
+      "direction": [
+        2,
+        -3,
+        1
+      ],
+      "expected": 6,
+      "complete": [],
+      "missing": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 14,
+      "direction": [
+        0,
+        2,
+        -1
+      ],
+      "expected": 18,
+      "complete": [],
+      "missing": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "id": 15,
+      "direction": [
+        2,
+        -1,
+        0
+      ],
+      "expected": 12,
+      "complete": [],
+      "missing": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": 16,
+      "direction": [
+        4,
+        -4,
+        1
+      ],
+      "expected": 4,
+      "complete": [],
+      "missing": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 17,
+      "direction": [
+        8,
+        -10,
+        3
+      ],
+      "expected": 1,
+      "complete": [],
+      "missing": [
+        0
+      ]
+    },
+    {
+      "id": 18,
+      "direction": [
+        8,
+        -6,
+        1
+      ],
+      "expected": 1,
+      "complete": [],
+      "missing": [
+        0
+      ]
+    }
+  ],
+  "files": {
+    "v20rpair_axis.txt": "0c4ff789b0201bc74d09f3fd32a9d21a117da4962c17ce9ddb8b80030c78154d",
+    "v20rpair_src5_10.txt": "e01ea7820c041ec619a3d8102a59a5cf78b8838f7353d6b52927a6cd92b81c9f",
+    "v20rpair_job5_10_0_d333a3cf38615003_support.out": "15481e65fc8e1fac892938bd4f550c1c9605dcc4ee80ac58f58dfd3c1f96559b",
+    "v20rpair_job5_10_1_8872dbdc1e9f33a0_support.out": "cf0c3708b77021864f6c6aecd52980b927344f525cc14e04fb5ae507f7fcdf64",
+    "v20rpair_job5_10_2_b8a5a6bffdc3a349_support.out": "99022378827029553f82f0c22f4f4547a9ae09a4180edd60aef80c09a1afdf44",
+    "v20rpair_src5_11.txt": "7f6aa8fe75c6664b3d7ea99c754ec6e4ad105ba1342442ca8093238e85e8651c",
+    "v20rpair_src5_12.txt": "c681076284fb56a0b4649ece76fe4ed14805c160e94f7898a2b03303b77e2558",
+    "v20rpair_job5_12_0_bde0908ec54c2f60_support.out": "2025b7e0018164fd74c7f72ef1c0ed5fb5f6825418e5203670983d6ac1e38301",
+    "v20rpair_job5_12_1_617cf39e25fd9a7e_support.out": "5ee36f221516d8232e0fc2cedba7b4a0d69fc723fd7ce4256db2f857abc2eab0",
+    "v20rpair_job5_12_2_260b2253ca41522c_support.out": "e9d0ef478e86e36162437a10907ba6a301d255e9869fa05953fe669865c9d81b",
+    "v20rpair_job5_12_3_ffce6525b259aa97_support.out": "5473bd00bf013d29392f58a0a253a19f1e526a36fe6734bcf40d6954ca20fc7e",
+    "v20rpair_job5_12_4_ba227777fb6577f9_support.out": "7c7d8020042b48848cc5a9fe3355fc83a7b4dc93aef7d09ea0f4f5c9f9b5c2b7",
+    "v20rpair_job5_12_5_63029b99fc85c991_support.out": "e52f8d27d11795ee84857ced0a6e486a4950267ba03821ce7fa311673aaf539b",
+    "v20rpair_job5_12_6_d66445284b30a52d_support.out": "1665eaab30d3e42d7b5088a5479d2b39cf597f6825f3f019906d7c295a6382d5",
+    "v20rpair_job5_12_7_79be027105c4495a_support.out": "e0f12b202a20f7ad53c714613329945deb89c3665cbef48cb311e990c95e337e",
+    "v20rpair_job5_12_8_daa5bfe26f40e38b_support.out": "8454a439191d5827b3f19d4e415afeae14a56852b28c2e7c00c8a92434d4400f",
+    "v20rpair_job5_12_9_a3912dc3a0d37953_support.out": "9df6eb2ae6f6a30b5b4efa77da377f986eaf39bf525e7ba5e92e955573186c98",
+    "v20rpair_job5_12_10_127bf6e825fff526_support.out": "41b5969271f0eaf9219cfc7613b11bd2b8468f7b95db65f73338c1d673edb290",
+    "v20rpair_job5_12_11_96ce931609bb8caf_support.out": "afa9dd987c5d400d1d252e4bea1d129fe72f07bfd4b496e5bbf621e4fc01636f",
+    "v20rpair_job5_12_12_f875dab6977332dc_support.out": "6b1a005629d32db6c8d47560963c9f4891c143f979ba3005f1c4d03da1fc5248",
+    "v20rpair_job5_12_13_fe74fb846343956f_support.out": "688602e91b5fe8a472c2c6483a29be8eaea3dbc6c9395b451e8c507d5c5c2a3f",
+    "v20rpair_job5_12_14_6da4b324884ec9a1_support.out": "4f48c8997b8e0766a3d76b23e14538904f97fa084c9240ae240d23493af3c6fb",
+    "v20rpair_job5_12_15_b6feec9515064466_support.out": "100aa32f3c3659204191ccc2a137058483669f407029c1bec08152b2ed8432a6",
+    "v20rpair_job5_12_16_3d40d8bd19456e10_support.out": "b3c806c4003aea14decb0b8bfa489d3e8bf90419219d6303c99435de0eb246cc",
+    "v20rpair_job5_12_17_ad0890c2f5ddb55a_support.out": "3a4a30082d16ee531ed307024ca484eeb85d9a1f3ff7bfe97e9ccaf12d99c639",
+    "v20rpair_job5_12_18_91c54ab4597feea9_support.out": "6540de66c28934c8ba74dcdf7b6097422beb4f62588e9964798ef17e1cd53c0b",
+    "v20rpair_job5_12_19_3dcc61e1d274c125_support.out": "c1141e0bb61205fe32b7a2e7ea3b71c571f8f981a109c1c26b25517364197689",
+    "v20rpair_job5_12_20_571e2973ab46cf74_support.out": "a349e44642f191188f580842f62ed9103d479e4f824efa9ec59488cd2cc6f1f6",
+    "v20rpair_job5_12_21_c7f4f771a283d868_support.out": "57e5326460404183a242181c5b37fae9de58d4dc93236c85e2a688b42779d3cf",
+    "v20rpair_job5_12_22_128e779259a6c54a_support.out": "a41a986bcf23048181fa034285ff7b26bcdcd3899f2d04d4e1b2cf28e331dbb8",
+    "v20rpair_job5_12_23_ff2f23be2441dfda_support.out": "b47b285e612cf7b7bc10a02f9c28ec5d488e063291706373d6d62aef06dce2f9",
+    "v20rpair_job5_12_24_90c75c945f64f21a_support.out": "9361b47e7e15bd68f6e4a2686dfb2cd3c97c8c4f30a444eb50fc5c5351b5e272",
+    "v20rpair_job5_12_25_73e137ff7ceeecc5_support.out": "661d692be3acbede66bffc5311454d1de14241bdcb4a44b8cd41c4f9f883fe9b",
+    "v20rpair_job5_12_26_5fd1be44d86a3708_support.out": "f0cbec8a74360bdedc57e932cfa0f237359c52571558c1cb7f677f4654fb0391",
+    "v20rpair_job5_12_27_b20a5d1e58e6a5e2_support.out": "41bbb07db7730086a414287ab900a9b371ef3dd14e4771758b08ea73540fcc8e",
+    "v20rpair_job5_12_28_1d89eabc407df7aa_support.out": "ce8a604cfdb8d1b91ca278b9a47dd97da35b32f2e165b31faf4c9723ce99cdef",
+    "v20rpair_job5_12_29_b4a2bb9cbb8d623d_support.out": "dd317ff63b7e29e5dcc45392b01a14cff163c980fb329499fcb2aeb14899ba96",
+    "v20rpair_job5_12_30_6dfb79f84c19fe84_support.out": "f2d0ba83beba2123a4e7c3e1dd97c86c9808a8b37dd583079123e99b38903b86",
+    "v20rpair_job5_12_31_3f229946a8655938_support.out": "6f1de348f2e6e56aa86681e12d17a1da251bb2dc89596a1e160255b93c8d2692",
+    "v20rpair_job5_12_32_a10acf89fbd03a98_support.out": "7939269b9536085a946fb039483125afadd6acca5e43671785664206073d98d9",
+    "v20rpair_job5_12_33_a2853d48bb37ae90_support.out": "20e2a356eb1924c261d0da7c71968ae398e017e4e8c45de78f541aa78a4f8414",
+    "v20rpair_job5_12_34_4581e966f327f0d7_support.out": "d942297eae64d6d31a6266df0d640f571325db6adf72ef2e9167aeab6d4679db",
+    "v20rpair_job5_12_35_f4a9ade5c95c3e9c_support.out": "7ee223e0e36f0b624a7c6d5bf4260e1a7cfca0f53220b3db82af3600ac0e3907",
+    "v20rpair_job5_12_36_808409f8f863ed85_support.out": "9d85c40979a16b932c3ec84785b0f1a7094b29a43a8fd40a11056a6c5ef69ad0",
+    "v20rpair_job5_12_37_12b28b094b7d35e8_support.out": "1737394d6a564fd01db83f6b4363c6c718a8884e4fbbe4b16645208c63cdf83e",
+    "v20rpair_job5_12_38_f3e91f6eba1f4179_support.out": "105675da5848cbfda1062f26adcbc495a4216449db1aea5e246488544279467c",
+    "v20rpair_job5_12_39_acf22d181b8ade4c_support.out": "d50141d154db8110f25235053a18f7e25f5e81813c6dad3f98d0009f17d6b6f6",
+    "v20rpair_src5_13.txt": "afa252f4f5cd63e8fa0d445aefeada8733983c8ef2f0a9b8197e3b48c180e8ba",
+    "v20rpair_src5_14.txt": "40d3fa9aaf65e00d11be3cb6e6ef25fe6585bb89fdd955380501372b976f141f",
+    "v20rpair_src5_15.txt": "7e67f88a66865438bd971893e18bbb349946c9d4b0ff0c2f9521b917265fa9b7",
+    "v20rpair_src5_16.txt": "790b0908ddb7272b8db28408a8ef75e9490f02e66d1ceb58a5f00ff1b33b3c16",
+    "v20rpair_src5_17.txt": "1c1e9d651f38a8bb0505215c393fac3584b60c8ea036e237f489972e45cb801c",
+    "v20rpair_src5_18.txt": "53d775121ef6884b91425a9f5138b641f4c2ac0eacc6c2ddd504494829f59813"
+  },
+  "sha256": "f201de88e3257bfa3a964b7988690d6bc815b268069ce1441aff743621d33647"
+}

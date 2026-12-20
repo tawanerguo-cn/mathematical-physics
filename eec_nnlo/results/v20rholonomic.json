@@ -1,0 +1,583 @@
+{
+ "scope": "Fixed symbolic supports, no numerical integration or recurrence guessing.",
+ "parallel": {
+  "steps": [
+   {
+    "axis": "p",
+    "total": 15,
+    "active": [
+     "R*X**2*Y + R*X**2 + R*X*Y*p + R*X*Y + R*X*p + 2*R*X + R*p + R + X**2*Y + X**2 + X*Y + X",
+     "p",
+     "p + 1"
+    ]
+   },
+   {
+    "axis": "w",
+    "total": 15,
+    "active": [
+     "R*X*Y*q*w + R*X*Y*q + R*X*q*w + R*X*q + R*Y*q*w + R*Y*q + R*Y*w + R*Y + R*q*w + R*q + X*Y*q*w + X*Y*q + X*q*w + X*q + Y*q**2 + Y*q*w + Y*q + Y*w + q**2 + q*w + q",
+     "w",
+     "w + 1"
+    ]
+   },
+   {
+    "axis": "R",
+    "total": 14,
+    "active": [
+     "R",
+     "R + 1",
+     "R*X*Y + R*X + R + X*Y + X",
+     "R*X*Y + R*X + R + X*Y + X + Y + 1",
+     "R*X*Y*q + R*X*q + R*Y*q + R*Y + R*q + X*Y*q + X*q + Y*q**2 + Y*q + q**2 + q"
+    ]
+   },
+   {
+    "axis": "X",
+    "total": 13,
+    "active": [
+     "X",
+     "X + 1",
+     "X + q + 1",
+     "X*Y + X + 1",
+     "X*Y*q + X*q + Y*q + Y + q",
+     "X*Y*q - X*Y + X*q + q",
+     "X*Y*q**2 - X*Y*q - X*Y + X*q**2 - Y*q - Y + q**2"
+    ]
+   },
+   {
+    "axis": "Y",
+    "total": 10,
+    "active": [
+     "-Y*q - Y + q**2",
+     "Y",
+     "Y + 1",
+     "Y*q + Y + q",
+     "Y*q - Y + q",
+     "Y*q**2 - Y + q**2",
+     "Y*q**2 - Y*q - Y + q**2"
+    ]
+   }
+  ],
+  "last": [
+   "2*q + 1",
+   "q",
+   "q + 1",
+   "q - 1",
+   "q**2 + 1",
+   "q**2 + q + 1",
+   "q**2 - q - 1"
+  ]
+ },
+ "intersections": [
+  {
+   "index": 90,
+   "degree": 1,
+   "masks": 13,
+   "intersections": 4,
+   "omitted": 79,
+   "nonlinear_omitted": 53
+  },
+  {
+   "index": 96,
+   "degree": 1,
+   "masks": 12,
+   "intersections": 4,
+   "omitted": 67,
+   "nonlinear_omitted": 44
+  },
+  {
+   "index": 218,
+   "degree": 2,
+   "masks": 19,
+   "intersections": 7,
+   "omitted": 176,
+   "nonlinear_omitted": 132
+  },
+  {
+   "index": 222,
+   "degree": 1,
+   "masks": 13,
+   "intersections": 4,
+   "omitted": 83,
+   "nonlinear_omitted": 60
+  },
+  {
+   "index": 223,
+   "degree": 2,
+   "masks": 19,
+   "intersections": 7,
+   "omitted": 150,
+   "nonlinear_omitted": 106
+  },
+  {
+   "index": 234,
+   "degree": 1,
+   "masks": 13,
+   "intersections": 4,
+   "omitted": 85,
+   "nonlinear_omitted": 57
+  },
+  {
+   "index": 235,
+   "degree": 2,
+   "masks": 28,
+   "intersections": 13,
+   "omitted": 302,
+   "nonlinear_omitted": 214
+  },
+  {
+   "index": 241,
+   "degree": 1,
+   "masks": 13,
+   "intersections": 4,
+   "omitted": 83,
+   "nonlinear_omitted": 60
+  },
+  {
+   "index": 242,
+   "degree": 2,
+   "masks": 21,
+   "intersections": 9,
+   "omitted": 193,
+   "nonlinear_omitted": 129
+  },
+  {
+   "index": 247,
+   "degree": 2,
+   "masks": 20,
+   "intersections": 8,
+   "omitted": 149,
+   "nonlinear_omitted": 109
+  },
+  {
+   "index": 251,
+   "degree": 1,
+   "masks": 12,
+   "intersections": 4,
+   "omitted": 67,
+   "nonlinear_omitted": 44
+  },
+  {
+   "index": 252,
+   "degree": 2,
+   "masks": 19,
+   "intersections": 7,
+   "omitted": 171,
+   "nonlinear_omitted": 129
+  },
+  {
+   "index": 430,
+   "degree": 2,
+   "masks": 27,
+   "intersections": 11,
+   "omitted": 251,
+   "nonlinear_omitted": 178
+  },
+  {
+   "index": 431,
+   "degree": 3,
+   "masks": 14,
+   "intersections": 5,
+   "omitted": 62,
+   "nonlinear_omitted": 46
+  },
+  {
+   "index": 436,
+   "degree": 2,
+   "masks": 21,
+   "intersections": 8,
+   "omitted": 177,
+   "nonlinear_omitted": 119
+  },
+  {
+   "index": 437,
+   "degree": 3,
+   "masks": 14,
+   "intersections": 5,
+   "omitted": 62,
+   "nonlinear_omitted": 45
+  },
+  {
+   "index": 446,
+   "degree": 2,
+   "masks": 19,
+   "intersections": 6,
+   "omitted": 155,
+   "nonlinear_omitted": 120
+  },
+  {
+   "index": 447,
+   "degree": 3,
+   "masks": 14,
+   "intersections": 5,
+   "omitted": 62,
+   "nonlinear_omitted": 49
+  }
+ ],
+ "endpoint": [
+  [
+   [
+    -2,
+    1,
+    4
+   ],
+   0,
+   3,
+   "27"
+  ],
+  [
+   [
+    -2,
+    1,
+    4
+   ],
+   1,
+   6,
+   "19683/80"
+  ],
+  [
+   [
+    -2,
+    1,
+    4
+   ],
+   2,
+   9,
+   "387420489/62720000"
+  ],
+  [
+   [
+    0,
+    1,
+    2,
+    4
+   ],
+   0,
+   4,
+   "4"
+  ],
+  [
+   [
+    0,
+    1,
+    2,
+    4
+   ],
+   1,
+   8,
+   "1/23625"
+  ],
+  [
+   [
+    0,
+    1,
+    2,
+    4
+   ],
+   2,
+   12,
+   "1/12281402219625000000"
+  ],
+  [
+   [
+    -3,
+    0,
+    2
+   ],
+   0,
+   3,
+   "15"
+  ],
+  [
+   [
+    -3,
+    0,
+    2
+   ],
+   1,
+   6,
+   "375/16"
+  ],
+  [
+   [
+    -3,
+    0,
+    2
+   ],
+   2,
+   9,
+   "3125/100352"
+  ]
+ ],
+ "cauchy_indices": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "faces_7_11": [
+  {
+   "edges": [],
+   "rays": 13,
+   "zero": [
+    [
+     0,
+     0,
+     0,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "edges": [
+    1
+   ],
+   "rays": 18,
+   "zero": [
+    [
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "edges": [
+    1,
+    2
+   ],
+   "rays": 23,
+   "zero": [
+    [
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "edges": [
+    2
+   ],
+   "rays": 18,
+   "zero": [
+    [
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "edges": [
+    2,
+    3
+   ],
+   "rays": 25,
+   "zero": [
+    [
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "edges": [
+    3
+   ],
+   "rays": 18,
+   "zero": [
+    [
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ]
+   ]
+  }
+ ]
+}

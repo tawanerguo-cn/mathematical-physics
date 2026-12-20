@@ -1,0 +1,619 @@
+{
+ "exact": [
+  {
+   "case": "order_012",
+   "archive": true,
+   "ld": 1.4900830930110494e-19,
+   "double": 8.981594093726496e-17,
+   "native_ld": 1.4900830930110494e-19,
+   "native_double": 8.981594093726496e-17
+  },
+  {
+   "case": "order_021",
+   "archive": true,
+   "ld": 1.4900830930110494e-19,
+   "double": 8.981594093726496e-17,
+   "native_ld": 1.4900830930110494e-19,
+   "native_double": 8.981594093726496e-17
+  },
+  {
+   "case": "order_102",
+   "archive": true,
+   "ld": 3.3994293529209923e-19,
+   "double": 1.830619441586448e-16,
+   "native_ld": 2.504787812576293e-19,
+   "native_double": 1.830619441586448e-16
+  },
+  {
+   "case": "order_120",
+   "archive": true,
+   "ld": 3.3994293529209923e-19,
+   "double": 1.830619441586448e-16,
+   "native_ld": 2.504787812576293e-19,
+   "native_double": 1.830619441586448e-16
+  },
+  {
+   "case": "order_201",
+   "archive": true,
+   "ld": 1.512997051832112e-19,
+   "double": 3.02974511793747e-16,
+   "native_ld": 1.512997051832112e-19,
+   "native_double": 3.02974511793747e-16
+  },
+  {
+   "case": "order_210",
+   "archive": true,
+   "ld": 1.512997051832112e-19,
+   "double": 3.02974511793747e-16,
+   "native_ld": 1.512997051832112e-19,
+   "native_double": 3.02974511793747e-16
+  },
+  {
+   "case": "soft_gamma_6",
+   "archive": false,
+   "ld": 2.9789096731709194e-19,
+   "double": 1.7652110825632577e-16,
+   "native_ld": 2.9789096731709194e-19,
+   "native_double": 1.7652110825632577e-16
+  },
+  {
+   "case": "soft_g1_6",
+   "archive": false,
+   "ld": 1.0139589965512938e-19,
+   "double": 2.84000515448016e-16,
+   "native_ld": 1.0139589965512938e-19,
+   "native_double": 2.84000515448016e-16
+  },
+  {
+   "case": "soft_pair_6",
+   "archive": false,
+   "ld": 1.5131636217759664e-19,
+   "double": 6.054965870847714e-16,
+   "native_ld": 2.5147291803854964e-19,
+   "native_double": 6.054965870847714e-16
+  },
+  {
+   "case": "soft_all_6",
+   "archive": false,
+   "ld": 3.387465045400681e-19,
+   "double": 6.282498171872457e-17,
+   "native_ld": 3.387465045400681e-19,
+   "native_double": 6.282498171872457e-17
+  },
+  {
+   "case": "collinear_a_6",
+   "archive": false,
+   "ld": 8.791497464743491e-20,
+   "double": 7.03122381324939e-17,
+   "native_ld": 8.791497464743491e-20,
+   "native_double": 5.085478599353891e-16
+  },
+  {
+   "case": "collinear_b_6",
+   "archive": false,
+   "ld": 8.588910831170209e-20,
+   "double": 8.089173255825506e-17,
+   "native_ld": 8.588910831170209e-20,
+   "native_double": 8.089173255825506e-17
+  },
+  {
+   "case": "both_on_a_6",
+   "archive": false,
+   "ld": 2.0890883093901012e-19,
+   "double": 1.0262250300255508e-17,
+   "native_ld": 2.6802080753382172e-20,
+   "native_double": 1.9673993621061077e-16
+  },
+  {
+   "case": "both_on_b_6",
+   "archive": false,
+   "ld": 2.093247111568534e-19,
+   "double": 3.461951420387217e-16,
+   "native_ld": 2.093247111568534e-19,
+   "native_double": 3.461951420387217e-16
+  },
+  {
+   "case": "gamma_and_g1_6",
+   "archive": false,
+   "ld": 3.255416325846931e-19,
+   "double": 8.917131496237332e-18,
+   "native_ld": 3.255416325846931e-19,
+   "native_double": 1.7826985967824172e-16
+  },
+  {
+   "case": "opposite_6",
+   "archive": false,
+   "ld": 1.3667976891801306e-19,
+   "double": 9.592744276836045e-17,
+   "native_ld": 1.3667976891801306e-19,
+   "native_double": 1.3898518159586117e-16
+  },
+  {
+   "case": "soft_and_a_6",
+   "archive": false,
+   "ld": 1.929135257784086e-19,
+   "double": 1.7351232307784425e-16,
+   "native_ld": 1.929135257784086e-19,
+   "native_double": 5.620956411275475e-17
+  },
+  {
+   "case": "soft_endpoints_6",
+   "archive": false,
+   "ld": 1.0549130966455857e-19,
+   "double": 4.144415060965489e-16,
+   "native_ld": 1.0549130966455857e-19,
+   "native_double": 4.144415060965489e-16
+  },
+  {
+   "case": "asymmetric_6",
+   "archive": false,
+   "ld": 6.627216186155125e-20,
+   "double": 1.0931987143381097e-15,
+   "native_ld": 5.699780532125916e-20,
+   "native_double": 2.0962030464860838e-16
+  },
+  {
+   "case": "three_on_q_6",
+   "archive": false,
+   "ld": 3.759542287366761e-19,
+   "double": 1.161911978388705e-16,
+   "native_ld": 1.5278846207074371e-19,
+   "native_double": 2.685393366345661e-16
+  },
+  {
+   "case": "boost_6",
+   "archive": false,
+   "ld": 1.4900830930110494e-19,
+   "double": 2.4878765685214036e-16,
+   "native_ld": 1.4900830930110494e-19,
+   "native_double": 8.981594093726496e-17
+  },
+  {
+   "case": "pair_phase_6",
+   "archive": false,
+   "ld": 1.064522216146407e-19,
+   "double": 2.0123233000458217e-16,
+   "native_ld": 2.9882488021971426e-17,
+   "native_double": 7.0070869191807e-14
+  },
+  {
+   "case": "pair_ratio_6",
+   "archive": false,
+   "ld": 1.340936231517465e-19,
+   "double": 1.8491104470183455e-16,
+   "native_ld": 8.756303610693281e-17,
+   "native_double": 2.688380770396542e-13
+  },
+  {
+   "case": "soft_gamma_16",
+   "archive": true,
+   "ld": 2.3907684901402427e-19,
+   "double": 1.3582921666453403e-16,
+   "native_ld": 2.3907684901402427e-19,
+   "native_double": 1.3582921666453403e-16
+  },
+  {
+   "case": "soft_g1_16",
+   "archive": true,
+   "ld": 5.945173695218249e-20,
+   "double": 5.860594486681243e-16,
+   "native_ld": 5.945173695218249e-20,
+   "native_double": 5.860594486681243e-16
+  },
+  {
+   "case": "soft_pair_16",
+   "archive": true,
+   "ld": 2.4221296418896795e-19,
+   "double": 2.9942718676962996e-16,
+   "native_ld": 2.4221296418896795e-19,
+   "native_double": 2.9942718676962996e-16
+  },
+  {
+   "case": "soft_all_16",
+   "archive": true,
+   "ld": 2.6852806383698556e-19,
+   "double": 8.94086101303616e-17,
+   "native_ld": 2.6852806383698556e-19,
+   "native_double": 8.94086101303616e-17
+  },
+  {
+   "case": "collinear_a_16",
+   "archive": true,
+   "ld": 4.8282640071390044e-20,
+   "double": 2.6348938373760727e-16,
+   "native_ld": 4.8282640071390044e-20,
+   "native_double": 4.828898470600284e-16
+  },
+  {
+   "case": "collinear_b_16",
+   "archive": true,
+   "ld": 1.2274232203198406e-19,
+   "double": 7.679068849088086e-17,
+   "native_ld": 1.2274232203198406e-19,
+   "native_double": 1.3771198284160713e-16
+  },
+  {
+   "case": "both_on_a_16",
+   "archive": true,
+   "ld": 2.636396346790526e-20,
+   "double": 1.0680554688516133e-17,
+   "native_ld": 2.636396346790526e-20,
+   "native_double": 1.0680554688516133e-17
+  },
+  {
+   "case": "both_on_b_16",
+   "archive": true,
+   "ld": 2.0132159563412414e-19,
+   "double": 1.2638117904422794e-16,
+   "native_ld": 2.931809907454013e-19,
+   "native_double": 1.2638117904422794e-16
+  },
+  {
+   "case": "gamma_and_g1_16",
+   "archive": true,
+   "ld": 1.3774562585507006e-19,
+   "double": 2.4420142179162957e-16,
+   "native_ld": 1.3774562585507006e-19,
+   "native_double": 4.3154946626043824e-16
+  },
+  {
+   "case": "opposite_16",
+   "archive": true,
+   "ld": 1.4513734940063054e-19,
+   "double": 3.3177426523125466e-16,
+   "native_ld": 3.0405673989849117e-20,
+   "native_double": 9.680332308427834e-17
+  },
+  {
+   "case": "soft_and_a_16",
+   "archive": true,
+   "ld": 6.329208240913099e-20,
+   "double": 5.0865599317497893e-17,
+   "native_ld": 6.329208240913099e-20,
+   "native_double": 5.206960975848439e-16
+  },
+  {
+   "case": "soft_endpoints_16",
+   "archive": true,
+   "ld": 2.278320413364122e-19,
+   "double": 1.5437384390480954e-16,
+   "native_ld": 2.278320413364122e-19,
+   "native_double": 1.5437384390480954e-16
+  },
+  {
+   "case": "asymmetric_16",
+   "archive": true,
+   "ld": 8.151775416049192e-20,
+   "double": 8.200189600026559e-17,
+   "native_ld": 9.768085691945193e-21,
+   "native_double": 8.200189600026559e-17
+  },
+  {
+   "case": "three_on_q_16",
+   "archive": true,
+   "ld": 1.21169339527301e-19,
+   "double": 3.4637567334908534e-17,
+   "native_ld": 1.21169339527301e-19,
+   "native_double": 3.4637567334908534e-17
+  },
+  {
+   "case": "boost_16",
+   "archive": true,
+   "ld": 1.4900830930110494e-19,
+   "double": 2.4878765685214036e-16,
+   "native_ld": 1.4900830930110494e-19,
+   "native_double": 2.4878765685214036e-16
+  },
+  {
+   "case": "pair_phase_16",
+   "archive": true,
+   "ld": 1.1984099963098679e-19,
+   "double": 3.0431377135620476e-16,
+   "native_ld": 9.35388790649034e-08,
+   "native_double": 0.025763912287036433
+  },
+  {
+   "case": "pair_ratio_16",
+   "archive": true,
+   "ld": 5.144808746049433e-20,
+   "double": 2.62514518864497e-16,
+   "native_ld": 1.277976896325874e-06,
+   "native_double": null
+  },
+  {
+   "case": "soft_gamma_28",
+   "archive": false,
+   "ld": 2.4669991958349034e-19,
+   "double": 1.5676185912374217e-16,
+   "native_ld": 2.4669991958349034e-19,
+   "native_double": 1.5676185912374217e-16
+  },
+  {
+   "case": "soft_g1_28",
+   "archive": false,
+   "ld": 7.353591312623548e-20,
+   "double": 1.895242427406142e-16,
+   "native_ld": 7.353591312623548e-20,
+   "native_double": 1.895242427406142e-16
+  },
+  {
+   "case": "soft_pair_28",
+   "archive": false,
+   "ld": 1.289629173301288e-19,
+   "double": 1.7123946563348101e-16,
+   "native_ld": 1.289629173301288e-19,
+   "native_double": 1.7123946563348101e-16
+  },
+  {
+   "case": "soft_all_28",
+   "archive": false,
+   "ld": 1.6369677730113906e-19,
+   "double": 3.157157683350151e-16,
+   "native_ld": 1.6369677730113906e-19,
+   "native_double": 3.157157683350151e-16
+  },
+  {
+   "case": "collinear_a_28",
+   "archive": false,
+   "ld": 5.427043896385908e-20,
+   "double": 1.0021860045939011e-16,
+   "native_ld": 2.671163185346128e-19,
+   "native_double": 3.385823318469431e-16
+  },
+  {
+   "case": "collinear_b_28",
+   "archive": false,
+   "ld": 1.6939632759096002e-20,
+   "double": 2.143809859846839e-16,
+   "native_ld": 1.6939632759096002e-20,
+   "native_double": 1.2167705364938605e-19
+  },
+  {
+   "case": "both_on_a_28",
+   "archive": false,
+   "ld": 2.1296410172487545e-19,
+   "double": 2.583105257934799e-16,
+   "native_ld": 2.1296410172487545e-19,
+   "native_double": 2.583105257934799e-16
+  },
+  {
+   "case": "both_on_b_28",
+   "archive": false,
+   "ld": 1.4032813008725201e-19,
+   "double": 5.54347161989477e-17,
+   "native_ld": 2.3218752543580583e-19,
+   "native_double": 5.54347161989477e-17
+  },
+  {
+   "case": "gamma_and_g1_28",
+   "archive": false,
+   "ld": 2.281639604327286e-19,
+   "double": 1.53729152026535e-16,
+   "native_ld": 3.196507505691266e-19,
+   "native_double": 2.2096693168746277e-16
+  },
+  {
+   "case": "opposite_28",
+   "archive": false,
+   "ld": 7.383683875510001e-20,
+   "double": 2.1634347938795467e-16,
+   "native_ld": 9.82606747841805e-20,
+   "native_double": 2.1634347938795467e-16
+  },
+  {
+   "case": "soft_and_a_28",
+   "archive": false,
+   "ld": 8.453078154743433e-21,
+   "double": 3.90654068138678e-17,
+   "native_ld": 3.356614291867972e-19,
+   "native_double": 2.7398065904952466e-16
+  },
+  {
+   "case": "soft_endpoints_28",
+   "archive": false,
+   "ld": 3.715271584407598e-19,
+   "double": 6.120779758465811e-16,
+   "native_ld": 3.715271584407598e-19,
+   "native_double": 6.120779758465811e-16
+  },
+  {
+   "case": "asymmetric_28",
+   "archive": false,
+   "ld": 1.5474806955002068e-19,
+   "double": 1.4091488428461164e-16,
+   "native_ld": 1.5474806955002068e-19,
+   "native_double": 1.2637928772249156e-16
+  },
+  {
+   "case": "three_on_q_28",
+   "archive": false,
+   "ld": 2.8097605596971667e-19,
+   "double": 2.0012242051179905e-16,
+   "native_ld": 2.8097605596971667e-19,
+   "native_double": 2.0012242051179905e-16
+  },
+  {
+   "case": "boost_28",
+   "archive": false,
+   "ld": 2.2663106189845265e-19,
+   "double": 4.077593727670158e-16,
+   "native_ld": 2.2663106189845265e-19,
+   "native_double": 2.4878765685214036e-16
+  },
+  {
+   "case": "pair_phase_28",
+   "archive": false,
+   "ld": 2.8965339949623473e-19,
+   "double": 2.083075412392626e-16,
+   "native_ld": null,
+   "native_double": null
+  },
+  {
+   "case": "pair_ratio_28",
+   "archive": false,
+   "ld": 1.8781172477805423e-19,
+   "double": 2.4953942594746707e-16,
+   "native_ld": null,
+   "native_double": null
+  },
+  {
+   "case": "soft_gamma_50",
+   "archive": false,
+   "ld": 2.4669991974050655e-19,
+   "double": 1.5676185912358514e-16,
+   "native_ld": 2.4669991974050655e-19,
+   "native_double": 1.5676185912358514e-16
+  },
+  {
+   "case": "soft_g1_50",
+   "archive": false,
+   "ld": 7.353591336140826e-20,
+   "double": 1.8952424274084936e-16,
+   "native_ld": 7.353591336140826e-20,
+   "native_double": 4.422074367599018e-16
+  },
+  {
+   "case": "soft_pair_50",
+   "archive": false,
+   "ld": 2.880623320895784e-20,
+   "double": 1.7123946563335282e-16,
+   "native_ld": 7.135045104040087e-20,
+   "native_double": 3.7636076144109266e-16
+  },
+  {
+   "case": "soft_all_50",
+   "archive": false,
+   "ld": 1.636967775662266e-19,
+   "double": 1.9286708966214396e-16,
+   "native_ld": 1.0371219112843168e-19,
+   "native_double": 3.1571576833475e-16
+  },
+  {
+   "case": "collinear_a_50",
+   "archive": true,
+   "ld": 1.6711522758826955e-19,
+   "double": 6.004116498471819e-16,
+   "native_ld": 1.6711522758826955e-19,
+   "native_double": 1.61610717540843e-16
+  },
+  {
+   "case": "collinear_b_50",
+   "archive": false,
+   "ld": 2.265639982002528e-19,
+   "double": 6.586288382835205e-17,
+   "native_ld": 2.265639982002528e-19,
+   "native_double": 6.586288382835205e-17
+  },
+  {
+   "case": "both_on_a_50",
+   "archive": false,
+   "ld": 1.6944885402764758e-19,
+   "double": 3.235540517630829e-16,
+   "native_ld": 1.6944885402764758e-19,
+   "native_double": 3.235540517630829e-16
+  },
+  {
+   "case": "both_on_b_50",
+   "archive": false,
+   "ld": 1.5786787139687483e-21,
+   "double": 1.0618809415798353e-16,
+   "native_ld": 1.5786787139687483e-21,
+   "native_double": 1.0618809415798353e-16
+  },
+  {
+   "case": "gamma_and_g1_50",
+   "archive": false,
+   "ld": 1.7885115049684593e-20,
+   "double": 4.492689781778631e-16,
+   "native_ld": 1.0937190518608338e-19,
+   "native_double": 1.127751431744355e-16
+  },
+  {
+   "case": "opposite_50",
+   "archive": true,
+   "ld": 4.904082373834647e-20,
+   "double": 1.0751212101418238e-16,
+   "native_ld": 1.0640666158477343e-19,
+   "native_double": 1.0751212101418238e-16
+  },
+  {
+   "case": "soft_and_a_50",
+   "archive": false,
+   "ld": 1.0844177622551278e-19,
+   "double": 6.943587171179128e-16,
+   "native_ld": 1.0844177622551278e-19,
+   "native_double": 1.0707058705774503e-16
+  },
+  {
+   "case": "soft_endpoints_50",
+   "archive": false,
+   "ld": 3.1590803488582435e-19,
+   "double": 5.922934992844367e-16,
+   "native_ld": 3.1590803488582435e-19,
+   "native_double": 5.922934992844367e-16
+  },
+  {
+   "case": "asymmetric_50",
+   "archive": false,
+   "ld": 1.8546795237405278e-19,
+   "double": 3.2492689947151778e-16,
+   "native_ld": 1.8546795237405278e-19,
+   "native_double": 4.191819576262182e-17
+  },
+  {
+   "case": "three_on_q_50",
+   "archive": false,
+   "ld": 2.8097605603965315e-19,
+   "double": 4.777418203020572e-17,
+   "native_ld": 2.8097605603965315e-19,
+   "native_double": 2.001224205117291e-16
+  },
+  {
+   "case": "boost_50",
+   "archive": false,
+   "ld": 6.237195893590454e-21,
+   "double": 4.077593727670158e-16,
+   "native_ld": 8.385994849093815e-20,
+   "native_double": 4.077593727670158e-16
+  },
+  {
+   "case": "pair_phase_50",
+   "archive": false,
+   "ld": 4.220763885084557e-20,
+   "double": 3.7723085237537715e-16,
+   "native_ld": 0.025763912287036866,
+   "native_double": null
+  },
+  {
+   "case": "pair_ratio_50",
+   "archive": true,
+   "ld": 1.8781172479102932e-19,
+   "double": 3.92440064746956e-16,
+   "native_ld": null,
+   "native_double": null
+  }
+ ],
+ "archive_count": 26,
+ "stress": {
+  "n": 16000,
+  "timing_us": [
+   2.3663625006520306,
+   32.1748625001419
+  ],
+  "relative_quantiles": [
+   2.220446049250313e-16,
+   1.924536086050925e-12,
+   1.3580494093723535e-09,
+   5.442599260163661e-08
+  ],
+  "max_scaled": 4.735981186027931e-14
+ },
+ "checks": {
+  "gram_max_scaled": 1.2144924643339046e-14,
+  "directional_boundary": [
+   0.0,
+   0.0
+  ]
+ },
+ "note": "ld and double use a supplied spinor difference. native uses the input variables directly. Null means the latter rounded to a degenerate point."
+}

@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_ss.py", line 92, in <module>
+    e=estimate(float(x),*( (12,10,6,4115+i*100,False,False) if quick else (15,12,12,181155+i*100,True,True) ))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_ss.py", line 76, in estimate
+    arr=np.concatenate([integrand(t,z,real,flat,sector) for t in np.array_split(v,2**max(0,n-(12 if real else 10)))])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_ss.py", line 67, in integrand
+    raw=.5*(R(angle)+R((angle+.5)%1))
+            ^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_ss.py", line 66, in R
+    return p2(p5,S,x,y,u[:,None])
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py", line 125, in p2
+    prop=np.array([S,S,X,2*A+u,X+2*(A+C)+u,Y,2*B+u,Y+2*(B+C)+u])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 2 dimensions. The detected shape was (8, 4096) + inhomogeneous part.

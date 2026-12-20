@@ -1,0 +1,29 @@
+{
+ "UV": {
+  "worst_family": 34,
+  "cone_mass_ratio_minus_one": "123",
+  "weight_bound": 4,
+  "rho_inverse": "228886641",
+  "y_radius": "1/228886642",
+  "maximum_abs_w": 1,
+  "positive_n0_upper": 4
+ },
+ "RR": {
+  "worst_family": 544,
+  "cone_mass_ratio_minus_one": "2997",
+  "weight_bound": 9,
+  "rho_inverse": "19506559937105579594663589127317",
+  "y_radius": "1/19506559937105579594663589127318",
+  "maximum_abs_w": 1,
+  "positive_n0_upper": 9
+ },
+ "RV": {
+  "worst_family": 654,
+  "cone_mass_ratio_minus_one": "649",
+  "weight_bound": 15,
+  "rho_inverse": "1526407361996901071597948863085566691272249",
+  "y_radius": "1/1526407361996901071597948863085566691272250",
+  "maximum_abs_w": 2,
+  "positive_n0_upper": 10
+ }
+}

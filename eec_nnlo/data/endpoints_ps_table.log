@@ -1,0 +1,6 @@
+rows 16
+max over nine standard points abs_delta_C_Q104_Q76 1.30324603162e-18
+max over nine standard points abs_delta_C_Q104_L128 1.24405988193321e-15
+max over GPL table A_ps 1.79953559e-25 1.4723882635787e-26
+max over GPL table B_ps 1.3477008634e-22 3.80018631046154e-25
+max over GPL table C_ps 1.83165898417e-20 1.05550393548616e-23

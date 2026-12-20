@@ -1,0 +1,46 @@
+{
+ "UV": {
+  "dim": 6,
+  "entry": 2,
+  "shifts": 10,
+  "max_slope": 6,
+  "max_weight": 4,
+  "growth_bits": 28,
+  "source_norm": 6577127424,
+  "source_mass": 17301504,
+  "unit_power": 13,
+  "certificate_bits": 877
+ },
+ "RR": {
+  "dim": 9,
+  "entry": 3,
+  "shifts": 15,
+  "max_slope": 10,
+  "max_weight": 9,
+  "growth_bits": 104,
+  "source_norm": 3058034121768960,
+  "source_mass": 78710016,
+  "unit_power": 14,
+  "certificate_bits": 1090
+ },
+ "RV": {
+  "dim": 10,
+  "entry": 4,
+  "shifts": 32,
+  "max_slope": 18,
+  "max_weight": 15,
+  "growth_bits": 141,
+  "source_norm": 31577792673858481800000000000000000,
+  "source_mass": 5088884736,
+  "unit_power": 28,
+  "certificate_bits": 1656
+ },
+ "VV": {
+  "rows": 1274,
+  "certificate_bits": 46
+ },
+ "combined_bits": 1656,
+ "H": 2048,
+ "D_exponent2": 141,
+ "series": "y*C(1-y), coefficient of y^n log(y)^j, n>=0"
+}

@@ -1,0 +1,3125 @@
+{
+ "scope": "RR mask 3, m=1 positive ray; no G3, x^eta or (1+x)^(-J)",
+ "x_power": -2,
+ "b_through": 0,
+ "groups": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "processed": 26,
+ "complete": true,
+ "entries": [
+  {
+   "i": 0,
+   "values": [
+    {
+     "i": 0,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 140,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 0,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 304,
+     "source_monomials": 30,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        2,
+        0,
+        1
+       ],
+       "keys": 9,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "-5/36"
+     }
+    },
+    {
+     "i": 0,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 437,
+     "source_monomials": 79,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        2,
+        0,
+        1
+       ],
+       "keys": 23,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-25/144",
+      "0": "115/96"
+     }
+    },
+    {
+     "i": 0,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 248,
+     "source_monomials": 12,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        2,
+        0,
+        1
+       ],
+       "keys": 9,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "1/9"
+     }
+    },
+    {
+     "i": 0,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 280,
+     "source_monomials": 33,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        2,
+        0,
+        1
+       ],
+       "keys": 23,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "5/36",
+      "0": "-7/8"
+     }
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "values": [
+    {
+     "i": 1,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 588,
+     "source_monomials": 161,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        4,
+        2,
+        3,
+        1,
+        0
+       ],
+       "keys": 48,
+       "gamma_poles": 0,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "25/144",
+      "0": "-25*pi**2/216 - 1555/2592"
+     }
+    },
+    {
+     "i": 1,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 136,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 1,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 381,
+     "source_monomials": 65,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        4,
+        2,
+        3,
+        1,
+        0
+       ],
+       "keys": 48,
+       "gamma_poles": 0,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-5/36",
+      "0": "257/648 + 5*pi**2/54"
+     }
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "values": [
+    {
+     "i": 2,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 202,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 2,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 340,
+     "source_monomials": 113,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        4,
+        0,
+        1,
+        2
+       ],
+       "keys": 35,
+       "gamma_poles": 0,
+       "rays": 12,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-25/24",
+      "0": "2725/144 - 10*zeta(3)"
+     }
+    },
+    {
+     "i": 2,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      15,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 243,
+     "source_monomials": 43,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        4,
+        0,
+        1,
+        2
+       ],
+       "keys": 35,
+       "gamma_poles": 0,
+       "rays": 12,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "5/6",
+      "0": "-527/36 + 8*zeta(3)"
+     }
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "values": [
+    {
+     "i": 3,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      24,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 25,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 3,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      24,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 54,
+     "source_monomials": 21,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        3,
+        0,
+        1
+       ],
+       "keys": 7,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-5/24",
+      "0": "133/144"
+     }
+    },
+    {
+     "i": 3,
+     "masks": [
+      3,
+      3,
+      7,
+      7,
+      24,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 38,
+     "source_monomials": 7,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        3,
+        0,
+        1
+       ],
+       "keys": 7,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "1/6",
+      "0": "-23/36"
+     }
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "values": [
+    {
+     "i": 4,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 259,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 4,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 259,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 4,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 442,
+     "source_monomials": 79,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        2,
+        0,
+        1
+       ],
+       "keys": 23,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "5/36",
+      "0": "-11/12"
+     }
+    },
+    {
+     "i": 4,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 312,
+     "source_monomials": 33,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        2,
+        0,
+        1
+       ],
+       "keys": 23,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-1/9",
+      "0": "2/3"
+     }
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "values": [
+    {
+     "i": 5,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      20
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 264,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 5,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      20
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 264,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 5,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      20
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 662,
+     "source_monomials": 148,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        4,
+        1,
+        0,
+        2
+       ],
+       "keys": 45,
+       "gamma_poles": 0,
+       "rays": 12,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-5/24",
+      "-1": "13/9",
+      "0": "-5515/432 + 5*pi**2/48 + 5*zeta(3)"
+     }
+    },
+    {
+     "i": 5,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      20
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 447,
+     "source_monomials": 58,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        4,
+        1,
+        0,
+        2
+       ],
+       "keys": 45,
+       "gamma_poles": 0,
+       "rays": 12,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "1/6",
+      "-1": "-19/18",
+      "0": "-4*zeta(3) - pi**2/12 + 1013/108"
+     }
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "values": [
+    {
+     "i": 6,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 172,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 6,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 172,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 6,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 646,
+     "source_monomials": 161,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        4,
+        2,
+        3,
+        1,
+        0
+       ],
+       "keys": 48,
+       "gamma_poles": 0,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-5/36",
+      "0": "671/2592 + 55*pi**2/432"
+     }
+    },
+    {
+     "i": 6,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 453,
+     "source_monomials": 65,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        4,
+        2,
+        3,
+        1,
+        0
+       ],
+       "keys": 48,
+       "gamma_poles": 0,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "1/9",
+      "0": "-11*pi**2/108 - 91/648"
+     }
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "values": [
+    {
+     "i": 7,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 454,
+     "source_monomials": 31,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 10,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "5/12"
+     }
+    },
+    {
+     "i": 7,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 725,
+     "source_monomials": 99,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 29,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "5/24",
+      "-1": "-133/144",
+      "0": "2855/864 - 5*pi**2/48"
+     }
+    },
+    {
+     "i": 7,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 308,
+     "source_monomials": 11,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 10,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "-1/3"
+     }
+    },
+    {
+     "i": 7,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 533,
+     "source_monomials": 41,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 29,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-1/6",
+      "-1": "23/36",
+      "0": "-445/216 + pi**2/12"
+     }
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "values": [
+    {
+     "i": 8,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 238,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 8,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 466,
+     "source_monomials": 81,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        1,
+        0,
+        3
+       ],
+       "keys": 27,
+       "gamma_poles": 0,
+       "rays": 12,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "5/12",
+      "-1": "-59/36",
+      "0": "307/54 - 5*pi**2/24"
+     }
+    },
+    {
+     "i": 8,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 295,
+     "source_monomials": 81,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        1,
+        0,
+        3
+       ],
+       "keys": 27,
+       "gamma_poles": 0,
+       "rays": 12,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-5/24",
+      "-1": "59/72",
+      "0": "-307/108 + 5*pi**2/48"
+     }
+    },
+    {
+     "i": 8,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 220,
+     "source_monomials": 27,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        1,
+        0,
+        3
+       ],
+       "keys": 27,
+       "gamma_poles": 0,
+       "rays": 12,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-1/3",
+      "-1": "10/9",
+      "0": "-94/27 + pi**2/6"
+     }
+    },
+    {
+     "i": 8,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      20,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 220,
+     "source_monomials": 27,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        1,
+        0,
+        3
+       ],
+       "keys": 27,
+       "gamma_poles": 0,
+       "rays": 12,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "1/6",
+      "-1": "-5/9",
+      "0": "47/27 - pi**2/12"
+     }
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "values": [
+    {
+     "i": 9,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      23,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 168,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 9,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      23,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 645,
+     "source_monomials": 130,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+       ],
+       "keys": 39,
+       "gamma_poles": 0,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "-185/216 + 5*pi**2/36"
+     }
+    },
+    {
+     "i": 9,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      23,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 596,
+     "source_monomials": 130,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+       ],
+       "keys": 39,
+       "gamma_poles": 0,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "185/432 - 5*pi**2/72"
+     }
+    },
+    {
+     "i": 9,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      23,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 459,
+     "source_monomials": 52,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+       ],
+       "keys": 39,
+       "gamma_poles": 0,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "37/54 - pi**2/9"
+     }
+    },
+    {
+     "i": 9,
+     "masks": [
+      3,
+      3,
+      7,
+      11,
+      23,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 459,
+     "source_monomials": 52,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        4,
+        2,
+        1,
+        0,
+        3
+       ],
+       "keys": 39,
+       "gamma_poles": 0,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "-37/108 + pi**2/18"
+     }
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "values": [
+    {
+     "i": 10,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 128,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 10,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 603,
+     "source_monomials": 39,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+       ],
+       "keys": 13,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "-5/36"
+     }
+    },
+    {
+     "i": 10,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 598,
+     "source_monomials": 129,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+       ],
+       "keys": 38,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-5/24",
+      "-1": "17/16",
+      "0": "-3767/864 + 5*pi**2/48"
+     }
+    },
+    {
+     "i": 10,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 316,
+     "source_monomials": 13,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+       ],
+       "keys": 13,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "0": "1/9"
+     }
+    },
+    {
+     "i": 10,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 419,
+     "source_monomials": 53,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+       ],
+       "keys": 38,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "1/6",
+      "-1": "-3/4",
+      "0": "613/216 - pi**2/12"
+     }
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "values": [
+    {
+     "i": 11,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 172,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 11,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 172,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 11,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 808,
+     "source_monomials": 296,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        5,
+        3,
+        4,
+        1,
+        0
+       ],
+       "keys": 90,
+       "gamma_poles": 0,
+       "rays": 15,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "5/24",
+      "-1": "-19/12",
+      "0": "-5*zeta(3) + 5*pi**2/216 + 33761/2592"
+     }
+    },
+    {
+     "i": 11,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 501,
+     "source_monomials": 116,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        5,
+        3,
+        4,
+        1,
+        0
+       ],
+       "keys": 90,
+       "gamma_poles": 0,
+       "rays": 15,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-1/6",
+      "-1": "7/6",
+      "0": "-6169/648 - pi**2/54 + 4*zeta(3)"
+     }
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "values": [
+    {
+     "i": 12,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 572,
+     "source_monomials": 174,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        5,
+        3,
+        4,
+        0,
+        1
+       ],
+       "keys": 58,
+       "gamma_poles": 0,
+       "rays": 15,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-5/6",
+      "-1": "311/72",
+      "0": "-13087/432 + 5*pi**2/12 + 10*zeta(3)"
+     }
+    },
+    {
+     "i": 12,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 400,
+     "source_monomials": 174,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        5,
+        3,
+        4,
+        0,
+        1
+       ],
+       "keys": 58,
+       "gamma_poles": 0,
+       "rays": 15,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "5/12",
+      "-1": "-311/144",
+      "0": "-5*zeta(3) - 5*pi**2/24 + 13087/864"
+     }
+    },
+    {
+     "i": 12,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 282,
+     "source_monomials": 58,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        5,
+        3,
+        4,
+        0,
+        1
+       ],
+       "keys": 58,
+       "gamma_poles": 0,
+       "rays": 15,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "2/3",
+      "-1": "-55/18",
+      "0": "-8*zeta(3) - pi**2/3 + 2333/108"
+     }
+    },
+    {
+     "i": 12,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      24
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 282,
+     "source_monomials": 58,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        5,
+        3,
+        4,
+        0,
+        1
+       ],
+       "keys": 58,
+       "gamma_poles": 0,
+       "rays": 15,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-1/3",
+      "-1": "55/36",
+      "0": "-2333/216 + pi**2/6 + 4*zeta(3)"
+     }
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "values": [
+    {
+     "i": 13,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 124,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 13,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      15,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 325,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "values": [
+    {
+     "i": 14,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      23,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 270,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 14,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      23,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 270,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "values": [
+    {
+     "i": 15,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      24,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 137,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 15,
+     "masks": [
+      3,
+      3,
+      7,
+      12,
+      24,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 220,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "values": [
+    {
+     "i": 16,
+     "masks": [
+      3,
+      3,
+      7,
+      15,
+      24,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 707,
+     "source_monomials": 234,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        5,
+        4,
+        0,
+        1,
+        2
+       ],
+       "keys": 73,
+       "gamma_poles": 0,
+       "rays": 15,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "25/24",
+      "0": "-7435/432 - 5*pi**2/18 + 10*zeta(3)"
+     }
+    },
+    {
+     "i": 16,
+     "masks": [
+      3,
+      3,
+      7,
+      15,
+      24,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 439,
+     "source_monomials": 88,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        3,
+        5,
+        4,
+        0,
+        1,
+        2
+       ],
+       "keys": 73,
+       "gamma_poles": 0,
+       "rays": 15,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-5/6",
+      "0": "-8*zeta(3) + 2*pi**2/9 + 1433/108"
+     }
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "values": [
+    {
+     "i": 17,
+     "masks": [
+      3,
+      3,
+      7,
+      15,
+      24,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 292,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "values": [
+    {
+     "i": 18,
+     "masks": [
+      3,
+      3,
+      7,
+      24,
+      24,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 170,
+     "source_monomials": 39,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+       ],
+       "keys": 13,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "5/12",
+      "0": "-163/72"
+     }
+    },
+    {
+     "i": 18,
+     "masks": [
+      3,
+      3,
+      7,
+      24,
+      24,
+      27
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 106,
+     "source_monomials": 13,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+       ],
+       "keys": 13,
+       "gamma_poles": 0,
+       "rays": 10,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-1/3",
+      "0": "29/18"
+     }
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "values": [
+    {
+     "i": 19,
+     "masks": [
+      3,
+      3,
+      7,
+      24,
+      24,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 63,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "values": [
+    {
+     "i": 20,
+     "masks": [
+      3,
+      3,
+      12,
+      12,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 278,
+     "source_monomials": 54,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        3,
+        0,
+        1
+       ],
+       "keys": 18,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "-5/24",
+      "0": "173/144"
+     }
+    },
+    {
+     "i": 20,
+     "masks": [
+      3,
+      3,
+      12,
+      12,
+      15,
+      15
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 152,
+     "source_monomials": 18,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [
+      {
+       "knots": [],
+       "order": [
+        2,
+        3,
+        0,
+        1
+       ],
+       "keys": 18,
+       "gamma_poles": 0,
+       "rays": 8,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-1": "1/6",
+      "0": "-31/36"
+     }
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "values": [
+    {
+     "i": 21,
+     "masks": [
+      3,
+      3,
+      12,
+      12,
+      15,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 170,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 21,
+     "masks": [
+      3,
+      3,
+      12,
+      12,
+      15,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 106,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "values": [
+    {
+     "i": 22,
+     "masks": [
+      3,
+      3,
+      12,
+      12,
+      28,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 25,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 22,
+     "masks": [
+      3,
+      3,
+      12,
+      12,
+      28,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 54,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 22,
+     "masks": [
+      3,
+      3,
+      12,
+      12,
+      28,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 38,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "values": [
+    {
+     "i": 23,
+     "masks": [
+      3,
+      3,
+      12,
+      15,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 168,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "fold",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 23,
+     "masks": [
+      3,
+      3,
+      12,
+      15,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 637,
+     "source_monomials": 351,
+     "gauge": 4,
+     "method": "fold",
+     "full": false,
+     "branches": [
+      {
+       "knots": [
+        12,
+        20
+       ],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 168,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        12,
+        23
+       ],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 168,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        15,
+        20
+       ],
+       "order": [
+        3,
+        4,
+        2,
+        1,
+        0
+       ],
+       "keys": 168,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        15,
+        23
+       ],
+       "order": [
+        4,
+        2,
+        3,
+        1,
+        0
+       ],
+       "keys": 168,
+       "gamma_poles": 1,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "5/12",
+      "-1": "-193/72",
+      "0": "-10*zeta(3) - 5*pi**2/72 + 10261/432"
+     }
+    },
+    {
+     "i": 23,
+     "masks": [
+      3,
+      3,
+      12,
+      15,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 2,
+     "color": "FAA",
+     "records": 557,
+     "source_monomials": 351,
+     "gauge": 4,
+     "method": "fold",
+     "full": false,
+     "branches": [
+      {
+       "knots": [
+        12,
+        20
+       ],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 168,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        12,
+        23
+       ],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 168,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        15,
+        20
+       ],
+       "order": [
+        3,
+        4,
+        2,
+        1,
+        0
+       ],
+       "keys": 168,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        15,
+        23
+       ],
+       "order": [
+        4,
+        2,
+        3,
+        1,
+        0
+       ],
+       "keys": 168,
+       "gamma_poles": 1,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-5/24",
+      "-1": "193/144",
+      "0": "-10261/864 + 5*pi**2/144 + 5*zeta(3)"
+     }
+    },
+    {
+     "i": 23,
+     "masks": [
+      3,
+      3,
+      12,
+      15,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 3,
+     "color": "FFf",
+     "records": 345,
+     "source_monomials": 117,
+     "gauge": 4,
+     "method": "fold",
+     "full": false,
+     "branches": [
+      {
+       "knots": [
+        12,
+        20
+       ],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 56,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        12,
+        23
+       ],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 56,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        15,
+        20
+       ],
+       "order": [
+        3,
+        4,
+        2,
+        1,
+        0
+       ],
+       "keys": 56,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        15,
+        23
+       ],
+       "order": [
+        4,
+        2,
+        3,
+        1,
+        0
+       ],
+       "keys": 56,
+       "gamma_poles": 1,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "-1/3",
+      "-1": "35/18",
+      "0": "-1883/108 + pi**2/18 + 8*zeta(3)"
+     }
+    },
+    {
+     "i": 23,
+     "masks": [
+      3,
+      3,
+      12,
+      15,
+      20,
+      23
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 4,
+     "color": "FAf",
+     "records": 345,
+     "source_monomials": 117,
+     "gauge": 4,
+     "method": "fold",
+     "full": false,
+     "branches": [
+      {
+       "knots": [
+        12,
+        20
+       ],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 56,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        12,
+        23
+       ],
+       "order": [
+        2,
+        4,
+        3,
+        1,
+        0
+       ],
+       "keys": 56,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        15,
+        20
+       ],
+       "order": [
+        3,
+        4,
+        2,
+        1,
+        0
+       ],
+       "keys": 56,
+       "gamma_poles": 1,
+       "rays": 12,
+       "bad": []
+      },
+      {
+       "knots": [
+        15,
+        23
+       ],
+       "order": [
+        4,
+        2,
+        3,
+        1,
+        0
+       ],
+       "keys": 56,
+       "gamma_poles": 1,
+       "rays": 13,
+       "bad": []
+      }
+     ],
+     "b": {
+      "-2": "1/6",
+      "-1": "-35/36",
+      "0": "-4*zeta(3) - pi**2/36 + 1883/216"
+     }
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "values": [
+    {
+     "i": 24,
+     "masks": [
+      3,
+      3,
+      12,
+      15,
+      20,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 123,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 24,
+     "masks": [
+      3,
+      3,
+      12,
+      15,
+      20,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 196,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "values": [
+    {
+     "i": 25,
+     "masks": [
+      3,
+      3,
+      12,
+      20,
+      28,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 0,
+     "color": "FFF",
+     "records": 32,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    },
+    {
+     "i": 25,
+     "masks": [
+      3,
+      3,
+      12,
+      20,
+      28,
+      28
+     ],
+     "n": 0,
+     "x_power": -2,
+     "k": 2,
+     "c": 1,
+     "color": "FFA",
+     "records": 52,
+     "source_monomials": 0,
+     "gauge": 4,
+     "method": "direct",
+     "full": false,
+     "branches": [],
+     "b": {}
+    }
+   ]
+  }
+ ],
+ "total": {
+  "FAA": {},
+  "FAf": {},
+  "FFA": {},
+  "FFF": {},
+  "FFf": {}
+ }
+}

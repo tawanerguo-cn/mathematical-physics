@@ -1,0 +1,62 @@
+{
+  "cdr": {
+    "blocks": 303,
+    "orders": {
+      "-4": 17,
+      "-3": 30,
+      "-2": 16
+    },
+    "monomials_before_cross_multiply": [
+      195,
+      27
+    ],
+    "monomials_after_cross_multiply": [
+      1995,
+      1995
+    ],
+    "residual": 0
+  },
+  "antenna": {
+    "E40i": [
+      -4,
+      0
+    ],
+    "B40i": [
+      -4,
+      0
+    ],
+    "G30": [
+      -2,
+      0
+    ],
+    "A40_left": [
+      -2,
+      0
+    ],
+    "A40_right": [
+      -2,
+      0
+    ],
+    "sd30_C": [
+      -2,
+      0
+    ],
+    "sd30_D_order_bound": 0,
+    "E30_Q30_order_bound": -2,
+    "A30map": [
+      0,
+      0
+    ],
+    "A30_B40_order_bound": -2,
+    "A30_E30_order_bound": -2
+  },
+  "routing": {
+    "original": "call pmap5to3(i5,i3,i4,i1,i2,1,3,2)",
+    "repaired": "call pmap5to3(i5,i3,i4,i1,i2,3,1,2)"
+  },
+  "leading_RR": "T*W*(B15 + B25)/8",
+  "leading_single": "G*T*W*(S1 + S2)/8",
+  "leading_EG": "T*W*(2*B15 + 2*B25)/16",
+  "leading_iterated": "G*T*W*(2*S1 + 2*S2)/16",
+  "leading_residual": "0"
+}

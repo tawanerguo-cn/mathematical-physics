@@ -1,0 +1,13 @@
+{
+ "version":16,"complete":false,"C_point":null,"scheme":"Born CDR mu=Q dz a=alpha_s/(2pi)",
+ "open_interval_complete":["Fff"],
+ "RR":{"unreduced_shapes":630,"unreduced_cones":942746,"raw_fifth_candidates":55,"raw_fifth_nonzero":0,
+ "denominator_cover":34,"measured_cover":265,"cover_cones":511762,"cover_possible_intermediate_pole":7,
+ "scope":"Full parametric subtraction defined. Sector integrands sampled in six colors. Coupled (5,6) integrated through finite, b=-epsilon. Full sum pending.",
+ "local":"v16joint compensated orientation, unchanged I4, not a global integrability proof for subtracted physical events.",
+ "finite_remainder":null},
+ "RV":{"finite_remainder":null},"VV":{"conversion":"v13scheme and v13series"},
+ "Cpar":{"physical_estimate":null,"external_gap_resolved":false,"single_group_cut_conversion":1916.30,"conversion_stat":2.64},
+ "next":"python src/v16local.py && python src/v16cube.py",
+ "unresolved":["compute RR high pole residues after shared face contraction","sum finite RR and RV in a single scheme","C parameter opposite soft groups under common cut, collinear and D5","full singlet","endpoints","external spectrum validation"]
+}

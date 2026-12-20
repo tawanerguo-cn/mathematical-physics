@@ -1,0 +1,15 @@
+{
+ "version":13,"complete":false,"C_point":null,
+ "scheme":"Born CDR dz alpha_s/(2pi) mu=Q",
+ "open_interval_complete":["Fff"],
+ "NS_poles":"v12pair.json under factorization, still no direct bare 5-parton Laurent evaluation",
+ "RR":{"single_insertion":"box I4, v13lift.md, scalar and traceless, isolated single limits tested",
+       "disjoint":"v13double.md, exact projected extension, soft overlaps not matched, regular-regular = minus v10 independent",
+       "finite_remainder":null},
+ "RV":{"resolved_transfer":"v13cs.json CS minus box, diagnostics only","finite_remainder":null},
+ "VV":{"conversion":"v13scheme.json and v13series.json, six non-singlet colors, delta=ant-min"},
+ "Cpar":{"physical_estimate":null,"external_gap_resolved":false,"isolated_piece":"v13a.json"},
+ "finite_angle":"v13wall.json, v13wall_tail.json, compact Dalitz region",
+ "unresolved":["same-leg triple, mixed and double-soft with the mapped support","integrate finite RR and RV together consistently","degenerate Dalitz domain and T=0","first moment physical cancellation, D5","singlet finite angle and endpoints","full independent validation"],
+ "next":"python src/v13spin.py && python src/v13double.py && python src/v13integral.py"
+}

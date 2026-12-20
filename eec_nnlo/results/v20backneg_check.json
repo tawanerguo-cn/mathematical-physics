@@ -1,0 +1,13 @@
+{
+ "gauss_moments": 672,
+ "abs_over_1_plus_ref": "6.9218537e-61",
+ "beta_identity": 100,
+ "endpoint_derivatives": 4,
+ "gamma_Euler_agreement": 25,
+ "b_top_moment": 4,
+ "q_powers": [
+  -1,
+  0,
+  1
+ ]
+}

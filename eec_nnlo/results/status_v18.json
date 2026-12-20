@@ -1,0 +1,11 @@
+{
+ "version":18,"base":17,"date":"2026-12-14","complete":false,
+ "normalization":"Born, CDR, mu=Q, a=alpha_s/(2*pi), b=-epsilon, unordered x_i*x_j/2",
+ "full_C":null,"endpoints_complete":false,"external_moment_closed":false,
+ "RR":{"raw":630,"separated_integrated":44,"remaining_raw":586,"angles_and_C":"v18answer.json","scope":"unpinched separated pairs only, no subtraction against other cuts"},
+ "physical_RR":{"rays":11,"pure_identities":934,"mixed_and_soft_identities":230,"charts":48,"cones":972,"representative_cones":110,"joint_projection":true,"integrated_remainders":false,"moment_local":"v18tensor.json","fixed_z_local":"v18flow.json","precision_control":"v18precise.json"},
+ "RV":{"geometries":1016,"rows_with_pairs":10002,"integrated":false},
+ "first_moment":{"delta":1e-9,"ABD5":1098.542421772543,"replica_se":160.45627289649613,"mixed_diagnostic":3490.758615180055,"physical_limit":null,"reference_used_for_fit":false},
+ "next":"export PYTHONPATH=$PWD/build/lib:$PWD/src OPENBLAS_NUM_THREADS=1 && python src/v18flow.py && python src/v18flow_check.py",
+ "bottleneck":"Stable batched integration of the physical RR projections and RV lower poles through finite, common-cut extrapolation and endpoint contacts"
+}

@@ -1,0 +1,20 @@
+{
+ "scheme": "massless EM vector EEC, dz, ordered pairs, Born, alpha_s/(2 pi), CDR, MSbar, mu=Q",
+ "C_total": null,
+ "complete": false,
+ "missing_physical_open_angle": ["FFF","FFA","FAA","FAf"],
+ "channels": {
+  "FFF": "bare VV, complete CDR RR algebra incl ghosts and exchange, finite geometric projections, PP and planar subfamilies. RR Laurent, RV and cancellation incomplete",
+  "FFA": "bare VV, complete CDR RR algebra incl ghosts and exchange, finite geometric projections, PP subfamilies. RR Laurent, RV and cancellation incomplete",
+  "FAA": "bare VV, complete CDR RR algebra incl ghosts and exchange, finite geometric projections, PP subfamilies. RR Laurent, RV and cancellation incomplete",
+  "FFf": "ordered series conditional on matching and factorization, full-cut QMC, analytic V,X,D3,F0, known endpoint constraints. No practical series error bound",
+  "FAf": "bare VV, CDR RR algebra, 55-pair PP and further partial RR, X, bare closed-quark-loop qqgg RV. Other RV, RR Laurent and cancellation incomplete",
+  "Fff": "closed form, distributions and both contacts",
+  "S": "ordered series with convergence argument conditional on input amplitudes and factorization, all-cut numerical estimate, analytic VV and gg box measurement, both contacts. No practical full-series error bound"
+ },
+ "charge_factor": "(sum e)^2/sum(e^2) * (Nc^2-1)*(Nc^2-4)/Nc^2",
+ "csv": "EEC_NNLO_v3.csv",
+ "columns": "Fff, FFf and S stripped unless explicitly marked SU3_nf5. sub and bare columns are not additional contributions. stat only includes scramble errors. Mirror values available at selected angles.",
+ "finite_CDR_projections": "cdr_proj_{g,i,q,s}5.json for arbitrary h at J=1. cdr_J2_D4.json and cdr_J2_D16.json for J=2. Must not use as physical RR or C.",
+ "proof_limits": "Underlying matching and external amplitudes assumed. Log resolution and single-unresolved factorization used analytically. No summation of the entire RR series to Laurent order 0. No independent all-color low-pole cancellation."
+}

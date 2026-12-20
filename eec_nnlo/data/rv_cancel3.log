@@ -1,0 +1,8 @@
+power check after triangle identities passed 29
+2
+remainder Poly(0, x, y, domain='ZZ(a,b,Ja,Jb,Ls,Lu)')
+16*(4*Ja*a**2*b + 8*Ja*a*b**2 + 4*Ja*b**3 + 4*Jb*a**3 + 8*Jb*a**2*b + 4*Jb*a*b**2 - 4*Ls*a*b + 6*Lu*a**2 + 12*Lu*a*b + 6*Lu*b**2 + a**3 - a**2*b + 32*a**2 - a*b**2 + 64*a*b + b**3 + 32*b**2)/(a + b)**2
+
+real	0m3.760s
+user	0m3.398s
+sys	0m0.264s

@@ -1,0 +1,1522 @@
+{
+ "scope": "ordinary x^n coefficient of Q, b=-epsilon, G3 and angular factors excluded",
+ "input": "results/v20_RR.jsonl.gz",
+ "b_max": 0,
+ "rows": [
+  {
+   "i": 187,
+   "e": [
+    5,
+    5,
+    7,
+    24,
+    24,
+    26
+   ],
+   "n": 0,
+   "c": 0,
+   "records": 94,
+   "nonzero": 78,
+   "gauge": 4,
+   "retain_singletons": false,
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "source_monomials": 82,
+   "keys": 82,
+   "poles_removed": 0,
+   "ray_count": 11,
+   "unregulated": [],
+   "b": {
+    "-2": "11/40",
+    "-1": "-10277/600 + 5*pi**2/4",
+    "0": "-90*zeta(3) + 419*pi**2/80 + 961423/18000"
+   },
+   "crosschecks": [
+    {
+     "reason": "spectator gauge 3 and all singleton masses retained",
+     "exact": true,
+     "check": {
+      "i": 187,
+      "e": [
+       5,
+       5,
+       7,
+       24,
+       24,
+       26
+      ],
+      "n": 0,
+      "c": 0,
+      "records": 94,
+      "nonzero": 78,
+      "gauge": 3,
+      "retain_singletons": true,
+      "order": [
+       2,
+       4,
+       3,
+       5,
+       0,
+       1
+      ],
+      "source_monomials": 82,
+      "keys": 82,
+      "poles_removed": 0,
+      "ray_count": 13,
+      "unregulated": [],
+      "b": {
+       "-2": "11/40",
+       "-1": "-10277/600 + 5*pi**2/4",
+       "0": "-90*zeta(3) + 419*pi**2/80 + 961423/18000"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "i": 187,
+   "e": [
+    5,
+    5,
+    7,
+    24,
+    24,
+    26
+   ],
+   "n": 1,
+   "c": 0,
+   "records": 94,
+   "nonzero": 94,
+   "gauge": 4,
+   "retain_singletons": false,
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "source_monomials": 2976,
+   "keys": 2237,
+   "poles_removed": 0,
+   "ray_count": 11,
+   "unregulated": [],
+   "b": {
+    "-2": "51/40",
+    "-1": "51/200 - 3*pi**2/4",
+    "0": "-701*pi**2/80 + 45217/2000 + 54*zeta(3)"
+   },
+   "crosschecks": [
+    {
+     "reason": "spectator gauge 3 and all singleton masses retained",
+     "exact": true,
+     "check": {
+      "i": 187,
+      "e": [
+       5,
+       5,
+       7,
+       24,
+       24,
+       26
+      ],
+      "n": 1,
+      "c": 0,
+      "records": 94,
+      "nonzero": 94,
+      "gauge": 3,
+      "retain_singletons": true,
+      "order": [
+       2,
+       4,
+       3,
+       5,
+       0,
+       1
+      ],
+      "source_monomials": 2976,
+      "keys": 2976,
+      "poles_removed": 0,
+      "ray_count": 13,
+      "unregulated": [],
+      "b": {
+       "-2": "51/40",
+       "-1": "51/200 - 3*pi**2/4",
+       "0": "-701*pi**2/80 + 45217/2000 + 54*zeta(3)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "i": 192,
+   "e": [
+    5,
+    5,
+    10,
+    10,
+    21,
+    26
+   ],
+   "n": 0,
+   "c": 0,
+   "records": 130,
+   "nonzero": 96,
+   "gauge": 4,
+   "retain_singletons": false,
+   "order": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "source_monomials": 52,
+   "keys": 52,
+   "poles_removed": 0,
+   "ray_count": 10,
+   "unregulated": [],
+   "b": {
+    "-2": "11/12",
+    "-1": "733/72 - 5*pi**2/6",
+    "0": "-16969/432 - 265*pi**2/72 + 60*zeta(3)"
+   },
+   "crosschecks": [
+    {
+     "reason": "spectator gauge 3 and all singleton masses retained",
+     "exact": true,
+     "check": {
+      "i": 192,
+      "e": [
+       5,
+       5,
+       10,
+       10,
+       21,
+       26
+      ],
+      "n": 0,
+      "c": 0,
+      "records": 130,
+      "nonzero": 96,
+      "gauge": 3,
+      "retain_singletons": true,
+      "order": [
+       4,
+       5,
+       2,
+       3,
+       0,
+       1
+      ],
+      "source_monomials": 52,
+      "keys": 52,
+      "poles_removed": 0,
+      "ray_count": 14,
+      "unregulated": [],
+      "b": {
+       "-2": "11/12",
+       "-1": "733/72 - 5*pi**2/6",
+       "0": "-16969/432 - 265*pi**2/72 + 60*zeta(3)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "i": 222,
+   "e": [
+    5,
+    5,
+    13,
+    15,
+    24,
+    26
+   ],
+   "n": 0,
+   "c": 0,
+   "gauge": 4,
+   "records": 345,
+   "nonzero": 288,
+   "source_monomials": 484,
+   "branches": [
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 217,
+     "poles_removed": 1,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-3": "-6",
+      "-2": "29/12 - 5*pi**2/2",
+      "-1": "-2713/24 - 25*pi**2/6 + 95*zeta(3)",
+      "0": "-49*pi**4/18 - 1877*pi**2/72 + 8387/48 + 227*zeta(3)"
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "keys": 217,
+     "poles_removed": 1,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-2": "47/6",
+      "-1": "-35*pi**2/4 + 25*zeta(3) + 1205/24",
+      "0": "-607*pi**4/180 - 280*pi**2/9 - 44597/432 + 677*zeta(3)"
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 153,
+     "poles_removed": 1,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-3": "5",
+      "-2": "-2123/240 + 5*pi**2/2",
+      "-1": "-155*zeta(3) + 103*pi**2/36 + 7998271/43200",
+      "0": "-2681843333/2592000 - 1679*zeta(3)/6 + 136417*pi**2/4320 + 103*pi**4/9"
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 217,
+     "poles_removed": 1,
+     "ray_count": 11,
+     "unregulated": [],
+     "b": {
+      "-2": "22849/120 - 20*pi**2",
+      "-1": "-6623*pi**2/72 - 1295339/1440 + 1510*zeta(3)",
+      "0": "-4445*pi**4/36 - 151145*pi**2/864 + 17870609/3456 + 85003*zeta(3)/12"
+     }
+    }
+   ],
+   "b": {
+    "-3": "-1",
+    "-2": "3069/16 - 20*pi**2",
+    "-1": "-2449*pi**2/24 - 33576299/43200 + 1475*zeta(3)",
+    "0": "-10631*pi**4/90 - 36097*pi**2/180 + 10906429417/2592000 + 30831*zeta(3)/4"
+   }
+  },
+  {
+   "i": 222,
+   "e": [
+    5,
+    5,
+    13,
+    15,
+    24,
+    26
+   ],
+   "n": 0,
+   "c": 1,
+   "gauge": 4,
+   "records": 345,
+   "nonzero": 288,
+   "source_monomials": 484,
+   "branches": [
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 217,
+     "poles_removed": 1,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-3": "3",
+      "-2": "-29/24 + 5*pi**2/4",
+      "-1": "-95*zeta(3)/2 + 25*pi**2/12 + 2713/48",
+      "0": "-227*zeta(3)/2 - 8387/96 + 1877*pi**2/144 + 49*pi**4/36"
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "keys": 217,
+     "poles_removed": 1,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-2": "-47/12",
+      "-1": "-1205/48 - 25*zeta(3)/2 + 35*pi**2/8",
+      "0": "-677*zeta(3)/2 + 44597/864 + 140*pi**2/9 + 607*pi**4/360"
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 153,
+     "poles_removed": 1,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-3": "-5/2",
+      "-2": "2123/480 - 5*pi**2/4",
+      "-1": "-7998271/86400 - 103*pi**2/72 + 155*zeta(3)/2",
+      "0": "-103*pi**4/18 - 136417*pi**2/8640 + 1679*zeta(3)/12 + 2681843333/5184000"
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 217,
+     "poles_removed": 1,
+     "ray_count": 11,
+     "unregulated": [],
+     "b": {
+      "-2": "-22849/240 + 10*pi**2",
+      "-1": "-755*zeta(3) + 1295339/2880 + 6623*pi**2/144",
+      "0": "-85003*zeta(3)/24 - 17870609/6912 + 151145*pi**2/1728 + 4445*pi**4/72"
+     }
+    }
+   ],
+   "b": {
+    "-3": "1/2",
+    "-2": "-3069/32 + 10*pi**2",
+    "-1": "-1475*zeta(3)/2 + 33576299/86400 + 2449*pi**2/48",
+    "0": "-30831*zeta(3)/8 - 10906429417/5184000 + 36097*pi**2/360 + 10631*pi**4/180"
+   }
+  },
+  {
+   "i": 510,
+   "e": [
+    5,
+    12,
+    13,
+    15,
+    24,
+    26
+   ],
+   "n": 0,
+   "c": 0,
+   "gauge": 4,
+   "records": 763,
+   "nonzero": 578,
+   "source_monomials": 1402,
+   "branches": [
+    {
+     "knots": [
+      12,
+      24
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "keys": 405,
+     "poles_removed": 1,
+     "ray_count": 12,
+     "unregulated": [],
+     "b": {
+      "-3": "-8/5",
+      "-2": "-91/50",
+      "-1": "-4304/375 + 23*pi**2/40",
+      "0": "-829*pi**2/900 - 57*zeta(3)/20 + 27148/5625"
+     }
+    },
+    {
+     "knots": [
+      12,
+      26
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "keys": 405,
+     "poles_removed": 1,
+     "ray_count": 14,
+     "unregulated": [],
+     "b": {
+      "-2": "-7153/30 + 145*pi**2/6",
+      "-1": "-1472*zeta(3) + 3052153/3600 + 5609*pi**2/60",
+      "0": "-109387*zeta(3)/20 - 105112799/36000 + 109291*pi**2/1200 + 2647*pi**4/30"
+     }
+    },
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 405,
+     "poles_removed": 2,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-2": "-305/12 + 5*pi**2/2",
+      "-1": "-101*zeta(3) + 11*pi**2/6 + 857/8",
+      "0": "-27629/48 - 71*zeta(3) + 601*pi**4/180 + 2417*pi**2/72"
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "keys": 405,
+     "poles_removed": 2,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-2": "13/12",
+      "-1": "-279/8 + 6*zeta(3) + 5*pi**2/2",
+      "0": "-179225/432 - 168*zeta(3) + 161*pi**4/90 + 365*pi**2/8"
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "keys": 405,
+     "poles_removed": 1,
+     "ray_count": 12,
+     "unregulated": [],
+     "b": {
+      "-2": "30199/1200 - 5*pi**2/2",
+      "-1": "-20122531/108000 - 391*pi**2/360 + 161*zeta(3)",
+      "0": "-2201*pi**4/180 - 722429*pi**2/21600 + 3971*zeta(3)/60 + 9387716417/6480000"
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "keys": 405,
+     "poles_removed": 1,
+     "ray_count": 14,
+     "unregulated": [],
+     "b": {
+      "-2": "-1001/24 + 25*pi**2/6",
+      "-1": "-589*zeta(3) + 2165*pi**2/72 + 991453/2400",
+      "0": "-51446*zeta(3)/15 - 438552679/144000 + 6053*pi**2/864 + 13111*pi**4/180"
+     }
+    }
+   ],
+   "b": {
+    "-3": "-8/5",
+    "-2": "-67471/240 + 85*pi**2/3",
+    "-1": "-1995*zeta(3) + 30655223/27000 + 1019*pi**2/8",
+    "0": "-36299*zeta(3)/4 - 17827236731/3240000 + 171491*pi**2/1200 + 5543*pi**4/36"
+   },
+   "crosschecks": [
+    {
+     "reason": "joint inverse powers via an auxiliary additive positive mass",
+     "exact": true,
+     "check": {
+      "i": 510,
+      "e": [
+       5,
+       12,
+       13,
+       15,
+       24,
+       26
+      ],
+      "n": 0,
+      "c": 0,
+      "gauge": 4,
+      "records": 763,
+      "nonzero": 578,
+      "source_monomials": 1402,
+      "branches": [
+       {
+        "knots": [
+         12,
+         24
+        ],
+        "fused": false,
+        "shifted": true,
+        "order": [
+         2,
+         4,
+         3,
+         0,
+         1
+        ],
+        "keys": 268,
+        "poles_removed": 2,
+        "ray_count": 12,
+        "unregulated": [],
+        "b": {
+         "-3": "-8/5",
+         "-2": "-91/50",
+         "-1": "-4304/375 + 23*pi**2/40",
+         "0": "-829*pi**2/900 - 57*zeta(3)/20 + 27148/5625"
+        }
+       },
+       {
+        "knots": [
+         12,
+         26
+        ],
+        "fused": false,
+        "shifted": true,
+        "order": [
+         2,
+         4,
+         3,
+         0,
+         1
+        ],
+        "keys": 405,
+        "poles_removed": 2,
+        "ray_count": 14,
+        "unregulated": [],
+        "b": {
+         "-2": "-7153/30 + 145*pi**2/6",
+         "-1": "-1472*zeta(3) + 3052153/3600 + 5609*pi**2/60",
+         "0": "-109387*zeta(3)/20 - 105112799/36000 + 109291*pi**2/1200 + 2647*pi**4/30"
+        }
+       },
+       {
+        "knots": [
+         13,
+         24
+        ],
+        "fused": false,
+        "shifted": false,
+        "order": [
+         3,
+         2,
+         0,
+         1
+        ],
+        "keys": 405,
+        "poles_removed": 2,
+        "ray_count": 10,
+        "unregulated": [],
+        "b": {
+         "-2": "-305/12 + 5*pi**2/2",
+         "-1": "-101*zeta(3) + 11*pi**2/6 + 857/8",
+         "0": "-27629/48 - 71*zeta(3) + 601*pi**4/180 + 2417*pi**2/72"
+        }
+       },
+       {
+        "knots": [
+         13,
+         26
+        ],
+        "fused": false,
+        "shifted": false,
+        "order": [
+         2,
+         3,
+         0,
+         1
+        ],
+        "keys": 405,
+        "poles_removed": 2,
+        "ray_count": 10,
+        "unregulated": [],
+        "b": {
+         "-2": "13/12",
+         "-1": "-279/8 + 6*zeta(3) + 5*pi**2/2",
+         "0": "-179225/432 - 168*zeta(3) + 161*pi**4/90 + 365*pi**2/8"
+        }
+       },
+       {
+        "knots": [
+         15,
+         24
+        ],
+        "fused": false,
+        "shifted": true,
+        "order": [
+         3,
+         4,
+         2,
+         0,
+         1
+        ],
+        "keys": 268,
+        "poles_removed": 1,
+        "ray_count": 12,
+        "unregulated": [],
+        "b": {
+         "-2": "30199/1200 - 5*pi**2/2",
+         "-1": "-20122531/108000 - 391*pi**2/360 + 161*zeta(3)",
+         "0": "-2201*pi**4/180 - 722429*pi**2/21600 + 3971*zeta(3)/60 + 9387716417/6480000"
+        }
+       },
+       {
+        "knots": [
+         15,
+         26
+        ],
+        "fused": false,
+        "shifted": true,
+        "order": [
+         3,
+         4,
+         2,
+         0,
+         1
+        ],
+        "keys": 405,
+        "poles_removed": 1,
+        "ray_count": 14,
+        "unregulated": [],
+        "b": {
+         "-2": "-1001/24 + 25*pi**2/6",
+         "-1": "-589*zeta(3) + 2165*pi**2/72 + 991453/2400",
+         "0": "-51446*zeta(3)/15 - 438552679/144000 + 6053*pi**2/864 + 13111*pi**4/180"
+        }
+       }
+      ],
+      "b": {
+       "-3": "-8/5",
+       "-2": "-67471/240 + 85*pi**2/3",
+       "-1": "-1995*zeta(3) + 30655223/27000 + 1019*pi**2/8",
+       "0": "-36299*zeta(3)/4 - 17827236731/3240000 + 171491*pi**2/1200 + 5543*pi**4/36"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "i": 510,
+   "e": [
+    5,
+    12,
+    13,
+    15,
+    24,
+    26
+   ],
+   "n": 0,
+   "c": 1,
+   "gauge": 4,
+   "records": 1011,
+   "nonzero": 791,
+   "source_monomials": 1850,
+   "branches": [
+    {
+     "knots": [
+      12,
+      24
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "keys": 539,
+     "poles_removed": 1,
+     "ray_count": 12,
+     "unregulated": [],
+     "b": {
+      "-4": "-7/4",
+      "-3": "-257/80",
+      "-2": "-13073/600 + 5*pi**2/8",
+      "-1": "-250423/18000 - 4*zeta(3) + 2291*pi**2/1440",
+      "0": "-63955223/540000 - 3287*zeta(3)/120 - 27*pi**4/160 + 104809*pi**2/10800"
+     }
+    },
+    {
+     "knots": [
+      12,
+      26
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "keys": 539,
+     "poles_removed": 1,
+     "ray_count": 14,
+     "unregulated": [],
+     "b": {
+      "-3": "17827/120 - 15*pi**2",
+      "-2": "-699*pi**2/8 - 130363/600 + 900*zeta(3)",
+      "-1": "-51*pi**4 - 230531*pi**2/720 + 3718993/2000 + 20865*zeta(3)/4",
+      "0": "-26479*pi**4/90 - 21573459553/3240000 - 360*pi**2*zeta(3) - 1521079*pi**2/5400 + 103945*zeta(3)/6 + 20790*zeta(5)"
+     }
+    },
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 539,
+     "poles_removed": 2,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-3": "3/2",
+      "-2": "1597/24 - 25*pi**2/4",
+      "-1": "-2171/8 - 41*pi**2/12 + 260*zeta(3)",
+      "0": "-1313*pi**4/144 - 1145*pi**2/16 + 241*zeta(3)/2 + 8797/6"
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "keys": 539,
+     "poles_removed": 2,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-2": "-53/16",
+      "-1": "-215*pi**2/16 - 23*zeta(3)/4 + 7033/48",
+      "0": "-7531*pi**2/96 - 1399*pi**4/720 - 80525/864 + 849*zeta(3)"
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "keys": 539,
+     "poles_removed": 1,
+     "ray_count": 12,
+     "unregulated": [],
+     "b": {
+      "-3": "-79/80",
+      "-2": "-12181/180 + 79*pi**2/12",
+      "-1": "-865*zeta(3)/2 + 4669*pi**2/1440 + 21058871/43200",
+      "0": "-9777422963/2592000 - 4609*zeta(3)/24 + 406379*pi**2/5400 + 11993*pi**4/360"
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "keys": 539,
+     "poles_removed": 1,
+     "ray_count": 14,
+     "unregulated": [],
+     "b": {
+      "-2": "-2988/25 - 115*pi**2/12 + 180*zeta(3)",
+      "-1": "-32*pi**4 + 1343*pi**2/48 + 154290581/216000 + 3529*zeta(3)/2",
+      "0": "-17579*pi**4/72 - 69937022413/12960000 - 2190557*pi**2/43200 + 76043*zeta(3)/120 + 300*pi**2*zeta(3) + 24480*zeta(5)"
+     }
+    }
+   ],
+   "b": {
+    "-4": "-7/4",
+    "-3": "17503/120 - 15*pi**2",
+    "-2": "-96*pi**2 - 1306883/3600 + 1080*zeta(3)",
+    "-1": "-83*pi**4 - 219041*pi**2/720 + 52605217/18000 + 13597*zeta(3)/2",
+    "0": "-743443*pi**4/1440 - 3934567829/270000 - 17169371*pi**2/43200 - 60*pi**2*zeta(3) + 748317*zeta(3)/40 + 45270*zeta(5)"
+   }
+  },
+  {
+   "i": 510,
+   "e": [
+    5,
+    12,
+    13,
+    15,
+    24,
+    26
+   ],
+   "n": 0,
+   "c": 2,
+   "gauge": 4,
+   "records": 966,
+   "nonzero": 755,
+   "source_monomials": 1846,
+   "branches": [
+    {
+     "knots": [
+      12,
+      24
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "keys": 537,
+     "poles_removed": 1,
+     "ray_count": 12,
+     "unregulated": [],
+     "b": {
+      "-4": "7/8",
+      "-3": "321/160",
+      "-2": "13619/1200 - 5*pi**2/16",
+      "-1": "-541*pi**2/576 + 2*zeta(3) + 353719/36000",
+      "0": "-19967*pi**2/4320 + 27*pi**4/320 + 1729*zeta(3)/120 + 62652119/1080000"
+     }
+    },
+    {
+     "knots": [
+      12,
+      26
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "keys": 537,
+     "poles_removed": 1,
+     "ray_count": 14,
+     "unregulated": [],
+     "b": {
+      "-3": "-17827/240 + 15*pi**2/2",
+      "-2": "-450*zeta(3) + 201893/1200 + 1807*pi**2/48",
+      "-1": "-17921*zeta(3)/8 - 82202639/72000 + 196877*pi**2/1440 + 51*pi**4/2",
+      "0": "-10395*zeta(5) - 1750739*zeta(3)/240 + 5100697*pi**2/43200 + 180*pi**2*zeta(3) + 6575883877/1620000 + 45017*pi**4/360"
+     }
+    },
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "keys": 537,
+     "poles_removed": 2,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-3": "-3/4",
+      "-2": "-323/12 + 5*pi**2/2",
+      "-1": "-419*zeta(3)/4 + 5*pi**2/4 + 3485/32",
+      "0": "-113123/192 - 85*zeta(3)/2 + 493*pi**2/18 + 5363*pi**4/1440"
+     }
+    },
+    {
+     "knots": [
+      13,
+      26
+     ],
+     "fused": false,
+     "shifted": false,
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "keys": 537,
+     "poles_removed": 2,
+     "ray_count": 10,
+     "unregulated": [],
+     "b": {
+      "-2": "133/96",
+      "-1": "-1549/24 + 11*zeta(3)/8 + 195*pi**2/32",
+      "0": "-765*zeta(3)/2 + 151*pi**4/288 + 129875/864 + 5341*pi**2/192"
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "keys": 537,
+     "poles_removed": 1,
+     "ray_count": 12,
+     "unregulated": [],
+     "b": {
+      "-3": "79/160",
+      "-2": "396643/14400 - 8*pi**2/3",
+      "-1": "-197157/1000 - 3887*pi**2/2880 + 176*zeta(3)",
+      "0": "-68*pi**4/5 - 2528603*pi**2/86400 + 3179*zeta(3)/40 + 19749699199/12960000"
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "fused": true,
+     "shifted": false,
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "keys": 537,
+     "poles_removed": 1,
+     "ray_count": 14,
+     "unregulated": [],
+     "b": {
+      "-2": "-90*zeta(3) + 15*pi**2/4 + 168449/2400",
+      "-1": "-735*zeta(3) - 99452983/216000 - 3097*pi**2/144 + 16*pi**4",
+      "0": "-12240*zeta(5) - 150*pi**2*zeta(3) + 10621*pi**2/450 + 43247*zeta(3)/80 + 11208986621/3240000 + 1558*pi**4/15"
+     }
+    }
+   ],
+   "b": {
+    "-4": "7/8",
+    "-3": "-17407/240 + 15*pi**2/2",
+    "-2": "-540*zeta(3) + 3625831/14400 + 491*pi**2/12",
+    "-1": "-5801*zeta(3)/2 - 94235437/54000 + 86593*pi**2/720 + 83*pi**4/2",
+    "0": "-22635*zeta(5) - 283411*zeta(3)/40 + 30*pi**2*zeta(3) + 14082533*pi**2/86400 + 112256864627/12960000 + 70287*pi**4/320"
+   }
+  },
+  {
+   "i": 561,
+   "e": [
+    5,
+    14,
+    15,
+    24,
+    26
+   ],
+   "n": 0,
+   "c": 2,
+   "records": 212,
+   "nonzero": 161,
+   "gauge": 4,
+   "retain_singletons": false,
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "source_monomials": 152,
+   "keys": 152,
+   "poles_removed": 0,
+   "ray_count": 17,
+   "unregulated": [],
+   "b": {
+    "-3": "1/8",
+    "-2": "57541/5760 - 15*pi**2/16",
+    "-1": "-20353543/345600 - 1207*pi**2/288 + 665*zeta(3)/8",
+    "0": "-1141*pi**4/144 - 106273*pi**2/34560 + 2677504063/6912000 + 5563*zeta(3)/16"
+   },
+   "crosschecks": [
+    {
+     "reason": "inverse Laplace divided differences",
+     "exact": true,
+     "check": {
+      "i": 561,
+      "e": [
+       5,
+       14,
+       15,
+       24,
+       26
+      ],
+      "n": 0,
+      "c": 2,
+      "gauge": 4,
+      "records": 212,
+      "nonzero": 161,
+      "source_monomials": 152,
+      "branches": [
+       {
+        "knots": [
+         14,
+         24
+        ],
+        "fused": false,
+        "shifted": false,
+        "order": [
+         3,
+         2,
+         0,
+         1
+        ],
+        "keys": 86,
+        "poles_removed": 1,
+        "ray_count": 10,
+        "unregulated": [],
+        "b": {
+         "-3": "3/16",
+         "-2": "17/32 + 5*pi**2/48",
+         "-1": "-35*zeta(3)/8 + 353/288 + 11*pi**2/24",
+         "0": "-349*zeta(3)/16 + 391*pi**2/576 + 14689/1728 + 5*pi**4/32"
+        }
+       },
+       {
+        "knots": [
+         14,
+         26
+        ],
+        "fused": false,
+        "shifted": false,
+        "order": [
+         2,
+         3,
+         0,
+         1
+        ],
+        "keys": 86,
+        "poles_removed": 1,
+        "ray_count": 11,
+        "unregulated": [],
+        "b": {
+         "-2": "-311/96 + 5*pi**2/16",
+         "-1": "-175*zeta(3)/8 + 15*pi**2/32 + 4051/192",
+         "0": "-46705/384 - 479*zeta(3)/16 + 893*pi**2/576 + 211*pi**4/144"
+        }
+       },
+       {
+        "knots": [
+         15,
+         24
+        ],
+        "fused": false,
+        "shifted": false,
+        "order": [
+         3,
+         2,
+         0,
+         1
+        ],
+        "keys": 69,
+        "poles_removed": 1,
+        "ray_count": 10,
+        "unregulated": [],
+        "b": {
+         "-3": "-1/16",
+         "-2": "1813/5760 - 5*pi**2/48",
+         "-1": "-25*pi**2/48 - 1263043/345600 + 55*zeta(3)/8",
+         "0": "-17*pi**4/32 - 863*pi**2/768 + 120626963/6912000 + 585*zeta(3)/16"
+        }
+       },
+       {
+        "knots": [
+         15,
+         26
+        ],
+        "fused": false,
+        "shifted": false,
+        "order": [
+         3,
+         2,
+         0,
+         1
+        ],
+        "keys": 86,
+        "poles_removed": 1,
+        "ray_count": 11,
+        "unregulated": [],
+        "b": {
+         "-2": "743/60 - 5*pi**2/4",
+         "-1": "-89353/1152 - 331*pi**2/72 + 205*zeta(3)/2",
+         "0": "-649*pi**4/72 - 72239*pi**2/17280 + 2903*zeta(3)/8 + 33388111/69120"
+        }
+       }
+      ],
+      "b": {
+       "-3": "1/8",
+       "-2": "57541/5760 - 15*pi**2/16",
+       "-1": "-20353543/345600 - 1207*pi**2/288 + 665*zeta(3)/8",
+       "0": "-1141*pi**4/144 - 106273*pi**2/34560 + 2677504063/6912000 + 5563*zeta(3)/16"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "i": 584,
+   "e": [
+    7,
+    7,
+    15,
+    23
+   ],
+   "n": 0,
+   "c": 2,
+   "records": 60,
+   "nonzero": 56,
+   "gauge": 4,
+   "retain_singletons": false,
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "source_monomials": 52,
+   "keys": 39,
+   "poles_removed": 0,
+   "ray_count": 13,
+   "unregulated": [],
+   "b": {
+    "-2": "-27/100",
+    "-1": "747/2000",
+    "0": "-7909/5000 + 21*pi**2/100"
+   },
+   "crosschecks": [
+    {
+     "reason": "spectator gauge 3 and all singleton masses retained",
+     "exact": true,
+     "check": {
+      "i": 584,
+      "e": [
+       7,
+       7,
+       15,
+       23
+      ],
+      "n": 0,
+      "c": 2,
+      "records": 60,
+      "nonzero": 56,
+      "gauge": 3,
+      "retain_singletons": true,
+      "order": [
+       4,
+       2,
+       1,
+       0,
+       3
+      ],
+      "source_monomials": 52,
+      "keys": 39,
+      "poles_removed": 0,
+      "ray_count": 13,
+      "unregulated": [],
+      "b": {
+       "-2": "-27/100",
+       "-1": "747/2000",
+       "0": "-7909/5000 + 21*pi**2/100"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "i": 626,
+   "e": [
+    13,
+    13,
+    15,
+    29
+   ],
+   "n": 0,
+   "c": 2,
+   "records": 60,
+   "nonzero": 48,
+   "gauge": 4,
+   "retain_singletons": false,
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "source_monomials": 28,
+   "keys": 28,
+   "poles_removed": 0,
+   "ray_count": 11,
+   "unregulated": [],
+   "b": {
+    "-1": "-8943/40 + 45*pi**2/2",
+    "0": "-2025*zeta(3) + 219*pi**2/2 + 433179/320"
+   },
+   "crosschecks": [
+    {
+     "reason": "spectator gauge 3 and all singleton masses retained",
+     "exact": true,
+     "check": {
+      "i": 626,
+      "e": [
+       13,
+       13,
+       15,
+       29
+      ],
+      "n": 0,
+      "c": 2,
+      "records": 60,
+      "nonzero": 48,
+      "gauge": 3,
+      "retain_singletons": true,
+      "order": [
+       2,
+       3,
+       1,
+       0,
+       4
+      ],
+      "source_monomials": 28,
+      "keys": 28,
+      "poles_removed": 0,
+      "ray_count": 11,
+      "unregulated": [],
+      "b": {
+       "-1": "-8943/40 + 45*pi**2/2",
+       "0": "-2025*zeta(3) + 219*pi**2/2 + 433179/320"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "i": 626,
+   "e": [
+    13,
+    13,
+    15,
+    29
+   ],
+   "n": 1,
+   "c": 2,
+   "records": 60,
+   "nonzero": 60,
+   "gauge": 4,
+   "retain_singletons": false,
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "source_monomials": 1715,
+   "keys": 1715,
+   "poles_removed": 0,
+   "ray_count": 11,
+   "unregulated": [],
+   "b": {
+    "-1": "239787/40 - 1215*pi**2/2",
+    "0": "-8703*pi**2/2 - 7287969/320 + 54675*zeta(3)"
+   },
+   "crosschecks": [
+    {
+     "reason": "spectator gauge 3 and all singleton masses retained",
+     "exact": true,
+     "check": {
+      "i": 626,
+      "e": [
+       13,
+       13,
+       15,
+       29
+      ],
+      "n": 1,
+      "c": 2,
+      "records": 60,
+      "nonzero": 60,
+      "gauge": 3,
+      "retain_singletons": true,
+      "order": [
+       2,
+       3,
+       1,
+       0,
+       4
+      ],
+      "source_monomials": 1715,
+      "keys": 1715,
+      "poles_removed": 0,
+      "ray_count": 11,
+      "unregulated": [],
+      "b": {
+       "-1": "239787/40 - 1215*pi**2/2",
+       "0": "-8703*pi**2/2 - 7287969/320 + 54675*zeta(3)"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

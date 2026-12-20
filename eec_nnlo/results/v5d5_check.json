@@ -1,0 +1,67 @@
+{
+  "points": {
+    "real": 2.731148640577885e-14,
+    "momentum": 2.220446049250313e-16,
+    "angular": 3.1394620236824267e-10,
+    "mass": 1.1102230246251565e-16,
+    "phase_weight": 0.0
+  },
+  "volume": {
+    "total": 22020096,
+    "mean": 0.006943492870130659,
+    "SE": 1.2773693726415778e-06,
+    "target": 0.006944444444444444
+  },
+  "narrow": {
+    "active": 4,
+    "scaled_residual": 2.8338066993941182e-12
+  },
+  "shell": {
+    "active": 75,
+    "scaled_residual": 3.7916713391197077e-16
+  },
+  "real_peak_audit": [
+    {
+      "file": "v5d5_gate.jsonl",
+      "seed": 824639,
+      "peak": 1.3584047728696018,
+      "ymin_original": 1.336114540117279e-07,
+      "relative_real": -2.513602414819709e-12
+    },
+    {
+      "file": "v5d5_gate.jsonl",
+      "seed": 824617,
+      "peak": 1.2064374463233,
+      "ymin_original": 2.590319359843919e-07,
+      "relative_real": 1.6511625417002513e-12
+    },
+    {
+      "file": "v5d5_shell.jsonl",
+      "seed": 824639,
+      "peak": 6.987619159013609,
+      "ymin_original": 1.0027531527267667e-08,
+      "relative_real": -1.2718858529932904e-10
+    },
+    {
+      "file": "v5d5_shell.jsonl",
+      "seed": 824621,
+      "peak": 4.985520358808902,
+      "ymin_original": 1.2961976599687031e-08,
+      "relative_real": 1.612702412718673e-11
+    },
+    {
+      "file": "v5d5.jsonl",
+      "seed": 824619,
+      "peak": 51.42633611993366,
+      "ymin_original": 2.7970998335483768e-06,
+      "relative_real": 2.219307941918388e-13
+    },
+    {
+      "file": "v5d5.jsonl",
+      "seed": 824627,
+      "peak": 17.01079519151403,
+      "ymin_original": 1.9079528054910763e-07,
+      "relative_real": 6.309480991554712e-14
+    }
+  ]
+}

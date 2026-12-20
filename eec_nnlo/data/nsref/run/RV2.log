@@ -1,0 +1,150 @@
+
+ **************************************************************
+ *     ________________  ___    ____ _____                    *
+ *    / ____/ ____/ __ \/   |  / __ \__  /                    *
+ *   / __/ / __/ / /_/ / /| | / / / //_ <                     *
+ *  / /___/ /___/ _, _/ ___ |/ /_/ /__/ /                     *
+ * /_____/_____/_/ |_/_/  |_/_____/____/  v2.0.0              *
+ *                                                            *
+ * Authors:                                                   *
+ * B. Campillo, A. Gehrmann-De Ridder, T. Gehrmann,           *
+ * N. Glover, G. Heinrich, C.T. Preuss                        *
+ *                                                            *
+ * Please cite:                                               *
+ * arXiv:2503.20610 [hep-ph]                                  *
+ *                                                            *
+ * EERAD3 is released under the GNU General Public License    *
+ * version 3. It comes with ABSOLUTELY NO WARRANTY.           *
+ *                                                            *
+ * Please report bugs to                                      *
+ * gitlab.com/eerad-team/releases/issues                      *
+ *                                                            *
+ **************************************************************
+ 
+ **************************************************************
+ *                                                            *
+ * Process:                                                   *
+ *                                                            *
+ *  Z -> 3j [RV]                                              *
+ *  icol                 =           2                        *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Input technical parameters:                                *
+ *                                                            *
+ *  y0                   =   9.9999999999999995E-007          *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Phase-space weighting:                                     *
+ *                                                            *
+ *  weighted by variable:  0                                  *
+ *  moment:                1                                  *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * VEGAS settings:                                            *
+ *                                                            *
+ *  warmup steps:          3                                  *
+ *  production steps:     15                                  *
+ *  nshot4               =       30000                        *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Output filenames:  Zqq.3j.3202.RV.2                        *
+ *                                                            *
+ **************************************************************
+
+ ****************************************************************************************
+ *                                                                                      *
+ * Histograms:                                                                          *
+ *                                                                                      *
+ * eec                                       min =  0.0E+00  max =  1.0E+00  bins =  50 *
+ * moms                                      min =  0.0E+00  max =  5.0E+00  bins =   5 *
+ *                                                                                      *
+ ****************************************************************************************
+
+ >> Starting warmup run...
+
+ Iteration  1
+ Writing vegas grid to Zqq.3j.RV.2.v4a.A  
+ Sweep 4 parton           68.8655     +-    5.28215    
+ Total result             68.8655     +-    5.28215    
+
+ Iteration  2
+ Writing vegas grid to Zqq.3j.RV.2.v4a.A  
+ Sweep 4 parton           67.7030     +-    2.67883    
+ Total result             67.7030     +-    2.67883    
+
+ Iteration  3
+ Writing vegas grid to Zqq.3j.RV.2.v4a.A  
+ Sweep 4 parton           67.6386     +-    2.58198    
+ Total result             67.6386     +-    2.58198    
+
+ >> Starting production run...
+
+ Iteration  1
+ Sweep 4 parton           63.0468     +-    2.25767    
+ Total result             63.0468     +-    2.25767    
+
+ Iteration  2
+ Sweep 4 parton           63.9159     +-    1.75378    
+ Total result             63.9159     +-    1.75378    
+
+ Iteration  3
+ Sweep 4 parton           62.8622     +-    1.48448    
+ Total result             62.8622     +-    1.48448    
+
+ Iteration  4
+ Sweep 4 parton           63.4490     +-    1.28477    
+ Total result             63.4490     +-    1.28477    
+
+ Iteration  5
+ Sweep 4 parton           63.3451     +-    1.18451    
+ Total result             63.3451     +-    1.18451    
+
+ Iteration  6
+ Sweep 4 parton           63.1756     +-    1.07547    
+ Total result             63.1756     +-    1.07547    
+
+ Iteration  7
+ Sweep 4 parton           63.2278     +-   0.984087    
+ Total result             63.2278     +-   0.984087    
+
+ Iteration  8
+ Sweep 4 parton           63.7986     +-   0.916720    
+ Total result             63.7986     +-   0.916720    
+
+ Iteration  9
+ Sweep 4 parton           63.7324     +-   0.865234    
+ Total result             63.7324     +-   0.865234    
+
+ Iteration 10
+ Sweep 4 parton           63.6383     +-   0.813900    
+ Total result             63.6383     +-   0.813900    
+
+ Iteration 11
+ Sweep 4 parton           63.7601     +-   0.783612    
+ Total result             63.7601     +-   0.783612    
+
+ Iteration 12
+ Sweep 4 parton           63.7283     +-   0.762364    
+ Total result             63.7283     +-   0.762364    
+
+ Iteration 13
+ Sweep 4 parton           63.9730     +-   0.728257    
+ Total result             63.9730     +-   0.728257    
+
+ Iteration 14
+ Sweep 4 parton           64.0468     +-   0.694449    
+ Total result             64.0468     +-   0.694449    
+
+ Iteration 15
+ Final sweep 4 parton     64.0358     +-   0.681069    
+ Final total result       64.0358     +-   0.681069    
+
+ [RV]                     64.0358     +-   0.681069    
+
+
+ CPU time:  3 m, 40.049 s
+

@@ -1,0 +1,18 @@
+{
+ "angles": 192,
+ "sources": {
+  "free": 115530,
+  "pair": 43965,
+  "to0": 14834,
+  "chain": 18909,
+  "cycle": 1871,
+  "to1": 4412
+ },
+ "groups": 156,
+ "paths": {
+  "chain": 20,
+  "pair": 8,
+  "star": 31
+ },
+ "chainCandidates": 22651
+}

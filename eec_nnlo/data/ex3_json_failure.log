@@ -1,0 +1,30 @@
+h (-p*w + p - q*w + q + 2*w - 1)/(p + q - 1) T (-p^2*l*w - p*q*l*w + p*q*w^2 - p*q*w + 2*p*l*w - p*w^2 + p*w + q^2*w^2 - q^2*w + q*l*w - 3*q*w^2 + 2*q*w - l*w + 2*w^2 - w)/(p^3*l*w - p^3*l + 2*p^2*q*l*w - 2*p^2*q*l - 4*p^2*l*w + 3*p^2*l + p*q^2*l*w - p*q^2*l - 5*p*q*l*w + 4*p*q*l + p*q*w - p*q + 5*p*l*w - 3*p*l - p*w + p - q^2*l*w + q^2*l + q^2*w - q^2 + 3*q*l*w - 2*q*l - 3*q*w + 2*q - 2*l*w + l + 2*w - 1) dt/D (-p*l - q*l + l + 1)/(p*l*w - p*l - p*w + p + q*l*w - q*l - q*w + q - 2*l*w + l + 2*w - 1)
+0 0 1 6 0.04727983474731445
+0 1 4 22 0.2650027275085449
+1 0 0 0 0.26817989349365234
+1 1 4 21 0.3478693962097168
+1 2 4 21 0.42504453659057617
+2 0 1 5 0.43098998069763184
+2 1 4 18 2.083001136779785
+2 2 5 27 2.3807361125946045
+3 1 7 26 5.67982029914856
+3 3 7 37 5.7515552043914795
+3 3 5 44 5.934149503707886
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/ex3_angular.py", line 100, in <module>
+    generate()
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/ex3_angular.py", line 89, in generate
+    CACHE.write_text(json.dumps([[pack(d) for d in row] for row in out],separators=(',',':'))+'\n')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

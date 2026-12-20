@@ -1,0 +1,73 @@
+start 81 ((13, 15), (0, 4), (5, 13, 13))
+chain 0 8 3 0 0 [[(0, 1)], [(1, 1)]]
+chain 1 16 4 1 1 [[(2, 1)], [(0, 1), (1, 1)]]
+chain 2 48 3 1 0 [[(0, -1), (1, 1)]]
+chain integrate 0 8 1483
+chain integrate 1 16 199
+chain integrate 2 48 13
+words 160 Counter({0: 231, 2: 231})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+letters (0, -1) crossing checks 0
+done 81 ((5, 13, 13), 4)
+chain integrate 0 8 3381
+chain integrate 1 16 207
+chain integrate 2 48 13
+words 161 Counter({0: 231, 2: 231})
+letters (0, -1) crossing checks 0
+done 81 ((5, 13, 13), 2)
+start 75 ((13, 15), (0, 4), (5, 13))
+chain integrate 0 8 1909
+chain integrate 1 16 174
+chain integrate 2 48 17
+words 72 Counter({0: 79, 2: 79})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+letters (0, -1) crossing checks 0
+done 75 ((5, 13), 0)
+chain integrate 0 8 1952
+chain integrate 1 16 174
+chain integrate 2 48 17
+words 161 Counter({0: 231, 2: 231})
+letters (0, -1) crossing checks 0
+done 75 ((5, 13), 1)
+chain integrate 0 8 3958
+chain integrate 1 16 239
+chain integrate 2 48 14
+words 160 Counter({0: 231, 2: 231})
+letters (0, -1) crossing checks 0
+done 75 ((5, 13), 4)
+chain integrate 0 8 8307
+chain integrate 1 16 247
+chain integrate 2 48 14
+words 161 Counter({0: 231, 2: 231})
+letters (0, -1) crossing checks 0
+done 75 ((5, 13), 2)
+start 38 ((13, 15), (0, 4), (5,))
+chain integrate 0 8 2003
+chain integrate 1 16 257
+chain integrate 2 48 14
+words 71 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 38 ((5,), 0)
+chain integrate 0 8 3463
+chain integrate 1 16 257
+chain integrate 2 48 14
+words 71 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 38 ((5,), 4)
+chain integrate 0 8 3575
+chain integrate 1 16 264
+chain integrate 2 48 14
+words 72 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 38 ((5,), 1)
+chain integrate 0 8 6945
+chain integrate 1 16 264
+chain integrate 2 48 14
+words 72 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 38 ((5,), 2)

@@ -1,0 +1,23 @@
+[
+ {
+  "group": 36,
+  "limit": 0,
+  "channels": 4,
+  "coefficients": 16,
+  "errors": 0
+ },
+ {
+  "group": 33,
+  "limit": -1,
+  "channels": 1,
+  "coefficients": 3,
+  "errors": 0
+ },
+ {
+  "group": 61,
+  "limit": -1,
+  "channels": 1,
+  "coefficients": 3,
+  "errors": 0
+ }
+]

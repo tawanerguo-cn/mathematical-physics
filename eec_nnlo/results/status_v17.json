@@ -1,0 +1,31 @@
+{
+ "version": 17,
+ "parent": 16,
+ "complete": false,
+ "conventions": "Born CDR a=alpha_s/(2*pi) dz b=-epsilon",
+ "RR_direct": {
+  "eps_minus4": "all",
+  "eps_minus3": [
+   "FFf",
+   "FAf"
+  ],
+  "exact": "v17audit.json"
+ },
+ "RR_matching": [
+  "v17check.json",
+  "v17check_double.json",
+  "v17check_moment.json"
+ ],
+ "angular_projection": "v17global.json",
+ "unresolved": "v17joint_match.json",
+ "first_moment_projection": "v17a.json",
+ "physical_external_gap_closed": false,
+ "endpoint_distributions": false,
+ "missing": [
+  "integrated RR subleading poles and finite parts from full traces",
+  "RV finite projection and all cuts combined",
+  "physical D5 and soft remainder in one regulator",
+  "endpoint contacts"
+ ],
+ "next": "bash tests/resume.sh && PYTHONPATH=\"$PWD/build/lib:$PWD/src\" python src/v17probe.py FFf 3 3 7 7 15 23 --compressed"
+}

@@ -1,0 +1,29 @@
+{
+ "horner_exact_evaluations": 8,
+ "reference_groups": [
+  {
+   "id": 0,
+   "colors": [
+    "FAA",
+    "FFA",
+    "FFF"
+   ],
+   "nonzero": 15
+  },
+  {
+   "id": 3,
+   "colors": [
+    "FAA",
+    "FFA",
+    "FFF",
+    "S"
+   ],
+   "nonzero": 16
+  }
+ ],
+ "native_crosscheck": [
+  1,
+  "FAf"
+ ],
+ "mismatches": 0
+}

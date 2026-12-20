@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/rr_master.py", line 95, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/rr_master.py", line 90, in run
+    assert abs(f[0]/lead-1)<1e-12 and abs(h/j-1)<2e-10,(z,f[0],lead,h,j)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (0.01, -0.033839107743985686, -0.033839107743985686, np.float64(0.0011498592189861812), np.float64(6.998196285058937e-05))

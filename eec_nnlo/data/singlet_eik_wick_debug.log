@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/singlet_eik_wick.py", line 108, in <module>
+    if __name__=='__main__':output()
+                            ^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/singlet_eik_wick.py", line 77, in output
+    templates={s:products(s) for s in {r[2] for r in rec}}
+                 ^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/singlet_eik_wick.py", line 24, in products
+    i,j=[q for q in links if x in q]
+    ^^^
+ValueError: not enough values to unpack (expected 2, got 0)

@@ -1,0 +1,151 @@
+{
+  "source": "endpoints_ps.csv independent 2D phase-space quadrature minus nf2.csv GPL evaluations. Absolute errors use rounded exported values.",
+  "PS": {
+    "0.01": {
+      "A_ps": {
+        "absolute": "1.79953559e-25",
+        "relative": "2.37062452105147e-27"
+      },
+      "B_ps": {
+        "absolute": "1.2974055735e-22",
+        "relative": "2.51550735997252e-25"
+      },
+      "C_ps": {
+        "absolute": "1.82667561474e-20",
+        "relative": "5.09401119534185e-24"
+      }
+    },
+    "0.05": {
+      "A_ps": {
+        "absolute": "1.32233227e-25",
+        "relative": "8.2899676245188e-27"
+      },
+      "B_ps": {
+        "absolute": "2.7781126913e-23",
+        "relative": "3.04073077445837e-25"
+      },
+      "C_ps": {
+        "absolute": "3.75678207979e-21",
+        "relative": "6.95413096991705e-24"
+      }
+    },
+    "0.1": {
+      "A_ps": {
+        "absolute": "1.19490802e-26",
+        "relative": "1.40446510727013e-27"
+      },
+      "B_ps": {
+        "absolute": "1.4830734689e-23",
+        "relative": "3.30591976250428e-25"
+      },
+      "C_ps": {
+        "absolute": "1.96565238347e-21",
+        "relative": "8.00639979969758e-24"
+      }
+    },
+    "0.25": {
+      "A_ps": {
+        "absolute": "2.0713683e-27",
+        "relative": "4.90075257993855e-28"
+      },
+      "B_ps": {
+        "absolute": "7.039581662e-24",
+        "relative": "3.55398544906326e-25"
+      },
+      "C_ps": {
+        "absolute": "9.37625210151e-22",
+        "relative": "9.63693129647506e-24"
+      }
+    },
+    "0.5": {
+      "A_ps": {
+        "absolute": "3.99648846e-26",
+        "relative": "1.17485097150812e-26"
+      },
+      "B_ps": {
+        "absolute": "5.550598979e-24",
+        "relative": "3.80018631046154e-25"
+      },
+      "C_ps": {
+        "absolute": "7.01762443154e-22",
+        "relative": "1.05550393548616e-23"
+      }
+    },
+    "0.75": {
+      "A_ps": {
+        "absolute": "5.1640261e-27",
+        "relative": "1.02432045122045e-27"
+      },
+      "B_ps": {
+        "absolute": "7.118426042e-24",
+        "relative": "3.3587224457765e-25"
+      },
+      "C_ps": {
+        "absolute": "9.38018424873e-22",
+        "relative": "9.84899985559734e-24"
+      }
+    },
+    "0.9": {
+      "A_ps": {
+        "absolute": "1.73637294e-25",
+        "relative": "1.4723882635787e-26"
+      },
+      "B_ps": {
+        "absolute": "1.4411775441e-23",
+        "relative": "2.76096004770649e-25"
+      },
+      "C_ps": {
+        "absolute": "1.96910351599e-21",
+        "relative": "7.97588310832172e-24"
+      }
+    },
+    "0.95": {
+      "A_ps": {
+        "absolute": "4.5362433e-26",
+        "relative": "1.89438913266533e-27"
+      },
+      "B_ps": {
+        "absolute": "2.982283994e-23",
+        "relative": "2.64441362851532e-25"
+      },
+      "C_ps": {
+        "absolute": "3.75603603091e-21",
+        "relative": "6.64667882802442e-24"
+      }
+    },
+    "0.99": {
+      "A_ps": {
+        "absolute": "1.4193519e-25",
+        "relative": "1.11738666083421e-27"
+      },
+      "B_ps": {
+        "absolute": "1.3477008634e-22",
+        "relative": "1.91074657028712e-25"
+      },
+      "C_ps": {
+        "absolute": "1.83165898417e-20",
+        "relative": "4.45102148244628e-24"
+      }
+    }
+  },
+  "contact": {
+    "1": {
+      "v0_minus_moments": "-4.264566533333e-18",
+      "v0_grid_change": "4.628788e-19",
+      "v1_minus_EMV": "-2.387009605573e-17",
+      "C_parameter_difference": "4.671793952963e-19"
+    },
+    "2": {
+      "v0_minus_moments": "6.954862682015e-16",
+      "v0_grid_change": "5.87959288e-16",
+      "v1_minus_EMV": "-7.972249053066e-17",
+      "C_parameter_difference": "1.561512910074e-18"
+    },
+    "3": {
+      "v0_minus_moments": "-1.127588682884e-14",
+      "v0_grid_change": "-4.82995739e-15",
+      "v1_minus_EMV": "-2.537473517123e-15",
+      "C_parameter_difference": "-4.716799007233e-18"
+    }
+  }
+}

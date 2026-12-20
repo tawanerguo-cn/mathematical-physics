@@ -1,0 +1,17 @@
+{
+  "source": "https://arxiv.org/src/1603.08927",
+  "figures_sha256": {
+    "eec-Ccoeff.pdf": "eef1bf239fec00e078fde4ee43a5607ca715b6acca76e07313e68ad838a31d05",
+    "eec-physical.pdf": "2503f8f01f40fa0133497ec0a5257e66faf52764e894c1174f54046b84940c26"
+  },
+  "description": "Low-precision figure readout only. 2 z(1-z) C(z) inferred from axes and LO. Pure coefficient in Fig6, first z bin clipped. Original charge content unverified.",
+  "Fig4_nominal_alpha_s": 0.118,
+  "median_Fig4_LO_over_expected": 0.9957310721122805,
+  "range_Fig4_LO_over_expected": [
+    0.9950343452921786,
+    0.9963829109530365
+  ],
+  "median_Fig4_NNLO_minus_NLO_over_a3_Fig6": 0.9956548065156688,
+  "max_abs_Fig4_difference_rescaled_minus_Fig6": 0.6747486757830075,
+  "indicative_C_parameter_coefficient_with_first_bin_from_Fig4": 3020.563258448008
+}

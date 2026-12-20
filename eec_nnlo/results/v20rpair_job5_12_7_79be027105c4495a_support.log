@@ -1,0 +1,15 @@
+12 n=5 records 1705 candidates 7564143 written 5417474
+d=4 projected in 22607 at 24.166
+d=4 projected to 3 logarithmic forms after 41593 total steps at 24.256
+0:0 reducing 3 at 24.256
+ -> 3 after 7 steps at 24.257
+0:1 reducing 3 at 24.257
+ -> 2 after 5 steps at 24.257
+d=5 projected in 5016 at 24.258
+d=5 projected to 11 logarithmic forms after 37378 total steps at 24.341
+1:0 reducing 11 at 24.342
+ -> 22 after 35 steps at 24.342
+1:1 reducing 22 at 24.343
+ -> 12 after 30 steps at 24.343
+1:2 reducing 12 at 24.344
+ -> 10 after 12 steps at 24.344

@@ -1,0 +1,229 @@
+{
+ "check": "b^0..b^9 per monomial, signs from energy incidence. Includes the separate ring.",
+ "total": 4492,
+ "cases": [
+  {
+   "idx": 164,
+   "c": 0,
+   "source": 257,
+   "monomials": 71,
+   "branches": {
+    "ring": 330,
+    "TE": 380,
+    "WE": 380,
+    "WF": 380
+   },
+   "Euler_constants": {
+    "4": 100,
+    "3": 132,
+    "2": 52
+   }
+  },
+  {
+   "idx": 164,
+   "c": 1,
+   "source": 481,
+   "monomials": 118,
+   "branches": {
+    "ring": 749,
+    "TE": 841,
+    "WE": 841,
+    "WF": 841
+   },
+   "Euler_constants": {
+    "4": 100,
+    "3": 184,
+    "2": 144,
+    "1": 44
+   }
+  },
+  {
+   "idx": 164,
+   "c": 2,
+   "source": 809,
+   "monomials": 212,
+   "branches": {
+    "ring": 1333,
+    "TE": 1499,
+    "WE": 1499,
+    "WF": 1499
+   },
+   "Euler_constants": {
+    "4": 188,
+    "3": 324,
+    "2": 256,
+    "1": 80
+   }
+  },
+  {
+   "idx": 164,
+   "c": 4,
+   "source": 250,
+   "monomials": 82,
+   "branches": {
+    "ring": 356,
+    "TE": 452,
+    "WE": 452,
+    "WF": 452
+   },
+   "Euler_constants": {
+    "4": 100,
+    "3": 164,
+    "2": 64
+   }
+  },
+  {
+   "idx": 172,
+   "c": 0,
+   "source": 266,
+   "monomials": 80,
+   "branches": {
+    "ring": 352,
+    "TE": 440,
+    "WE": 440,
+    "WF": 440
+   },
+   "Euler_constants": {
+    "3": 164,
+    "2": 56,
+    "4": 100
+   }
+  },
+  {
+   "idx": 172,
+   "c": 1,
+   "source": 460,
+   "monomials": 115,
+   "branches": {
+    "ring": 719,
+    "TE": 783,
+    "WE": 783,
+    "WF": 783
+   },
+   "Euler_constants": {
+    "3": 180,
+    "2": 136,
+    "1": 44,
+    "4": 100
+   }
+  },
+  {
+   "idx": 172,
+   "c": 2,
+   "source": 535,
+   "monomials": 130,
+   "branches": {
+    "ring": 851,
+    "TE": 937,
+    "WE": 937,
+    "WF": 937
+   },
+   "Euler_constants": {
+    "2": 176,
+    "1": 60,
+    "3": 196,
+    "4": 88
+   }
+  },
+  {
+   "idx": 200,
+   "c": 0,
+   "source": 478,
+   "monomials": 123,
+   "branches": {
+    "ring": 589,
+    "WE": 689,
+    "WF": 689
+   },
+   "Euler_constants": {
+    "4": 123,
+    "3": 180,
+    "2": 66
+   }
+  },
+  {
+   "idx": 200,
+   "c": 1,
+   "source": 478,
+   "monomials": 123,
+   "branches": {
+    "ring": 589,
+    "WE": 689,
+    "WF": 689
+   },
+   "Euler_constants": {
+    "4": 123,
+    "3": 180,
+    "2": 66
+   }
+  },
+  {
+   "idx": 200,
+   "c": 2,
+   "source": 478,
+   "monomials": 123,
+   "branches": {
+    "ring": 589,
+    "WE": 689,
+    "WF": 689
+   },
+   "Euler_constants": {
+    "4": 123,
+    "3": 180,
+    "2": 66
+   }
+  }
+ ],
+ "previous": [
+  [
+   114,
+   0,
+   27
+  ],
+  [
+   114,
+   1,
+   65
+  ],
+  [
+   114,
+   2,
+   128
+  ],
+  [
+   114,
+   4,
+   29
+  ],
+  [
+   117,
+   0,
+   31
+  ],
+  [
+   117,
+   1,
+   63
+  ],
+  [
+   117,
+   2,
+   81
+  ],
+  [
+   129,
+   0,
+   62
+  ],
+  [
+   129,
+   1,
+   62
+  ],
+  [
+   129,
+   2,
+   62
+  ]
+ ]
+}

@@ -1,0 +1,35 @@
+d=5 projected in 32955 at 6.835
+d=5 projected to 0 logarithmic forms after 484860 total steps at 7.913
+d=5 projected in 38173 at 9.351
+d=5 projected to 0 logarithmic forms after 1270476 total steps at 11.209
+d=5 projected in 37983 at 12.528
+d=5 projected to 0 logarithmic forms after 2211658 total steps at 14.78
+d=5 projected in 35902 at 15.903
+d=5 projected to 0 logarithmic forms after 3068394 total steps at 17.953
+d=5 projected in 38547 at 19.323
+d=5 projected to 0 logarithmic forms after 3940705 total steps at 21.535
+d=5 projected in 42295 at 22.925
+d=5 projected to 0 logarithmic forms after 4907788 total steps at 25.444
+d=5 projected in 37383 at 26.57
+d=5 projected to 0 logarithmic forms after 5873189 total steps at 28.986
+d=5 projected in 33826 at 29.983
+d=5 projected to 0 logarithmic forms after 6714574 total steps at 32.02
+d=5 projected in 35916 at 36.665
+d=5 projected to 0 logarithmic forms after 6854410 total steps at 36.922
+d=5 projected in 34899 at 43.605
+d=5 projected to 0 logarithmic forms after 7223741 total steps at 44.441
+d=5 projected in 33389 at 51.451
+d=5 projected to 0 logarithmic forms after 7583856 total steps at 52.275
+4 n=5 records 2768 candidates 6584075 written 3693058
+0:0 reducing 0 at 53.492
+ -> 0 after 0 steps at 53.492
+0:1 reducing 0 at 53.492
+ -> 0 after 0 steps at 53.493
+d=5 projected in 18216 at 53.493
+d=5 projected to 34 logarithmic forms after 7781791 total steps at 53.949
+1:0 reducing 34 at 53.95
+ -> 52 after 84 steps at 53.95
+1:1 reducing 52 at 53.95
+ -> 26 after 59 steps at 53.95
+1:2 reducing 26 at 53.95
+ -> 20 after 26 steps at 53.951

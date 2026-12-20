@@ -1,0 +1,8 @@
+test_delta (__main__.Difference.test_delta) ... ok
+test_moments (__main__.Difference.test_moments) ... ok
+test_symbolic (__main__.Difference.test_symbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 6.150s
+
+OK

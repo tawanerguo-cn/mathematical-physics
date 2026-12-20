@@ -1,0 +1,26 @@
+{'symmetry': True, 'combined_v_poles': [0, 0, 0, 0, 0, 0, 0, 0, 0], 'chi_order': {'0,0': -2, '0,1': -2, '0,2': -2, '0,3': -2, '0,4': 0, '1,0': -4, '1,1': -4, '1,2': -4, '1,3': -4, '1,4': -2, '2,0': -2, '2,2': -2, '2,3': -2, '2,4': 0, '3,0': -4, '3,1': -4, '3,2': -4, '3,3': -4, '3,4': -2, '4,0': -4, '4,1': -4, '4,2': -4, '4,3': -4, '4,4': -2, '5,0': -4, '5,1': -4, '6,0': -4, '6,2': -4, '6,3': -4, '6,4': -2, '7,0': -4, '7,2': -4, '7,3': -4, '7,4': -2, '8,0': -2, '8,2': -2, '8,3': -2, '8,4': 0}}
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/si3check.py", line 36, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/si3check.py", line 35, in main
+    (ROOT/'results/si3check.json').write_text(json.dumps(data,indent=2)+'\n')
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type fmpz is not JSON serializable

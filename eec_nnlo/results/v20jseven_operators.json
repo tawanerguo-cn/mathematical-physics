@@ -1,0 +1,77 @@
+{
+ "rays": [
+  {
+   "key": [
+    [
+     7,
+     15
+    ],
+    [
+     2
+    ],
+    [
+     3
+    ]
+   ],
+   "c": 2,
+   "source": 170,
+   "output": 975
+  },
+  {
+   "key": [
+    [
+     7,
+     15
+    ],
+    [
+     2,
+     4
+    ],
+    []
+   ],
+   "c": 0,
+   "source": 409,
+   "output": 2109
+  }
+ ],
+ "signed_last": [
+  {
+   "weight": 3,
+   "reverse": false,
+   "dimension": 7
+  },
+  {
+   "weight": 3,
+   "reverse": true,
+   "dimension": 7
+  },
+  {
+   "weight": 5,
+   "reverse": false,
+   "dimension": 20
+  },
+  {
+   "weight": 5,
+   "reverse": true,
+   "dimension": 20
+  },
+  {
+   "weight": 6,
+   "reverse": false,
+   "dimension": 33
+  },
+  {
+   "weight": 6,
+   "reverse": true,
+   "dimension": 33
+  }
+ ],
+ "terminal_pole_recurrence": {
+  "checked": 5,
+  "exact": true
+ },
+ "moving_pole_recurrence": {
+  "checked": 5,
+  "exact": true
+ }
+}

@@ -1,0 +1,1322 @@
+[
+ {
+  "E": [
+   7
+  ],
+  "N": [
+   0,
+   1,
+   3,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    87,
+    37
+   ],
+   [
+    391,
+    37
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a + b*d + b",
+   "a + b*d*f + b*d + b + c*e*f + c*e + d*f + d + 1",
+   "a*c + a + b*c*d + b*c + b*d + b + d + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1"
+  ],
+  "graph": "edabcf",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 13,
+    "edges": 77
+   },
+   {
+    "axis": "d",
+    "letters": 19,
+    "edges": 134
+   },
+   {
+    "axis": "a",
+    "letters": 16,
+    "edges": 88
+   },
+   {
+    "axis": "b",
+    "letters": 7,
+    "edges": 18
+   },
+   {
+    "axis": "c",
+    "letters": 2,
+    "edges": 1
+   },
+   {
+    "axis": "f",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "fbaedc",
+  "states": 34,
+  "fubini_steps": [
+   {
+    "axis": "f",
+    "letters": 14
+   },
+   {
+    "axis": "b",
+    "letters": 22
+   },
+   {
+    "axis": "a",
+    "letters": 11
+   },
+   {
+    "axis": "e",
+    "letters": 6
+   },
+   {
+    "axis": "d",
+    "letters": 3
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   7
+  ],
+  "N": [
+   0,
+   4,
+   5,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    92,
+    48
+   ],
+   [
+    396,
+    48
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a*c + a + b",
+   "a*c*d + a*c + a*d + a + b*d + b + c + 1",
+   "a*d*f + a*d + a + b*c*e*f + b*c*e + b*d*f + b*d + b + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1"
+  ],
+  "graph": "ecbadf",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 13,
+    "edges": 77
+   },
+   {
+    "axis": "c",
+    "letters": 16,
+    "edges": 105
+   },
+   {
+    "axis": "b",
+    "letters": 14,
+    "edges": 73
+   },
+   {
+    "axis": "a",
+    "letters": 6,
+    "edges": 14
+   },
+   {
+    "axis": "d",
+    "letters": 2,
+    "edges": 1
+   },
+   {
+    "axis": "f",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "fbaedc",
+  "states": 31,
+  "fubini_steps": [
+   {
+    "axis": "f",
+    "letters": 14
+   },
+   {
+    "axis": "b",
+    "letters": 21
+   },
+   {
+    "axis": "a",
+    "letters": 11
+   },
+   {
+    "axis": "e",
+    "letters": 6
+   },
+   {
+    "axis": "d",
+    "letters": 3
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   7
+  ],
+  "N": [
+   0,
+   1,
+   3,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    229,
+    44
+   ],
+   [
+    755,
+    43
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a + b*d*f + b*d + b + c*e*f + c*e + d*f + d + 1",
+   "a*c*g + a*c + a*g + a + b*c*d + b*c + b*d + b + d*g + d + g + 1",
+   "a*g + a + b*d + b",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g"
+  ],
+  "graph": "egdabfc",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 14,
+    "edges": 90
+   },
+   {
+    "axis": "g",
+    "letters": 15,
+    "edges": 103
+   },
+   {
+    "axis": "d",
+    "letters": 26,
+    "edges": 216
+   },
+   {
+    "axis": "a",
+    "letters": 23,
+    "edges": 154
+   },
+   {
+    "axis": "b",
+    "letters": 8,
+    "edges": 23
+   },
+   {
+    "axis": "f",
+    "letters": 4,
+    "edges": 4
+   },
+   {
+    "axis": "c",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "gfbaedc",
+  "states": 49,
+  "fubini_steps": [
+   {
+    "axis": "g",
+    "letters": 14
+   },
+   {
+    "axis": "f",
+    "letters": 16
+   },
+   {
+    "axis": "b",
+    "letters": 22
+   },
+   {
+    "axis": "a",
+    "letters": 12
+   },
+   {
+    "axis": "e",
+    "letters": 7
+   },
+   {
+    "axis": "d",
+    "letters": 4
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   7
+  ],
+  "N": [
+   0,
+   1,
+   5,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    231,
+    47
+   ],
+   [
+    518,
+    46
+   ],
+   [
+    757,
+    46
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a + b*c*e*f + b*c*e + b*d*f + b*d + b + d*f + d + 1",
+   "a*c + a*g + a + b*d + b",
+   "a*c + a*g + a + b*d + b + c*d + c + d*g + d + g + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g"
+  ],
+  "graph": "egcbafd",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 14,
+    "edges": 90
+   },
+   {
+    "axis": "g",
+    "letters": 15,
+    "edges": 103
+   },
+   {
+    "axis": "c",
+    "letters": 17,
+    "edges": 121
+   },
+   {
+    "axis": "b",
+    "letters": 16,
+    "edges": 97
+   },
+   {
+    "axis": "a",
+    "letters": 6,
+    "edges": 15
+   },
+   {
+    "axis": "f",
+    "letters": 3,
+    "edges": 3
+   },
+   {
+    "axis": "d",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "gfbaedc",
+  "states": 49,
+  "fubini_steps": [
+   {
+    "axis": "g",
+    "letters": 14
+   },
+   {
+    "axis": "f",
+    "letters": 16
+   },
+   {
+    "axis": "b",
+    "letters": 21
+   },
+   {
+    "axis": "a",
+    "letters": 12
+   },
+   {
+    "axis": "e",
+    "letters": 7
+   },
+   {
+    "axis": "d",
+    "letters": 4
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   7
+  ],
+  "N": [
+   0,
+   2,
+   3,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    235,
+    40
+   ],
+   [
+    521,
+    39
+   ],
+   [
+    761,
+    39
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a*c*d + a*c*g + a*c + a*d + a*g + a + b*c + b + d + g + 1",
+   "a*d + a*g + a + b",
+   "a*d*f + a*d + a + b + c*e*f + c*e + d*f + d + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g"
+  ],
+  "graph": "egdbacf",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 14,
+    "edges": 90
+   },
+   {
+    "axis": "g",
+    "letters": 14,
+    "edges": 89
+   },
+   {
+    "axis": "d",
+    "letters": 19,
+    "edges": 135
+   },
+   {
+    "axis": "b",
+    "letters": 16,
+    "edges": 88
+   },
+   {
+    "axis": "a",
+    "letters": 7,
+    "edges": 18
+   },
+   {
+    "axis": "c",
+    "letters": 2,
+    "edges": 1
+   },
+   {
+    "axis": "f",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "gfbaedc",
+  "states": 55,
+  "fubini_steps": [
+   {
+    "axis": "g",
+    "letters": 13
+   },
+   {
+    "axis": "f",
+    "letters": 15
+   },
+   {
+    "axis": "b",
+    "letters": 19
+   },
+   {
+    "axis": "a",
+    "letters": 11
+   },
+   {
+    "axis": "e",
+    "letters": 7
+   },
+   {
+    "axis": "d",
+    "letters": 3
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   7
+  ],
+  "N": [
+   0,
+   2,
+   6,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    237,
+    46
+   ],
+   [
+    522,
+    45
+   ],
+   [
+    763,
+    45
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a*c*e*f + a*c*e + a*d*f + a*d + a + b + d*f + d + 1",
+   "a*d + a*g + a + b*c + b",
+   "a*d + a*g + a + b*c + b + c*d + c*g + c + d + g + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g"
+  ],
+  "graph": "egdbafc",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 14,
+    "edges": 90
+   },
+   {
+    "axis": "g",
+    "letters": 15,
+    "edges": 103
+   },
+   {
+    "axis": "d",
+    "letters": 20,
+    "edges": 154
+   },
+   {
+    "axis": "b",
+    "letters": 18,
+    "edges": 114
+   },
+   {
+    "axis": "a",
+    "letters": 7,
+    "edges": 19
+   },
+   {
+    "axis": "f",
+    "letters": 3,
+    "edges": 3
+   },
+   {
+    "axis": "c",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "gfbaedc",
+  "states": 49,
+  "fubini_steps": [
+   {
+    "axis": "g",
+    "letters": 14
+   },
+   {
+    "axis": "f",
+    "letters": 16
+   },
+   {
+    "axis": "b",
+    "letters": 19
+   },
+   {
+    "axis": "a",
+    "letters": 12
+   },
+   {
+    "axis": "e",
+    "letters": 8
+   },
+   {
+    "axis": "d",
+    "letters": 4
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   7
+  ],
+  "N": [
+   0,
+   4,
+   5,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    243,
+    53
+   ],
+   [
+    526,
+    52
+   ],
+   [
+    765,
+    52
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a*c + a*g + a + b",
+   "a*c*d + a*c + a*d*g + a*d + a*g + a + b*d + b + c + g + 1",
+   "a*d*f + a*d + a + b*c*e*f + b*c*e + b*d*f + b*d + b + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g"
+  ],
+  "graph": "egcbadf",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 14,
+    "edges": 90
+   },
+   {
+    "axis": "g",
+    "letters": 14,
+    "edges": 89
+   },
+   {
+    "axis": "c",
+    "letters": 16,
+    "edges": 105
+   },
+   {
+    "axis": "b",
+    "letters": 14,
+    "edges": 73
+   },
+   {
+    "axis": "a",
+    "letters": 6,
+    "edges": 14
+   },
+   {
+    "axis": "d",
+    "letters": 2,
+    "edges": 1
+   },
+   {
+    "axis": "f",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "gfbaedc",
+  "states": 54,
+  "fubini_steps": [
+   {
+    "axis": "g",
+    "letters": 13
+   },
+   {
+    "axis": "f",
+    "letters": 15
+   },
+   {
+    "axis": "b",
+    "letters": 21
+   },
+   {
+    "axis": "a",
+    "letters": 11
+   },
+   {
+    "axis": "e",
+    "letters": 7
+   },
+   {
+    "axis": "d",
+    "letters": 4
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   7
+  ],
+  "N": [
+   0,
+   4,
+   6,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    244,
+    53
+   ],
+   [
+    766,
+    52
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a*c*e*f + a*c*e + a*d*f + a*d + a + b*d*f + b*d + b + 1",
+   "a*d*g + a*d + a*g + a + b*c*d + b*c + b*d + b + c*g + c + g + 1",
+   "a*g + a + b*c + b",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g"
+  ],
+  "graph": "egcabfd",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 14,
+    "edges": 90
+   },
+   {
+    "axis": "g",
+    "letters": 15,
+    "edges": 103
+   },
+   {
+    "axis": "c",
+    "letters": 21,
+    "edges": 163
+   },
+   {
+    "axis": "a",
+    "letters": 20,
+    "edges": 130
+   },
+   {
+    "axis": "b",
+    "letters": 7,
+    "edges": 19
+   },
+   {
+    "axis": "f",
+    "letters": 4,
+    "edges": 4
+   },
+   {
+    "axis": "d",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "gfbaedc",
+  "states": 47,
+  "fubini_steps": [
+   {
+    "axis": "g",
+    "letters": 14
+   },
+   {
+    "axis": "f",
+    "letters": 16
+   },
+   {
+    "axis": "b",
+    "letters": 22
+   },
+   {
+    "axis": "a",
+    "letters": 12
+   },
+   {
+    "axis": "e",
+    "letters": 7
+   },
+   {
+    "axis": "d",
+    "letters": 4
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   7
+  ],
+  "N": [
+   0,
+   1,
+   5,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    393,
+    44
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a + b*c*e*f + b*c*e + b*d*f + b*d + b + d*f + d + 1",
+   "a*c + a + b*d + b",
+   "a*c + a + b*d + b + c*d + c + d + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1"
+  ],
+  "graph": "ecbafd",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 13,
+    "edges": 77
+   },
+   {
+    "axis": "c",
+    "letters": 17,
+    "edges": 120
+   },
+   {
+    "axis": "b",
+    "letters": 16,
+    "edges": 97
+   },
+   {
+    "axis": "a",
+    "letters": 6,
+    "edges": 15
+   },
+   {
+    "axis": "f",
+    "letters": 3,
+    "edges": 3
+   },
+   {
+    "axis": "d",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "fbaedc",
+  "states": 27,
+  "fubini_steps": [
+   {
+    "axis": "f",
+    "letters": 14
+   },
+   {
+    "axis": "b",
+    "letters": 21
+   },
+   {
+    "axis": "a",
+    "letters": 12
+   },
+   {
+    "axis": "e",
+    "letters": 6
+   },
+   {
+    "axis": "d",
+    "letters": 3
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   6,
+   7
+  ],
+  "N": [
+   0,
+   1,
+   3,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    649,
+    49
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a + b*d*f + b*d + b + c*e*f + c*e + d*f + d + 1",
+   "a*c*g + a*c + a*g + a + b*c*d + b*c*h + b*c + b*d + b*h + b + d*g + d + g*h + g + h + 1",
+   "a*g + a + b*d + b*h + b",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g",
+   "h"
+  ],
+  "graph": "eghdabfc",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 15,
+    "edges": 104
+   },
+   {
+    "axis": "g",
+    "letters": 16,
+    "edges": 118
+   },
+   {
+    "axis": "h",
+    "letters": 17,
+    "edges": 130
+   },
+   {
+    "axis": "d",
+    "letters": 26,
+    "edges": 220
+   },
+   {
+    "axis": "a",
+    "letters": 23,
+    "edges": 154
+   },
+   {
+    "axis": "b",
+    "letters": 8,
+    "edges": 23
+   },
+   {
+    "axis": "f",
+    "letters": 4,
+    "edges": 4
+   },
+   {
+    "axis": "c",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "hgfabedc",
+  "states": 89,
+  "fubini_steps": [
+   {
+    "axis": "h",
+    "letters": 15
+   },
+   {
+    "axis": "g",
+    "letters": 16
+   },
+   {
+    "axis": "f",
+    "letters": 18
+   },
+   {
+    "axis": "a",
+    "letters": 22
+   },
+   {
+    "axis": "b",
+    "letters": 12
+   },
+   {
+    "axis": "e",
+    "letters": 8
+   },
+   {
+    "axis": "d",
+    "letters": 5
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   6,
+   7
+  ],
+  "N": [
+   0,
+   1,
+   5,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    651,
+    50
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a + b*c*e*f + b*c*e + b*d*f + b*d + b + d*f + d + 1",
+   "a*c + a*g + a + b*d + b*h + b",
+   "a*c + a*g + a + b*d + b*h + b + c*d + c*h + c + d*g + d + g*h + g + h + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g",
+   "h"
+  ],
+  "graph": "egchbafd",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 15,
+    "edges": 104
+   },
+   {
+    "axis": "g",
+    "letters": 16,
+    "edges": 118
+   },
+   {
+    "axis": "c",
+    "letters": 18,
+    "edges": 138
+   },
+   {
+    "axis": "h",
+    "letters": 21,
+    "edges": 164
+   },
+   {
+    "axis": "b",
+    "letters": 20,
+    "edges": 130
+   },
+   {
+    "axis": "a",
+    "letters": 7,
+    "edges": 19
+   },
+   {
+    "axis": "f",
+    "letters": 4,
+    "edges": 4
+   },
+   {
+    "axis": "d",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "hgfabedc",
+  "states": 93,
+  "fubini_steps": [
+   {
+    "axis": "h",
+    "letters": 15
+   },
+   {
+    "axis": "g",
+    "letters": 16
+   },
+   {
+    "axis": "f",
+    "letters": 18
+   },
+   {
+    "axis": "a",
+    "letters": 22
+   },
+   {
+    "axis": "b",
+    "letters": 12
+   },
+   {
+    "axis": "e",
+    "letters": 8
+   },
+   {
+    "axis": "d",
+    "letters": 5
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ },
+ {
+  "E": [
+   5,
+   6,
+   7
+  ],
+  "N": [
+   0,
+   4,
+   5,
+   7,
+   15
+  ],
+  "ids": [
+   [
+    656,
+    60
+   ]
+  ],
+  "fix": 2,
+  "style": 0,
+  "polys": [
+   "a",
+   "a + b + 1",
+   "a*c + a*g + a + b*h + b",
+   "a*c*d + a*c + a*d*g + a*d + a*g + a + b*d*h + b*d + b*h + b + c*h + c + g*h + g + h + 1",
+   "a*d*f + a*d + a + b*c*e*f + b*c*e + b*d*f + b*d + b + 1",
+   "b",
+   "c",
+   "c*e*f + c*e + d*f + d + e + 1",
+   "d",
+   "e",
+   "f",
+   "f + 1",
+   "g",
+   "h"
+  ],
+  "graph": "egchbafd",
+  "graph_steps": [
+   {
+    "axis": "e",
+    "letters": 15,
+    "edges": 104
+   },
+   {
+    "axis": "g",
+    "letters": 16,
+    "edges": 118
+   },
+   {
+    "axis": "c",
+    "letters": 18,
+    "edges": 138
+   },
+   {
+    "axis": "h",
+    "letters": 21,
+    "edges": 164
+   },
+   {
+    "axis": "b",
+    "letters": 20,
+    "edges": 130
+   },
+   {
+    "axis": "a",
+    "letters": 7,
+    "edges": 19
+   },
+   {
+    "axis": "f",
+    "letters": 4,
+    "edges": 4
+   },
+   {
+    "axis": "d",
+    "letters": 0,
+    "edges": 0
+   }
+  ],
+  "fubini": "hgbafedc",
+  "states": 85,
+  "fubini_steps": [
+   {
+    "axis": "h",
+    "letters": 15
+   },
+   {
+    "axis": "g",
+    "letters": 16
+   },
+   {
+    "axis": "b",
+    "letters": 20
+   },
+   {
+    "axis": "a",
+    "letters": 18
+   },
+   {
+    "axis": "f",
+    "letters": 12
+   },
+   {
+    "axis": "e",
+    "letters": 8
+   },
+   {
+    "axis": "d",
+    "letters": 5
+   },
+   {
+    "axis": "c",
+    "letters": 0
+   }
+  ]
+ }
+]

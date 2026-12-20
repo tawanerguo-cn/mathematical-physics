@@ -1,0 +1,429 @@
+{
+  "conventions": "V -> qqbar g decay, z=s23/Q^2 sent to zero, y=s13/Q^2 gluon fraction. Parent uses alpha_s/(2*pi), Guan alpha_s/pi, K uses alpha_s/(4*pi).",
+  "dgj_source": "https://arxiv.org/src/1411.3587",
+  "helicities": {
+    "alpha": {
+      "helicity_index": 1,
+      "orders": [
+        {
+          "additional_constant_count_CA_only": 1,
+          "epsilon": -2,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 0,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 3,
+          "epsilon": -1,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 1,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 5,
+          "epsilon": 0,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 3,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 11,
+          "epsilon": 1,
+          "input_pole_bounds": [
+            2,
+            2,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 7,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 23,
+          "epsilon": 2,
+          "input_pole_bounds": [
+            2,
+            2,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 17,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": null,
+          "epsilon": 3,
+          "input_pole_bounds": [
+            2,
+            2,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 37,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": null,
+          "epsilon": 4,
+          "input_pole_bounds": [
+            2,
+            2,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 78,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 1,
+          "epsilon": -4,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 2,
+          "matched_basis_count": 0,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 3,
+          "epsilon": -3,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 2,
+          "matched_basis_count": 2,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 6,
+          "epsilon": -2,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 2,
+          "matched_basis_count": 7,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 17,
+          "epsilon": -1,
+          "input_pole_bounds": [
+            2,
+            2,
+            1
+          ],
+          "loop": 2,
+          "matched_basis_count": 19,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 41,
+          "epsilon": 0,
+          "input_pole_bounds": [
+            2,
+            2,
+            2
+          ],
+          "loop": 2,
+          "matched_basis_count": 47,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 88,
+          "epsilon": 1,
+          "input_pole_bounds": [
+            2,
+            2,
+            2
+          ],
+          "loop": 2,
+          "matched_basis_count": 117,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": null,
+          "epsilon": 2,
+          "input_pole_bounds": [
+            2,
+            2,
+            2
+          ],
+          "loop": 2,
+          "matched_basis_count": 265,
+          "spurious_and_mismatch_terms": 0
+        }
+      ]
+    },
+    "gamma": {
+      "helicity_index": 0,
+      "orders": [
+        {
+          "additional_constant_count_CA_only": 1,
+          "epsilon": -2,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 0,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 3,
+          "epsilon": -1,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 1,
+          "matched_basis_count": 1,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 6,
+          "epsilon": 0,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 1,
+          "matched_basis_count": 3,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 12,
+          "epsilon": 1,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 1,
+          "matched_basis_count": 9,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 25,
+          "epsilon": 2,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 1,
+          "matched_basis_count": 21,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": null,
+          "epsilon": 3,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 1,
+          "matched_basis_count": 43,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": null,
+          "epsilon": 4,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 1,
+          "matched_basis_count": 88,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 1,
+          "epsilon": -4,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 2,
+          "matched_basis_count": 0,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 3,
+          "epsilon": -3,
+          "input_pole_bounds": [
+            0,
+            1,
+            1
+          ],
+          "loop": 2,
+          "matched_basis_count": 2,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 6,
+          "epsilon": -2,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 2,
+          "matched_basis_count": 7,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 17,
+          "epsilon": -1,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 2,
+          "matched_basis_count": 20,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 41,
+          "epsilon": 0,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 2,
+          "matched_basis_count": 49,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": 88,
+          "epsilon": 1,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 2,
+          "matched_basis_count": 119,
+          "spurious_and_mismatch_terms": 0
+        },
+        {
+          "additional_constant_count_CA_only": null,
+          "epsilon": 2,
+          "input_pole_bounds": [
+            3,
+            3,
+            2
+          ],
+          "loop": 2,
+          "matched_basis_count": 267,
+          "spurious_and_mismatch_terms": 0
+        }
+      ]
+    }
+  },
+  "local_sha256": {
+    "data/v20end_input.json": "09bed38b4619cf60234956fac5c503d74bc562b1c5ffc421645891372db4e7f3",
+    "results/v20end_pair.json": "48238274950e042fba3755d68148e407f31162cacb2e95afc4c31030930dfcf2"
+  },
+  "pair": {
+    "one_one": {
+      "differences": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "epsilon_powers": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ]
+    },
+    "two_tree": {
+      "differences": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "epsilon_powers": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ]
+    }
+  },
+  "printed_cdr": {
+    "additional_epsilon1_after_poles": "3*CF*CA**2*zeta(3)",
+    "associated_J3q": "-4*CF*CA**2*zeta(3)/3",
+    "associated_K3_pair_epsilon1": "4*CF*CA**2*zeta(3)",
+    "associated_V0": "-CF*CA**2*zeta(3)/12",
+    "discrepancy": "Guan CDR minus printed DGJ, multiplied by the gluon fraction, evaluated by difference() and project().",
+    "expanded_block_sizes": [
+      1223,
+      426,
+      1204,
+      36,
+      28,
+      16
+    ],
+    "nonzero_raw_differences_by_epsilon": {
+      "-3": 1,
+      "-2": 5,
+      "-1": 12,
+      "0": 24,
+      "1": 45
+    },
+    "nonzero_residual_pairs": 0,
+    "reference": "arXiv:1411.3587, App. A. Compare after stripping (cGamma/2)^2 and the phase.",
+    "total_epsilon_word_pairs": 120
+  },
+  "source_sha256": {
+    "1411.3587": "c03232ec6488ef25c784a27e8df7193afad0a416b48d038d54a48a15d874b7c8",
+    "alpha1": "a27831d2beb0c9943770a03a463b227b4eaa51ebce5f561133e38a4fec1fea00",
+    "alpha2": "7ae2c0f09812f4de03e3b9d18e0a212832c9f354855f98f592c961cfc41fe15f",
+    "alpha3": "053c72cef6d96830d8f82b7b1e49c947fe6167cf3f10db72e0dc0e2b476e43ac",
+    "gamma1": "8da14b361aed7194f12c46a3c0138bb4ed66b2612152fe10fad55dcca337ac71",
+    "gamma2": "f96ffe9657aa0bbd7c9810db5f894c87f91e2bfc0b12e7e1ae95cc7a1880a0c6",
+    "gamma3": "fd841d6099a67ba898d6f4fb9344efd9a2e818c732d3c90320be7ee8c7d3350a"
+  },
+  "vector_source": "https://users.hepforge.org/~petr-jak/Vjet_2L/AmplitudesW6/Vgqq/"
+}

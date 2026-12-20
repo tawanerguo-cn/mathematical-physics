@@ -1,0 +1,132 @@
+{
+ "type": "Spectator average only. delta=h-1=-epsilon.",
+ "0.12": {
+  "checks": [
+   {
+    "delta": 0.01,
+    "leading_norm": 1.0656480124875787,
+    "subleading": 6.564801248757868,
+    "expected": 6.4360833142450575,
+    "scaled_grid_diff": 5.18487685275475e-11
+   },
+   {
+    "delta": 0.002,
+    "leading_norm": 1.0129234898584785,
+    "subleading": 6.461744929239233,
+    "expected": 6.4360833142450575,
+    "scaled_grid_diff": 1.3324768618266356e-12
+   },
+   {
+    "delta": 0.0004,
+    "leading_norm": 1.0025764849466563,
+    "subleading": 6.441212366640747,
+    "expected": 6.4360833142450575,
+    "scaled_grid_diff": 4.67155755228909e-14
+   },
+   {
+    "delta": 8e-05,
+    "leading_norm": 1.0005149687195176,
+    "subleading": 6.437108993970208,
+    "expected": 6.4360833142450575,
+    "scaled_grid_diff": 1.7590941215527133e-15
+   }
+  ],
+  "h": 3.5,
+  "conv": 54.46862690830503,
+  "means": [
+   54.20508295441396,
+   54.418428528758234
+  ],
+  "standard_errors": [
+   3.5186098581860006,
+   0.020796059154610785
+  ],
+  "sampling": "16 independently scrambled Sobol blocks, each 2^15, seeds 211 ... 226. Same random coordinates between methods."
+ },
+ "0.5": {
+  "checks": [
+   {
+    "delta": 0.01,
+    "leading_norm": 1.0624935444844588,
+    "subleading": 6.249354448445876,
+    "expected": 6.153426409720027,
+    "scaled_grid_diff": 1.3980244805588612e-10
+   },
+   {
+    "delta": 0.002,
+    "leading_norm": 1.0123452540948004,
+    "subleading": 6.172627047400181,
+    "expected": 6.153426409720027,
+    "scaled_grid_diff": 6.257177571819466e-12
+   },
+   {
+    "delta": 0.0004,
+    "leading_norm": 1.0024629068725432,
+    "subleading": 6.157267181358117,
+    "expected": 6.153426409720027,
+    "scaled_grid_diff": 2.558396174105109e-13
+   },
+   {
+    "delta": 8e-05,
+    "leading_norm": 1.0004923355672135,
+    "subleading": 6.154194590168859,
+    "expected": 6.153426409720027,
+    "scaled_grid_diff": 1.0244956043755123e-14
+   }
+  ],
+  "h": 3.5,
+  "conv": 60.11234265378485,
+  "means": [
+   58.84597149375407,
+   60.09686018827098
+  ],
+  "standard_errors": [
+   4.09552624185275,
+   0.03520258911020511
+  ],
+  "sampling": "16 independently scrambled Sobol blocks, each 2^15, seeds 211 ... 226. Same random coordinates between methods."
+ },
+ "0.86": {
+  "checks": [
+   {
+    "delta": 0.01,
+    "leading_norm": 1.0552446225789973,
+    "subleading": 5.5244622578997316,
+    "expected": 5.5169435718135835,
+    "scaled_grid_diff": 1.3450243372575094e-09
+   },
+   {
+    "delta": 0.002,
+    "leading_norm": 1.0110371687464483,
+    "subleading": 5.518584373224167,
+    "expected": 5.5169435718135835,
+    "scaled_grid_diff": 2.8344158421193297e-11
+   },
+   {
+    "delta": 0.0004,
+    "leading_norm": 1.0022069109674818,
+    "subleading": 5.517277418704558,
+    "expected": 5.5169435718135835,
+    "scaled_grid_diff": 9.003567428296034e-13
+   },
+   {
+    "delta": 8e-05,
+    "leading_norm": 1.0004413608456255,
+    "subleading": 5.517010570318947,
+    "expected": 5.5169435718135835,
+    "scaled_grid_diff": 3.400499152818365e-14
+   }
+  ],
+  "h": 3.5,
+  "conv": 68.05851032446895,
+  "means": [
+   62.73673638022639,
+   67.9727670875899
+  ],
+  "standard_errors": [
+   3.7962799635938556,
+   0.0523917208962617
+  ],
+  "sampling": "16 independently scrambled Sobol blocks, each 2^15, seeds 211 ... 226. Same random coordinates between methods."
+ }
+}

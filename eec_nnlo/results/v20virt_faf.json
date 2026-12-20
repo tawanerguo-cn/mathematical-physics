@@ -1,0 +1,113 @@
+{
+ "scope": "H4 only. Born a^3 dz, stripped colours. Add to v20hard and finite RR remainder once.",
+ "z": 0.5,
+ "colors": [
+  "FFf",
+  "FAf",
+  "Fff"
+ ],
+ "runs": [
+  {
+   "source": "v20virt_fg_7_4_1.1_1.05_1.4.json",
+   "n": 7,
+   "m": 4,
+   "exponents": [
+    1.1,
+    1.05,
+    1.4
+   ],
+   "H4": [
+    84.93148810920675,
+    -224.5940732564104,
+    50.365690441144
+   ],
+   "repaired_azimuth_groups": 0
+  },
+  {
+   "source": "v20virt_fg_10_6_1.5_1.18_2.3.json",
+   "n": 10,
+   "m": 6,
+   "exponents": [
+    1.5,
+    1.18,
+    2.3
+   ],
+   "H4": [
+    78.49345030518609,
+    -221.1448154303942,
+    47.37585519541581
+   ],
+   "repaired_azimuth_groups": 0
+  },
+  {
+   "source": "v20virt_fg_14_8_1.5_1.18_2.3.json",
+   "n": 14,
+   "m": 8,
+   "exponents": [
+    1.5,
+    1.18,
+    2.3
+   ],
+   "H4": [
+    77.6179457776239,
+    -221.7056569279556,
+    46.988480379068605
+   ],
+   "repaired_azimuth_groups": 3
+  },
+  {
+   "source": "v20virt_fg_17_10_1.36_1.11_2.0.json",
+   "n": 17,
+   "m": 10,
+   "exponents": [
+    1.36,
+    1.11,
+    2.0
+   ],
+   "H4": [
+    77.29239187370055,
+    -221.9138111845528,
+    46.83967855909796
+   ],
+   "repaired_azimuth_groups": 1
+  }
+ ],
+ "H4": [
+  77.29239187370055,
+  -221.9138111845528,
+  46.83967855909796
+ ],
+ "last_difference": [
+  -0.3255539039233497,
+  -0.20815425659719722,
+  -0.14880181997064312
+ ],
+ "max_last_two_differences": [
+  0.8755045275621853,
+  0.5608414975613982,
+  0.3873748163472044
+ ],
+ "sum_cell_changes": [
+  0.4014072768627166,
+  0.22029969977759345,
+  0.1785841121558902
+ ],
+ "max_sum_last_two_cell_changes": [
+  1.1499660840276213,
+  0.6065417636919794,
+  0.5146466882631848
+ ],
+ "calibration": {
+  "Fff_reference": 46.842971717019296,
+  "Fff_delta": -0.003293157921334
+ },
+ "precision_test": {
+  "nodes": 1344,
+  "sum_abs_weighted_quad_minus_extended": [
+   1.4637896802458667e-06,
+   7.185748788939001e-07,
+   1.5665833036144585e-14
+  ]
+ },
+ "warning": "Differences are grid-stability diagnostics, not rigorous bounds or statistical errors. No extrapolation or fitting."
+}

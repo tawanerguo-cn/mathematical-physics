@@ -1,0 +1,11 @@
+{
+ "words": 781,
+ "free_ranks": [
+  2,
+  4,
+  8,
+  16
+ ],
+ "largest_distance": "[8.225642045e-63 +/- 4.95e-73]",
+ "primitive_checks": 972
+}

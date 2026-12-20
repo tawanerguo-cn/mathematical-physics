@@ -1,0 +1,73 @@
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:40: RuntimeWarning: divide by zero encountered in divide
+  n=(c-d)/np.sqrt(u)[:,None]
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/abrr_tree.py:15: RuntimeWarning: invalid value encountered in multiply
+  def dot(a,b):return np.sum(a*b*eta,axis=-1)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:86: RuntimeWarning: invalid value encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:43: RuntimeWarning: divide by zero encountered in divide
+  return 2/u*(h-t-r*x*x-s*x*y-v*y*y)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:40: RuntimeWarning: divide by zero encountered in divide
+  n=(c-d)/np.sqrt(u)[:,None]
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/abrr_tree.py:15: RuntimeWarning: invalid value encountered in multiply
+  def dot(a,b):return np.sum(a*b*eta,axis=-1)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:86: RuntimeWarning: invalid value encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:43: RuntimeWarning: divide by zero encountered in divide
+  return 2/u*(h-t-r*x*x-s*x*y-v*y*y)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:40: RuntimeWarning: divide by zero encountered in divide
+  n=(c-d)/np.sqrt(u)[:,None]
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/abrr_tree.py:15: RuntimeWarning: invalid value encountered in multiply
+  def dot(a,b):return np.sum(a*b*eta,axis=-1)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:86: RuntimeWarning: invalid value encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:43: RuntimeWarning: divide by zero encountered in divide
+  return 2/u*(h-t-r*x*x-s*x*y-v*y*y)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:40: RuntimeWarning: divide by zero encountered in divide
+  n=(c-d)/np.sqrt(u)[:,None]
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/abrr_tree.py:15: RuntimeWarning: invalid value encountered in multiply
+  def dot(a,b):return np.sum(a*b*eta,axis=-1)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:86: RuntimeWarning: invalid value encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:43: RuntimeWarning: divide by zero encountered in divide
+  return 2/u*(h-t-r*x*x-s*x*y-v*y*y)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:40: RuntimeWarning: divide by zero encountered in divide
+  n=(c-d)/np.sqrt(u)[:,None]
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/abrr_tree.py:15: RuntimeWarning: invalid value encountered in multiply
+  def dot(a,b):return np.sum(a*b*eta,axis=-1)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:86: RuntimeWarning: invalid value encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_sub.py:43: RuntimeWarning: divide by zero encountered in divide
+  return 2/u*(h-t-r*x*x-s*x*y-v*y*y)
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_local.py", line 101, in work
+    return net(fn,8,17,302211+i)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_fixed_mc.py", line 17, in net
+    if not np.all(np.isfinite(b)):raise ValueError('nonfinite event, stop without veto')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: nonfinite event, stop without veto
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_local.py", line 108, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_local.py", line 103, in run
+    with Pool(6) as pool:r=pool.map(work,range(24))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+ValueError: nonfinite event, stop without veto

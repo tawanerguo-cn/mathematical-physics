@@ -1,0 +1,50 @@
+{
+ "tensor": {
+  "b": 0.007,
+  "rows": 81,
+  "points": 2,
+  "max_relative_error": 4.729550084903167e-14
+ },
+ "toy": {
+  "values": [
+   "0",
+   "0",
+   "0",
+   "0",
+   "0",
+   "-1/60",
+   "869/3600",
+   "-546421/216000 + 17*pi**2/240"
+  ]
+ },
+ "cauchy": {
+  "b": "0.0005",
+  "num_per_point": 15,
+  "max_abs_error": {
+   "0.25": "7.1851429e-22",
+   "2.5": "1.938859e-22"
+  }
+ },
+ "reverse": {
+  "FAf": {
+   "total": 1071,
+   "omitted": 0,
+   "equal_exactly": true
+  },
+  "FFF": {
+   "total": 1974,
+   "omitted": 775,
+   "equal_exactly": true
+  },
+  "FFA": {
+   "total": 2707,
+   "omitted": 1126,
+   "equal_exactly": true
+  },
+  "FAA": {
+   "total": 3863,
+   "omitted": 1263,
+   "equal_exactly": true
+  }
+ }
+}

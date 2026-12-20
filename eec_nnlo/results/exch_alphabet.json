@@ -1,0 +1,41 @@
+{
+  "geometry": {
+    "t": "(h - 1)*(h*(1 - q) + rho*(1 - p))*(p + q - 1)/(h*(-p - q + 2)*(-q + rho*(1 - p)*(p + q - 1) + 1))",
+    "tbar": "(h*(1 - q) + rho*(1 - p)*(p + q - 1))*(-h*(p + q - 1) + 1)/(h*(-p - q + 2)*(-q + rho*(1 - p)*(p + q - 1) + 1))",
+    "D": "(1 - rho)*(h**2*(1 - q) + rho*(1 - p))*(p + q - 1)/(h*(-rho*(p + q - 1) + 1)*(-q + rho*(1 - p)*(p + q - 1) + 1))",
+    "R": "(1 - rho)*(h - rho)*(p + q - 1)*(h*(1 - q) - p + 1)/(h*(-rho*(p + q - 1) + 1)**2*(-p - q + 2))",
+    "disc": "4*s**4*(1 - p)*(1 - q)*(1 - s)*(-s*(p + q - 1) + 1)*(p + q - 1)**2/(p - s*(p + q - 1))**2"
+  },
+  "letters_h": [
+    0,
+    1,
+    "1/(p + q - 1)",
+    "-rho*(1 - p)/(1 - q)",
+    "rho*(1 - p)*(-p - q + 1)/(1 - q)",
+    "-(1 - p)/(1 - q)",
+    "rho"
+  ],
+  "letters_rho": [
+    0,
+    1,
+    "1/(p + q - 1)",
+    "-(1 - p)/(1 - q)",
+    "-(1 - q)/(1 - p)",
+    "-(1 - q)/((1 - p)*(p + q - 1))",
+    "-(1 - p)/((1 - q)*(p + q - 1))",
+    "-(1 - q)/((1 - p)*(p + q - 1)**2)"
+  ],
+  "factors_p": [
+    "p",
+    "p - 1",
+    "p**2*z - 1",
+    "p**2*z - 2*p + 1",
+    "p**2*z - 2*p*z + 1",
+    "p**2*z - 2*p*z + 2*z - 1",
+    "p**2*z - p*z + z - 1",
+    "p**2*z - p*z - p + z",
+    "p**2*z**2 - p*z - p + 1",
+    "p*z - 1"
+  ],
+  "scope": "Sufficient letters, not a minimal basis. Endpoint finite parts use a common polar cutoff."
+}

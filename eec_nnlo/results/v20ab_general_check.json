@@ -1,0 +1,120 @@
+[
+  {
+    "z": 0.01,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 7,
+    "PP_error": 1.3196766060450362e-13,
+    "SS_error": 6.511727243339747e-15,
+    "PS_error": 2.9329627166147294e-15,
+    "largest_abs_pole_change": 0.00010419995243182711,
+    "support": {
+      "unique_rays": 136,
+      "negative_terms": 164,
+      "max_order_difference": 0
+    }
+  },
+  {
+    "z": 0.05,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 7,
+    "PP_error": 1.723281526507894e-14,
+    "SS_error": 7.346910462526498e-15,
+    "PS_error": 2.056976029075118e-14,
+    "largest_abs_pole_change": 2.1388340471162337e-05,
+    "support": "results/v20ab_paramproof.json"
+  },
+  {
+    "z": 0.1,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 7,
+    "PP_error": 8.593674560126985e-15,
+    "SS_error": 3.3401195180517207e-15,
+    "PS_error": 1.294339825435303e-14,
+    "largest_abs_pole_change": 4.435384326484382e-08,
+    "support": "results/v20ab_paramproof.json"
+  },
+  {
+    "z": 0.25,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 17,
+    "PP_error": 8.522333962839924e-15,
+    "SS_error": 8.795405132903872e-16,
+    "PS_error": 1.3301050219011486e-14,
+    "largest_abs_pole_change": 2.593014691854023e-10,
+    "support": "separate angle checks"
+  },
+  {
+    "z": 0.37,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 17,
+    "PP_error": 3.062466553599156e-15,
+    "SS_error": 4.4016228368504995e-16,
+    "PS_error": 1.3331675329246417e-14,
+    "largest_abs_pole_change": 7.515357225429398e-09,
+    "support": "separate angle checks"
+  },
+  {
+    "z": 0.5,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 134,
+    "PP_error": 4.6716812792399104e-15,
+    "SS_error": 8.087847565725457e-16,
+    "PS_error": 1.7242492961796053e-14,
+    "largest_abs_pole_change": 3.490541189421492e-12,
+    "support": "half-angle reference"
+  },
+  {
+    "z": 0.75,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 17,
+    "PP_error": 2.1838785934948453e-15,
+    "SS_error": 5.427801399104752e-16,
+    "PS_error": 1.353146386372132e-14,
+    "largest_abs_pole_change": 9.33483335074925e-09,
+    "support": "separate angle checks"
+  },
+  {
+    "z": 0.9,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 7,
+    "PP_error": 7.643779083253998e-15,
+    "SS_error": 5.258971777463825e-16,
+    "PS_error": 2.4728400591868103e-14,
+    "largest_abs_pole_change": 9.12700690136603e-07,
+    "support": "results/v20ab_paramproof.json"
+  },
+  {
+    "z": 0.95,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 7,
+    "PP_error": 8.751514929092085e-15,
+    "SS_error": 8.554944601954388e-16,
+    "PS_error": 2.313869037193514e-14,
+    "largest_abs_pole_change": 1.6230122071192454e-05,
+    "support": "results/v20ab_paramproof.json"
+  },
+  {
+    "z": 0.99,
+    "PP_charts": 36,
+    "SS_charts": 40,
+    "PS_charts": 7,
+    "PP_error": 2.1144916878377566e-14,
+    "SS_error": 5.0859956080997826e-15,
+    "PS_error": 3.5526592440823766e-15,
+    "largest_abs_pole_change": 0.0017125377471529646,
+    "support": {
+      "unique_rays": 136,
+      "negative_terms": 164,
+      "max_order_difference": 0
+    }
+  }
+]

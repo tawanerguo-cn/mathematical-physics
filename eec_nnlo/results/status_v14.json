@@ -1,0 +1,13 @@
+{
+ "version":14,"complete":false,"C_point":null,
+ "scheme":"Born CDR dz alpha_s/(2pi) mu=Q","open_interval_complete":["Fff"],
+ "RR":{"single":"v13lift","triple_layer":"v14triple, v14spin, t<S^2 internal spectator",
+       "nested_collinear":"v14weld, mixed identity + disjoint regular identity, v14shift finite extension",
+       "soft_collinear":"v14mixed, v14strip, v14fraction, v14direction, v14base. Sequential four-dimensional FP, missing CDR matching",
+       "wide_angle_double_soft":"v14soft, v14softradial, fixed directions only","finite_remainder":null},
+ "RV":{"finite_remainder":null},"VV":{"conversion":"v13scheme and v13series"},
+ "Cpar":{"physical_estimate":null,"external_gap_resolved":false,"hard_log_cancelled_in_group":true,"projection_only":"v14a"},
+ "finite_angle":"v14wall: independent J_D/u^2, whole Dalitz; analytic through double pole, numerical single and constant",
+ "unresolved":["restore simultaneous soft/collinear endpoints with mapped minimum and avoid duplicate projections","integrate finite RR and RV in common scheme","single-face and regular two-sphere terms","C parameter other histories, wide soft, physical pole, D5","singlet and endpoints","full independent validation"],
+ "next":"python src/v14strip.py && python src/v14fraction.py && python src/v14direction.py && python src/v14base.py"
+}

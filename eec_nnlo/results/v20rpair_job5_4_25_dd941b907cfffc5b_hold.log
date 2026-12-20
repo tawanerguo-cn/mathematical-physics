@@ -1,0 +1,17 @@
+d=5 projected in 32943 at 3.605
+d=5 projected to 0 logarithmic forms after 227859 total steps at 4.189
+d=5 projected in 37588 at 10.088
+d=5 projected to 0 logarithmic forms after 443059 total steps at 10.635
+4 n=5 records 4567 candidates 2201910 written 1007533
+0:0 reducing 0 at 28.376
+ -> 0 after 0 steps at 28.377
+0:1 reducing 0 at 28.377
+ -> 0 after 0 steps at 28.377
+d=5 projected in 21005 at 28.378
+d=5 projected to 42 logarithmic forms after 476258 total steps at 28.444
+1:0 reducing 42 at 28.444
+ -> 71 after 113 steps at 28.445
+1:1 reducing 71 at 28.445
+ -> 35 after 87 steps at 28.445
+1:2 reducing 35 at 28.446
+ -> 19 after 34 steps at 28.452

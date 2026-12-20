@@ -1,0 +1,48 @@
+{
+ "version": 8,
+ "complete": false,
+ "open_interval_complete": [
+  "Fff"
+ ],
+ "scheme": "Born, CDR, dz, alpha_s/(2pi), Q=mu",
+ "table": "v8b.csv",
+ "C_point": null,
+ "probe": "signed windows and true I0",
+ "Cpar": {
+  "estimate": 3479.600764713399,
+  "stat_only": 60.11941372834179,
+  "cut": {
+   "A4": 1e-08,
+   "A5": 1e-10,
+   "B4": 1e-08,
+   "B5": 1e-08,
+   "D5": 1e-08
+  }
+ },
+ "analytic_RR": {
+  "outer_unintegrated": [
+   "T",
+   "r1",
+   "r2",
+   "q1",
+   "q2"
+  ],
+  "inner": [
+   "v",
+   "y",
+   "t"
+  ],
+  "constant": "conditional elliptic iterated integrals",
+  "eps1": "sample only",
+  "projection": "v8split.json",
+  "weights": "v8weights.json.gz"
+ },
+ "subtractions": {
+  "v8dcangle.json": "unpartitioned extension, do not add",
+  "v8corner.json": "soft-collinear on hard compact set",
+  "v8ds.json": "direction window retained"
+ },
+ "bare_PP": "v8six_join.json",
+ "next_command": "bash tests/resume.sh",
+ "priority": "overlap of double soft and (double, triple) collinear with common measurement"
+}

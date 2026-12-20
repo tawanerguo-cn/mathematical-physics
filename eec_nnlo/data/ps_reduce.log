@@ -1,0 +1,10 @@
+pure basis 91 582
+a-reduction 0 4
+w-reduction 0 32 4
+elapsed 0.22481274604797363
+a-reduction 1 15
+w-reduction 1 130 32
+elapsed 0.6267309188842773
+a-reduction 2 49
+w-reduction 2 465 151
+elapsed 2.151120901107788

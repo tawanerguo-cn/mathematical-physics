@@ -1,0 +1,26 @@
+{
+  "source": "results/v9factor.json, e=-b",
+  "full_permutation_symmetry": true,
+  "pre_angular_identity": [
+    "qFF",
+    "qFA",
+    "qFf",
+    "gAA",
+    "gAf",
+    "gFf"
+  ],
+  "post_angular_rational_identities": 18,
+  "Fuchs": {
+    "bJ": [
+      "1",
+      "0",
+      "-pi**2/6",
+      "-2*zeta(3)",
+      "79*pi**4/360",
+      "-94*zeta(5) + 5*pi**2*zeta(3)/3"
+    ],
+    "boundary": "exact through b^5",
+    "eigen0": "2^5,3^2,4^5",
+    "eigen1": "0^6,2^3,4^3"
+  }
+}

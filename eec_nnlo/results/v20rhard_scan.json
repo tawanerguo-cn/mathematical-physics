@@ -1,0 +1,14142 @@
+{
+ "scope": "Taylor coefficients in the ordinary x->0 region at fixed b, all powers n",
+ "method": "singleton Dirichlet, scale all parameters by R and extract common H; 3 energy gauges",
+ "caps": {
+  "max_roots": 6,
+  "max_support": 16
+ },
+ "summary": {
+  "MZV": {
+   "groups": 342,
+   "records": 645195
+  },
+  "scaleless": {
+   "groups": 132,
+   "records": 257849
+  },
+  "unresolved": {
+   "groups": 23,
+   "records": 62293
+  }
+ },
+ "rows": {
+  "1": {
+   "masks": [
+    3,
+    3,
+    7,
+    7,
+    15,
+    23
+   ],
+   "count": 1105,
+   "kind": "scaleless"
+  },
+  "2": {
+   "masks": [
+    3,
+    3,
+    7,
+    7,
+    15,
+    24
+   ],
+   "count": 785,
+   "kind": "scaleless"
+  },
+  "5": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    15,
+    20
+   ],
+   "count": 1637,
+   "kind": "scaleless"
+  },
+  "6": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    15,
+    23
+   ],
+   "count": 1443,
+   "kind": "scaleless"
+  },
+  "7": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    20,
+    23
+   ],
+   "count": 2020,
+   "kind": "scaleless"
+  },
+  "8": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    20,
+    24
+   ],
+   "count": 1439,
+   "kind": "scaleless"
+  },
+  "9": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    23,
+    27
+   ],
+   "count": 2327,
+   "kind": "scaleless"
+  },
+  "11": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    15,
+    23
+   ],
+   "count": 1653,
+   "kind": "scaleless"
+  },
+  "12": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    15,
+    24
+   ],
+   "count": 1536,
+   "kind": "scaleless"
+  },
+  "13": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    15,
+    28
+   ],
+   "count": 449,
+   "kind": "scaleless"
+  },
+  "14": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    23,
+    28
+   ],
+   "count": 540,
+   "kind": "scaleless"
+  },
+  "15": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    24,
+    28
+   ],
+   "count": 357,
+   "kind": "scaleless"
+  },
+  "16": {
+   "masks": [
+    3,
+    3,
+    7,
+    15,
+    24,
+    27
+   ],
+   "count": 1146,
+   "kind": "scaleless"
+  },
+  "17": {
+   "masks": [
+    3,
+    3,
+    7,
+    15,
+    24,
+    28
+   ],
+   "count": 292,
+   "kind": "scaleless"
+  },
+  "18": {
+   "masks": [
+    3,
+    3,
+    7,
+    24,
+    24,
+    27
+   ],
+   "count": 276,
+   "kind": "scaleless"
+  },
+  "19": {
+   "masks": [
+    3,
+    3,
+    7,
+    24,
+    24,
+    28
+   ],
+   "count": 63,
+   "kind": "scaleless"
+  },
+  "21": {
+   "masks": [
+    3,
+    3,
+    12,
+    12,
+    15,
+    28
+   ],
+   "count": 276,
+   "kind": "scaleless"
+  },
+  "23": {
+   "masks": [
+    3,
+    3,
+    12,
+    15,
+    20,
+    23
+   ],
+   "count": 2052,
+   "kind": "scaleless"
+  },
+  "24": {
+   "masks": [
+    3,
+    3,
+    12,
+    15,
+    20,
+    28
+   ],
+   "count": 319,
+   "kind": "scaleless"
+  },
+  "27": {
+   "masks": [
+    3,
+    5,
+    7,
+    7,
+    15,
+    23
+   ],
+   "count": 1470,
+   "kind": "scaleless"
+  },
+  "28": {
+   "masks": [
+    3,
+    5,
+    7,
+    7,
+    15,
+    24
+   ],
+   "count": 662,
+   "kind": "scaleless"
+  },
+  "31": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    21
+   ],
+   "count": 2543,
+   "kind": "scaleless"
+  },
+  "32": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    23
+   ],
+   "count": 2450,
+   "kind": "scaleless"
+  },
+  "33": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    24
+   ],
+   "count": 2115,
+   "kind": "scaleless"
+  },
+  "34": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    26
+   ],
+   "count": 2210,
+   "kind": "scaleless"
+  },
+  "35": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    21,
+    23
+   ],
+   "count": 2759,
+   "kind": "scaleless"
+  },
+  "36": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    21,
+    24
+   ],
+   "count": 2505,
+   "kind": "scaleless"
+  },
+  "37": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    23,
+    26
+   ],
+   "count": 2740,
+   "kind": "scaleless"
+  },
+  "38": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    24,
+    26
+   ],
+   "count": 1698,
+   "kind": "scaleless"
+  },
+  "40": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    20
+   ],
+   "count": 2759,
+   "kind": "scaleless"
+  },
+  "41": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    23
+   ],
+   "count": 2491,
+   "kind": "scaleless"
+  },
+  "42": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    24
+   ],
+   "count": 2390,
+   "kind": "scaleless"
+  },
+  "43": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    27
+   ],
+   "count": 2166,
+   "kind": "scaleless"
+  },
+  "44": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    20,
+    23
+   ],
+   "count": 2543,
+   "kind": "scaleless"
+  },
+  "45": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    20,
+    24
+   ],
+   "count": 2505,
+   "kind": "scaleless"
+  },
+  "46": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    23,
+    27
+   ],
+   "count": 2918,
+   "kind": "scaleless"
+  },
+  "47": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    24,
+    27
+   ],
+   "count": 2337,
+   "kind": "scaleless"
+  },
+  "49": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    15,
+    23
+   ],
+   "count": 2450,
+   "kind": "scaleless"
+  },
+  "50": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    15,
+    24
+   ],
+   "count": 2115,
+   "kind": "scaleless"
+  },
+  "51": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    15,
+    28
+   ],
+   "count": 2210,
+   "kind": "scaleless"
+  },
+  "52": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    23,
+    28
+   ],
+   "count": 2740,
+   "kind": "scaleless"
+  },
+  "53": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    24,
+    28
+   ],
+   "count": 1698,
+   "kind": "scaleless"
+  },
+  "55": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    15,
+    23
+   ],
+   "count": 2491,
+   "kind": "scaleless"
+  },
+  "56": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    15,
+    24
+   ],
+   "count": 2390,
+   "kind": "scaleless"
+  },
+  "57": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    15,
+    29
+   ],
+   "count": 2166,
+   "kind": "scaleless"
+  },
+  "58": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    23,
+    29
+   ],
+   "count": 2918,
+   "kind": "scaleless"
+  },
+  "59": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    24,
+    29
+   ],
+   "count": 2337,
+   "kind": "scaleless"
+  },
+  "60": {
+   "masks": [
+    3,
+    5,
+    7,
+    15,
+    24,
+    26
+   ],
+   "count": 1640,
+   "kind": "scaleless"
+  },
+  "61": {
+   "masks": [
+    3,
+    5,
+    7,
+    15,
+    24,
+    27
+   ],
+   "count": 1471,
+   "kind": "scaleless"
+  },
+  "62": {
+   "masks": [
+    3,
+    5,
+    7,
+    15,
+    24,
+    28
+   ],
+   "count": 1640,
+   "kind": "scaleless"
+  },
+  "63": {
+   "masks": [
+    3,
+    5,
+    7,
+    15,
+    24,
+    29
+   ],
+   "count": 1471,
+   "kind": "scaleless"
+  },
+  "64": {
+   "masks": [
+    3,
+    5,
+    7,
+    24,
+    24,
+    26
+   ],
+   "count": 357,
+   "kind": "scaleless"
+  },
+  "65": {
+   "masks": [
+    3,
+    5,
+    7,
+    24,
+    24,
+    27
+   ],
+   "count": 319,
+   "kind": "scaleless"
+  },
+  "66": {
+   "masks": [
+    3,
+    5,
+    7,
+    24,
+    24,
+    28
+   ],
+   "count": 357,
+   "kind": "scaleless"
+  },
+  "67": {
+   "masks": [
+    3,
+    5,
+    7,
+    24,
+    24,
+    29
+   ],
+   "count": 319,
+   "kind": "scaleless"
+  },
+  "69": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    15,
+    19
+   ],
+   "count": 1560,
+   "kind": "scaleless"
+  },
+  "70": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    15,
+    21
+   ],
+   "count": 1560,
+   "kind": "scaleless"
+  },
+  "71": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    15,
+    28
+   ],
+   "count": 1266,
+   "kind": "scaleless"
+  },
+  "72": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    19,
+    21
+   ],
+   "count": 2730,
+   "kind": "scaleless"
+  },
+  "73": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    21,
+    28
+   ],
+   "count": 2730,
+   "kind": "scaleless"
+  },
+  "74": {
+   "masks": [
+    3,
+    5,
+    10,
+    15,
+    19,
+    23
+   ],
+   "count": 2628,
+   "kind": "scaleless"
+  },
+  "75": {
+   "masks": [
+    3,
+    5,
+    10,
+    15,
+    20,
+    23
+   ],
+   "count": 2838,
+   "kind": "scaleless"
+  },
+  "76": {
+   "masks": [
+    3,
+    5,
+    10,
+    15,
+    20,
+    28
+   ],
+   "count": 3157,
+   "kind": "scaleless"
+  },
+  "77": {
+   "masks": [
+    3,
+    5,
+    10,
+    19,
+    21,
+    23
+   ],
+   "count": 2250,
+   "kind": "scaleless"
+  },
+  "78": {
+   "masks": [
+    3,
+    5,
+    10,
+    19,
+    21,
+    27
+   ],
+   "count": 2883,
+   "kind": "scaleless"
+  },
+  "79": {
+   "masks": [
+    3,
+    5,
+    10,
+    20,
+    21,
+    23
+   ],
+   "count": 2115,
+   "kind": "scaleless"
+  },
+  "80": {
+   "masks": [
+    3,
+    5,
+    10,
+    20,
+    21,
+    28
+   ],
+   "count": 2505,
+   "kind": "scaleless"
+  },
+  "81": {
+   "masks": [
+    3,
+    5,
+    10,
+    20,
+    23,
+    26
+   ],
+   "count": 3157,
+   "kind": "scaleless"
+  },
+  "82": {
+   "masks": [
+    3,
+    5,
+    10,
+    20,
+    26,
+    28
+   ],
+   "count": 3220,
+   "kind": "scaleless"
+  },
+  "84": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    15,
+    20
+   ],
+   "count": 2250,
+   "kind": "scaleless"
+  },
+  "85": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    15,
+    27
+   ],
+   "count": 2103,
+   "kind": "scaleless"
+  },
+  "86": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    15,
+    29
+   ],
+   "count": 2103,
+   "kind": "scaleless"
+  },
+  "87": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    20,
+    29
+   ],
+   "count": 2883,
+   "kind": "scaleless"
+  },
+  "88": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    27,
+    29
+   ],
+   "count": 3384,
+   "kind": "scaleless"
+  },
+  "89": {
+   "masks": [
+    3,
+    5,
+    11,
+    15,
+    21,
+    23
+   ],
+   "count": 3123,
+   "kind": "scaleless"
+  },
+  "90": {
+   "masks": [
+    3,
+    5,
+    11,
+    15,
+    21,
+    29
+   ],
+   "count": 3391,
+   "kind": "scaleless"
+  },
+  "91": {
+   "masks": [
+    3,
+    5,
+    11,
+    15,
+    24,
+    26
+   ],
+   "count": 3496,
+   "kind": "scaleless"
+  },
+  "92": {
+   "masks": [
+    3,
+    5,
+    11,
+    15,
+    24,
+    29
+   ],
+   "count": 3206,
+   "kind": "scaleless"
+  },
+  "93": {
+   "masks": [
+    3,
+    5,
+    11,
+    20,
+    21,
+    23
+   ],
+   "count": 2210,
+   "kind": "scaleless"
+  },
+  "94": {
+   "masks": [
+    3,
+    5,
+    11,
+    20,
+    21,
+    29
+   ],
+   "count": 2740,
+   "kind": "scaleless"
+  },
+  "95": {
+   "masks": [
+    3,
+    5,
+    11,
+    20,
+    24,
+    26
+   ],
+   "count": 3220,
+   "kind": "scaleless"
+  },
+  "96": {
+   "masks": [
+    3,
+    5,
+    11,
+    20,
+    24,
+    29
+   ],
+   "count": 3157,
+   "kind": "scaleless"
+  },
+  "97": {
+   "masks": [
+    3,
+    5,
+    11,
+    21,
+    23,
+    27
+   ],
+   "count": 3391,
+   "kind": "scaleless"
+  },
+  "98": {
+   "masks": [
+    3,
+    5,
+    11,
+    21,
+    27,
+    29
+   ],
+   "count": 3870,
+   "kind": "scaleless"
+  },
+  "99": {
+   "masks": [
+    3,
+    5,
+    11,
+    24,
+    26,
+    27
+   ],
+   "count": 2712,
+   "kind": "scaleless"
+  },
+  "100": {
+   "masks": [
+    3,
+    5,
+    11,
+    24,
+    27,
+    29
+   ],
+   "count": 2986,
+   "kind": "scaleless"
+  },
+  "102": {
+   "masks": [
+    3,
+    5,
+    12,
+    13,
+    15,
+    28
+   ],
+   "count": 2543,
+   "kind": "scaleless"
+  },
+  "103": {
+   "masks": [
+    3,
+    5,
+    12,
+    13,
+    15,
+    29
+   ],
+   "count": 2450,
+   "kind": "scaleless"
+  },
+  "105": {
+   "masks": [
+    3,
+    5,
+    12,
+    15,
+    21,
+    23
+   ],
+   "count": 2628,
+   "kind": "scaleless"
+  },
+  "106": {
+   "masks": [
+    3,
+    5,
+    12,
+    15,
+    21,
+    29
+   ],
+   "count": 2628,
+   "kind": "scaleless"
+  },
+  "107": {
+   "masks": [
+    3,
+    5,
+    12,
+    15,
+    24,
+    26
+   ],
+   "count": 3157,
+   "kind": "scaleless"
+  },
+  "108": {
+   "masks": [
+    3,
+    5,
+    12,
+    15,
+    24,
+    29
+   ],
+   "count": 2838,
+   "kind": "scaleless"
+  },
+  "109": {
+   "masks": [
+    3,
+    5,
+    12,
+    21,
+    23,
+    28
+   ],
+   "count": 2883,
+   "kind": "scaleless"
+  },
+  "111": {
+   "masks": [
+    3,
+    5,
+    12,
+    24,
+    26,
+    28
+   ],
+   "count": 2505,
+   "kind": "scaleless"
+  },
+  "113": {
+   "masks": [
+    3,
+    5,
+    13,
+    15,
+    24,
+    27
+   ],
+   "count": 3206,
+   "kind": "scaleless"
+  },
+  "114": {
+   "masks": [
+    3,
+    5,
+    13,
+    15,
+    24,
+    28
+   ],
+   "count": 3496,
+   "kind": "scaleless"
+  },
+  "115": {
+   "masks": [
+    3,
+    5,
+    13,
+    24,
+    27,
+    29
+   ],
+   "count": 2986,
+   "kind": "scaleless"
+  },
+  "117": {
+   "masks": [
+    3,
+    5,
+    24,
+    24,
+    26,
+    27
+   ],
+   "count": 1536,
+   "kind": "scaleless"
+  },
+  "118": {
+   "masks": [
+    3,
+    5,
+    24,
+    24,
+    26,
+    28
+   ],
+   "count": 1439,
+   "kind": "scaleless"
+  },
+  "119": {
+   "masks": [
+    3,
+    5,
+    24,
+    24,
+    27,
+    29
+   ],
+   "count": 2052,
+   "kind": "scaleless"
+  },
+  "122": {
+   "masks": [
+    3,
+    7,
+    7,
+    15,
+    23
+   ],
+   "count": 212,
+   "kind": "scaleless"
+  },
+  "124": {
+   "masks": [
+    3,
+    7,
+    11,
+    15,
+    20
+   ],
+   "count": 167,
+   "kind": "scaleless"
+  },
+  "125": {
+   "masks": [
+    3,
+    7,
+    11,
+    15,
+    23
+   ],
+   "count": 174,
+   "kind": "scaleless"
+  },
+  "126": {
+   "masks": [
+    3,
+    7,
+    11,
+    20,
+    23
+   ],
+   "count": 143,
+   "kind": "scaleless"
+  },
+  "128": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    15,
+    23
+   ],
+   "count": 2714,
+   "kind": "scaleless"
+  },
+  "129": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    15,
+    24
+   ],
+   "count": 2712,
+   "kind": "scaleless"
+  },
+  "130": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    15,
+    29
+   ],
+   "count": 2714,
+   "kind": "scaleless"
+  },
+  "131": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    23,
+    29
+   ],
+   "count": 4027,
+   "kind": "scaleless"
+  },
+  "132": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    24,
+    29
+   ],
+   "count": 3496,
+   "kind": "scaleless"
+  },
+  "134": {
+   "masks": [
+    3,
+    7,
+    12,
+    15,
+    23
+   ],
+   "count": 202,
+   "kind": "scaleless"
+  },
+  "135": {
+   "masks": [
+    3,
+    7,
+    12,
+    15,
+    28,
+    29
+   ],
+   "count": 1779,
+   "kind": "scaleless"
+  },
+  "136": {
+   "masks": [
+    3,
+    7,
+    12,
+    23,
+    28,
+    29
+   ],
+   "count": 2206,
+   "kind": "scaleless"
+  },
+  "137": {
+   "masks": [
+    3,
+    7,
+    12,
+    24,
+    28,
+    29
+   ],
+   "count": 1640,
+   "kind": "scaleless"
+  },
+  "139": {
+   "masks": [
+    3,
+    7,
+    13,
+    15,
+    24
+   ],
+   "count": 196,
+   "kind": "scaleless"
+  },
+  "140": {
+   "masks": [
+    3,
+    7,
+    13,
+    15,
+    29
+   ],
+   "count": 242,
+   "kind": "scaleless"
+  },
+  "141": {
+   "masks": [
+    3,
+    7,
+    13,
+    24,
+    29
+   ],
+   "count": 212,
+   "kind": "scaleless"
+  },
+  "142": {
+   "masks": [
+    3,
+    7,
+    15,
+    24,
+    25,
+    27
+   ],
+   "count": 1779,
+   "kind": "scaleless"
+  },
+  "143": {
+   "masks": [
+    3,
+    7,
+    15,
+    24,
+    25,
+    29
+   ],
+   "count": 2206,
+   "kind": "scaleless"
+  },
+  "144": {
+   "masks": [
+    3,
+    7,
+    15,
+    24,
+    28,
+    29
+   ],
+   "count": 1135,
+   "kind": "scaleless"
+  },
+  "145": {
+   "masks": [
+    3,
+    7,
+    24,
+    24,
+    25,
+    27
+   ],
+   "count": 449,
+   "kind": "scaleless"
+  },
+  "146": {
+   "masks": [
+    3,
+    7,
+    24,
+    24,
+    25,
+    29
+   ],
+   "count": 540,
+   "kind": "scaleless"
+  },
+  "147": {
+   "masks": [
+    3,
+    7,
+    24,
+    24,
+    28,
+    29
+   ],
+   "count": 292,
+   "kind": "scaleless"
+  },
+  "149": {
+   "masks": [
+    3,
+    12,
+    12,
+    13,
+    15,
+    28
+   ],
+   "count": 2020,
+   "kind": "scaleless"
+  },
+  "150": {
+   "masks": [
+    3,
+    12,
+    12,
+    13,
+    15,
+    29
+   ],
+   "count": 1653,
+   "kind": "scaleless"
+  },
+  "152": {
+   "masks": [
+    3,
+    12,
+    12,
+    15,
+    28,
+    29
+   ],
+   "count": 1146,
+   "kind": "scaleless"
+  },
+  "155": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    20,
+    23
+   ],
+   "count": 2986,
+   "kind": "scaleless"
+  },
+  "156": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    20,
+    28
+   ],
+   "count": 2337,
+   "kind": "scaleless"
+  },
+  "157": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    28
+   ],
+   "count": 143,
+   "kind": "scaleless"
+  },
+  "158": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    29
+   ],
+   "count": 202,
+   "kind": "scaleless"
+  },
+  "159": {
+   "masks": [
+    3,
+    12,
+    13,
+    20,
+    23,
+    29
+   ],
+   "count": 3206,
+   "kind": "scaleless"
+  },
+  "162": {
+   "masks": [
+    3,
+    12,
+    15,
+    20,
+    28,
+    29
+   ],
+   "count": 1471,
+   "kind": "scaleless"
+  },
+  "164": {
+   "masks": [
+    3,
+    12,
+    21,
+    23,
+    28
+   ],
+   "count": 212,
+   "kind": "scaleless"
+  },
+  "167": {
+   "masks": [
+    5,
+    5,
+    7,
+    7,
+    15,
+    23
+   ],
+   "count": 1160,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "168": {
+   "masks": [
+    5,
+    5,
+    7,
+    7,
+    15,
+    24
+   ],
+   "count": 779,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 31
+   }
+  },
+  "171": {
+   "masks": [
+    5,
+    5,
+    7,
+    10,
+    15,
+    21
+   ],
+   "count": 2020,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 13
+   }
+  },
+  "172": {
+   "masks": [
+    5,
+    5,
+    7,
+    10,
+    15,
+    23
+   ],
+   "count": 1809,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "173": {
+   "masks": [
+    5,
+    5,
+    7,
+    10,
+    15,
+    24
+   ],
+   "count": 1567,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 31
+   }
+  },
+  "174": {
+   "masks": [
+    5,
+    5,
+    7,
+    10,
+    15,
+    26
+   ],
+   "count": 619,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 13
+   }
+  },
+  "175": {
+   "masks": [
+    5,
+    5,
+    7,
+    10,
+    21,
+    23
+   ],
+   "count": 1549,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 5,
+    "sign": 10
+   }
+  },
+  "176": {
+   "masks": [
+    5,
+    5,
+    7,
+    10,
+    21,
+    24
+   ],
+   "count": 1552,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 6,
+    "sign": 25
+   }
+  },
+  "177": {
+   "masks": [
+    5,
+    5,
+    7,
+    10,
+    23,
+    26
+   ],
+   "count": 690,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 10,
+    "sign": 15
+   }
+  },
+  "178": {
+   "masks": [
+    5,
+    5,
+    7,
+    10,
+    24,
+    26
+   ],
+   "count": 522,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 15,
+    "roots": 4
+   }
+  },
+  "180": {
+   "masks": [
+    5,
+    5,
+    7,
+    13,
+    15,
+    23
+   ],
+   "count": 1587,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 24,
+    "sign": 23
+   }
+  },
+  "181": {
+   "masks": [
+    5,
+    5,
+    7,
+    13,
+    15,
+    24
+   ],
+   "count": 1549,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 39
+   }
+  },
+  "182": {
+   "masks": [
+    5,
+    5,
+    7,
+    13,
+    15,
+    29
+   ],
+   "count": 1587,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 49,
+    "roots": 18
+   }
+  },
+  "183": {
+   "masks": [
+    5,
+    5,
+    7,
+    13,
+    23,
+    29
+   ],
+   "count": 2474,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 32,
+    "sign": 12
+   }
+  },
+  "184": {
+   "masks": [
+    5,
+    5,
+    7,
+    13,
+    24,
+    29
+   ],
+   "count": 2020,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 33,
+    "sign": 79
+   }
+  },
+  "185": {
+   "masks": [
+    5,
+    5,
+    7,
+    15,
+    24,
+    26
+   ],
+   "count": 405,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 17,
+    "sign": 38
+   }
+  },
+  "186": {
+   "masks": [
+    5,
+    5,
+    7,
+    15,
+    24,
+    29
+   ],
+   "count": 1146,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 9,
+    "sign": 69
+   }
+  },
+  "187": {
+   "masks": [
+    5,
+    5,
+    7,
+    24,
+    24,
+    26
+   ],
+   "count": 94,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 15,
+    "roots": 4
+   }
+  },
+  "188": {
+   "masks": [
+    5,
+    5,
+    7,
+    24,
+    24,
+    29
+   ],
+   "count": 276,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 14,
+    "roots": 2
+   }
+  },
+  "190": {
+   "masks": [
+    5,
+    5,
+    10,
+    10,
+    15,
+    21
+   ],
+   "count": 419,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 11,
+    "roots": 1
+   }
+  },
+  "192": {
+   "masks": [
+    5,
+    5,
+    10,
+    10,
+    21,
+    26
+   ],
+   "count": 130,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 10
+   }
+  },
+  "194": {
+   "masks": [
+    5,
+    5,
+    10,
+    13,
+    15,
+    18
+   ],
+   "count": 1567,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 4
+   }
+  },
+  "195": {
+   "masks": [
+    5,
+    5,
+    10,
+    13,
+    15,
+    21
+   ],
+   "count": 2020,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 8,
+    "sign": 10,
+    "nonlinear": 2
+   }
+  },
+  "196": {
+   "masks": [
+    5,
+    5,
+    10,
+    13,
+    15,
+    26
+   ],
+   "count": 619,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 8,
+    "sign": 11
+   }
+  },
+  "197": {
+   "masks": [
+    5,
+    5,
+    10,
+    13,
+    15,
+    29
+   ],
+   "count": 1809,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "198": {
+   "masks": [
+    5,
+    5,
+    10,
+    13,
+    18,
+    21
+   ],
+   "count": 1552,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 13
+   }
+  },
+  "199": {
+   "masks": [
+    5,
+    5,
+    10,
+    13,
+    18,
+    26
+   ],
+   "count": 522,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 12
+   }
+  },
+  "200": {
+   "masks": [
+    5,
+    5,
+    10,
+    13,
+    21,
+    29
+   ],
+   "count": 1549,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 46
+   }
+  },
+  "201": {
+   "masks": [
+    5,
+    5,
+    10,
+    13,
+    26,
+    29
+   ],
+   "count": 690,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 27,
+    "roots": 4
+   }
+  },
+  "202": {
+   "masks": [
+    5,
+    5,
+    10,
+    15,
+    18,
+    23
+   ],
+   "count": 2148,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 13
+   }
+  },
+  "203": {
+   "masks": [
+    5,
+    5,
+    10,
+    15,
+    18,
+    26
+   ],
+   "count": 505,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 11,
+    "roots": 1
+   }
+  },
+  "204": {
+   "masks": [
+    5,
+    5,
+    10,
+    15,
+    21,
+    23
+   ],
+   "count": 1146,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 12
+   }
+  },
+  "205": {
+   "masks": [
+    5,
+    5,
+    10,
+    15,
+    21,
+    29
+   ],
+   "count": 1146,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 9,
+    "sign": 16
+   }
+  },
+  "206": {
+   "masks": [
+    5,
+    5,
+    10,
+    15,
+    24,
+    26
+   ],
+   "count": 505,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 15,
+    "roots": 3,
+    "nonlinear": 2
+   }
+  },
+  "207": {
+   "masks": [
+    5,
+    5,
+    10,
+    15,
+    24,
+    29
+   ],
+   "count": 2148,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26
+   }
+  },
+  "209": {
+   "masks": [
+    5,
+    5,
+    10,
+    21,
+    21,
+    23
+   ],
+   "count": 779,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 2
+   }
+  },
+  "210": {
+   "masks": [
+    5,
+    5,
+    10,
+    21,
+    21,
+    29
+   ],
+   "count": 779,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {}
+  },
+  "211": {
+   "masks": [
+    5,
+    5,
+    10,
+    21,
+    23,
+    26
+   ],
+   "count": 405,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 16
+   }
+  },
+  "212": {
+   "masks": [
+    5,
+    5,
+    10,
+    21,
+    24,
+    26
+   ],
+   "count": 522,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 32,
+    "roots": 1
+   }
+  },
+  "213": {
+   "masks": [
+    5,
+    5,
+    10,
+    21,
+    24,
+    29
+   ],
+   "count": 1567,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 32
+   }
+  },
+  "214": {
+   "masks": [
+    5,
+    5,
+    10,
+    21,
+    26,
+    29
+   ],
+   "count": 405,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 31
+   }
+  },
+  "216": {
+   "masks": [
+    5,
+    5,
+    10,
+    24,
+    26,
+    29
+   ],
+   "count": 505,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 12
+   }
+  },
+  "218": {
+   "masks": [
+    5,
+    5,
+    13,
+    13,
+    15,
+    29
+   ],
+   "count": 1160,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "220": {
+   "masks": [
+    5,
+    5,
+    13,
+    15,
+    21,
+    23
+   ],
+   "count": 2474,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 21,
+    "sign": 12
+   }
+  },
+  "221": {
+   "masks": [
+    5,
+    5,
+    13,
+    15,
+    21,
+    29
+   ],
+   "count": 1587,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 38,
+    "nonlinear": 3
+   }
+  },
+  "222": {
+   "masks": [
+    5,
+    5,
+    13,
+    15,
+    24,
+    26
+   ],
+   "count": 690,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 22,
+    "sign": 23,
+    "size": 1
+   }
+  },
+  "223": {
+   "masks": [
+    5,
+    5,
+    13,
+    15,
+    24,
+    29
+   ],
+   "count": 1809,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 60,
+    "roots": 8
+   }
+  },
+  "225": {
+   "masks": [
+    5,
+    5,
+    13,
+    24,
+    26,
+    29
+   ],
+   "count": 619,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 78,
+    "roots": 21
+   }
+  },
+  "228": {
+   "masks": [
+    5,
+    5,
+    24,
+    24,
+    26,
+    29
+   ],
+   "count": 419,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 12
+   }
+  },
+  "231": {
+   "masks": [
+    5,
+    6,
+    7,
+    7,
+    15,
+    23
+   ],
+   "count": 1442,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "232": {
+   "masks": [
+    5,
+    6,
+    7,
+    7,
+    15,
+    24
+   ],
+   "count": 589,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 31
+   }
+  },
+  "235": {
+   "masks": [
+    5,
+    6,
+    7,
+    9,
+    15,
+    22
+   ],
+   "count": 2543,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 13
+   }
+  },
+  "236": {
+   "masks": [
+    5,
+    6,
+    7,
+    9,
+    15,
+    23
+   ],
+   "count": 2450,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "237": {
+   "masks": [
+    5,
+    6,
+    7,
+    9,
+    15,
+    24
+   ],
+   "count": 2115,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 31
+   }
+  },
+  "238": {
+   "masks": [
+    5,
+    6,
+    7,
+    9,
+    15,
+    25
+   ],
+   "count": 2210,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 13
+   }
+  },
+  "239": {
+   "masks": [
+    5,
+    6,
+    7,
+    9,
+    22,
+    23
+   ],
+   "count": 2759,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 5,
+    "sign": 10
+   }
+  },
+  "240": {
+   "masks": [
+    5,
+    6,
+    7,
+    9,
+    22,
+    24
+   ],
+   "count": 2505,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 6,
+    "sign": 25
+   }
+  },
+  "241": {
+   "masks": [
+    5,
+    6,
+    7,
+    9,
+    23,
+    25
+   ],
+   "count": 2740,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 10,
+    "sign": 15
+   }
+  },
+  "242": {
+   "masks": [
+    5,
+    6,
+    7,
+    9,
+    24,
+    25
+   ],
+   "count": 1698,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 15,
+    "roots": 4
+   }
+  },
+  "244": {
+   "masks": [
+    5,
+    6,
+    7,
+    13,
+    15,
+    23
+   ],
+   "count": 2491,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 24,
+    "sign": 23
+   }
+  },
+  "245": {
+   "masks": [
+    5,
+    6,
+    7,
+    13,
+    15,
+    24
+   ],
+   "count": 2390,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 39
+   }
+  },
+  "246": {
+   "masks": [
+    5,
+    6,
+    7,
+    13,
+    15,
+    29
+   ],
+   "count": 2166,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 49,
+    "roots": 18
+   }
+  },
+  "247": {
+   "masks": [
+    5,
+    6,
+    7,
+    13,
+    23,
+    29
+   ],
+   "count": 2918,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 32,
+    "sign": 12
+   }
+  },
+  "248": {
+   "masks": [
+    5,
+    6,
+    7,
+    13,
+    24,
+    29
+   ],
+   "count": 2337,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 33,
+    "sign": 79
+   }
+  },
+  "249": {
+   "masks": [
+    5,
+    6,
+    7,
+    15,
+    24,
+    25
+   ],
+   "count": 1640,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 17,
+    "sign": 38
+   }
+  },
+  "250": {
+   "masks": [
+    5,
+    6,
+    7,
+    15,
+    24,
+    29
+   ],
+   "count": 1471,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 9,
+    "sign": 69
+   }
+  },
+  "251": {
+   "masks": [
+    5,
+    6,
+    7,
+    24,
+    24,
+    25
+   ],
+   "count": 357,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 15,
+    "roots": 4
+   }
+  },
+  "252": {
+   "masks": [
+    5,
+    6,
+    7,
+    24,
+    24,
+    29
+   ],
+   "count": 319,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 14,
+    "roots": 2
+   }
+  },
+  "254": {
+   "masks": [
+    5,
+    6,
+    9,
+    10,
+    15,
+    21
+   ],
+   "count": 1560,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 11,
+    "roots": 1
+   }
+  },
+  "255": {
+   "masks": [
+    5,
+    6,
+    9,
+    10,
+    21,
+    22
+   ],
+   "count": 2730,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 8
+   }
+  },
+  "256": {
+   "masks": [
+    5,
+    6,
+    9,
+    10,
+    21,
+    25
+   ],
+   "count": 2730,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 10
+   }
+  },
+  "258": {
+   "masks": [
+    5,
+    6,
+    9,
+    13,
+    15,
+    18
+   ],
+   "count": 2115,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 4
+   }
+  },
+  "259": {
+   "masks": [
+    5,
+    6,
+    9,
+    13,
+    15,
+    22
+   ],
+   "count": 2210,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 8,
+    "sign": 11
+   }
+  },
+  "260": {
+   "masks": [
+    5,
+    6,
+    9,
+    13,
+    15,
+    25
+   ],
+   "count": 2543,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 8,
+    "sign": 10,
+    "nonlinear": 2
+   }
+  },
+  "261": {
+   "masks": [
+    5,
+    6,
+    9,
+    13,
+    15,
+    29
+   ],
+   "count": 2450,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "262": {
+   "masks": [
+    5,
+    6,
+    9,
+    13,
+    18,
+    22
+   ],
+   "count": 1539,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 12
+   }
+  },
+  "263": {
+   "masks": [
+    5,
+    6,
+    9,
+    13,
+    18,
+    25
+   ],
+   "count": 2505,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 13
+   }
+  },
+  "264": {
+   "masks": [
+    5,
+    6,
+    9,
+    13,
+    22,
+    29
+   ],
+   "count": 2740,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 4,
+    "sign": 27
+   }
+  },
+  "265": {
+   "masks": [
+    5,
+    6,
+    9,
+    13,
+    25,
+    29
+   ],
+   "count": 2759,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 45
+   }
+  },
+  "266": {
+   "masks": [
+    5,
+    6,
+    9,
+    15,
+    18,
+    23
+   ],
+   "count": 2446,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 13
+   }
+  },
+  "267": {
+   "masks": [
+    5,
+    6,
+    9,
+    15,
+    18,
+    26
+   ],
+   "count": 3157,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 11,
+    "roots": 1
+   }
+  },
+  "268": {
+   "masks": [
+    5,
+    6,
+    9,
+    15,
+    21,
+    23
+   ],
+   "count": 2628,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 12
+   }
+  },
+  "269": {
+   "masks": [
+    5,
+    6,
+    9,
+    15,
+    21,
+    29
+   ],
+   "count": 2628,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 9,
+    "sign": 16
+   }
+  },
+  "270": {
+   "masks": [
+    5,
+    6,
+    9,
+    15,
+    24,
+    26
+   ],
+   "count": 3157,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 15,
+    "roots": 3,
+    "nonlinear": 2
+   }
+  },
+  "271": {
+   "masks": [
+    5,
+    6,
+    9,
+    15,
+    24,
+    29
+   ],
+   "count": 2838,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26
+   }
+  },
+  "272": {
+   "masks": [
+    5,
+    6,
+    9,
+    18,
+    25,
+    26
+   ],
+   "count": 3220,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 8
+   }
+  },
+  "273": {
+   "masks": [
+    5,
+    6,
+    9,
+    21,
+    22,
+    23
+   ],
+   "count": 2250,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 8,
+    "roots": 11
+   }
+  },
+  "274": {
+   "masks": [
+    5,
+    6,
+    9,
+    21,
+    22,
+    29
+   ],
+   "count": 2883,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 12,
+    "roots": 2
+   }
+  },
+  "275": {
+   "masks": [
+    5,
+    6,
+    9,
+    21,
+    23,
+    25
+   ],
+   "count": 2883,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 10,
+    "sign": 16,
+    "nonlinear": 1
+   }
+  },
+  "276": {
+   "masks": [
+    5,
+    6,
+    9,
+    21,
+    25,
+    29
+   ],
+   "count": 2250,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 34
+   }
+  },
+  "277": {
+   "masks": [
+    5,
+    6,
+    9,
+    22,
+    24,
+    26
+   ],
+   "count": 3220,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 22,
+    "roots": 1
+   }
+  },
+  "278": {
+   "masks": [
+    5,
+    6,
+    9,
+    22,
+    24,
+    29
+   ],
+   "count": 3157,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 29
+   }
+  },
+  "279": {
+   "masks": [
+    5,
+    6,
+    9,
+    24,
+    25,
+    26
+   ],
+   "count": 2505,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26,
+    "roots": 2
+   }
+  },
+  "280": {
+   "masks": [
+    5,
+    6,
+    9,
+    24,
+    25,
+    29
+   ],
+   "count": 2115,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {}
+  },
+  "282": {
+   "masks": [
+    5,
+    6,
+    13,
+    14,
+    15,
+    29
+   ],
+   "count": 2103,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 45,
+    "roots": 20
+   }
+  },
+  "283": {
+   "masks": [
+    5,
+    6,
+    13,
+    14,
+    29,
+    30
+   ],
+   "count": 3384,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 20,
+    "roots": 26
+   }
+  },
+  "284": {
+   "masks": [
+    5,
+    6,
+    13,
+    15,
+    22,
+    23
+   ],
+   "count": 2715,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 9
+   }
+  },
+  "285": {
+   "masks": [
+    5,
+    6,
+    13,
+    15,
+    22,
+    30
+   ],
+   "count": 3391,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 15,
+    "sign": 26
+   }
+  },
+  "286": {
+   "masks": [
+    5,
+    6,
+    13,
+    15,
+    24,
+    25
+   ],
+   "count": 3496,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 14,
+    "sign": 19,
+    "nonlinear": 1
+   }
+  },
+  "287": {
+   "masks": [
+    5,
+    6,
+    13,
+    15,
+    24,
+    30
+   ],
+   "count": 3206,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 14,
+    "sign": 38
+   }
+  },
+  "288": {
+   "masks": [
+    5,
+    6,
+    13,
+    22,
+    29,
+    30
+   ],
+   "count": 3870,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 36,
+    "sign": 34
+   }
+  },
+  "289": {
+   "masks": [
+    5,
+    6,
+    13,
+    24,
+    25,
+    29
+   ],
+   "count": 2712,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    5,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 54,
+    "roots": 3,
+    "nonlinear": 10
+   }
+  },
+  "290": {
+   "masks": [
+    5,
+    6,
+    13,
+    24,
+    29,
+    30
+   ],
+   "count": 2986,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 71,
+    "roots": 1
+   }
+  },
+  "291": {
+   "masks": [
+    5,
+    6,
+    24,
+    24,
+    25,
+    26
+   ],
+   "count": 1439,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26,
+    "roots": 2
+   }
+  },
+  "292": {
+   "masks": [
+    5,
+    6,
+    24,
+    24,
+    25,
+    29
+   ],
+   "count": 1536,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {}
+  },
+  "293": {
+   "masks": [
+    5,
+    6,
+    24,
+    24,
+    29,
+    30
+   ],
+   "count": 2052,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    0,
+    1,
+    3,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {}
+  },
+  "295": {
+   "masks": [
+    5,
+    7,
+    7,
+    15,
+    23
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "297": {
+   "masks": [
+    5,
+    7,
+    9,
+    11,
+    15,
+    20
+   ],
+   "count": 2250,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 31
+   }
+  },
+  "298": {
+   "masks": [
+    5,
+    7,
+    9,
+    11,
+    15,
+    23
+   ],
+   "count": 2103,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "299": {
+   "masks": [
+    5,
+    7,
+    9,
+    11,
+    20,
+    23
+   ],
+   "count": 2883,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16,
+    "roots": 1
+   }
+  },
+  "300": {
+   "masks": [
+    5,
+    7,
+    9,
+    11,
+    20,
+    24
+   ],
+   "count": 2730,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 30
+   }
+  },
+  "301": {
+   "masks": [
+    5,
+    7,
+    9,
+    11,
+    23,
+    27
+   ],
+   "count": 3384,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28,
+    "roots": 2
+   }
+  },
+  "303": {
+   "masks": [
+    5,
+    7,
+    9,
+    13,
+    15,
+    18
+   ],
+   "count": 2390,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 22,
+    "roots": 2
+   }
+  },
+  "304": {
+   "masks": [
+    5,
+    7,
+    9,
+    13,
+    15,
+    23
+   ],
+   "count": 2166,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 24,
+    "sign": 23
+   }
+  },
+  "305": {
+   "masks": [
+    5,
+    7,
+    9,
+    13,
+    15,
+    24
+   ],
+   "count": 2759,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 39
+   }
+  },
+  "306": {
+   "masks": [
+    5,
+    7,
+    9,
+    13,
+    15,
+    29
+   ],
+   "count": 2491,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 49,
+    "roots": 18
+   }
+  },
+  "307": {
+   "masks": [
+    5,
+    7,
+    9,
+    13,
+    18,
+    23
+   ],
+   "count": 2337,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 10,
+    "sign": 13
+   }
+  },
+  "308": {
+   "masks": [
+    5,
+    7,
+    9,
+    13,
+    18,
+    24
+   ],
+   "count": 2505,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 10,
+    "sign": 24
+   }
+  },
+  "309": {
+   "masks": [
+    5,
+    7,
+    9,
+    13,
+    23,
+    29
+   ],
+   "count": 2918,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 32,
+    "sign": 12
+   }
+  },
+  "310": {
+   "masks": [
+    5,
+    7,
+    9,
+    13,
+    24,
+    29
+   ],
+   "count": 2543,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 33,
+    "sign": 79
+   }
+  },
+  "311": {
+   "masks": [
+    5,
+    7,
+    9,
+    15,
+    18,
+    22
+   ],
+   "count": 3496,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 13
+   }
+  },
+  "312": {
+   "masks": [
+    5,
+    7,
+    9,
+    15,
+    18,
+    27
+   ],
+   "count": 3206,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "313": {
+   "masks": [
+    5,
+    7,
+    9,
+    15,
+    20,
+    22
+   ],
+   "count": 2883,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 17,
+    "sign": 38
+   }
+  },
+  "314": {
+   "masks": [
+    5,
+    7,
+    9,
+    15,
+    20,
+    29
+   ],
+   "count": 2628,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 9,
+    "sign": 69
+   }
+  },
+  "315": {
+   "masks": [
+    5,
+    7,
+    9,
+    15,
+    25,
+    27
+   ],
+   "count": 3391,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 31
+   }
+  },
+  "316": {
+   "masks": [
+    5,
+    7,
+    9,
+    15,
+    25,
+    29
+   ],
+   "count": 3123,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 12
+   }
+  },
+  "317": {
+   "masks": [
+    5,
+    7,
+    9,
+    18,
+    22,
+    23
+   ],
+   "count": 2712,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 5,
+    "sign": 10
+   }
+  },
+  "318": {
+   "masks": [
+    5,
+    7,
+    9,
+    18,
+    22,
+    24
+   ],
+   "count": 3220,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 6,
+    "sign": 25
+   }
+  },
+  "319": {
+   "masks": [
+    5,
+    7,
+    9,
+    18,
+    23,
+    27
+   ],
+   "count": 2986,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28,
+    "roots": 2
+   }
+  },
+  "320": {
+   "masks": [
+    5,
+    7,
+    9,
+    18,
+    24,
+    27
+   ],
+   "count": 3157,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16,
+    "roots": 1
+   }
+  },
+  "321": {
+   "masks": [
+    5,
+    7,
+    9,
+    20,
+    22,
+    23
+   ],
+   "count": 2250,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 18
+   }
+  },
+  "322": {
+   "masks": [
+    5,
+    7,
+    9,
+    20,
+    22,
+    24
+   ],
+   "count": 2730,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 19,
+    "sign": 79
+   }
+  },
+  "323": {
+   "masks": [
+    5,
+    7,
+    9,
+    20,
+    23,
+    29
+   ],
+   "count": 2628,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 6,
+    "sign": 32
+   }
+  },
+  "324": {
+   "masks": [
+    5,
+    7,
+    9,
+    20,
+    24,
+    29
+   ],
+   "count": 1560,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 6,
+    "sign": 116
+   }
+  },
+  "325": {
+   "masks": [
+    5,
+    7,
+    9,
+    23,
+    25,
+    27
+   ],
+   "count": 3870,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 36
+   }
+  },
+  "326": {
+   "masks": [
+    5,
+    7,
+    9,
+    23,
+    25,
+    29
+   ],
+   "count": 3391,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 43,
+    "sign": 15
+   }
+  },
+  "327": {
+   "masks": [
+    5,
+    7,
+    9,
+    24,
+    25,
+    27
+   ],
+   "count": 2740,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 18
+   }
+  },
+  "328": {
+   "masks": [
+    5,
+    7,
+    9,
+    24,
+    25,
+    29
+   ],
+   "count": 2210,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 12,
+    "sign": 27
+   }
+  },
+  "330": {
+   "masks": [
+    5,
+    7,
+    10,
+    11,
+    15,
+    20
+   ],
+   "count": 2712,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 31
+   }
+  },
+  "331": {
+   "masks": [
+    5,
+    7,
+    10,
+    11,
+    15,
+    23
+   ],
+   "count": 2714,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "332": {
+   "masks": [
+    5,
+    7,
+    10,
+    11,
+    20,
+    23
+   ],
+   "count": 3496,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16,
+    "roots": 1
+   }
+  },
+  "333": {
+   "masks": [
+    5,
+    7,
+    10,
+    11,
+    20,
+    24
+   ],
+   "count": 2808,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 30
+   }
+  },
+  "334": {
+   "masks": [
+    5,
+    7,
+    10,
+    11,
+    23,
+    27
+   ],
+   "count": 3881,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28,
+    "roots": 2
+   }
+  },
+  "336": {
+   "masks": [
+    5,
+    7,
+    10,
+    14,
+    15,
+    23
+   ],
+   "count": 2714,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 24,
+    "sign": 23
+   }
+  },
+  "337": {
+   "masks": [
+    5,
+    7,
+    10,
+    14,
+    15,
+    24
+   ],
+   "count": 2712,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 39
+   }
+  },
+  "338": {
+   "masks": [
+    5,
+    7,
+    10,
+    14,
+    15,
+    30
+   ],
+   "count": 2714,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 49,
+    "roots": 18
+   }
+  },
+  "339": {
+   "masks": [
+    5,
+    7,
+    10,
+    14,
+    23,
+    30
+   ],
+   "count": 4027,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 32,
+    "sign": 12
+   }
+  },
+  "340": {
+   "masks": [
+    5,
+    7,
+    10,
+    14,
+    24,
+    30
+   ],
+   "count": 3496,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 33,
+    "sign": 79
+   }
+  },
+  "342": {
+   "masks": [
+    5,
+    7,
+    10,
+    15,
+    20,
+    21
+   ],
+   "count": 2337,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 17,
+    "sign": 38
+   }
+  },
+  "343": {
+   "masks": [
+    5,
+    7,
+    10,
+    15,
+    20,
+    30
+   ],
+   "count": 2986,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 9,
+    "sign": 69
+   }
+  },
+  "344": {
+   "masks": [
+    5,
+    7,
+    10,
+    15,
+    21
+   ],
+   "count": 143,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 13
+   }
+  },
+  "345": {
+   "masks": [
+    5,
+    7,
+    10,
+    15,
+    23
+   ],
+   "count": 202,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "346": {
+   "masks": [
+    5,
+    7,
+    10,
+    15,
+    26,
+    27
+   ],
+   "count": 1779,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 31
+   }
+  },
+  "347": {
+   "masks": [
+    5,
+    7,
+    10,
+    15,
+    26,
+    30
+   ],
+   "count": 1779,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 12
+   }
+  },
+  "348": {
+   "masks": [
+    5,
+    7,
+    10,
+    20,
+    21,
+    23
+   ],
+   "count": 2390,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 18
+   }
+  },
+  "349": {
+   "masks": [
+    5,
+    7,
+    10,
+    20,
+    21,
+    24
+   ],
+   "count": 2505,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 19,
+    "sign": 79
+   }
+  },
+  "350": {
+   "masks": [
+    5,
+    7,
+    10,
+    20,
+    23,
+    30
+   ],
+   "count": 3206,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 6,
+    "sign": 32
+   }
+  },
+  "351": {
+   "masks": [
+    5,
+    7,
+    10,
+    20,
+    24,
+    30
+   ],
+   "count": 3157,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 6,
+    "sign": 116
+   }
+  },
+  "352": {
+   "masks": [
+    5,
+    7,
+    10,
+    21,
+    23
+   ],
+   "count": 167,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 5,
+    "sign": 10
+   }
+  },
+  "353": {
+   "masks": [
+    5,
+    7,
+    10,
+    23,
+    26,
+    27
+   ],
+   "count": 2206,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 36
+   }
+  },
+  "354": {
+   "masks": [
+    5,
+    7,
+    10,
+    23,
+    26,
+    30
+   ],
+   "count": 2206,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 43,
+    "sign": 15
+   }
+  },
+  "355": {
+   "masks": [
+    5,
+    7,
+    10,
+    24,
+    26,
+    27
+   ],
+   "count": 1640,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 18
+   }
+  },
+  "356": {
+   "masks": [
+    5,
+    7,
+    10,
+    24,
+    26,
+    30
+   ],
+   "count": 1640,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 12,
+    "sign": 27
+   }
+  },
+  "358": {
+   "masks": [
+    5,
+    7,
+    11,
+    15,
+    24
+   ],
+   "count": 196,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 31
+   }
+  },
+  "359": {
+   "masks": [
+    5,
+    7,
+    11,
+    15,
+    27
+   ],
+   "count": 242,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "360": {
+   "masks": [
+    5,
+    7,
+    11,
+    24,
+    27
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16,
+    "roots": 1
+   }
+  },
+  "362": {
+   "masks": [
+    5,
+    7,
+    12,
+    13,
+    15,
+    23
+   ],
+   "count": 2166,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    6,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 34,
+    "size": 6,
+    "sign": 47
+   }
+  },
+  "363": {
+   "masks": [
+    5,
+    7,
+    12,
+    13,
+    15,
+    24
+   ],
+   "count": 2759,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    6,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 62,
+    "sign": 119
+   }
+  },
+  "364": {
+   "masks": [
+    5,
+    7,
+    12,
+    13,
+    15,
+    29
+   ],
+   "count": 2491,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 100,
+    "roots": 58
+   }
+  },
+  "365": {
+   "masks": [
+    5,
+    7,
+    12,
+    13,
+    23,
+    29
+   ],
+   "count": 2918,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 62,
+    "sign": 61,
+    "size": 8
+   }
+  },
+  "366": {
+   "masks": [
+    5,
+    7,
+    12,
+    13,
+    24,
+    29
+   ],
+   "count": 2543,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    6,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 124,
+    "sign": 271
+   }
+  },
+  "368": {
+   "masks": [
+    5,
+    7,
+    12,
+    14,
+    15,
+    23
+   ],
+   "count": 2103,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    6,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 34,
+    "size": 6,
+    "sign": 47
+   }
+  },
+  "369": {
+   "masks": [
+    5,
+    7,
+    12,
+    14,
+    15,
+    24
+   ],
+   "count": 2250,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    6,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 62,
+    "sign": 119
+   }
+  },
+  "370": {
+   "masks": [
+    5,
+    7,
+    12,
+    14,
+    15,
+    30
+   ],
+   "count": 2103,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 100,
+    "roots": 58
+   }
+  },
+  "371": {
+   "masks": [
+    5,
+    7,
+    12,
+    14,
+    23,
+    30
+   ],
+   "count": 3384,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 62,
+    "sign": 61,
+    "size": 8
+   }
+  },
+  "372": {
+   "masks": [
+    5,
+    7,
+    12,
+    14,
+    24,
+    30
+   ],
+   "count": 2883,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    6,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 124,
+    "sign": 271
+   }
+  },
+  "373": {
+   "masks": [
+    5,
+    7,
+    12,
+    15,
+    28,
+    29
+   ],
+   "count": 3123,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    6,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 115,
+    "roots": 68
+   }
+  },
+  "374": {
+   "masks": [
+    5,
+    7,
+    12,
+    15,
+    28,
+    30
+   ],
+   "count": 3391,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    6,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 115,
+    "roots": 68
+   }
+  },
+  "375": {
+   "masks": [
+    5,
+    7,
+    12,
+    23,
+    28,
+    29
+   ],
+   "count": 3391,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    6,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 87,
+    "sign": 278
+   }
+  },
+  "376": {
+   "masks": [
+    5,
+    7,
+    12,
+    23,
+    28,
+    30
+   ],
+   "count": 3870,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    6,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 87,
+    "sign": 278
+   }
+  },
+  "377": {
+   "masks": [
+    5,
+    7,
+    12,
+    24,
+    28,
+    29
+   ],
+   "count": 2210,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    6,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 50,
+    "sign": 94
+   }
+  },
+  "378": {
+   "masks": [
+    5,
+    7,
+    12,
+    24,
+    28,
+    30
+   ],
+   "count": 2740,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    6,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 50,
+    "sign": 94
+   }
+  },
+  "380": {
+   "masks": [
+    5,
+    7,
+    13,
+    15,
+    23
+   ],
+   "count": 174,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 24,
+    "sign": 23
+   }
+  },
+  "381": {
+   "masks": [
+    5,
+    7,
+    13,
+    15,
+    24
+   ],
+   "count": 167,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 39
+   }
+  },
+  "382": {
+   "masks": [
+    5,
+    7,
+    13,
+    15,
+    29
+   ],
+   "count": 174,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 49,
+    "roots": 18
+   }
+  },
+  "383": {
+   "masks": [
+    5,
+    7,
+    13,
+    24,
+    29
+   ],
+   "count": 143,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 33,
+    "sign": 79
+   }
+  },
+  "385": {
+   "masks": [
+    5,
+    7,
+    14,
+    15,
+    24
+   ],
+   "count": 196,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 39
+   }
+  },
+  "386": {
+   "masks": [
+    5,
+    7,
+    14,
+    15,
+    30
+   ],
+   "count": 242,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 49,
+    "roots": 18
+   }
+  },
+  "387": {
+   "masks": [
+    5,
+    7,
+    14,
+    24,
+    30
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 33,
+    "sign": 79
+   }
+  },
+  "388": {
+   "masks": [
+    5,
+    7,
+    15,
+    24,
+    25,
+    27
+   ],
+   "count": 2206,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    6,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 30,
+    "sign": 67,
+    "size": 4
+   }
+  },
+  "389": {
+   "masks": [
+    5,
+    7,
+    15,
+    24,
+    25,
+    29
+   ],
+   "count": 1779,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    6,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 64,
+    "sign": 68,
+    "size": 6
+   }
+  },
+  "390": {
+   "masks": [
+    5,
+    7,
+    15,
+    24,
+    26,
+    27
+   ],
+   "count": 1135,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    6,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 30,
+    "sign": 67,
+    "size": 4
+   }
+  },
+  "391": {
+   "masks": [
+    5,
+    7,
+    15,
+    24,
+    26,
+    30
+   ],
+   "count": 1135,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    6,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 64,
+    "sign": 68,
+    "size": 6
+   }
+  },
+  "392": {
+   "masks": [
+    5,
+    7,
+    15,
+    24,
+    28,
+    29
+   ],
+   "count": 1779,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    6,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 82,
+    "sign": 203
+   }
+  },
+  "393": {
+   "masks": [
+    5,
+    7,
+    15,
+    24,
+    28,
+    30
+   ],
+   "count": 2206,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    6,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 82,
+    "sign": 203
+   }
+  },
+  "394": {
+   "masks": [
+    5,
+    7,
+    24,
+    24,
+    25,
+    27
+   ],
+   "count": 540,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 18
+   }
+  },
+  "395": {
+   "masks": [
+    5,
+    7,
+    24,
+    24,
+    25,
+    29
+   ],
+   "count": 449,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 12,
+    "sign": 27
+   }
+  },
+  "396": {
+   "masks": [
+    5,
+    7,
+    24,
+    24,
+    26,
+    27
+   ],
+   "count": 292,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 18
+   }
+  },
+  "397": {
+   "masks": [
+    5,
+    7,
+    24,
+    24,
+    26,
+    30
+   ],
+   "count": 292,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 12,
+    "sign": 27
+   }
+  },
+  "398": {
+   "masks": [
+    5,
+    7,
+    24,
+    24,
+    28,
+    29
+   ],
+   "count": 449,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    0,
+    1,
+    3,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 24,
+    "roots": 11
+   }
+  },
+  "399": {
+   "masks": [
+    5,
+    7,
+    24,
+    24,
+    28,
+    30
+   ],
+   "count": 540,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    0,
+    1,
+    3,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 24,
+    "roots": 11
+   }
+  },
+  "401": {
+   "masks": [
+    5,
+    9,
+    13,
+    13,
+    15,
+    18
+   ],
+   "count": 589,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 4
+   }
+  },
+  "402": {
+   "masks": [
+    5,
+    9,
+    13,
+    13,
+    15,
+    29
+   ],
+   "count": 1442,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "403": {
+   "masks": [
+    5,
+    9,
+    13,
+    13,
+    18,
+    29
+   ],
+   "count": 589,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {}
+  },
+  "405": {
+   "masks": [
+    5,
+    9,
+    13,
+    15,
+    18,
+    22
+   ],
+   "count": 1640,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 8,
+    "sign": 11
+   }
+  },
+  "406": {
+   "masks": [
+    5,
+    9,
+    13,
+    15,
+    18,
+    23
+   ],
+   "count": 1471,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 10,
+    "sign": 9
+   }
+  },
+  "407": {
+   "masks": [
+    5,
+    9,
+    13,
+    15,
+    20,
+    22
+   ],
+   "count": 2740,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 22,
+    "sign": 23,
+    "size": 1
+   }
+  },
+  "408": {
+   "masks": [
+    5,
+    9,
+    13,
+    15,
+    20,
+    29
+   ],
+   "count": 2450,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 60,
+    "roots": 8
+   }
+  },
+  "409": {
+   "masks": [
+    5,
+    9,
+    13,
+    15,
+    21,
+    23
+   ],
+   "count": 2918,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 21,
+    "sign": 12
+   }
+  },
+  "410": {
+   "masks": [
+    5,
+    9,
+    13,
+    15,
+    21,
+    29
+   ],
+   "count": 2491,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 38,
+    "nonlinear": 3
+   }
+  },
+  "411": {
+   "masks": [
+    5,
+    9,
+    13,
+    18,
+    20,
+    22
+   ],
+   "count": 1698,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 30
+   }
+  },
+  "412": {
+   "masks": [
+    5,
+    9,
+    13,
+    18,
+    20,
+    29
+   ],
+   "count": 2115,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 30
+   }
+  },
+  "413": {
+   "masks": [
+    5,
+    9,
+    13,
+    18,
+    21,
+    23
+   ],
+   "count": 2337,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 12,
+    "sign": 14,
+    "nonlinear": 1
+   }
+  },
+  "414": {
+   "masks": [
+    5,
+    9,
+    13,
+    18,
+    21,
+    29
+   ],
+   "count": 2390,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 46
+   }
+  },
+  "415": {
+   "masks": [
+    5,
+    9,
+    13,
+    18,
+    22,
+    29
+   ],
+   "count": 1640,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 4,
+    "sign": 27
+   }
+  },
+  "416": {
+   "masks": [
+    5,
+    9,
+    13,
+    18,
+    23,
+    29
+   ],
+   "count": 1471,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 9,
+    "sign": 18
+   }
+  },
+  "417": {
+   "masks": [
+    5,
+    9,
+    13,
+    20,
+    22,
+    29
+   ],
+   "count": 2210,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 21,
+    "sign": 78
+   }
+  },
+  "419": {
+   "masks": [
+    5,
+    9,
+    13,
+    21,
+    23,
+    29
+   ],
+   "count": 2166,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 37,
+    "sign": 45,
+    "nonlinear": 1
+   }
+  },
+  "421": {
+   "masks": [
+    5,
+    9,
+    18,
+    20,
+    22,
+    23
+   ],
+   "count": 2115,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 20,
+    "roots": 2
+   }
+  },
+  "422": {
+   "masks": [
+    5,
+    9,
+    18,
+    20,
+    22,
+    26
+   ],
+   "count": 2505,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 22,
+    "roots": 1
+   }
+  },
+  "423": {
+   "masks": [
+    5,
+    9,
+    18,
+    20,
+    23,
+    29
+   ],
+   "count": 2838,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 13,
+    "roots": 1
+   }
+  },
+  "424": {
+   "masks": [
+    5,
+    9,
+    18,
+    20,
+    26,
+    29
+   ],
+   "count": 3157,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 27
+   }
+  },
+  "425": {
+   "masks": [
+    5,
+    9,
+    18,
+    21,
+    22,
+    23
+   ],
+   "count": 2712,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 8,
+    "roots": 11
+   }
+  },
+  "426": {
+   "masks": [
+    5,
+    9,
+    18,
+    21,
+    22,
+    29
+   ],
+   "count": 3496,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 12,
+    "roots": 2
+   }
+  },
+  "427": {
+   "masks": [
+    5,
+    9,
+    18,
+    21,
+    23,
+    27
+   ],
+   "count": 2986,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 9,
+    "sign": 14
+   }
+  },
+  "428": {
+   "masks": [
+    5,
+    9,
+    18,
+    21,
+    27,
+    29
+   ],
+   "count": 3206,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 6,
+    "sign": 21
+   }
+  },
+  "429": {
+   "masks": [
+    5,
+    9,
+    20,
+    21,
+    22,
+    23
+   ],
+   "count": 2759,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 24,
+    "roots": 41
+   }
+  },
+  "430": {
+   "masks": [
+    5,
+    9,
+    20,
+    21,
+    22,
+    29
+   ],
+   "count": 2543,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26,
+    "roots": 4
+   }
+  },
+  "431": {
+   "masks": [
+    5,
+    9,
+    20,
+    21,
+    23,
+    29
+   ],
+   "count": 2450,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 25,
+    "roots": 5
+   }
+  },
+  "433": {
+   "masks": [
+    5,
+    9,
+    20,
+    22,
+    24,
+    26
+   ],
+   "count": 2730,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 52,
+    "roots": 10
+   }
+  },
+  "434": {
+   "masks": [
+    5,
+    9,
+    20,
+    22,
+    24,
+    29
+   ],
+   "count": 1560,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 89,
+    "roots": 1
+   }
+  },
+  "436": {
+   "masks": [
+    5,
+    9,
+    21,
+    23,
+    25,
+    27
+   ],
+   "count": 3384,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 28,
+    "sign": 16
+   }
+  },
+  "437": {
+   "masks": [
+    5,
+    9,
+    21,
+    23,
+    25,
+    29
+   ],
+   "count": 2103,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 30,
+    "sign": 66,
+    "nonlinear": 1
+   }
+  },
+  "440": {
+   "masks": [
+    5,
+    10,
+    12,
+    13,
+    15,
+    21
+   ],
+   "count": 2543,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 12,
+    "sign": 16,
+    "nonlinear": 2
+   }
+  },
+  "441": {
+   "masks": [
+    5,
+    10,
+    12,
+    13,
+    15,
+    26
+   ],
+   "count": 2210,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 20,
+    "sign": 19
+   }
+  },
+  "442": {
+   "masks": [
+    5,
+    10,
+    12,
+    13,
+    15,
+    29
+   ],
+   "count": 2450,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26,
+    "roots": 6
+   }
+  },
+  "443": {
+   "masks": [
+    5,
+    10,
+    12,
+    13,
+    21,
+    29
+   ],
+   "count": 2759,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "nonlinear": 10,
+    "sign": 55
+   }
+  },
+  "444": {
+   "masks": [
+    5,
+    10,
+    12,
+    13,
+    26,
+    29
+   ],
+   "count": 2740,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 15,
+    "sign": 50
+   }
+  },
+  "445": {
+   "masks": [
+    5,
+    10,
+    12,
+    15,
+    28,
+    29
+   ],
+   "count": 2628,
+   "kind": "MZV",
+   "cost": 12,
+   "roots": [
+    1,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 23,
+    "roots": 14
+   }
+  },
+  "446": {
+   "masks": [
+    5,
+    10,
+    12,
+    21,
+    28,
+    29
+   ],
+   "count": 2250,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 94
+   }
+  },
+  "447": {
+   "masks": [
+    5,
+    10,
+    12,
+    21,
+    28,
+    30
+   ],
+   "count": 2883,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 100,
+    "roots": 2
+   }
+  },
+  "449": {
+   "masks": [
+    5,
+    10,
+    13,
+    14,
+    15,
+    29
+   ],
+   "count": 2714,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 45,
+    "roots": 20
+   }
+  },
+  "450": {
+   "masks": [
+    5,
+    10,
+    13,
+    14,
+    29,
+    30
+   ],
+   "count": 4027,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 20,
+    "roots": 26
+   }
+  },
+  "452": {
+   "masks": [
+    5,
+    10,
+    13,
+    15,
+    20,
+    21
+   ],
+   "count": 2337,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 14,
+    "sign": 19,
+    "nonlinear": 1
+   }
+  },
+  "453": {
+   "masks": [
+    5,
+    10,
+    13,
+    15,
+    20,
+    30
+   ],
+   "count": 2986,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 14,
+    "sign": 38
+   }
+  },
+  "454": {
+   "masks": [
+    5,
+    10,
+    13,
+    15,
+    21
+   ],
+   "count": 143,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 8,
+    "sign": 10,
+    "nonlinear": 2
+   }
+  },
+  "455": {
+   "masks": [
+    5,
+    10,
+    13,
+    15,
+    26,
+    27
+   ],
+   "count": 1779,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 7,
+    "sign": 9
+   }
+  },
+  "456": {
+   "masks": [
+    5,
+    10,
+    13,
+    15,
+    26,
+    30
+   ],
+   "count": 1779,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 15,
+    "sign": 26
+   }
+  },
+  "457": {
+   "masks": [
+    5,
+    10,
+    13,
+    15,
+    29
+   ],
+   "count": 202,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "458": {
+   "masks": [
+    5,
+    10,
+    13,
+    20,
+    21,
+    29
+   ],
+   "count": 2390,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    5,
+    4,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 3,
+    "nonlinear": 10,
+    "sign": 54
+   }
+  },
+  "459": {
+   "masks": [
+    5,
+    10,
+    13,
+    20,
+    29,
+    30
+   ],
+   "count": 3206,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 71,
+    "roots": 1
+   }
+  },
+  "460": {
+   "masks": [
+    5,
+    10,
+    13,
+    21,
+    29
+   ],
+   "count": 167,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 46
+   }
+  },
+  "461": {
+   "masks": [
+    5,
+    10,
+    13,
+    26,
+    27,
+    29
+   ],
+   "count": 2206,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 22,
+    "sign": 28
+   }
+  },
+  "462": {
+   "masks": [
+    5,
+    10,
+    13,
+    26,
+    29,
+    30
+   ],
+   "count": 2206,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 36,
+    "sign": 34
+   }
+  },
+  "463": {
+   "masks": [
+    5,
+    10,
+    15,
+    20,
+    21,
+    23
+   ],
+   "count": 1471,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 15,
+    "sign": 21
+   }
+  },
+  "464": {
+   "masks": [
+    5,
+    10,
+    15,
+    20,
+    21,
+    29
+   ],
+   "count": 1471,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 21,
+    "sign": 37
+   }
+  },
+  "465": {
+   "masks": [
+    5,
+    10,
+    15,
+    20,
+    22,
+    23
+   ],
+   "count": 3206,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    1,
+    0,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 15,
+    "sign": 21
+   }
+  },
+  "466": {
+   "masks": [
+    5,
+    10,
+    15,
+    20,
+    22,
+    30
+   ],
+   "count": 2986,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 21,
+    "sign": 37
+   }
+  },
+  "467": {
+   "masks": [
+    5,
+    10,
+    15,
+    20,
+    28,
+    29
+   ],
+   "count": 3206,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 67
+   }
+  },
+  "468": {
+   "masks": [
+    5,
+    10,
+    15,
+    20,
+    28,
+    30
+   ],
+   "count": 2986,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    2,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 67
+   }
+  },
+  "469": {
+   "masks": [
+    5,
+    10,
+    19,
+    21,
+    23
+   ],
+   "count": 196,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 5,
+    "sign": 10
+   }
+  },
+  "470": {
+   "masks": [
+    5,
+    10,
+    19,
+    21,
+    27
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 10,
+    "sign": 15
+   }
+  },
+  "471": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    21,
+    23
+   ],
+   "count": 662,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 20,
+    "roots": 2
+   }
+  },
+  "472": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    21,
+    29
+   ],
+   "count": 662,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 6
+   }
+  },
+  "473": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    22,
+    23
+   ],
+   "count": 2390,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 24,
+    "roots": 41
+   }
+  },
+  "474": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    22,
+    30
+   ],
+   "count": 2337,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26,
+    "roots": 4
+   }
+  },
+  "475": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    23,
+    26
+   ],
+   "count": 1640,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 22,
+    "sign": 30
+   }
+  },
+  "476": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    23,
+    30
+   ],
+   "count": 1471,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 27,
+    "roots": 10
+   }
+  },
+  "477": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    24,
+    26
+   ],
+   "count": 1539,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 88
+   }
+  },
+  "478": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    24,
+    29
+   ],
+   "count": 2115,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 99
+   }
+  },
+  "479": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    26,
+    29
+   ],
+   "count": 1640,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 8,
+    "sign": 68
+   }
+  },
+  "480": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    28,
+    29
+   ],
+   "count": 2390,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 19
+   }
+  },
+  "481": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    28,
+    30
+   ],
+   "count": 2337,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 24
+   }
+  },
+  "482": {
+   "masks": [
+    5,
+    10,
+    20,
+    21,
+    29,
+    30
+   ],
+   "count": 1471,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 19
+   }
+  },
+  "483": {
+   "masks": [
+    5,
+    10,
+    20,
+    22,
+    23,
+    26
+   ],
+   "count": 3496,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 18,
+    "sign": 23,
+    "nonlinear": 1
+   }
+  },
+  "484": {
+   "masks": [
+    5,
+    10,
+    20,
+    22,
+    26,
+    30
+   ],
+   "count": 2712,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 78,
+    "roots": 4
+   }
+  },
+  "485": {
+   "masks": [
+    5,
+    10,
+    20,
+    24,
+    29,
+    30
+   ],
+   "count": 2446,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 142
+   }
+  },
+  "486": {
+   "masks": [
+    5,
+    10,
+    20,
+    26,
+    28,
+    29
+   ],
+   "count": 3496,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 104,
+    "roots": 4
+   }
+  },
+  "487": {
+   "masks": [
+    5,
+    10,
+    20,
+    26,
+    28,
+    30
+   ],
+   "count": 2712,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 82
+   }
+  },
+  "488": {
+   "masks": [
+    5,
+    10,
+    21,
+    22,
+    23
+   ],
+   "count": 196,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 8,
+    "roots": 11
+   }
+  },
+  "489": {
+   "masks": [
+    5,
+    10,
+    21,
+    22,
+    30
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    1,
+    0,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 12,
+    "roots": 2
+   }
+  },
+  "490": {
+   "masks": [
+    5,
+    10,
+    21,
+    23,
+    26,
+    27
+   ],
+   "count": 1135,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 12,
+    "sign": 12
+   }
+  },
+  "491": {
+   "masks": [
+    5,
+    10,
+    21,
+    23,
+    26,
+    30
+   ],
+   "count": 1135,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 27,
+    "sign": 38
+   }
+  },
+  "492": {
+   "masks": [
+    5,
+    10,
+    21,
+    25,
+    27
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 10,
+    "sign": 18,
+    "nonlinear": 1
+   }
+  },
+  "493": {
+   "masks": [
+    5,
+    10,
+    21,
+    25,
+    29
+   ],
+   "count": 196,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    1,
+    0,
+    3
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 34
+   }
+  },
+  "494": {
+   "masks": [
+    5,
+    10,
+    21,
+    26,
+    29,
+    30
+   ],
+   "count": 1135,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    4,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 42,
+    "sign": 49
+   }
+  },
+  "495": {
+   "masks": [
+    5,
+    10,
+    21,
+    28,
+    29
+   ],
+   "count": 196,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    1,
+    0,
+    3,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 3
+   }
+  },
+  "496": {
+   "masks": [
+    5,
+    10,
+    21,
+    28,
+    30
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    1,
+    0,
+    3,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 8
+   }
+  },
+  "498": {
+   "masks": [
+    5,
+    11,
+    13,
+    15,
+    27
+   ],
+   "count": 242,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 24,
+    "sign": 23
+   }
+  },
+  "499": {
+   "masks": [
+    5,
+    11,
+    15,
+    24,
+    26
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 17,
+    "sign": 38
+   }
+  },
+  "500": {
+   "masks": [
+    5,
+    11,
+    24,
+    26,
+    27
+   ],
+   "count": 196,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 18
+   }
+  },
+  "502": {
+   "masks": [
+    5,
+    12,
+    13,
+    13,
+    15,
+    29
+   ],
+   "count": 1470,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26,
+    "roots": 6
+   }
+  },
+  "505": {
+   "masks": [
+    5,
+    12,
+    13,
+    14,
+    15,
+    29
+   ],
+   "count": 2491,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 102,
+    "roots": 64
+   }
+  },
+  "506": {
+   "masks": [
+    5,
+    12,
+    13,
+    14,
+    15,
+    30
+   ],
+   "count": 2166,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 98,
+    "roots": 62
+   }
+  },
+  "507": {
+   "masks": [
+    5,
+    12,
+    13,
+    14,
+    29,
+    30
+   ],
+   "count": 2918,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5,
+    6
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 58,
+    "roots": 62
+   }
+  },
+  "508": {
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    21,
+    23
+   ],
+   "count": 2918,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 17,
+    "size": 3,
+    "sign": 19
+   }
+  },
+  "509": {
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    21,
+    29
+   ],
+   "count": 2491,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    6,
+    4,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 20,
+    "sign": 64,
+    "nonlinear": 5,
+    "size": 4
+   }
+  },
+  "510": {
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    24,
+    26
+   ],
+   "count": 2740,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 48,
+    "sign": 59,
+    "size": 6
+   }
+  },
+  "511": {
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    24,
+    29
+   ],
+   "count": 2450,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 56,
+    "sign": 143
+   }
+  },
+  "512": {
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    28,
+    29
+   ],
+   "count": 2491,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5,
+    6
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 72,
+    "roots": 74
+   }
+  },
+  "513": {
+   "masks": [
+    5,
+    12,
+    13,
+    15,
+    28,
+    30
+   ],
+   "count": 2918,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5,
+    6
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 86,
+    "roots": 84
+   }
+  },
+  "514": {
+   "masks": [
+    5,
+    12,
+    13,
+    21,
+    23,
+    29
+   ],
+   "count": 2166,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    6,
+    4,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 56,
+    "sign": 81,
+    "size": 2
+   }
+  },
+  "516": {
+   "masks": [
+    5,
+    12,
+    13,
+    24,
+    26,
+    29
+   ],
+   "count": 2210,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    6,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 84,
+    "sign": 228,
+    "size": 4
+   }
+  },
+  "520": {
+   "masks": [
+    5,
+    12,
+    14,
+    15,
+    21,
+    23
+   ],
+   "count": 3391,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 14,
+    "size": 2,
+    "sign": 19
+   }
+  },
+  "521": {
+   "masks": [
+    5,
+    12,
+    14,
+    15,
+    21,
+    29
+   ],
+   "count": 3123,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    6,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 27,
+    "sign": 66,
+    "size": 4
+   }
+  },
+  "522": {
+   "masks": [
+    5,
+    12,
+    14,
+    15,
+    24,
+    26
+   ],
+   "count": 2883,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 29,
+    "sign": 37,
+    "size": 3,
+    "nonlinear": 2
+   }
+  },
+  "523": {
+   "masks": [
+    5,
+    12,
+    14,
+    15,
+    24,
+    29
+   ],
+   "count": 2628,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    6,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 76,
+    "sign": 95,
+    "size": 2
+   }
+  },
+  "524": {
+   "masks": [
+    5,
+    12,
+    14,
+    21,
+    23,
+    30
+   ],
+   "count": 3870,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 63,
+    "sign": 74,
+    "size": 3
+   }
+  },
+  "525": {
+   "masks": [
+    5,
+    12,
+    14,
+    21,
+    29,
+    30
+   ],
+   "count": 3391,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 76,
+    "sign": 99,
+    "size": 1
+   }
+  },
+  "526": {
+   "masks": [
+    5,
+    12,
+    14,
+    24,
+    26,
+    30
+   ],
+   "count": 2250,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 131,
+    "size": 1,
+    "roots": 72
+   }
+  },
+  "527": {
+   "masks": [
+    5,
+    12,
+    14,
+    24,
+    29,
+    30
+   ],
+   "count": 2628,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    4,
+    6,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 237,
+    "roots": 38
+   }
+  },
+  "528": {
+   "masks": [
+    5,
+    12,
+    21,
+    23,
+    28,
+    29
+   ],
+   "count": 2103,
+   "kind": "MZV",
+   "cost": 144,
+   "roots": [
+    1,
+    3,
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 108,
+    "sign": 133,
+    "nonlinear": 2
+   }
+  },
+  "529": {
+   "masks": [
+    5,
+    12,
+    21,
+    23,
+    28,
+    30
+   ],
+   "count": 3384,
+   "kind": "MZV",
+   "cost": 108,
+   "roots": [
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    6,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 73,
+    "sign": 130,
+    "nonlinear": 3,
+    "size": 1
+   }
+  },
+  "532": {
+   "masks": [
+    5,
+    12,
+    24,
+    26,
+    28,
+    29
+   ],
+   "count": 2543,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 403,
+    "roots": 36
+   }
+  },
+  "533": {
+   "masks": [
+    5,
+    12,
+    24,
+    26,
+    28,
+    30
+   ],
+   "count": 2759,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    6,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 356,
+    "roots": 19
+   }
+  },
+  "537": {
+   "masks": [
+    5,
+    13,
+    13,
+    15,
+    29
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "540": {
+   "masks": [
+    5,
+    13,
+    14,
+    15,
+    30
+   ],
+   "count": 242,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 41,
+    "roots": 18
+   }
+  },
+  "541": {
+   "masks": [
+    5,
+    13,
+    15,
+    21,
+    29
+   ],
+   "count": 174,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 38,
+    "nonlinear": 3
+   }
+  },
+  "542": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    25,
+    27
+   ],
+   "count": 4027,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 25,
+    "sign": 19,
+    "size": 2
+   }
+  },
+  "543": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    25,
+    29
+   ],
+   "count": 2714,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    6,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 39,
+    "sign": 66,
+    "nonlinear": 3,
+    "size": 2
+   }
+  },
+  "544": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    26,
+    27
+   ],
+   "count": 2206,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 16,
+    "sign": 20,
+    "size": 2
+   }
+  },
+  "545": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    26,
+    30
+   ],
+   "count": 2206,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 44,
+    "sign": 75,
+    "size": 3
+   }
+  },
+  "546": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    28,
+    29
+   ],
+   "count": 2714,
+   "kind": "MZV",
+   "cost": 144,
+   "roots": [
+    1,
+    3,
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    5,
+    6,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 83,
+    "sign": 118,
+    "nonlinear": 2
+   }
+  },
+  "547": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    28,
+    30
+   ],
+   "count": 4027,
+   "kind": "MZV",
+   "cost": 108,
+   "roots": [
+    1,
+    3,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    6,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 60,
+    "sign": 104,
+    "nonlinear": 3
+   }
+  },
+  "548": {
+   "masks": [
+    5,
+    13,
+    15,
+    24,
+    29
+   ],
+   "count": 202,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    5,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 60,
+    "roots": 8
+   }
+  },
+  "550": {
+   "masks": [
+    5,
+    13,
+    24,
+    25,
+    27,
+    29
+   ],
+   "count": 2714,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    6,
+    5,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 46,
+    "sign": 78,
+    "size": 2,
+    "nonlinear": 2
+   }
+  },
+  "552": {
+   "masks": [
+    5,
+    13,
+    24,
+    26,
+    27,
+    29
+   ],
+   "count": 1779,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    6,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 57,
+    "sign": 70,
+    "size": 3
+   }
+  },
+  "553": {
+   "masks": [
+    5,
+    13,
+    24,
+    26,
+    29,
+    30
+   ],
+   "count": 1779,
+   "kind": "MZV",
+   "cost": 72,
+   "roots": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    4,
+    5,
+    6,
+    2,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 79,
+    "sign": 102,
+    "size": 1
+   }
+  },
+  "557": {
+   "masks": [
+    5,
+    13,
+    25,
+    27,
+    29
+   ],
+   "count": 242,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    5,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 37,
+    "sign": 45,
+    "nonlinear": 1
+   }
+  },
+  "561": {
+   "masks": [
+    5,
+    14,
+    15,
+    24,
+    26
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    5,
+    2,
+    3,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 14,
+    "sign": 19,
+    "nonlinear": 1
+   }
+  },
+  "562": {
+   "masks": [
+    5,
+    14,
+    24,
+    26,
+    30
+   ],
+   "count": 196,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    3,
+    5,
+    4,
+    0,
+    1,
+    2
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 54,
+    "roots": 3,
+    "nonlinear": 10
+   }
+  },
+  "563": {
+   "masks": [
+    5,
+    24,
+    24,
+    25,
+    26,
+    27
+   ],
+   "count": 1637,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 22,
+    "roots": 41
+   }
+  },
+  "564": {
+   "masks": [
+    5,
+    24,
+    24,
+    25,
+    26,
+    29
+   ],
+   "count": 2020,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 24,
+    "roots": 4
+   }
+  },
+  "565": {
+   "masks": [
+    5,
+    24,
+    24,
+    25,
+    27,
+    29
+   ],
+   "count": 1653,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 23,
+    "roots": 5
+   }
+  },
+  "567": {
+   "masks": [
+    5,
+    24,
+    24,
+    26,
+    26,
+    27
+   ],
+   "count": 785,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 12,
+    "roots": 2
+   }
+  },
+  "568": {
+   "masks": [
+    5,
+    24,
+    24,
+    26,
+    26,
+    30
+   ],
+   "count": 785,
+   "kind": "MZV",
+   "cost": 1,
+   "roots": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {}
+  },
+  "569": {
+   "masks": [
+    5,
+    24,
+    24,
+    26,
+    27,
+    29
+   ],
+   "count": 1146,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 22,
+    "roots": 9
+   }
+  },
+  "570": {
+   "masks": [
+    5,
+    24,
+    24,
+    26,
+    28,
+    29
+   ],
+   "count": 2020,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 19
+   }
+  },
+  "571": {
+   "masks": [
+    5,
+    24,
+    24,
+    26,
+    28,
+    30
+   ],
+   "count": 1637,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "572": {
+   "masks": [
+    5,
+    24,
+    24,
+    26,
+    29,
+    30
+   ],
+   "count": 1146,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "575": {
+   "masks": [
+    5,
+    24,
+    25,
+    26,
+    27
+   ],
+   "count": 167,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 22,
+    "roots": 41
+   }
+  },
+  "576": {
+   "masks": [
+    5,
+    24,
+    25,
+    26,
+    29
+   ],
+   "count": 143,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 24,
+    "roots": 4
+   }
+  },
+  "577": {
+   "masks": [
+    5,
+    24,
+    25,
+    27,
+    29
+   ],
+   "count": 202,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 23,
+    "roots": 5
+   }
+  },
+  "579": {
+   "masks": [
+    5,
+    24,
+    26,
+    28,
+    29
+   ],
+   "count": 143,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 19
+   }
+  },
+  "580": {
+   "masks": [
+    5,
+    24,
+    26,
+    28,
+    30
+   ],
+   "count": 167,
+   "kind": "MZV",
+   "cost": 2,
+   "roots": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  },
+  "584": {
+   "masks": [
+    7,
+    7,
+    15,
+    23
+   ],
+   "count": 60,
+   "kind": "MZV",
+   "cost": 8,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    4,
+    2,
+    3,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 28
+   }
+  },
+  "586": {
+   "masks": [
+    7,
+    12,
+    13,
+    15,
+    23
+   ],
+   "count": 242,
+   "kind": "MZV",
+   "cost": 32,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    6,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 34,
+    "size": 6,
+    "sign": 47
+   }
+  },
+  "588": {
+   "masks": [
+    12,
+    12,
+    13,
+    13,
+    15,
+    29
+   ],
+   "count": 1105,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26,
+    "roots": 6
+   }
+  },
+  "591": {
+   "masks": [
+    12,
+    12,
+    13,
+    14,
+    15,
+    29
+   ],
+   "count": 1443,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 102,
+    "roots": 64
+   }
+  },
+  "592": {
+   "masks": [
+    12,
+    12,
+    13,
+    14,
+    29,
+    30
+   ],
+   "count": 2327,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5,
+    6
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 58,
+    "roots": 62
+   }
+  },
+  "593": {
+   "masks": [
+    12,
+    12,
+    13,
+    15,
+    28,
+    29
+   ],
+   "count": 1443,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5,
+    6
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 72,
+    "roots": 74
+   }
+  },
+  "594": {
+   "masks": [
+    12,
+    12,
+    13,
+    15,
+    28,
+    30
+   ],
+   "count": 2327,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5,
+    6
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 86,
+    "roots": 84
+   }
+  },
+  "600": {
+   "masks": [
+    12,
+    13,
+    13,
+    15,
+    29
+   ],
+   "count": 212,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 26,
+    "roots": 6
+   }
+  },
+  "603": {
+   "masks": [
+    12,
+    13,
+    14,
+    15,
+    29
+   ],
+   "count": 174,
+   "kind": "MZV",
+   "cost": 16,
+   "roots": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 102,
+    "roots": 64
+   }
+  },
+  "604": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    21,
+    23
+   ],
+   "count": 3384,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 39,
+    "size": 8,
+    "sign": 47
+   }
+  },
+  "605": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    21,
+    29
+   ],
+   "count": 2103,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 58,
+    "sign": 162,
+    "size": 20,
+    "nonlinear": 8
+   }
+  },
+  "606": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    22,
+    23
+   ],
+   "count": 3644,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 39,
+    "size": 6,
+    "sign": 53
+   }
+  },
+  "607": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    22,
+    30
+   ],
+   "count": 3391,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 130,
+    "sign": 226,
+    "size": 13
+   }
+  },
+  "608": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    28,
+    29
+   ],
+   "count": 2166,
+   "kind": "MZV",
+   "cost": 144,
+   "roots": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 306,
+    "sign": 343,
+    "size": 4
+   }
+  },
+  "609": {
+   "masks": [
+    12,
+    13,
+    15,
+    20,
+    28,
+    30
+   ],
+   "count": 2918,
+   "kind": "MZV",
+   "cost": 144,
+   "roots": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 272,
+    "sign": 304,
+    "size": 12
+   }
+  },
+  "610": {
+   "masks": [
+    12,
+    13,
+    15,
+    28,
+    29
+   ],
+   "count": 174,
+   "kind": "MZV",
+   "cost": 24,
+   "roots": [
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1,
+    5,
+    6
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 72,
+    "roots": 74
+   }
+  },
+  "612": {
+   "masks": [
+    12,
+    13,
+    20,
+    22,
+    29,
+    30
+   ],
+   "count": 2715,
+   "kind": "unresolved",
+   "cost": null,
+   "roots": null,
+   "order": null,
+   "nonunit": null,
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 239,
+    "sign": 377,
+    "size": 7
+   }
+  },
+  "615": {
+   "masks": [
+    12,
+    13,
+    21,
+    23,
+    29
+   ],
+   "count": 242,
+   "kind": "MZV",
+   "cost": 48,
+   "roots": [
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    6,
+    4,
+    5,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 56,
+    "sign": 81,
+    "size": 2
+   }
+  },
+  "621": {
+   "masks": [
+    12,
+    21,
+    23,
+    28,
+    29
+   ],
+   "count": 242,
+   "kind": "MZV",
+   "cost": 144,
+   "roots": [
+    1,
+    3,
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    5,
+    6,
+    4,
+    1,
+    0
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "roots": 108,
+    "sign": 133,
+    "nonlinear": 2
+   }
+  },
+  "626": {
+   "masks": [
+    13,
+    13,
+    15,
+    29
+   ],
+   "count": 60,
+   "kind": "MZV",
+   "cost": 4,
+   "roots": [
+    1,
+    2,
+    1,
+    2,
+    1
+   ],
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "nonunit": [],
+   "gauge": 4,
+   "chart": "scaled",
+   "stops": {
+    "sign": 16
+   }
+  }
+ }
+}

@@ -1,0 +1,1106 @@
+{
+  "original_rows": 3579,
+  "groups": 165,
+  "rays": 2979,
+  "comparisons": [
+    {
+      "id": 25,
+      "p": [
+        2,
+        4
+      ],
+      "color": 0,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 5,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 25,
+      "p": [
+        2,
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 5,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 25,
+      "p": [
+        2,
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 5,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 25,
+      "p": [
+        4
+      ],
+      "color": 0,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 25,
+      "p": [
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 25,
+      "p": [
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 26,
+      "p": [
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        -1
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 92,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 26,
+      "p": [
+        4
+      ],
+      "color": 4,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        -1
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 55,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 26,
+      "p": [
+        2,
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        -1
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 145,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 26,
+      "p": [
+        2,
+        4
+      ],
+      "color": 4,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        -1
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 60,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 36,
+      "p": [
+        4
+      ],
+      "color": 0,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 36,
+      "p": [
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 36,
+      "p": [
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 36,
+      "p": [
+        2,
+        4
+      ],
+      "color": 0,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 5,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 36,
+      "p": [
+        2,
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 5,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 36,
+      "p": [
+        2,
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 5,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 43,
+      "p": [
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 3,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 43,
+      "p": [
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        3,
+        0
+      ],
+      "audit": {
+        "rays": 7,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 43,
+      "p": [
+        2,
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 4,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 43,
+      "p": [
+        2,
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 10,
+      "face_order": [
+        2,
+        11,
+        3,
+        9,
+        0
+      ],
+      "audit": {
+        "rays": 9,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 44,
+      "p": [
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 3,
+      "face_order": [
+        2,
+        11,
+        1,
+        0
+      ],
+      "audit": {
+        "rays": 8,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 44,
+      "p": [
+        2,
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        9,
+        1,
+        0
+      ],
+      "audit": {
+        "rays": 10,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 44,
+      "p": [
+        2,
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        9,
+        1,
+        0
+      ],
+      "audit": {
+        "rays": 10,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 44,
+      "p": [
+        0,
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        7,
+        1,
+        0
+      ],
+      "audit": {
+        "rays": 10,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 45,
+      "p": [
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 3,
+      "face_order": [
+        2,
+        11,
+        1,
+        0
+      ],
+      "audit": {
+        "rays": 8,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 45,
+      "p": [
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        11
+      ],
+      "terms": 3,
+      "face_order": [
+        2,
+        11,
+        1,
+        0
+      ],
+      "audit": {
+        "rays": 8,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 45,
+      "p": [
+        2,
+        4
+      ],
+      "color": 1,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        9,
+        1,
+        0
+      ],
+      "audit": {
+        "rays": 10,
+        "unregulated": []
+      },
+      "exact": true
+    },
+    {
+      "id": 45,
+      "p": [
+        2,
+        4
+      ],
+      "color": 2,
+      "raw_face": [
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          -1
+        ],
+        0,
+        0
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "terms": 2,
+      "face_order": [
+        2,
+        11,
+        9,
+        1,
+        0
+      ],
+      "audit": {
+        "rays": 10,
+        "unregulated": []
+      },
+      "exact": true
+    }
+  ],
+  "all_equal": true,
+  "source": "v20jet4_rows.jsonl.gz",
+  "reference": "v20jthirteen_contact.json"
+}

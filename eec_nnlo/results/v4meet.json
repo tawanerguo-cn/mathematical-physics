@@ -1,0 +1,80 @@
+{
+ "intersection": true,
+ "note": "Rigorous upper counts only. One term, one pair, possible gamma and Pochhammer zeros. Includes phase normalization. Counting simplex templates, not angle orders or physical residues.",
+ "counts": {
+  "RR": {
+   "4": [
+    9567,
+    5168
+   ],
+   "5": [
+    480,
+    312
+   ]
+  },
+  "RV": {
+   "4": [
+    35150,
+    13447
+   ],
+   "5": [
+    15880,
+    3112
+   ],
+   "6": [
+    5561,
+    110
+   ],
+   "7": [
+    1226,
+    0
+   ],
+   "8": [
+    50,
+    0
+   ]
+  }
+ },
+ "topology": {
+  "RR": {
+   "4": 5168,
+   "5": 312
+  },
+  "RV11": {
+   "4": 676,
+   "5": 150,
+   "6": 6
+  },
+  "RV111": {
+   "4": 1422,
+   "5": 248
+  },
+  "RV1111": {
+   "4": 7272,
+   "5": 2103,
+   "6": 104
+  },
+  "RV112": {
+   "4": 1986,
+   "5": 347
+  },
+  "RV12": {
+   "4": 469,
+   "5": 84
+  },
+  "RV121": {
+   "4": 924,
+   "5": 144
+  },
+  "RV13": {
+   "4": 180
+  },
+  "RV22": {
+   "4": 494,
+   "5": 36
+  },
+  "RV2": {
+   "4": 24
+  }
+ }
+}

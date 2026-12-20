@@ -1,0 +1,15 @@
+{
+ "Files_checked": 35,
+ "color_products": 12,
+ "finite_sums": 6,
+ "singlet_GP_Gauss92": [
+  -0.0125292270459507,
+  -0.01706587140491982
+ ],
+ "singlet_GP_GPL_minus_Gauss92": 1.2940149014817326e-08,
+ "singlet_high_minus_low": 0.0009127549973455343,
+ "singlet_high_minus_old_sharing_three": -0.003139088688964606,
+ "old_SE": 0.0035605765377366896,
+ "singlet_RR_SE": 0.0002735361399971971,
+ "scope": "Regression diagnostics, no global uncertainty bound."
+}

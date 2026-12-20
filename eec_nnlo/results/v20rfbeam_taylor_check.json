@@ -1,0 +1,12 @@
+{
+ "input": "12_11_2",
+ "terms": 7415,
+ "b_orders": 8,
+ "checked_rows": 9732,
+ "checked_poles": 8,
+ "algorithms": [
+  "direct",
+  "factorized",
+  "Horner"
+ ]
+}

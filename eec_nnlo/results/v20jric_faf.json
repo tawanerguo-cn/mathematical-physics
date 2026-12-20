@@ -1,0 +1,26 @@
+{
+ "48": {
+  "rows": 519,
+  "active_at_b0": 9,
+  "direct": "32/45",
+  "original": "32/45"
+ },
+ "49": {
+  "rows": 818,
+  "active_at_b0": 9,
+  "direct": "2/9",
+  "original": "2/9"
+ },
+ "103": {
+  "rows": 519,
+  "active_at_b0": 9,
+  "direct": "-32/9",
+  "original": "-32/9"
+ },
+ "104": {
+  "rows": 818,
+  "active_at_b0": 9,
+  "direct": "-4/9",
+  "original": "-4/9"
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 19,
+  "base": 18,
+  "complete": false,
+  "paused": true,
+  "full_C": null,
+  "physical_moment": null,
+  "report": "report_v19.md",
+  "next": "bash tests/quick_v19.sh",
+  "partial": "python src/v19eval.py 0.5 C"
+}

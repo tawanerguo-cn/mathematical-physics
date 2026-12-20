@@ -1,0 +1,13 @@
+EERAD3 2.0.0 baseline, GCC 14.2, command run in a temporary directory
+cp "$project/data/reference_eerad/exploratory/VV.card" VV0.card
+cp "$project/data/reference_eerad/exploratory/Zqq.3j.VV.0.v3a.A" .
+"$project/refs/reference/baseline" -i VV0.card -s 3700 -n 80 -w 0 -p 2
+
+Observed error excerpt
+At line 1126 of file .../src/core/eerad3lib.f (unit = 3, file = 'Zqq.3j.VV.0.v3a.A')
+Fortran runtime error: End of file
+
+The previous VV warmup had a different shot count. The number of intervals
+ND read by vegas3 depends on that count. In the final matched-grid check,
+src/nsref_additivity.sh first warms up each channel once with 80 shots, then
+reuses that grid for all layers with the same 80-shot production setting.

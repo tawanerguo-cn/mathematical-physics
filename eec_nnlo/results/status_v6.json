@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-13 to 2026-12-14 (Asia/Shanghai)",
+  "convention": "massless electromagnetic vector current, Born denominator, d/dz, CDR, a=alpha_s(Q)/(2*pi), MSbar",
+  "full_C": "INCOMPLETE",
+  "full_contacts": "INCOMPLETE",
+  "full_zero_cut": "INCOMPLETE",
+  "test_function_table": {
+    "file": "EEC_NNLO_v6.csv",
+    "observations": [
+      "nine signed logit windows h=1",
+      "I0=integral 2 z(1-z) C(z) dz"
+    ],
+    "Nc": 3,
+    "nf": 5,
+    "charges_times_three": [
+      2,
+      -1,
+      -1,
+      2,
+      -1
+    ],
+    "input_order": [
+      "A",
+      "B",
+      "C_ant",
+      "D",
+      "FFf",
+      "Fff",
+      "S"
+    ],
+    "weights": [
+      "24",
+      "8/3",
+      "8/27",
+      "40",
+      "-5/9",
+      "25/3",
+      "40/99"
+    ],
+    "cuts": {
+      "A4_A5_B4_B5": 1e-06,
+      "D5": 1e-08
+    },
+    "paired_angular_scans": "v6cuts.csv",
+    "uncertainty": "replicate SE incl. AB covariance, other streams treated as independent, excludes cut, grids, model, precision, missing heavy tail",
+    "I0": 1078.376338518212,
+    "I0_stat": 17.45384442008927,
+    "external_Cpar_check": "disagrees with 3525(3), 2009.00281 table 1. Cut dependence and charge content require further work."
+  },
+  "colors": {
+    "FFF": "8 C_ant. No technical cut for nine windows and I0. 17 spectral moments, independent RV samples show tension.",
+    "FFA": "-4 B-8 C_ant. Finite cuts in B. Single unresolved exchange poles verified algebraically.",
+    "FAA": "2 (A+B+C_ant). Finite cuts in A and B. A5 dominates uncertainty.",
+    "FFf": "Independent dual calculation for windows and I0. Prior point estimates, unordered analytic tail not controlled.",
+    "FAf": "4 D - FFf/2. D five-body regulated point study in v6fixed.csv. Ordered overlap coefficient, nonuniform turn region unresolved.",
+    "Fff": "Analytic open density and contacts in report.md, numerical convolution v6nf2.csv.",
+    "S": "All cuts in nine windows and I0, no technical cut, 45-digit raw-coordinate replays. Full closed form open."
+  },
+  "poles": "Matched non-singlet explicit poles see v5. Global local integrability and independent bare Laurent cancellation open.",
+  "new_operator": "derivations/v6angle.md",
+  "tests": "bash tests/quick_v6.sh",
+  "next": "Uniform coalescence of mapped collinear and double-soft scales, and zero-cut A/B. Reconcile the external first moment before any pointwise reconstruction.",
+  "checks": {
+    "cold_rebuild": "data/v6clean.log",
+    "D5_point_at_half_cut1e6": -1.4424592002349477,
+    "D5_stat": 0.9420632455623296,
+    "D5_regulator": "smooth product, see derivations/v6angle.md",
+    "D5_peak_replay": "results/v6peak.json"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "params": [
+    0.38,
+    0.29,
+    0.725,
+    [
+      0.18,
+      0.34,
+      0.48
+    ]
+  ],
+  "h": 1.27,
+  "fd": 29.779337891329746,
+  "direct": 29.77933789132994,
+  "sources": {
+    "RRq": {
+      "ext": 75,
+      "rank_certificate": {
+        "constant_plus_two": 645,
+        "all_q": 105
+      },
+      "ranks": {
+        "3": 750
+      },
+      "cases": [
+        {
+          "col": "FAf",
+          "pair": [
+            0,
+            3
+          ],
+          "F": [
+            12,
+            12,
+            13,
+            14,
+            17,
+            18
+          ],
+          "numerator_terms": 117,
+          "raw_weight": "1/128",
+          "phase": 1999.7222313204768,
+          "residue": 1999.7222313204957,
+          "relative": 9.43689570931383e-15
+        },
+        {
+          "col": "FFf",
+          "pair": [
+            1,
+            3
+          ],
+          "F": [
+            12,
+            12,
+            13,
+            13,
+            18,
+            29
+          ],
+          "numerator_terms": 93,
+          "raw_weight": "1/128",
+          "phase": 760.2866593249202,
+          "residue": 760.2866593249202,
+          "relative": 0.0
+        }
+      ]
+    },
+    "RRi": {
+      "ext": 139,
+      "rank_certificate": {
+        "constant_plus_two": 1294,
+        "all_q": 96
+      },
+      "ranks": {
+        "3": 1390
+      },
+      "cases": [
+        {
+          "col": "FAA",
+          "pair": [
+            0,
+            3
+          ],
+          "F": [
+            6,
+            7,
+            12,
+            17,
+            23,
+            29
+          ],
+          "numerator_terms": 137,
+          "raw_weight": "64",
+          "phase": 0.02053469225691692,
+          "residue": 0.02053469225691696,
+          "relative": 1.9984014443252818e-15
+        },
+        {
+          "col": "FFA",
+          "pair": [
+            1,
+            3
+          ],
+          "F": [
+            6,
+            12,
+            14,
+            17,
+            29,
+            30
+          ],
+          "numerator_terms": 45,
+          "raw_weight": "256",
+          "phase": -0.005629346322338121,
+          "residue": -0.005629346322338118,
+          "relative": 4.440892098500626e-16
+        },
+        {
+          "col": "FFF",
+          "pair": [
+            2,
+            4
+          ],
+          "F": [
+            6,
+            12,
+            17,
+            17,
+            23,
+            29
+          ],
+          "numerator_terms": 26,
+          "raw_weight": "256",
+          "phase": 0.05897274922365341,
+          "residue": 0.058972749223653406,
+          "relative": 2.220446049250313e-16
+        }
+      ]
+    },
+    "RRs": {
+      "ext": 52,
+      "rank_certificate": {
+        "constant_plus_two": 520
+      },
+      "ranks": {
+        "3": 520
+      },
+      "cases": [
+        {
+          "col": "S",
+          "pair": [
+            0,
+            3
+          ],
+          "F": [
+            3,
+            12,
+            18,
+            24,
+            27,
+            30
+          ],
+          "numerator_terms": 103,
+          "raw_weight": "1",
+          "phase": 0.13848337635981778,
+          "residue": 0.13848337635981778,
+          "relative": 0.0
+        }
+      ]
+    },
+    "RRg": {
+      "ext": 683,
+      "rank_certificate": {
+        "constant_plus_two": 6242,
+        "all_q": 588
+      },
+      "ranks": {
+        "3": 6830
+      },
+      "cases": [
+        {
+          "col": "FAA",
+          "pair": [
+            0,
+            3
+          ],
+          "F": [
+            5,
+            6,
+            9,
+            13,
+            22,
+            29
+          ],
+          "numerator_terms": 203,
+          "raw_weight": "1/512",
+          "phase": 450.3299962539349,
+          "residue": 450.329996253935,
+          "relative": 2.220446049250313e-16
+        },
+        {
+          "col": "FFA",
+          "pair": [
+            1,
+            3
+          ],
+          "F": [
+            5,
+            5,
+            10,
+            18,
+            21,
+            26
+          ],
+          "numerator_terms": 42,
+          "raw_weight": "-1/256",
+          "phase": 714.9292532147082,
+          "residue": 714.9292532147068,
+          "relative": 1.9984014443252818e-15
+        },
+        {
+          "col": "FFF",
+          "pair": [
+            2,
+            4
+          ],
+          "F": [
+            5,
+            5,
+            13,
+            13,
+            18,
+            18
+          ],
+          "numerator_terms": 5,
+          "raw_weight": "1/128",
+          "phase": 958.4063573477883,
+          "residue": 958.4063573477862,
+          "relative": 2.220446049250313e-15
+        }
+      ]
+    }
+  }
+}

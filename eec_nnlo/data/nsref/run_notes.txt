@@ -1,0 +1,7 @@
+During the first extra campaign a subsequent case option was added to the
+launcher while Bash was reading it. After both extra cuts had completed,
+the old shell reported syntax error near unexpected token ;; at line 57.
+All four logs contain the complete 15 production iterations, the summary
+and CPU time. The separate lc queue completed independently. The final
+script passes bash -n. The offline reduction checks all 15/20 sweep records
+against the raw histograms. No missing sweeps were filled or extrapolated.

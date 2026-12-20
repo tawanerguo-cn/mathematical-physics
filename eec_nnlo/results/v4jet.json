@@ -1,0 +1,21 @@
+{
+ "scope": "Bare CDR PP. Both sides have m345. Includes ghosts and 4g contact. FAA only after integration.",
+ "variable": "h=1-eps",
+ "ratio": "(6*h**5 - 29*h**4 + 12*h**3 - h**2 + 22*h - 8)/((h - 2)*(h - 1)**2*(2*h + 1))",
+ "counts": {
+  "('raw', 6)": 222,
+  "('raw', 5)": 180,
+  "('raw', 4)": 72,
+  "('ghost', 6)": 57
+ },
+ "parts": {
+  "('raw', 2, 6)": "(66*h**4 - 743*h**3 + 645*h**2 + 311*h - 258)/(12*(h - 2)*(h - 1)**2*(2*h + 1))",
+  "('raw', 2, 5)": "-3*(14*h - 13)/(4*(h - 1))",
+  "('raw', 2, 4)": "3*(2*h + 1)/2",
+  "('ghost', 2, 6)": "(54*h**4 - 67*h**3 - 90*h**2 + 142*h - 36)/(12*(h - 2)*(h - 1)**2*(2*h + 1))"
+ },
+ "tests": [
+  "parallel 1,2",
+  "antiparallel 1,3"
+ ]
+}

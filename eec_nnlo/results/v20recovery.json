@@ -1,0 +1,38 @@
+{
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "mpmath": "1.3.0",
+    "numpy": "2.4.1",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "python-flint": "0.9.0"
+  },
+  "archive": "c6fa7ccb46ff66e7fd3a64c65999773c8a877af746f20e50eb1d848bcf80c067",
+  "members": 3053,
+  "tests": [
+    {
+      "name": "v19core",
+      "code": 0,
+      "output": "-C*F*Z2/2 + 9*C*F/8 + 2*F**2*Z2 - F**2/8 - F*f/2\n3*C**2*Z2/2 + 3*C**2/2 - C*f/2 - F*f\n9*F**2/4 - 3*F*(-11*C/6 + 2*f/3)\nb**2*(-6*C**2*Z2 + 67*C**2/9 - 18*C*F*Z2 + 175*C*F/9 - 12*F**2*Z2 + 12*F**2 - 52*F*f/9)\ndifferences [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]]\nv19 exponential soft subtraction, angular flags and direct pole checks passed\n",
+      "seconds": 12.976674795150757
+    },
+    {
+      "name": "v19q_test",
+      "code": 0,
+      "output": "v19q corrected 4-face logs and exact 3-face counterterms OK\n",
+      "seconds": 1.1685764789581299
+    },
+    {
+      "name": "v19a_test",
+      "code": 0,
+      "output": "v19a ten-edge bias and common-cut replicas pass\n",
+      "seconds": 8.810161828994751
+    },
+    {
+      "name": "v19rv_test",
+      "code": 0,
+      "output": "v19 RV disconnected 849 integrals and independent numerical box quadrature passed\n",
+      "seconds": 2.313826560974121
+    }
+  ]
+}

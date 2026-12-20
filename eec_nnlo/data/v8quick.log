@@ -1,0 +1,35 @@
+1.50 54 weights 1/1000 [+/- 8.32e-117]
+1.65 54 weights 3/8 [+/- 3.12e-121]
+1.80 54 weights 9/10 [+/- 7.24e-123]
+Six colors, kernel bounds, Hermite, complete elliptic and iterated integration, 162 residue weights passed
+Nine LO limits and independent-pair extension pole formulas passed
+-6.53617e-64
+-1.35374e-54
+-9.56753e-60
+{'jacobian': [[('.3', '.5', '.26', '.3', '-.4'), '-6.53617e-64'], [('1e-12', '.55', '2e-6', '-.999999999999', '.9'), '-1.35374e-54'], [('1e-9', '.63', '.6', '.999999999', '-.999999'), '-9.56753e-60']], 'averages': ['13.980638297872340425531914893617021', '12.883734744572848039745112863160168', '1.4923857868020304568527918781725888']}
+t0 [4.21732813568932150472813312522 +/- 4.86e-30] inside 0
+t1 [2.16481669023367084294675632976 +/- 8.68e-31] inside 0
+t2 [1.19083723745889698401806513078 +/- 1.71e-30] inside 0
+t3 [0.692047993437250773488945935079 +/- 1.74e-32] inside 0
+t4 [0.418940549138675675545786191186 +/- 4.34e-31] inside 0
+test [0.0852376976868099514246272789433 +/- 3.35e-32] inside 2
+S [-58265.9254440770287811719481202 +/- 4.14e-26] inside 6
+FFf [25338105.2443395798188302408434 +/- 4.08e-23] inside 6
+FAf [16397032.4430682550993653834783 +/- 1.86e-23] inside 6
+FFF [644811.047518973716436179137951 +/- 2.81e-25] inside 6
+FFA [-2633799.15427385443852039784630 +/- 3.79e-24] inside 6
+FAA [-21027350.9187707358622429572540 +/- 3.53e-23] inside 6
+Inserted-log finite parts, sourced periods, 18 rational RR values checked
+Analytically continued Beta moments, six epsilon slopes and independent tensor tests checked
+...
+----------------------------------------------------------------------
+Ran 3 tests in 2.596s
+
+OK
+v8six angular cones, positive-parameter connection, sector depths, leading pole and bare half-angle sum OK
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.098s
+
+OK
+v8 fast tests passed

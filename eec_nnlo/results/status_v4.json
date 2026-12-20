@@ -1,0 +1,28 @@
+{
+ "snapshot":"2026-12-13 v4",
+ "scheme":"EM vector, massless QCD, dz, ordered pairs incl self, Born, a=alpha_s(Q)/(2 pi), CDR MSbar, mu=Q",
+ "complete":false,
+ "C_total":null,
+ "classification":"Two specified convergent series for the open-angle cuts. No practical certified truncation, full sum or independent lower-pole checks for all colors.",
+ "missing_open_angle_sums":["FFF","FFA","FAA","FAf"],
+ "normalization":{"color_order":["FFF","FFA","FAA","FFf","FAf","Fff","S"],"SU3_nf5":["64/27","16/3","12","40/9","10","25/3","40/99"],"S":"(sum e)^2/sum(e^2) * (Nc^2-1)*(Nc^2-4)/Nc^2"},
+ "cuts":{"VV":"renormalized, incl ggg","RV":"bare CDR tensors, fixed-event IBP and simplex, not integrated in full","UV":"-beta0/eps times tree four-body, all colors, independent evaluation","RR":"five-body CDR including ghosts and identical flavor, not integrated in full"},
+ "colors":{
+   "FFF":"unsummed RV and RR",
+   "FFA":"unsummed RV and RR",
+   "FAA":"partial s34 and PP decay in ledger, RV and RR incomplete",
+   "FFf":"matched v2/v3 all-cut QMC and ordered series. Not independently summed here. Endpoint and practical tail checks incomplete.",
+   "FAf":"partial X, s34 and PP cuts in ledger, RV and RR incomplete",
+   "Fff":"closed angle and distribution, bare cuts recombined at nine points",
+   "S":"all-cut QMC v3 and ordered series, both contacts, independent complete resummation unverified"
+ },
+ "verification":{"full_pole_cancellation":false,"highest_two":"earlier factorization and antenna checks, no direct full RR and RV integration",
+   "independent_full_angle_bins":false,"all_color_moments_contacts_RG":false,
+   "known_endpoints":"external constraints, no test for missing full angle functions",
+   "Fff":{"angles":9,"max_abs_finite_difference_upper":5.50e-9,"max_abs_pole_residual_upper":1.33e-10},
+   "UV_FAA_z_half":{"independent_finite":-3784.564783738367,"level_1_raw":-2328.9938039322,"level_1_capped_faces":-1567.4259605594,"accepted_direct_quadrature":false}
+ },
+ "csv":"EEC_NNLO_v4.csv",
+ "warning":"ct and bare columns are incomplete cut components. Do not add to matched coefficients. QMC errors describe repeated scrambles only.",
+ "direct":"../derivations/v4direct.md","continuation":"../derivations/v4global.md","remaining_candidate_pole_templates":"v4meet.json"
+}

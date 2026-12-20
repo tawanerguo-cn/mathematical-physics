@@ -1,0 +1,51 @@
+d=5 projected in 32693 at 7.687
+d=5 projected to 0 logarithmic forms after 235456 total steps at 8.226
+d=5 projected in 36422 at 10.14
+d=5 projected to 0 logarithmic forms after 351207 total steps at 10.377
+d=5 projected in 37050 at 12.174
+d=5 projected to 0 logarithmic forms after 431236 total steps at 12.313
+d=5 projected in 36298 at 14.012
+d=5 projected to 0 logarithmic forms after 624097 total steps at 14.429
+d=5 projected in 33041 at 15.941
+d=5 projected to 0 logarithmic forms after 982286 total steps at 16.816
+d=5 projected in 33454 at 18.751
+d=5 projected to 0 logarithmic forms after 1391822 total steps at 19.817
+d=5 projected in 37364 at 22.851
+d=5 projected to 0 logarithmic forms after 1875443 total steps at 24.116
+d=5 projected in 32278 at 26.198
+d=5 projected to 0 logarithmic forms after 2379308 total steps at 27.436
+d=5 projected in 32037 at 29.155
+d=5 projected to 0 logarithmic forms after 2848366 total steps at 30.414
+d=5 projected in 34948 at 33.448
+d=5 projected to 0 logarithmic forms after 3253657 total steps at 34.531
+d=5 projected in 44049 at 38.307
+d=5 projected to 0 logarithmic forms after 3816821 total steps at 39.773
+d=5 projected in 35282 at 43.223
+d=5 projected to 0 logarithmic forms after 4248588 total steps at 44.338
+d=5 projected in 33800 at 46.589
+d=5 projected to 0 logarithmic forms after 4735314 total steps at 47.902
+d=5 projected in 34158 at 50.139
+d=5 projected to 0 logarithmic forms after 5228015 total steps at 51.366
+d=5 projected in 36295 at 54.066
+d=5 projected to 0 logarithmic forms after 5679126 total steps at 55.276
+d=5 projected in 33843 at 58.629
+d=5 projected to 0 logarithmic forms after 6125965 total steps at 59.807
+d=5 projected in 33445 at 62.562
+d=5 projected to 0 logarithmic forms after 6579155 total steps at 63.741
+d=5 projected in 40196 at 66.634
+d=5 projected to 0 logarithmic forms after 7076400 total steps at 67.912
+d=5 projected in 33107 at 69.435
+d=5 projected to 0 logarithmic forms after 7475295 total steps at 70.505
+12 n=5 records 3159 candidates 13446056 written 7307832
+0:0 reducing 0 at 70.505
+ -> 0 after 0 steps at 70.505
+0:1 reducing 0 at 70.506
+ -> 0 after 0 steps at 70.506
+d=5 projected in 3260 at 70.506
+d=5 projected to 129 logarithmic forms after 7491221 total steps at 70.547
+1:0 reducing 129 at 70.547
+ -> 159 after 296 steps at 70.548
+1:1 reducing 159 at 70.548
+ -> 89 after 199 steps at 70.548
+1:2 reducing 89 at 70.548
+ -> 48 after 88 steps at 70.549

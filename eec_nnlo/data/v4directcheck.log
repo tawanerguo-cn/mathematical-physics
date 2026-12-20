@@ -1,0 +1,3 @@
+verify UV {'FFA': 64, 'FAA': 64, 'FFf': 64, 'FAf': 64, 'Fff': 58}
+verify RV {'FAA': 234, 'FAf': 234, 'FFA': 236, 'FFF': 233, 'FFf': 147, 'S': 142, 'Fff': 137}
+verify RR {'FFF': 152, 'FFA': 152, 'FAA': 158, 'FFf': 152, 'FAf': 152, 'S': 149}

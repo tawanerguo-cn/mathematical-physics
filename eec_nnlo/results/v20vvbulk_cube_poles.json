@@ -1,0 +1,42 @@
+{
+  "FFF": {
+    "constant_numerator": {
+      "terms": 780,
+      "by_pole_count": {
+        "0": 1254,
+        "1": 938,
+        "2": 160
+      }
+    },
+    "all_powers": {
+      "terms": 3440,
+      "by_pole_count": {
+        "0": 932,
+        "1": 902,
+        "2": 412,
+        "3": 106
+      }
+    },
+    "first_possible_b_power": -3
+  },
+  "FFA": {
+    "constant_numerator": {
+      "terms": 1044,
+      "by_pole_count": {
+        "0": 1254,
+        "1": 938,
+        "2": 160
+      }
+    },
+    "all_powers": {
+      "terms": 4344,
+      "by_pole_count": {
+        "0": 932,
+        "1": 902,
+        "2": 412,
+        "3": 106
+      }
+    },
+    "first_possible_b_power": -3
+  }
+}

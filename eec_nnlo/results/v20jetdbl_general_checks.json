@@ -1,0 +1,35 @@
+{
+ "nilpotent_both_ends": [
+  "0",
+  "0",
+  "0",
+  "-pi**2/6 - 1",
+  "zeta(3) + pi**2/6",
+  "-11*pi**4/360 - zeta(3)",
+  "pi**4/90 + pi**2*zeta(3)/6 + 2*zeta(5)"
+ ],
+ "matches_forward": true,
+ "quadratic_at_orders_1_2": [
+  "0.60459978807807261686469275254738524409",
+  "0.20919957615614523372938550509477048819"
+ ],
+ "positive_half": {
+  "words": 4,
+  "method": "rational RayGPL",
+  "crossing_checks": 1,
+  "crossing_digits": 35,
+  "crossing_max_relative": "2.59869e-46",
+  "active": [
+   "((1,), (-1/2, 1))",
+   "((1,), (0, 1))",
+   "((1,), (1, 1))"
+  ],
+  "genuine_pole_rejected": true,
+  "values": [
+   "3.5300946406555535852783815964553828643",
+   "1.6449340668482264364724151666460251892",
+   "-1.6449340668482264364724151666460251892"
+  ]
+ },
+ "mobius_both_orientations": true
+}

@@ -1,0 +1,37 @@
+{
+ "rows": [
+  {
+   "color": 1,
+   "physical_input_rows": {
+    "plain": 120380,
+    "S": 6949,
+    "J": 7701
+   },
+   "keys": 21290,
+   "checked_coefficients": 255480,
+   "sources": {
+    "v21rfamix_plain.jsonl.gz": "cc0d34ddfc8fbdcf6bfebd102240b211a50bbfdd4e07096a37d141fa0fee6e43",
+    "v21rfamix_S.jsonl.gz": "4506554bfb2eba6afd7f82a0e34a48522a6c36bcda417dac718829937d1dc088",
+    "v21rfamix_J.jsonl.gz": "d2dc5a49ace43aef29805ccf88d36ffa620190259f8115ae8bdc28fa35c26540"
+   },
+   "base_sha256": "2b4681160aa040f40365a2e57d3bb3cb3cce0e53d38a4a16ae8371b7c3f255ba"
+  },
+  {
+   "color": 2,
+   "physical_input_rows": {
+    "plain": 157637,
+    "S": 7101,
+    "J": 5965
+   },
+   "keys": 28697,
+   "checked_coefficients": 344364,
+   "sources": {
+    "v21rfamix_plain.jsonl.gz": "cc0d34ddfc8fbdcf6bfebd102240b211a50bbfdd4e07096a37d141fa0fee6e43",
+    "v21rfamix_S.jsonl.gz": "4506554bfb2eba6afd7f82a0e34a48522a6c36bcda417dac718829937d1dc088",
+    "v21rfamix_J.jsonl.gz": "d2dc5a49ace43aef29805ccf88d36ffa620190259f8115ae8bdc28fa35c26540"
+   },
+   "base_sha256": "074ea25fb393de7546ecef7cb543705dd3971026531452e7ebe2d23c28247d68"
+  }
+ ],
+ "nonzero_residuals": 0
+}

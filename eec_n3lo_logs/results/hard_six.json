@@ -1,0 +1,169 @@
+{
+  "axes": "J,K,T",
+  "boundary_fermions": [
+    [
+      2,
+      2412
+    ],
+    [
+      4,
+      8352
+    ],
+    [
+      6,
+      2196
+    ]
+  ],
+  "cases": 405,
+  "left_trees": 3,
+  "parameter": "b,zeta_1+zeta_2",
+  "parent_positions": [
+    "j",
+    "k",
+    "N"
+  ],
+  "pure_soft_insertions": [
+    0,
+    1,
+    2
+  ],
+  "right_trees": 15,
+  "summary": {
+    "001": {
+      "counts": [
+        [
+          2,
+          405
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        7,
+        1
+      ]
+    },
+    "010": {
+      "counts": [
+        [
+          2,
+          243
+        ],
+        [
+          3,
+          162
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        10,
+        1
+      ]
+    },
+    "011": {
+      "counts": [
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          135
+        ],
+        [
+          4,
+          162
+        ],
+        [
+          5,
+          72
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        17,
+        2
+      ]
+    },
+    "100": {
+      "counts": [
+        [
+          2,
+          243
+        ],
+        [
+          3,
+          162
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        10,
+        1
+      ]
+    },
+    "101": {
+      "counts": [
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          135
+        ],
+        [
+          4,
+          162
+        ],
+        [
+          5,
+          72
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        17,
+        2
+      ]
+    },
+    "110": {
+      "counts": [
+        [
+          2,
+          144
+        ],
+        [
+          3,
+          162
+        ],
+        [
+          4,
+          81
+        ],
+        [
+          5,
+          18
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        12,
+        1
+      ]
+    },
+    "111": {
+      "counts": [
+        [
+          4,
+          405
+        ]
+      ],
+      "lowest_integer_power": 4,
+      "parameter": [
+        19,
+        2
+      ]
+    }
+  },
+  "tests": 2835
+}

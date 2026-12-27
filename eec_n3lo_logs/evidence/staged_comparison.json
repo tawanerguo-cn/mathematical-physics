@@ -1,0 +1,574 @@
+{
+  "algorithm": "sha256 of canonical decoded JSON as in src/common.py",
+  "comparison": "src/regenerate.py compare",
+  "exceptions": [],
+  "identical": 141,
+  "records": {
+    "adjacent.json": {
+      "identical_object": true,
+      "sha256": "e634a768783bbd09036f2790c91dd76384fef68e726e21a9942885e07659c8d0"
+    },
+    "adjacent_hard.json": {
+      "identical_object": true,
+      "sha256": "d47162d287f504fb39feab774cd3fb744e89ef9328a80ca97d9d0a8f58a2afa8"
+    },
+    "attachments.json": {
+      "identical_object": true,
+      "sha256": "22ecfc840ef9196e18f1321c2331e49143875cd4be68c11fc8cc61b4129f29bc"
+    },
+    "bubble_reduction.json": {
+      "identical_object": true,
+      "sha256": "1653ca8c332584670d617fc49d614f2dfdd478609a0b9341553efa5df77d7fee"
+    },
+    "chains.json.gz": {
+      "identical_object": true,
+      "sha256": "ec7d1cfb234d8de38d25fe6d7e2481d5b0fe744446c6c2fcf948b744d19acadc"
+    },
+    "chains_summary.json": {
+      "identical_object": true,
+      "sha256": "1a0ea92f5504531a4066cf8e96bf0a71390089e4e589337f2c982892ed12906e"
+    },
+    "chart_check.json.gz": {
+      "identical_object": true,
+      "sha256": "e207f81f02f49b5192c53d6b73c3e2f2953728cb344634b3494035724f706e69"
+    },
+    "closure.json": {
+      "identical_object": true,
+      "sha256": "453b10c0d48a99e1ea625e6e76797b575d600129a5e8220b5423f084dfdf3336"
+    },
+    "coefficients.json": {
+      "identical_object": true,
+      "sha256": "24fde1854c710dfda904047b60d26a5d617eb70d09bb55bc34168667fe90e4a0"
+    },
+    "core_eight.json.gz": {
+      "identical_object": true,
+      "sha256": "af5b03dd8859eac2674d6c2150c00851fb2c37c25a4ba73886da44d81b4b87c9"
+    },
+    "core_multi8.json.gz": {
+      "identical_object": true,
+      "sha256": "016dfe9fa80845fbb855e9ca62ee28d6dcc44d1153352226a1f4ef5fb87202b5"
+    },
+    "core_seven.json": {
+      "identical_object": true,
+      "sha256": "bf761f5898dfb36bd0015ddde40a51339724f19cd99a247732636c53d4eb9526"
+    },
+    "core_small.json.gz": {
+      "identical_object": true,
+      "sha256": "57c38d5619007d627b910e519f3a87a25cc82c46c4a31a012253206360bb490c"
+    },
+    "cut_check.json": {
+      "identical_object": true,
+      "sha256": "2b8622aad96a2c6ac30ac3a147172f782b006f314503d6f9ba2ba6a4ba412c3b"
+    },
+    "deep_y.json.gz": {
+      "identical_object": true,
+      "sha256": "ea723c7a3b44bdf28c96806125c8e7dc449e1ec18c9d4aebb6855574bacd7ef1"
+    },
+    "double_compare.json.gz": {
+      "identical_object": true,
+      "sha256": "5a2de4246b76b37b0103ee77f18d6a0af237ad6f44b51ddbb8aee5d05c616d2b"
+    },
+    "double_routes.json.gz": {
+      "identical_object": true,
+      "sha256": "7244b643f0391866d2c0c78436f02684e245c1511d8a34ec01bbba2d6d649254"
+    },
+    "double_soft.json": {
+      "identical_object": true,
+      "sha256": "326e796aec4d55956e4ecccf292386e5112421e31bba25911ccf6925707bf13b"
+    },
+    "exchange_limit.json": {
+      "identical_object": true,
+      "sha256": "ebd12adea9f8be3500b77f70e348c06edb4b760fd5a52174a9ba12f4b1f5f241"
+    },
+    "extra_routes.json.gz": {
+      "identical_object": true,
+      "sha256": "b8c374f96bd29c47c2273f8d1494a4707f3254d7a3cd90cd211d490a10da057b"
+    },
+    "extra_routes_rank.json.gz": {
+      "identical_object": true,
+      "sha256": "5fdff4eba9a436d3f9c768197ab451ef0abf63da45e271ffd9f47acb89112f74"
+    },
+    "fan_3.json.gz": {
+      "identical_object": true,
+      "sha256": "297aea85bddbfa22199399a4f8185d07e374bdd81ea1429c47e1b3aaead5a23c"
+    },
+    "fan_3_summary.json": {
+      "identical_object": true,
+      "sha256": "60d8443292115e6740a39337b4d89583284a2cad34b20b64672770271f98db24"
+    },
+    "fan_4.json.gz": {
+      "identical_object": true,
+      "sha256": "852f3a60405b00717d6d4c545106280018b2a1be879335e9af716bec995e8959"
+    },
+    "fan_4_summary.json": {
+      "identical_object": true,
+      "sha256": "5116904a56201cb41c9625f170a24b2add6a472d879cfbcabfb71da147180d5e"
+    },
+    "fan_5.json.gz": {
+      "identical_object": true,
+      "sha256": "2010e1269c52a23713b9db272385974306e51081a5dcaab40f6a5c4d2e575191"
+    },
+    "fan_5_summary.json": {
+      "identical_object": true,
+      "sha256": "bd5992fe60236ffabbb51921ee4b5668fb013d74320655b1178025e97ead4f87"
+    },
+    "fan_6.json.gz": {
+      "identical_object": true,
+      "sha256": "696981ad4e32a53e233503b196f39a0db95da65c861c1373df89684527ba5239"
+    },
+    "fan_6_summary.json": {
+      "identical_object": true,
+      "sha256": "f92ea56ead4d8c66db39e8973b607f8a45dac51080b5c2783489817293da6550"
+    },
+    "fermion_flow.json": {
+      "identical_object": true,
+      "sha256": "cc50fa234d1c5ac8a1853a44a7e9fd54f28ac03ad0b57168ba04957dc90f096a"
+    },
+    "fixed_soft.json": {
+      "identical_object": true,
+      "sha256": "5144edf30926a0175603aab9ae7cc66241f87c1115225db1c3fd9e6ed9d13e34"
+    },
+    "flavour5.json": {
+      "identical_object": true,
+      "sha256": "c39c1ddaf7a02df877de20345d162540e4833847a1e3e26e671fad3792278c57"
+    },
+    "flavour6r.json": {
+      "identical_object": true,
+      "sha256": "765ef91067bcae667a5435dd525f359c77225dab2ac960bbd3c5480cb4c13f47"
+    },
+    "flavour6t.json.gz": {
+      "identical_object": true,
+      "sha256": "e1d261db8cb3e4726be07a26c797af61ea24fee3583bdcfc502f28f50338cfaa"
+    },
+    "flavour_constants.json": {
+      "identical_object": true,
+      "sha256": "0475b70eda0afebef9b12173b068974ad6d4d69519a194253d8f60028adcaa9e"
+    },
+    "flavour_core.json.gz": {
+      "identical_object": true,
+      "sha256": "3c3a6906b09638f9dbb46793764395897ff5d40f25eab54af6648bd515e6bcdd"
+    },
+    "flavour_core_audit.json": {
+      "identical_object": true,
+      "sha256": "6fd8b0d33fb8407f6ce9a731b19c289c57020bad5c8bac019a4a51b9006b3a6f"
+    },
+    "flavour_trees.json": {
+      "identical_object": true,
+      "sha256": "60ed6d69b67ef099c8e1c693b14a9b7a5d903d6f4fdd9e4818217b4f0872cafe"
+    },
+    "graph_coverage.json": {
+      "identical_object": true,
+      "sha256": "5d0ccb04ea18c721b9c269c7ed9664e618871bdcd4ae636056de45b75859ef40"
+    },
+    "hard_extra.json": {
+      "identical_object": true,
+      "sha256": "8a1499e02b14abcc684ae3f0988f879177f3e02aba0ddb886df16ade36ff3eb5"
+    },
+    "hard_m11.json": {
+      "identical_object": true,
+      "sha256": "a66104fee424b19f048a5a4526006f4226fd7a63c2122ae10151aae501c2e21c"
+    },
+    "hard_power.json": {
+      "identical_object": true,
+      "sha256": "fb1acae6206737af9acfe9367215621075d06cb54b619ecd257a46ca1ab46368"
+    },
+    "hard_single.json": {
+      "identical_object": true,
+      "sha256": "e99b242fb92b0246d9c23ffd4f2f458670124f3c4814ec6b7911d09e197b1231"
+    },
+    "hard_six.json": {
+      "identical_object": true,
+      "sha256": "a4953bc84a15fc986e933abec3067dae62b7cb19323c3253205bdad81db74e3d"
+    },
+    "harmonic_test.json": {
+      "identical_object": true,
+      "sha256": "1bfff289b9a6d1798a772824e669292aefa7c67bac291a013ae1f8b6dd9e08b3"
+    },
+    "highest_5_6.json.gz": {
+      "identical_object": true,
+      "sha256": "679d6b5ffbd17fa2ce3a87f64df8dbf4c91893b68a3d084880344d6adaa41460"
+    },
+    "highest_flavour.json": {
+      "identical_object": true,
+      "sha256": "4dfbeb77e6f172d04d31f3eaf50e6dda75ccc8fbad234516f537381e7d4b15f5"
+    },
+    "loops3_combined.json.gz": {
+      "identical_object": true,
+      "sha256": "3eab39f62c4e0bcc8cfb7bfb5abdb6b80f31ddf4861b059321cecbc403b99876"
+    },
+    "loops3_cones.json.gz": {
+      "identical_object": true,
+      "sha256": "0000b44bf210ec63c12aef97196e5f9a0aecc1e8e838bc4bf5536161858cc21e"
+    },
+    "loops3_fronts.json": {
+      "identical_object": true,
+      "sha256": "2e106ecfce0e2c5e19ac5ba527a3672927362f520e6b0e0606a1d4e827a2a28c"
+    },
+    "loops3_lower.json.gz": {
+      "identical_object": true,
+      "sha256": "5b3f0de4ad06fe9137e284ea722d6acce6850ef4135e068e61515502eb57628d"
+    },
+    "loops3_matches.json.gz": {
+      "identical_object": true,
+      "sha256": "eabdef2e7aade47340b2c658a4f5333e7fa0dc43f0f55d5decd5547449fcb695"
+    },
+    "lower.json.gz": {
+      "identical_object": true,
+      "sha256": "93983de4b99039eec12e7dbe0fd87272e80d49c300463baeefd88d1c176b7b0c"
+    },
+    "lower_summary.json": {
+      "identical_object": true,
+      "sha256": "ac07580aba93590cb371540e0fdc767d75a2a2b5620ddd8f6794301aab937ffa"
+    },
+    "m10_routes.json.gz": {
+      "identical_object": true,
+      "sha256": "33afd1ceacb975d76bfc90ead10ee8225266e4a2455a09e0ec82fabc542abb34"
+    },
+    "m10_routes_face.json.gz": {
+      "identical_object": true,
+      "sha256": "e8f316393b61b105983478a58be591acb040ec491af0adfa4d893b135c439aef"
+    },
+    "m10_soft.json.gz": {
+      "identical_object": true,
+      "sha256": "959ccd007b032fbf50bcc09cacc5436a75d14b73abe236b5164ec2e4265bc341"
+    },
+    "m11_insertion_ward.json": {
+      "identical_object": true,
+      "sha256": "d65455df45108c471444b9c5a2737a1460df8dd41c2c310a74291ebfab753faf"
+    },
+    "m11_one.json": {
+      "identical_object": true,
+      "sha256": "975dc364a6a46cc6c96a525ebff47914844a4a445c97526f09e30fb3c1e4c69b"
+    },
+    "m11_one_ward.json": {
+      "identical_object": true,
+      "sha256": "d012c9aee1a19b22843805aa6705b0b2a374e7ef2f888dfdaa1e863dd37f8cfa"
+    },
+    "m11_routes.json.gz": {
+      "identical_object": true,
+      "sha256": "43ceed8892c84df32bf6eba2fcd856383e525a38c8a14ff7b58a90698c7e82ad"
+    },
+    "m11_split_ww.json": {
+      "identical_object": true,
+      "sha256": "23fbe4ebb171c28b7c88c1f3667cee3fa12edd090500ac8d879825b1de97c676"
+    },
+    "m11_ww.json": {
+      "identical_object": true,
+      "sha256": "1452a522c674f235485723508fc5fde1272a16852225d53a43e76f073af5bd64"
+    },
+    "m8_routes.json.gz": {
+      "identical_object": true,
+      "sha256": "c7756c39512036d6ddcba15c24a13683f6401dbca73fc19a1bcf452cfb9292af"
+    },
+    "m8_virtual.json": {
+      "identical_object": true,
+      "sha256": "5cd0fd7aa7df6d1cdbf3aed23dbac4805aedbae24d7e8c5eec16dbd2141bcac6"
+    },
+    "m9_routes.json.gz": {
+      "identical_object": true,
+      "sha256": "978065566d66aabcc711c069f8581e2ab1c94a07b1fa05fe6c1b5d35aeab465a"
+    },
+    "m9_virtual.json.gz": {
+      "identical_object": true,
+      "sha256": "7b3e9ec3e29d21a7473830736c9e4670af7c76f3594f0e7522d9c883b540cf36"
+    },
+    "m9_virtual_order.json": {
+      "identical_object": true,
+      "sha256": "3d3ffee38dea24bfffb93910e54183596b76cfff5c7af018bda3d59d3f7f7dcc"
+    },
+    "marked_tree.json": {
+      "identical_object": true,
+      "sha256": "80e5a602cff12e2df6d66a64b1272ef06d5c40a5c56a788c546e795a14ed654c"
+    },
+    "mixed_moments.json": {
+      "identical_object": true,
+      "sha256": "9b082861bf6ecb36bbe9e76b83b19778d52a5f7fd639b2165b3962d6c0d355fa"
+    },
+    "mixed_slope.json": {
+      "identical_object": true,
+      "sha256": "8f2ef144b96de54431c173646b1f1c511ee8f1526bd62aa43045c8fde77e35d2"
+    },
+    "moving_join.json.gz": {
+      "identical_object": true,
+      "sha256": "bcaa76c28f36aa8f39cafcefbec77169829a1791a3bc111d75dadf6027e771c2"
+    },
+    "multiplicity5.json.gz": {
+      "identical_object": true,
+      "sha256": "c4fafb7fb757cc4a850b387668e7b540d3946e52c32e120e5174003b0bade084"
+    },
+    "multiplicity6r.json": {
+      "identical_object": true,
+      "sha256": "e789ae91d1f18e47688cd877d2c94b7a942467812c47d6bd587121c2b18713a5"
+    },
+    "multiplicity6r_tangent.json": {
+      "identical_object": true,
+      "sha256": "569762cdf317fbf333ff89d541edf1efbe8f659a0ec7814fbc58c654c208881d"
+    },
+    "multiplicity6t.json.gz": {
+      "identical_object": true,
+      "sha256": "27350944126b846add5823fd98080c8f3135a785b96bc5372f8b688d3d586a08"
+    },
+    "multiplicity7.json.gz": {
+      "identical_object": true,
+      "sha256": "1d85741e63d648d5c56f2b859c822ddafe80333607fd787de4723614c549eca2"
+    },
+    "multiplicity8.json.gz": {
+      "identical_object": true,
+      "sha256": "50d05e2def83eeb419b9b35cc38bd58c253d78140d7c64766fa7ad05ba934403"
+    },
+    "multiplicity_pair.json": {
+      "identical_object": true,
+      "sha256": "ecee17703af07081927df0045c13b4a09c0e905251b4a7c44cd16c6d3d861335"
+    },
+    "near_loop.json": {
+      "identical_object": true,
+      "sha256": "f7c8f9df202ad0ca226a8c5ed7544fa96d0d38cd8fa88f8c55dd06489dce25fe"
+    },
+    "near_ward.json": {
+      "identical_object": true,
+      "sha256": "36af7c3809d6a0e3fc07cfb9901c27ad0e28b12de187e2790d4687decf411275"
+    },
+    "nested.json": {
+      "identical_object": true,
+      "sha256": "defcfab3a2fa1591f2dad20983d676553c101d0606df030a4898c595606d862e"
+    },
+    "nested_mark.json": {
+      "identical_object": true,
+      "sha256": "1d09872749b80cd6c4644e7cdf753a36b7ba00608b62c5fe400333f2fc1cee28"
+    },
+    "non_singlet.json.gz": {
+      "identical_object": true,
+      "sha256": "06ace3ec9ccf4049cd6cd42d35382564bd0d0236f9dce376356e17386889f124"
+    },
+    "non_singlet_summary.json": {
+      "identical_object": true,
+      "sha256": "3a4de6b8043fd319d5656e5fe273649c2e3d681190a2eea8897cbb5b12bd1c62"
+    },
+    "orbits.json": {
+      "identical_object": true,
+      "sha256": "9b7fc15826342031005c1f1b30015d3e807382a8c7fdc8a8f8accab6dea0eef7"
+    },
+    "order5_example.json.gz": {
+      "identical_object": true,
+      "sha256": "1fa59a7dbaee1fb4f8ebc5885cdb6313c5a54254e9c98cd48b485c68fe6ceb05"
+    },
+    "order5_routes.json.gz": {
+      "identical_object": true,
+      "sha256": "65ad425db520b8e476c2cda9c4bf81ff2ecd1fc162b2025662e174b6dab26bba"
+    },
+    "order5_summary.json": {
+      "identical_object": true,
+      "sha256": "1240a967c0e1b70803de1667c3455f37f9aac25aff26668a4a0c65ae4cde5766"
+    },
+    "order_profiles.json.gz": {
+      "identical_object": true,
+      "sha256": "bf6744359465d0005d6a40aaef2d0ce04c58ded46b84fa488484d4d5cb1810db"
+    },
+    "planar5.json.gz": {
+      "identical_object": true,
+      "sha256": "13405289ea3be3efa8aaa1020143ac489b4b015e7092cd329cb8e7a57378b801"
+    },
+    "planar6r.json": {
+      "identical_object": true,
+      "sha256": "6b68a0b167b7f368dac6885a209a6dce258de23fd1b9edd76471af2d28541a54"
+    },
+    "planar6t.json.gz": {
+      "identical_object": true,
+      "sha256": "07c9fd35129dac7acb032a5acfa2bfcb804c80940d68ecff94dddc284270606a"
+    },
+    "planar7.json": {
+      "identical_object": true,
+      "sha256": "21a07ddf2bd8ed13fb256078e90f317c6a8cb0d327bd87ed9f7f22513d6110b6"
+    },
+    "planar_trees.json.gz": {
+      "identical_object": true,
+      "sha256": "e5b9228d09371a1df4e0d1621491cb2f17be7e0555c82081483ff6e6bdc1461b"
+    },
+    "planar_trees_tripods.json.gz": {
+      "identical_object": true,
+      "sha256": "e0db0b45b7388b52ae43ff1d511d055e03429b3c68e852961c09f5cdee3fdcfb"
+    },
+    "pointwise.json": {
+      "identical_object": true,
+      "sha256": "e7edff2dd6628c44a5684640d398da00316442fd7d9261f1b6ed89a462e5f16d"
+    },
+    "profiles8.json.gz": {
+      "identical_object": true,
+      "sha256": "ffb8de5597c688d66485b60bd695aa7c3713901a79a0decf05a103a9047fdc97"
+    },
+    "recoil_chain.json": {
+      "identical_object": true,
+      "sha256": "e4a0de65ea1b98508aede279b5d68366af11ed11e972a20de2f634d5057fdcb9"
+    },
+    "recoil_real.json": {
+      "identical_object": true,
+      "sha256": "2d8af583aeea9201cd50e5fa488d3afa286d6e376a827705d936e220c5651753"
+    },
+    "recoil_real_order.json": {
+      "identical_object": true,
+      "sha256": "52d53638c0e89d00b9cee002a7039e1371f1662ad539322365447d7f2f92e55e"
+    },
+    "ring7.json.gz": {
+      "identical_object": true,
+      "sha256": "cbfcc17272873fae3c7a3e094864560906c0e8a61e8d654c2d6b4f40cd701ca7"
+    },
+    "ring_bound.json": {
+      "identical_object": true,
+      "sha256": "e39120cbe178ba6da970499fb6a006b0ff557651e2eb9bad8d915af3d4f61023"
+    },
+    "ring_fibre.json.gz": {
+      "identical_object": true,
+      "sha256": "7961cad660dadae51bbdf6efc395ecaf7fa962b5914c6f32b6165a6f80a160bf"
+    },
+    "ring_mixed.json.gz": {
+      "identical_object": true,
+      "sha256": "07a8a1b3e26ac080c21509835c8dd415c2613f21775ad1f400391633cd1d4b64"
+    },
+    "rings6.json.gz": {
+      "identical_object": true,
+      "sha256": "58a824d831f72d1402916b7173ee0aed8184e8769e0028697830fdc5c6b21c46"
+    },
+    "routes.json.gz": {
+      "identical_object": true,
+      "sha256": "dcc93b3f719b20ffe786b706e7032e7c8621dd20a9a5f5ef9fda669e844eb489"
+    },
+    "routes_summary.json": {
+      "identical_object": true,
+      "sha256": "778101395b92c6495c91dce94d3dd165cde42af27ec3af7aa115960e9fd3beb3"
+    },
+    "same_arm.json": {
+      "identical_object": true,
+      "sha256": "d0a5bb4e83cd49405a10b9acbbca62d01c6d243bc4851c46f7923892d5c729dd"
+    },
+    "serial_extra.json": {
+      "identical_object": true,
+      "sha256": "5064dd9a05b3df2de7ab3cc888ead617c225d1ad7d5e3bd87439993f87a6f8b7"
+    },
+    "shared_routes.json.gz": {
+      "identical_object": true,
+      "sha256": "2fefbbae05ce63f6cfa58ff6f8913e6f3826cb4683ed4f46c5109c02781ec65c"
+    },
+    "side_join.json": {
+      "identical_object": true,
+      "sha256": "6b18d3852c8d2b8656cc845d6552efbb356baada44740ebbfe30eb91e3e9f59c"
+    },
+    "side_replay.json": {
+      "identical_object": true,
+      "sha256": "a5a828d518b74835af54dd984115ec607f15f16ffcfd145357970e7b1ebf3a7f"
+    },
+    "single_numerator.json": {
+      "identical_object": true,
+      "sha256": "ea74d0759960db4f65622f0973b8d73baeb70774183a2052da21a20e72148570"
+    },
+    "single_shapes.json.gz": {
+      "identical_object": true,
+      "sha256": "ce0b6d244025a0f5d8f53748741c4d793706d76c2c625d0235ff05b3f0c762a8"
+    },
+    "single_virtual.json.gz": {
+      "identical_object": true,
+      "sha256": "069ec028742d9e627cebbdf0ef2c9d9f7b753386bbcc0374b6cff7144b4df3b5"
+    },
+    "singlet.json.gz": {
+      "identical_object": true,
+      "sha256": "b16d09234e4a5fc447aac96b55a68fa1aeb30c0ca19668d0b711303871c84805"
+    },
+    "singlet_summary.json": {
+      "identical_object": true,
+      "sha256": "9a52b60b2282682c010da8d33445edeb351f9476d7522be6e8805ab5458bca61"
+    },
+    "six_algebra.json": {
+      "identical_object": true,
+      "sha256": "a89908bc4206320b29f0afa3a4f13c30434b20d9ba3344f05b04bdc1ea52f089"
+    },
+    "soft4.json.gz": {
+      "identical_object": true,
+      "sha256": "a5153e230a16683606307a8b29cfd4ee829694b7ac78775ae82fadaaa47d22b3"
+    },
+    "soft4_phases.json": {
+      "identical_object": true,
+      "sha256": "0eb711f7966806aa1f86ab9a908f989e176514aa02ea6f09e6da7c0032bfffb8"
+    },
+    "soft4_quadrature.json": {
+      "identical_object": true,
+      "sha256": "cdafd418a2a5438eff19dad0fd803dd7a87f05bffc35a0ed911a022fed858edb"
+    },
+    "soft4_summary.json": {
+      "identical_object": true,
+      "sha256": "1b58c493a3cb775d0ea82fb5d9a278c2d908da53cc5a0d8d7eb5461ad4508ae2"
+    },
+    "soft6_gamma.json": {
+      "identical_object": true,
+      "sha256": "3eb09f0d935c211820b06f254bdbce36b5a89df6292fbca13778e4b032ec69d2"
+    },
+    "soft_chain.json": {
+      "identical_object": true,
+      "sha256": "9e59ea4765e0447f0209407a5c116a3623b3d7c6a5285cf8a0d8ad0cfe7d9520"
+    },
+    "soft_endpoint.json": {
+      "identical_object": true,
+      "sha256": "0896048e32a7e7147279768b968638bd5a288ced5b03c9af4e88d278592b3aee"
+    },
+    "source_checks.json": {
+      "identical_object": true,
+      "sha256": "d97acd7681844cf54f522b5ac01d7de4e059052ff316f09ce265fdc0a8036790"
+    },
+    "spin_colour.json": {
+      "identical_object": true,
+      "sha256": "2fa1dd0f64313c1889baf62aff30cdba56cec0dc86ec274ee68208a20084ed4c"
+    },
+    "theta6.json.gz": {
+      "identical_object": true,
+      "sha256": "3e2ee5c5fd2a8f65f28c6166dc937f2a59ba09879d3f3131379d5d57b6220cfc"
+    },
+    "theta6_compare.json.gz": {
+      "identical_object": true,
+      "sha256": "380e320b8d84a63a34104d992e014f2da6334f3b118f10cf347e41dc3f53335d"
+    },
+    "theta_fibre.json.gz": {
+      "identical_object": true,
+      "sha256": "44380ce3abf7677c7635b1d1c2d6647d02b8f54b09b924e2e9f129fd0bfded0a"
+    },
+    "theta_lift.json": {
+      "identical_object": true,
+      "sha256": "26d5be8453497889319f647913be5351747d8e04ebe249b19bbf732a75803ce9"
+    },
+    "threebody_check.json": {
+      "identical_object": true,
+      "sha256": "64ad83d85f2369815f840c47563bd03a1dfd478b7af256843f3df6a8e318f77a"
+    },
+    "tree_fibre.json.gz": {
+      "identical_object": true,
+      "sha256": "c05fa8885c7a333ffafa6e241641f812b78992799b789d8016ab8610cd9b17c5"
+    },
+    "tree_fixed.json.gz": {
+      "identical_object": true,
+      "sha256": "ebc054342a120d0a6b1976eefb13b089531b58112421da213445f6e93d48966f"
+    },
+    "tree_mixed.json.gz": {
+      "identical_object": true,
+      "sha256": "138317bf95fc65f1d99aade0e7f0ab874e71a6de3849581f49706d2a2bdb4c18"
+    },
+    "tree_routes.json": {
+      "identical_object": true,
+      "sha256": "da608ff81369d86a89a9772b835e245bcaddd5237a774d571a1b89adf87f4ff3"
+    },
+    "trees8.json.gz": {
+      "identical_object": true,
+      "sha256": "ae2a25d69824a341c4d3124ccd93ee326cecf9d8fc7d683a075eb3bc042afde9"
+    },
+    "verification.json": {
+      "identical_object": true,
+      "sha256": "834bc338890de0ae26da9b7c9fca06a47bb62c392853d18ccbfe0cfd02c96fa2"
+    },
+    "witness5.json.gz": {
+      "identical_object": true,
+      "sha256": "21ee579166f24c40949fb11eeb93d3ea927a1d6be524a1ed4c98a74f31721409"
+    },
+    "zero_g_ward.json": {
+      "identical_object": true,
+      "sha256": "e19d914e6d1944a4a066dbc0cf080a17de2f3e2919a4c7636e2a51b19326bb69"
+    }
+  },
+  "scope": "Top-level JSON and JSON.GZ files in results. Rebuilt in stages from an empty output directory, then checked against the delivered records. Not a single end-to-end rebuild of the final ZIP.",
+  "total": 141
+}

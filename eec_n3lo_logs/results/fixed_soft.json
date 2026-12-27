@@ -1,0 +1,349 @@
+{
+  "common": {
+    "d": [
+      3,
+      2,
+      2,
+      1,
+      0,
+      2,
+      0,
+      4,
+      4,
+      3,
+      2,
+      2
+    ],
+    "dimension": 2,
+    "energy": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0
+    ],
+    "integer": -8,
+    "label": [
+      2,
+      0,
+      1,
+      14
+    ],
+    "ranks": [
+      {
+        "augmented": false,
+        "f_rank": 17,
+        "lab_rank": 19
+      },
+      {
+        "augmented": true,
+        "f_rank": 18,
+        "lab_rank": 20
+      }
+    ],
+    "share": [
+      0,
+      0,
+      2,
+      2,
+      2,
+      2
+    ],
+    "slope": 18
+  },
+  "fixed": {
+    "d": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "dimension": 1,
+    "energy": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "integer": -4,
+    "label": [
+      1,
+      0,
+      0,
+      7
+    ],
+    "ranks": [
+      {
+        "augmented": false,
+        "f_rank": 18,
+        "lab_rank": 20
+      },
+      {
+        "augmented": true,
+        "f_rank": 19,
+        "lab_rank": 21
+      }
+    ],
+    "share": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "slope": 8
+  },
+  "isolation": [
+    {
+      "distinct": 60,
+      "hits": 0,
+      "profile": 15,
+      "slope": 8
+    },
+    {
+      "distinct": 90,
+      "hits": 1,
+      "profile": 35,
+      "slope": 9
+    },
+    {
+      "distinct": 180,
+      "hits": 0,
+      "profile": 113,
+      "slope": 9
+    },
+    {
+      "distinct": 90,
+      "hits": 0,
+      "profile": 36,
+      "slope": 10
+    },
+    {
+      "distinct": 60,
+      "hits": 1,
+      "profile": 41,
+      "slope": 10
+    },
+    {
+      "distinct": 60,
+      "hits": 0,
+      "profile": 114,
+      "slope": 10
+    },
+    {
+      "distinct": 60,
+      "hits": 0,
+      "profile": 461,
+      "slope": 10
+    },
+    {
+      "distinct": 180,
+      "hits": 0,
+      "profile": 40,
+      "slope": 11
+    },
+    {
+      "distinct": 180,
+      "hits": 0,
+      "profile": 115,
+      "slope": 11
+    },
+    {
+      "distinct": 180,
+      "hits": 0,
+      "profile": 52,
+      "slope": 14
+    }
+  ],
+  "left": [
+    18,
+    40,
+    68,
+    86,
+    126,
+    129
+  ],
+  "low_trees": {
+    "122": [
+      "Ra",
+      "Rb",
+      "Ry",
+      "xt",
+      "yt"
+    ],
+    "212": [
+      "Ra",
+      "Rb",
+      "Rx",
+      "xt",
+      "yt"
+    ],
+    "221": [
+      "Ra",
+      "Rb",
+      "Rx",
+      "xy",
+      "yt"
+    ],
+    "223": [
+      "Rx",
+      "at",
+      "by",
+      "xt",
+      "yt"
+    ],
+    "232": [
+      "Rx",
+      "at",
+      "by",
+      "xy",
+      "yt"
+    ],
+    "322": [
+      "Rx",
+      "ax",
+      "by",
+      "xt",
+      "yt"
+    ]
+  },
+  "moving": {
+    "d": [
+      2,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "dimension": 1,
+    "energy": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "integer": -4,
+    "label": [
+      1,
+      0,
+      1,
+      7
+    ],
+    "ranks": [
+      {
+        "augmented": false,
+        "f_rank": 18,
+        "lab_rank": 20
+      },
+      {
+        "augmented": true,
+        "f_rank": 19,
+        "lab_rank": 21
+      }
+    ],
+    "share": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "slope": 10
+  },
+  "right": [
+    12,
+    80,
+    112,
+    130,
+    131,
+    243
+  ],
+  "surviving_labels": [
+    {
+      "d": [
+        2,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "d80": 2,
+      "energy": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "profile": 35,
+      "slope": 9
+    },
+    {
+      "d": [
+        2,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "d80": 2,
+      "energy": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "profile": 41,
+      "slope": 10
+    }
+  ]
+}

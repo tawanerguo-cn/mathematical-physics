@@ -1,0 +1,736 @@
+{
+  "exhaustive": [
+    {
+      "counts": {
+        "1,2": {
+          "active": 12,
+          "growth": 1,
+          "minimum": 15,
+          "total": 403
+        },
+        "1,A2": {
+          "active": 9,
+          "growth": 0,
+          "minimum": 16,
+          "total": 327
+        },
+        "1,B2": {
+          "active": 3,
+          "growth": 0,
+          "minimum": 16,
+          "total": 256
+        },
+        "1,J2": {
+          "active": 15,
+          "growth": 1,
+          "minimum": 15,
+          "total": 450
+        },
+        "2,A2": {
+          "active": 15,
+          "growth": 0,
+          "minimum": 16,
+          "total": 400
+        },
+        "2,B2": {
+          "active": 6,
+          "growth": 0,
+          "minimum": 16,
+          "total": 330
+        },
+        "2,J2": {
+          "active": 9,
+          "growth": 2,
+          "minimum": 14,
+          "total": 692
+        },
+        "A2,B2": {
+          "active": 15,
+          "growth": 0,
+          "minimum": 16,
+          "total": 425
+        },
+        "A2,J2": {
+          "active": 18,
+          "growth": 0,
+          "minimum": 16,
+          "total": 407
+        },
+        "B2,J2": {
+          "active": 6,
+          "growth": 0,
+          "minimum": 16,
+          "total": 322
+        },
+        "tree": {
+          "active": 9,
+          "growth": 0,
+          "minimum": 16,
+          "total": 551
+        }
+      },
+      "edges": [
+        [
+          "O",
+          "F2",
+          0
+        ],
+        [
+          "O",
+          "X1",
+          1
+        ],
+        [
+          "F2",
+          "U2",
+          1
+        ],
+        [
+          "F2",
+          "B2",
+          1
+        ],
+        [
+          "X1",
+          "X2",
+          2
+        ],
+        [
+          "T1",
+          "T2",
+          2
+        ],
+        [
+          "Y2",
+          "X2",
+          3
+        ],
+        [
+          "Y2",
+          "W2",
+          3
+        ],
+        [
+          "Y2",
+          "U2",
+          3
+        ],
+        [
+          "Z2",
+          "T1",
+          2
+        ],
+        [
+          "Z2",
+          "A2",
+          2
+        ],
+        [
+          "Z2",
+          "B2",
+          2
+        ],
+        [
+          "U2",
+          "A2",
+          1
+        ],
+        [
+          "X1",
+          "T1",
+          1
+        ],
+        [
+          "T2",
+          "W2",
+          2
+        ]
+      ],
+      "labels": {
+        "1": "X2",
+        "2": "T2",
+        "A2": "A2",
+        "B2": "B2",
+        "J2": "W2"
+      },
+      "s": 1
+    },
+    {
+      "counts": {
+        "1,2": {
+          "active": 12,
+          "growth": 1,
+          "minimum": 17,
+          "total": 477
+        },
+        "1,A2": {
+          "active": 9,
+          "growth": 0,
+          "minimum": 18,
+          "total": 381
+        },
+        "1,B2": {
+          "active": 3,
+          "growth": 0,
+          "minimum": 18,
+          "total": 302
+        },
+        "1,J1": {
+          "active": 9,
+          "growth": 2,
+          "minimum": 16,
+          "total": 756
+        },
+        "1,J2": {
+          "active": 15,
+          "growth": 1,
+          "minimum": 17,
+          "total": 515
+        },
+        "2,A2": {
+          "active": 15,
+          "growth": 0,
+          "minimum": 18,
+          "total": 519
+        },
+        "2,B2": {
+          "active": 6,
+          "growth": 0,
+          "minimum": 18,
+          "total": 426
+        },
+        "2,J1": {
+          "active": 15,
+          "growth": 1,
+          "minimum": 17,
+          "total": 564
+        },
+        "2,J2": {
+          "active": 9,
+          "growth": 2,
+          "minimum": 16,
+          "total": 897
+        },
+        "A2,B2": {
+          "active": 15,
+          "growth": 0,
+          "minimum": 18,
+          "total": 546
+        },
+        "A2,J1": {
+          "active": 12,
+          "growth": 0,
+          "minimum": 18,
+          "total": 468
+        },
+        "A2,J2": {
+          "active": 18,
+          "growth": 0,
+          "minimum": 18,
+          "total": 537
+        },
+        "B2,J1": {
+          "active": 3,
+          "growth": 0,
+          "minimum": 18,
+          "total": 360
+        },
+        "B2,J2": {
+          "active": 6,
+          "growth": 0,
+          "minimum": 18,
+          "total": 422
+        },
+        "J1,J2": {
+          "active": 21,
+          "growth": 1,
+          "minimum": 17,
+          "total": 660
+        },
+        "tree": {
+          "active": 9,
+          "growth": 0,
+          "minimum": 18,
+          "total": 696
+        }
+      },
+      "edges": [
+        [
+          "O",
+          "F2",
+          0
+        ],
+        [
+          "O",
+          "X1",
+          1
+        ],
+        [
+          "F2",
+          "U2",
+          1
+        ],
+        [
+          "F2",
+          "B2",
+          1
+        ],
+        [
+          "X1",
+          "X2",
+          2
+        ],
+        [
+          "T1",
+          "T2",
+          2
+        ],
+        [
+          "Y2",
+          "W1",
+          3
+        ],
+        [
+          "Y2",
+          "W2",
+          3
+        ],
+        [
+          "Y2",
+          "U2",
+          3
+        ],
+        [
+          "Z2",
+          "T1",
+          2
+        ],
+        [
+          "Z2",
+          "A2",
+          2
+        ],
+        [
+          "Z2",
+          "B2",
+          2
+        ],
+        [
+          "U2",
+          "A2",
+          1
+        ],
+        [
+          "X1",
+          "T1",
+          1
+        ],
+        [
+          "X2",
+          "W1",
+          2
+        ],
+        [
+          "T2",
+          "W2",
+          2
+        ]
+      ],
+      "labels": {
+        "1": "X2",
+        "2": "T2",
+        "A2": "A2",
+        "B2": "B2",
+        "J1": "W1",
+        "J2": "W2"
+      },
+      "s": 2
+    }
+  ],
+  "rays": [
+    {
+      "N": 5,
+      "active_rows_sha256": "207b52ffdb1e3ff044e31a2e59f2ff410958efc192b8f4e377cd479fe90567a8",
+      "copies": 1,
+      "k": 7,
+      "m_A": 0,
+      "m_B": -1,
+      "m_D": 0,
+      "m_K": -1,
+      "max_d": 3,
+      "minor": 1,
+      "p": 2,
+      "rank": 19,
+      "s": 1,
+      "slope": 14,
+      "u_orders_left": [
+        0,
+        1
+      ],
+      "u_orders_right": [
+        0,
+        0
+      ]
+    },
+    {
+      "N": 5,
+      "active_rows_sha256": "bf912d5d3100af21f4e5f9beb0acd5860ca58066c0393562ef00c03b6c027aa6",
+      "copies": 2,
+      "k": 11,
+      "m_A": 0,
+      "m_B": -1,
+      "m_D": 0,
+      "m_K": -1,
+      "max_d": 3,
+      "minor": 1,
+      "p": 2,
+      "rank": 31,
+      "s": 1,
+      "slope": 24,
+      "u_orders_left": [
+        0,
+        1
+      ],
+      "u_orders_right": [
+        0,
+        1
+      ]
+    },
+    {
+      "N": 6,
+      "active_rows_sha256": "d7d55a71c79d5338c338c821ba50ac1b3b3d06be0c3b546bb90d2f1a7e2c8da0",
+      "copies": 1,
+      "k": 8,
+      "m_A": -1,
+      "m_B": -1,
+      "m_D": 0,
+      "m_K": -2,
+      "max_d": 3,
+      "minor": 1,
+      "p": 2,
+      "rank": 22,
+      "s": 2,
+      "slope": 17,
+      "u_orders_left": [
+        1,
+        1
+      ],
+      "u_orders_right": [
+        0,
+        0
+      ]
+    },
+    {
+      "N": 6,
+      "active_rows_sha256": "f2da51e206036f8585fa42dd62045ee54deff961d127cd3c93cf20ed7e9274a2",
+      "copies": 2,
+      "k": 12,
+      "m_A": -1,
+      "m_B": -1,
+      "m_D": 0,
+      "m_K": -2,
+      "max_d": 3,
+      "minor": 1,
+      "p": 2,
+      "rank": 34,
+      "s": 2,
+      "slope": 27,
+      "u_orders_left": [
+        1,
+        1
+      ],
+      "u_orders_right": [
+        1,
+        1
+      ]
+    },
+    {
+      "N": 7,
+      "active_rows_sha256": "ada4d49b0915eb822799ba90ebe507aa719d96b7e2d1f6b6ec127235f0b5f54e",
+      "copies": 1,
+      "k": 13,
+      "m_A": 0,
+      "m_B": -2,
+      "m_D": 0,
+      "m_K": -2,
+      "max_d": 5,
+      "minor": -1,
+      "p": 3,
+      "rank": 35,
+      "s": 1,
+      "slope": 34,
+      "u_orders_left": [
+        0,
+        2
+      ],
+      "u_orders_right": [
+        0,
+        0
+      ]
+    },
+    {
+      "N": 7,
+      "active_rows_sha256": "1d375464e94af43aa815d2c61c0837f248752b16f34a6b718a90b11d90d5e7b3",
+      "copies": 2,
+      "k": 21,
+      "m_A": 0,
+      "m_B": -2,
+      "m_D": 0,
+      "m_K": -2,
+      "max_d": 5,
+      "minor": 1,
+      "p": 3,
+      "rank": 59,
+      "s": 1,
+      "slope": 62,
+      "u_orders_left": [
+        0,
+        2
+      ],
+      "u_orders_right": [
+        0,
+        2
+      ]
+    },
+    {
+      "N": 8,
+      "active_rows_sha256": "5b4e3096d2cfc43f9ed4c4fa418dcaa4741000247c2c5dae567cff447af392d8",
+      "copies": 1,
+      "k": 14,
+      "m_A": -2,
+      "m_B": -2,
+      "m_D": 0,
+      "m_K": -4,
+      "max_d": 5,
+      "minor": -1,
+      "p": 3,
+      "rank": 38,
+      "s": 2,
+      "slope": 39,
+      "u_orders_left": [
+        2,
+        2
+      ],
+      "u_orders_right": [
+        0,
+        0
+      ]
+    },
+    {
+      "N": 8,
+      "active_rows_sha256": "3e3568a423f4c9e71c0011348052e95e75311a86a28b3c209146b26c2bc560d1",
+      "copies": 2,
+      "k": 22,
+      "m_A": -2,
+      "m_B": -2,
+      "m_D": 0,
+      "m_K": -4,
+      "max_d": 5,
+      "minor": 1,
+      "p": 3,
+      "rank": 62,
+      "s": 2,
+      "slope": 67,
+      "u_orders_left": [
+        2,
+        2
+      ],
+      "u_orders_right": [
+        2,
+        2
+      ]
+    },
+    {
+      "N": 9,
+      "active_rows_sha256": "f11868dfa9e5b0d9bbbd0f08415bfae8347aa9bdd64d2a83401d7876175b0591",
+      "copies": 1,
+      "k": 19,
+      "m_A": 0,
+      "m_B": -3,
+      "m_D": 0,
+      "m_K": -3,
+      "max_d": 7,
+      "minor": 1,
+      "p": 4,
+      "rank": 51,
+      "s": 1,
+      "slope": 62,
+      "u_orders_left": [
+        0,
+        3
+      ],
+      "u_orders_right": [
+        0,
+        0
+      ]
+    },
+    {
+      "N": 9,
+      "active_rows_sha256": "98b5a609420dc45754c9fd1e446ae901ab940ea49ccaa88bf83668993669cc92",
+      "copies": 2,
+      "k": 31,
+      "m_A": 0,
+      "m_B": -3,
+      "m_D": 0,
+      "m_K": -3,
+      "max_d": 7,
+      "minor": 1,
+      "p": 4,
+      "rank": 87,
+      "s": 1,
+      "slope": 116,
+      "u_orders_left": [
+        0,
+        3
+      ],
+      "u_orders_right": [
+        0,
+        3
+      ]
+    },
+    {
+      "N": 10,
+      "active_rows_sha256": "f066af6c2fe37b58be7421ce7611b0ca4a63d06752d3c52ee9cd5ba611c57e36",
+      "copies": 1,
+      "k": 20,
+      "m_A": -3,
+      "m_B": -3,
+      "m_D": 0,
+      "m_K": -6,
+      "max_d": 7,
+      "minor": 1,
+      "p": 4,
+      "rank": 54,
+      "s": 2,
+      "slope": 69,
+      "u_orders_left": [
+        3,
+        3
+      ],
+      "u_orders_right": [
+        0,
+        0
+      ]
+    },
+    {
+      "N": 10,
+      "active_rows_sha256": "ff94816c1978fdf2ce751377f9179a8664eccae7e8b902259b0d6fd3c0282dfe",
+      "copies": 2,
+      "k": 32,
+      "m_A": -3,
+      "m_B": -3,
+      "m_D": 0,
+      "m_K": -6,
+      "max_d": 7,
+      "minor": 1,
+      "p": 4,
+      "rank": 90,
+      "s": 2,
+      "slope": 123,
+      "u_orders_left": [
+        3,
+        3
+      ],
+      "u_orders_right": [
+        3,
+        3
+      ]
+    },
+    {
+      "N": 13,
+      "active_rows_sha256": "0814c48636ade732d9e37980a9c2e4d3ee7ff45c941dd9e7c08ca92397ab1c84",
+      "copies": 1,
+      "k": 31,
+      "m_A": 0,
+      "m_B": -5,
+      "m_D": 0,
+      "m_K": -5,
+      "max_d": 11,
+      "minor": 1,
+      "p": 6,
+      "rank": 83,
+      "s": 1,
+      "slope": 142,
+      "u_orders_left": [
+        0,
+        5
+      ],
+      "u_orders_right": [
+        0,
+        0
+      ]
+    },
+    {
+      "N": 13,
+      "active_rows_sha256": "57637fb7f4312ba6e0e732264b31e75e57d2dcd574df35ac23025120189cab6e",
+      "copies": 2,
+      "k": 51,
+      "m_A": 0,
+      "m_B": -5,
+      "m_D": 0,
+      "m_K": -5,
+      "max_d": 11,
+      "minor": 1,
+      "p": 6,
+      "rank": 143,
+      "s": 1,
+      "slope": 272,
+      "u_orders_left": [
+        0,
+        5
+      ],
+      "u_orders_right": [
+        0,
+        5
+      ]
+    },
+    {
+      "N": 14,
+      "active_rows_sha256": "0d2b9a4aea035982053909aece54a6e2a720d79aa64d3eb998be001ff2a1b781",
+      "copies": 1,
+      "k": 32,
+      "m_A": -5,
+      "m_B": -5,
+      "m_D": 0,
+      "m_K": -10,
+      "max_d": 11,
+      "minor": 1,
+      "p": 6,
+      "rank": 86,
+      "s": 2,
+      "slope": 153,
+      "u_orders_left": [
+        5,
+        5
+      ],
+      "u_orders_right": [
+        0,
+        0
+      ]
+    },
+    {
+      "N": 14,
+      "active_rows_sha256": "dadfe52f824005e9f6113a03f3d34542e8f40970aa3f7da70c9eb7500e087400",
+      "copies": 2,
+      "k": 52,
+      "m_A": -5,
+      "m_B": -5,
+      "m_D": 0,
+      "m_K": -10,
+      "max_d": 11,
+      "minor": 1,
+      "p": 6,
+      "rank": 146,
+      "s": 2,
+      "slope": 283,
+      "u_orders_left": [
+        5,
+        5
+      ],
+      "u_orders_right": [
+        5,
+        5
+      ]
+    }
+  ]
+}

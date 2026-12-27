@@ -1,0 +1,25 @@
+{
+  "exceptional": [],
+  "exceptional_count": 0,
+  "families": 6713,
+  "pairs": {
+    "2": 136,
+    "3": 191,
+    "4": 160
+  },
+  "particles": 3,
+  "parts": {
+    "0": 3804,
+    "1": 2909
+  },
+  "record_digest": "297aea85bddbfa22199399a4f8185d07e374bdd81ea1429c47e1b3aaead5a23c",
+  "slopes": {
+    "1": 6481,
+    "2": 2056,
+    "3": 2558,
+    "4": 2358
+  },
+  "widths": {
+    "1": 13453
+  }
+}

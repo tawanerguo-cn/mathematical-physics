@@ -1,0 +1,87 @@
+{
+  "any_three_labels_independent": true,
+  "columns": [
+    "m",
+    "same_mark_pairs",
+    "other_pairs",
+    "same_mark_triples",
+    "mixed_triples"
+  ],
+  "five": [
+    [
+      8,
+      0,
+      4860,
+      0,
+      0
+    ],
+    [
+      9,
+      31050,
+      23598,
+      5670,
+      14040
+    ],
+    [
+      10,
+      76410,
+      49572,
+      21060,
+      40428
+    ],
+    [
+      11,
+      0,
+      1458,
+      0,
+      0
+    ]
+  ],
+  "five_fixed_pj_repeated_groups": 11430,
+  "five_mixed_triples_by_binary_tags": true,
+  "same_mark_lengths_incomparable": true,
+  "source_digests": {
+    "loops3_matches.json.gz": "eabdef2e7aade47340b2c658a4f5333e7fa0dc43f0f55d5decd5547449fcb695",
+    "multiplicity5.json.gz": "c4fafb7fb757cc4a850b387668e7b540d3946e52c32e120e5174003b0bade084",
+    "multiplicity6t.json.gz": "27350944126b846add5823fd98080c8f3135a785b96bc5372f8b688d3d586a08"
+  },
+  "theta_full": [
+    [
+      8,
+      26568,
+      60192,
+      48,
+      6912
+    ],
+    [
+      9,
+      475992,
+      270900,
+      64560,
+      103656
+    ],
+    [
+      10,
+      1073952,
+      329004,
+      338400,
+      245088
+    ],
+    [
+      11,
+      65088,
+      216672,
+      1872,
+      21624
+    ],
+    [
+      14,
+      0,
+      216,
+      0,
+      0
+    ]
+  ],
+  "theta_full_repeated_orbits": 32988,
+  "theta_includes_unmatched_f": true
+}

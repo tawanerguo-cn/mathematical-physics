@@ -1,0 +1,31 @@
+{
+  "cuts": 945,
+  "raw_matches": 906,
+  "record_digest": "dcc93b3f719b20ffe786b706e7032e7c8621dd20a9a5f5ef9fda669e844eb489",
+  "summary": [
+    {
+      "doubles": 0,
+      "matched": 54,
+      "particles": 4,
+      "raw": 14730,
+      "rays": 39,
+      "supports": 39
+    },
+    {
+      "doubles": 5,
+      "matched": 210,
+      "particles": 5,
+      "raw": 20925,
+      "rays": 111,
+      "supports": 106
+    },
+    {
+      "doubles": 8,
+      "matched": 642,
+      "particles": 6,
+      "raw": 38745,
+      "rays": 117,
+      "supports": 109
+    }
+  ]
+}

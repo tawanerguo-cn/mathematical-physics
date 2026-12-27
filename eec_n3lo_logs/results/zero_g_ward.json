@@ -1,0 +1,13 @@
+{
+  "shells": {
+    "configurations": 48,
+    "nonzero_momentum": 36,
+    "zero_momentum": 12
+  },
+  "tables": {
+    "cutoff": 20,
+    "substitution_checks": 585,
+    "weight_checks": 189,
+    "ww_sign_checks": 945
+  }
+}

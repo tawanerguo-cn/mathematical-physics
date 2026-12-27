@@ -1,0 +1,186 @@
+{
+  "common_pairs": 6389,
+  "coverage_entries": 9,
+  "cut_sum": "0",
+  "extensions": {
+    "constant_checks": 15,
+    "hard_power_checks": 60480,
+    "high_flavour_orders": [
+      5,
+      6
+    ],
+    "high_flavour_rows": 322,
+    "lower_energy_labels": 96749,
+    "mixed_moment_checks": 13,
+    "moving_templates": 4185,
+    "order6": {
+      "catalogues": {
+        "adjacent_supports": 189810,
+        "coefficient_sample": 45,
+        "deep_y": 1215,
+        "extra_labels": 3780,
+        "extra_witnesses": 995,
+        "flavour_cores": 77,
+        "flavour_cut_pair_count": 36044,
+        "hard_extra_cases": 7560,
+        "incompatible_rows": 408,
+        "independent_cycles6": 254574,
+        "loop3_count": 731430,
+        "m10": {
+          "both": 4887,
+          "common": 22220,
+          "disconnected": 1420254,
+          "extra": 453006,
+          "near": 39786,
+          "present": 1604340,
+          "routes": 145125,
+          "stems": 317790
+        },
+        "m10_spectral_directions": 34163,
+        "m11_cuts": 1361070,
+        "m11_insertion_channels": 12960,
+        "m11_templates": 134190,
+        "m8_axes": 105386346,
+        "m8_virtual_cones": 38232,
+        "m9_groups": 153834,
+        "m9_records": 1626840,
+        "marked_pairs": 220860,
+        "mixed_ring_pairs": 103316,
+        "mixed_tree_pairs": 62834,
+        "moment_rules": 637,
+        "pair_tests7": 180137,
+        "ring7": 4389720,
+        "single_directions": 180,
+        "sixth_order_branches": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source_matrices": 224,
+        "source_orders": 46233,
+        "tangent_vertices6r": 532080,
+        "theta_orbits": 232104,
+        "third_flavour_candidates": 0,
+        "tree8_pairs": 7520940,
+        "tree8_rows": 7416,
+        "tree_fixed_subsets": 578
+      },
+      "external_eight": 2589,
+      "hard_power_tests": 2835,
+      "same_arm_comparisons": 30,
+      "strict_certificates_by_table": [
+        511,
+        537
+      ],
+      "y_extreme_cuts": 34020,
+      "y_labels": 3915,
+      "y_nonextreme_cuts": 22815,
+      "y_placements": 56,
+      "y_representatives": 29
+    },
+    "physical_scope": "The tests check the finite inputs, not the analytic continuation or soft bounds.",
+    "ring_bound_checks": 49674,
+    "ring_directions": 6210,
+    "strict_witnesses": 199,
+    "theta_cones": 15465,
+    "theta_orbits": 477,
+    "theta_records": 480,
+    "tree_directions": 13500,
+    "tree_profiles": 164,
+    "virtual_reconstructed": {
+      "5": 5670,
+      "6": 6210
+    }
+  },
+  "families": 33808,
+  "high_flavour_coefficients": 322,
+  "linked": 267,
+  "lower_counterterms": {
+    "containing_families": 39,
+    "four": 7,
+    "three": 4
+  },
+  "lower_families": 1877,
+  "lower_rays": 3878,
+  "moving_pole_classification_order": 5,
+  "orbits": 135,
+  "order5_example": {
+    "adjacent_fives": 14,
+    "cuts": 29,
+    "earlier": 13,
+    "marked": {
+      "Y0_collinear": 7,
+      "Ye_collinear": 7,
+      "Ye_hard": 7,
+      "all_soft": 18
+    },
+    "pairs": 27,
+    "rays": 176,
+    "slopes": {
+      "1": 29,
+      "2": 16,
+      "3": 15,
+      "4": 30,
+      "5": 54,
+      "6": 14,
+      "7": 18
+    }
+  },
+  "physical_chart": {
+    "bounded": 94020,
+    "higher": 267
+  },
+  "primary_fan_order": 4,
+  "rays": 107740,
+  "sectors": [
+    {
+      "families": 700,
+      "rays": 1742,
+      "sector": "non_singlet"
+    },
+    {
+      "families": 358,
+      "rays": 1356,
+      "sector": "singlet"
+    }
+  ],
+  "soft4_records": {
+    "axes": {
+      "B": 202,
+      "aligned": 235,
+      "cutpow": 137,
+      "int": 262,
+      "mb": 210
+    },
+    "phase_groups": 12,
+    "tensor_checks": 459
+  },
+  "soft_tree_tests": 833,
+  "sum_by_slope": [
+    33239,
+    15890,
+    26643,
+    31701,
+    267
+  ],
+  "supplied_files_matched": 7,
+  "supplied_graph": {
+    "connected": 12,
+    "exceptional": 7,
+    "rays": 53
+  },
+  "threebody_pairs": {
+    "common": 10817,
+    "common_defect": 302,
+    "rays": 13453,
+    "same": 487,
+    "same_defect": 210
+  }
+}

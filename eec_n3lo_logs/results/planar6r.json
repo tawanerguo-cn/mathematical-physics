@@ -1,0 +1,1522 @@
+{
+  "arm_catalogue": 13242,
+  "by_profile": [
+    [
+      0,
+      28737,
+      51228,
+      52758,
+      25380
+    ],
+    [
+      8,
+      28737,
+      51228,
+      52758,
+      25380
+    ]
+  ],
+  "certificate_sha256": "0a69fc07c1db5c287beeab98d8f0affdedba277c2838296ac33fba17959c2491",
+  "columns": [
+    "group",
+    "m8",
+    "m9",
+    "m10",
+    "m11"
+  ],
+  "counts": [
+    [
+      "bubble_opposite",
+      9666,
+      10044,
+      5130,
+      0
+    ],
+    [
+      "bubble_same",
+      2574,
+      2898,
+      2430,
+      0
+    ],
+    [
+      "root_opposite",
+      6210,
+      0,
+      0,
+      0
+    ],
+    [
+      "root_same",
+      6210,
+      0,
+      0,
+      0
+    ],
+    [
+      "triangle_opposite",
+      1818,
+      4734,
+      5130,
+      0
+    ],
+    [
+      "triangle_same",
+      0,
+      2358,
+      2430,
+      0
+    ],
+    [
+      "two_opposite",
+      28044,
+      81504,
+      88776,
+      50220
+    ],
+    [
+      "two_same",
+      2952,
+      918,
+      1620,
+      540
+    ]
+  ],
+  "either_cycle_side": [
+    [
+      10,
+      40536
+    ]
+  ],
+  "examples": {
+    "bubble_opposite_10": {
+      "cycle_side": 1,
+      "dropped_edge": 4,
+      "dropped_side": 0,
+      "index": 290,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          3,
+          9,
+          12
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          10
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "insertions"
+    },
+    "bubble_opposite_8": {
+      "cycle_side": 1,
+      "dropped_edge": 2,
+      "dropped_side": 0,
+      "index": 0,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          5,
+          9,
+          12
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          9
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          6,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "insertions"
+    },
+    "bubble_opposite_9": {
+      "cycle_side": 1,
+      "dropped_edge": 4,
+      "dropped_side": 0,
+      "index": 2,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          3,
+          9,
+          12
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "insertions"
+    },
+    "bubble_same_10": {
+      "cycle_side": 1,
+      "dropped_edge": 6,
+      "dropped_side": 1,
+      "index": 7,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          6,
+          8
+        ],
+        [
+          3,
+          7,
+          10
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12,
+          11,
+          10
+        ],
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          5,
+          10
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9,
+          10
+        ]
+      ],
+      "right_offset": 5,
+      "source": "insertions"
+    },
+    "bubble_same_8": {
+      "cycle_side": 1,
+      "dropped_edge": 1,
+      "dropped_side": 1,
+      "index": 72,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          3,
+          9,
+          11
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12,
+          11
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "right_offset": 5,
+      "source": "insertions"
+    },
+    "bubble_same_9": {
+      "cycle_side": 1,
+      "dropped_edge": 5,
+      "dropped_side": 1,
+      "index": 49,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          6,
+          8
+        ],
+        [
+          3,
+          7,
+          9
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12,
+          11,
+          10,
+          9
+        ],
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "right_offset": 5,
+      "source": "insertions"
+    },
+    "root_opposite_8": {
+      "cycle_side": 1,
+      "dropped_edge": 0,
+      "dropped_side": 0,
+      "index": 6,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          3,
+          8,
+          10
+        ],
+        [
+          5,
+          9,
+          12
+        ]
+      ],
+      "paths": [
+        [
+          3,
+          2,
+          13,
+          12
+        ],
+        [
+          3,
+          4,
+          9
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          5,
+          6,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "insertions"
+    },
+    "root_same_8": {
+      "cycle_side": 1,
+      "dropped_edge": 0,
+      "dropped_side": 1,
+      "index": 9,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          3,
+          9,
+          12
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 5,
+      "source": "insertions"
+    },
+    "triangle_opposite_10": {
+      "cycle_side": 1,
+      "dropped_edge": 4,
+      "dropped_side": 0,
+      "index": 291,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          3,
+          9,
+          12
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6,
+          10
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "insertions"
+    },
+    "triangle_opposite_8": {
+      "cycle_side": 1,
+      "dropped_edge": 2,
+      "dropped_side": 0,
+      "index": 1,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          5,
+          9,
+          12
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12
+        ],
+        [
+          1,
+          2,
+          4,
+          9
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          6,
+          8
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "insertions"
+    },
+    "triangle_opposite_9": {
+      "cycle_side": 1,
+      "dropped_edge": 4,
+      "dropped_side": 0,
+      "index": 3,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          3,
+          9,
+          12
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "insertions"
+    },
+    "triangle_same_10": {
+      "cycle_side": 1,
+      "dropped_edge": 6,
+      "dropped_side": 1,
+      "index": 8,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          6,
+          8
+        ],
+        [
+          3,
+          7,
+          10
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          11,
+          10
+        ],
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          5,
+          10
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9,
+          10
+        ]
+      ],
+      "right_offset": 5,
+      "source": "insertions"
+    },
+    "triangle_same_9": {
+      "cycle_side": 1,
+      "dropped_edge": 3,
+      "dropped_side": 1,
+      "index": 981,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          6,
+          11
+        ],
+        [
+          3,
+          7,
+          13
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          4,
+          13
+        ],
+        [
+          1,
+          2,
+          10,
+          8,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          6,
+          5,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          11,
+          12,
+          13
+        ]
+      ],
+      "right_offset": 5,
+      "source": "insertions"
+    },
+    "two_opposite_10": {
+      "cycle_side": 0,
+      "dropped_edge": 3,
+      "dropped_side": 1,
+      "index": 3016,
+      "opposite_pair_mask": 20,
+      "parts": [
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          2,
+          6,
+          9
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          10,
+          9
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          6,
+          13,
+          12,
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "right_offset": 7,
+      "source": "matches"
+    },
+    "two_opposite_11": {
+      "cycle_side": 1,
+      "dropped_edge": 2,
+      "dropped_side": 0,
+      "index": 3034,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          9,
+          12
+        ],
+        [
+          6,
+          8,
+          10
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          6
+        ],
+        [
+          1,
+          2,
+          8
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          6,
+          5,
+          9
+        ],
+        [
+          6,
+          13,
+          12
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "matches"
+    },
+    "two_opposite_8": {
+      "cycle_side": 0,
+      "dropped_edge": 0,
+      "dropped_side": 1,
+      "index": 3263,
+      "opposite_pair_mask": 12,
+      "parts": [
+        [
+          1,
+          3,
+          11
+        ],
+        [
+          2,
+          6,
+          9
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          12,
+          11
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          6,
+          13,
+          11
+        ],
+        [
+          9,
+          8,
+          10,
+          11
+        ]
+      ],
+      "right_offset": 7,
+      "source": "matches"
+    },
+    "two_opposite_9": {
+      "cycle_side": 1,
+      "dropped_edge": 0,
+      "dropped_side": 0,
+      "index": 3015,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          2,
+          9,
+          12
+        ],
+        [
+          4,
+          8,
+          10
+        ]
+      ],
+      "paths": [
+        [
+          2,
+          1,
+          10
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          13,
+          12
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          8,
+          7,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11,
+          12
+        ]
+      ],
+      "right_offset": 7,
+      "source": "matches"
+    },
+    "two_same_10": {
+      "cycle_side": 1,
+      "dropped_edge": 6,
+      "dropped_side": 1,
+      "index": 1,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          6,
+          8
+        ],
+        [
+          3,
+          7,
+          9
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12,
+          10,
+          9
+        ],
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "right_offset": 5,
+      "source": "matches"
+    },
+    "two_same_11": {
+      "cycle_side": 1,
+      "dropped_edge": 6,
+      "dropped_side": 1,
+      "index": 11,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          6,
+          8
+        ],
+        [
+          3,
+          7,
+          9
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          10,
+          9
+        ],
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "right_offset": 5,
+      "source": "matches"
+    },
+    "two_same_8": {
+      "cycle_side": 1,
+      "dropped_edge": 0,
+      "dropped_side": 1,
+      "index": 4,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          8,
+          10
+        ],
+        [
+          3,
+          9,
+          11
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12,
+          11
+        ],
+        [
+          1,
+          2,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6,
+          7,
+          8
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "right_offset": 5,
+      "source": "matches"
+    },
+    "two_same_9": {
+      "cycle_side": 1,
+      "dropped_edge": 5,
+      "dropped_side": 1,
+      "index": 0,
+      "opposite_pair_mask": 24,
+      "parts": [
+        [
+          1,
+          6,
+          8
+        ],
+        [
+          3,
+          7,
+          9
+        ]
+      ],
+      "paths": [
+        [
+          1,
+          0,
+          13,
+          12,
+          10,
+          9
+        ],
+        [
+          1,
+          2,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          6,
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "right_offset": 5,
+      "source": "matches"
+    }
+  },
+  "possible_deletions": [
+    [
+      1,
+      19116
+    ],
+    [
+      2,
+      169344
+    ],
+    [
+      3,
+      105552
+    ],
+    [
+      4,
+      18738
+    ],
+    [
+      5,
+      3456
+    ]
+  ],
+  "reduced_one_ring": 6210,
+  "retained_real_mask": 60,
+  "rows": 316206,
+  "selected_opposite_pair": [
+    [
+      12,
+      103590
+    ],
+    [
+      20,
+      106308
+    ],
+    [
+      24,
+      106308
+    ]
+  ],
+  "source": "rings6.json.gz",
+  "source_digest": "58a824d831f72d1402916b7173ee0aed8184e8769e0028697830fdc5c6b21c46"
+}

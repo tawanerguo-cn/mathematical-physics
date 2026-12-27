@@ -1,0 +1,78 @@
+{
+  "families": 1877,
+  "groups": {
+    "1,3,0": {
+      "families": 7,
+      "pairs": 0,
+      "rays": 7,
+      "slopes": [
+        7
+      ]
+    },
+    "2,3,0": {
+      "families": 46,
+      "pairs": 0,
+      "rays": 60,
+      "slopes": [
+        43,
+        17
+      ]
+    },
+    "2,4,0": {
+      "families": 39,
+      "pairs": 0,
+      "rays": 69,
+      "slopes": [
+        39,
+        30
+      ]
+    },
+    "3,3,0": {
+      "families": 701,
+      "pairs": 10,
+      "rays": 1159,
+      "slopes": [
+        692,
+        142,
+        325
+      ]
+    },
+    "3,3,1": {
+      "families": 118,
+      "pairs": 9,
+      "rays": 190,
+      "slopes": [
+        104,
+        73,
+        13
+      ]
+    },
+    "3,4,0": {
+      "families": 435,
+      "pairs": 25,
+      "rays": 995,
+      "slopes": [
+        421,
+        284,
+        290
+      ]
+    },
+    "3,5,0": {
+      "families": 531,
+      "pairs": 31,
+      "rays": 1398,
+      "slopes": [
+        531,
+        305,
+        562
+      ]
+    }
+  },
+  "orders": {
+    "1": 7,
+    "2": 85,
+    "3": 1785
+  },
+  "rays": 3878,
+  "record_digest": "93983de4b99039eec12e7dbe0fd87272e80d49c300463baeefd88d1c176b7b0c"
+}

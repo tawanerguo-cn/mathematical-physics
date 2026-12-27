@@ -1,0 +1,213 @@
+{
+  "common_pair_multiplicity": {
+    "1": 118440
+  },
+  "eight_by_either_order": {
+    "marked_hard_m9_d1": {
+      "ns_f3": 0,
+      "pairs": 17100,
+      "rows": 120
+    },
+    "marked_soft_m11_d3": {
+      "ns_f3": 0,
+      "pairs": 6750,
+      "rows": 34
+    },
+    "unmeasured_hard_m10_d2": {
+      "ns_f3": 0,
+      "pairs": 6750,
+      "parent_in_33": 6750,
+      "rows": 34
+    },
+    "unmeasured_hard_m9_d1": {
+      "extra_33.6_D-": 810,
+      "ns_f3": 0,
+      "pairs": 7560,
+      "parent_in_33": 6750,
+      "rows": 44
+    },
+    "unmeasured_soft_m10_d2": {
+      "extra_33.6_W-N": 810,
+      "ns_f3": 0,
+      "pairs": 21060,
+      "parent_in_33": 20250,
+      "rows": 108
+    }
+  },
+  "eight_rows": 7416,
+  "examples_hard_first": {
+    "marked_hard_m9_d1": {
+      "pair": 65,
+      "profile": 35,
+      "row": 110,
+      "trees": [
+        [
+          34,
+          42,
+          65,
+          81,
+          123,
+          251
+        ],
+        [
+          48,
+          52,
+          65,
+          130,
+          195,
+          247
+        ]
+      ]
+    },
+    "marked_soft_m11_d3": {
+      "pair": 130,
+      "profile": 40,
+      "row": 772,
+      "trees": [
+        [
+          48,
+          56,
+          130,
+          194,
+          195,
+          251
+        ],
+        [
+          65,
+          97,
+          130,
+          146,
+          150,
+          247
+        ]
+      ]
+    },
+    "unmeasured_hard_m10_d2": {
+      "pair": 192,
+      "profile": 36,
+      "row": 470,
+      "trees": [
+        [
+          34,
+          42,
+          192,
+          193,
+          209,
+          251
+        ],
+        [
+          48,
+          52,
+          192,
+          194,
+          195,
+          247
+        ]
+      ]
+    },
+    "unmeasured_hard_m9_d1": {
+      "pair": 192,
+      "profile": 113,
+      "row": 3128,
+      "trees": [
+        [
+          20,
+          34,
+          35,
+          192,
+          200,
+          235
+        ],
+        [
+          24,
+          33,
+          57,
+          192,
+          194,
+          251
+        ]
+      ]
+    },
+    "unmeasured_hard_m9_d1_new": {
+      "pair": 192,
+      "profile": 113,
+      "row": 3128,
+      "trees": [
+        [
+          20,
+          34,
+          35,
+          192,
+          200,
+          235
+        ],
+        [
+          24,
+          33,
+          57,
+          192,
+          194,
+          251
+        ]
+      ]
+    },
+    "unmeasured_soft_m10_d2": {
+      "pair": 96,
+      "profile": 41,
+      "row": 1828,
+      "trees": [
+        [
+          96,
+          98,
+          106,
+          129,
+          145,
+          251
+        ],
+        [
+          96,
+          112,
+          116,
+          130,
+          131,
+          247
+        ]
+      ]
+    },
+    "unmeasured_soft_m10_d2_new": {
+      "pair": 48,
+      "profile": 41,
+      "row": 2734,
+      "trees": [
+        [
+          48,
+          50,
+          72,
+          129,
+          179,
+          251
+        ],
+        [
+          48,
+          112,
+          116,
+          130,
+          131,
+          247
+        ]
+      ]
+    }
+  },
+  "prefilter_both_orders": {
+    "marked_hard_m9_d1": 240,
+    "marked_soft_m11_d3": 68,
+    "unmeasured_hard_m10_d2": 68,
+    "unmeasured_hard_m9_d1": 88,
+    "unmeasured_soft_m10_d2": 216
+  },
+  "seven_by_mark_order": {
+    "False": 6750,
+    "True": 6750
+  },
+  "seven_common_pairs": 0
+}

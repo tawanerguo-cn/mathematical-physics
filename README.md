@@ -1,5 +1,17 @@
 # 电子正电子湮没的 NNLO 能量关联
 
+## NNLO 之后的小角对数
+
+在无质量矢量流 QCD 中，令 $a=\alpha_s(Q)/(2\pi)$，$z=(1-\cos\chi)/2$。对开角谱每个固定的 $a^k z^n$ 项，$n\ge -1$，我们研究 $\ln z$ 的次数能否超过 $k-1$。
+
+* [领先颜色](eec_n3lo_logs/derivations/95_leading_all.md)在固定电荷结构和味数次数后，对任意 $k,n$ 给出 $k-1$ 次上界。
+* [非单态最高味数](eec_n3lo_logs/derivations/07_highest_flavour.md)在每个角幂上都达到上界。[系数程序](eec_n3lo_logs/derivations/71_coefficients.md)可求低次对数和常数。
+* 完整颜色的逐幂证明覆盖[四阶](eec_n3lo_logs/derivations/01_statement.md)和[五阶](eec_n3lo_logs/derivations/38_fifth_order.md)。[六阶](eec_n3lo_logs/derivations/132_sixth_result.md)得到七次上界，降到五次仍有条件。完整颜色的任意阶问题尚未解决。
+
+[研究总览](eec_n3lo_logs/README.md) · [推导索引](eec_n3lo_logs/INDEX.md) · [独立复算](eec_n3lo_logs/REPRODUCE.md)
+
+本目录包含证明稿、计算源码和冻结结果。从仓库根目录执行 `python -B eec_n3lo_logs/src/package.py check` 即可用标准库核对文件及链接，无需下载 v20 数据。
+
 ## 小角展开已算到 $z^1$（v22）
 
 无质量电磁流，Born 归一，按 $dz$ 计，$z=(1-\cos\chi)/2$。取 $\mu=Q$，记 $L=\ln z$。开区间谱中 $(\alpha_s/(2\pi))^3$ 的系数在小角处从 $z^{-1}$ 起，每个整数幂至多含 $L^2$。五味标准电荷下，第二个幂修正为

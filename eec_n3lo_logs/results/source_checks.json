@@ -1,0 +1,104 @@
+{
+  "orders": {
+    "1": {
+      "empty": 0,
+      "total": 1,
+      "two": 1
+    },
+    "2": {
+      "empty": 0,
+      "total": 2,
+      "two": 2
+    },
+    "3": {
+      "empty": 2,
+      "total": 6,
+      "two": 4
+    },
+    "4": {
+      "empty": 16,
+      "total": 24,
+      "two": 8
+    },
+    "5": {
+      "empty": 104,
+      "total": 120,
+      "two": 16
+    },
+    "6": {
+      "empty": 688,
+      "total": 720,
+      "two": 32
+    },
+    "7": {
+      "empty": 4976,
+      "total": 5040,
+      "two": 64
+    },
+    "8": {
+      "empty": 40192,
+      "total": 40320,
+      "two": 128
+    }
+  },
+  "responses": {
+    "Y": {
+      "edges": 3,
+      "loops": 0,
+      "matrices": 16,
+      "sha256": "206332c2d5d26e593d7c8fbae4978e4023ac72ef666520dc8ffbb0bab59a2a9a",
+      "terminals": 3
+    },
+    "degree_four": {
+      "edges": 4,
+      "loops": 0,
+      "matrices": 32,
+      "sha256": "a656ad00c224f4d623af542def4b1b2670daed608b37843284ec1a58c172ed66",
+      "terminals": 4
+    },
+    "four_leaves": {
+      "edges": 5,
+      "loops": 0,
+      "matrices": 32,
+      "sha256": "451350daa73bf58c8b2a67ec837b8d26aa368268379392e4a51ac85f067d9c66",
+      "terminals": 4
+    },
+    "mixed_degrees": {
+      "edges": 6,
+      "loops": 0,
+      "matrices": 64,
+      "sha256": "31addb9686fe2ffa21e634f731ffb590918a05884b9426ca9d58c8321669ffa5",
+      "terminals": 5
+    },
+    "parallel": {
+      "edges": 7,
+      "loops": 1,
+      "matrices": 16,
+      "sha256": "a6212fd1df18b556072b86b9149c50fb9e825c8937b77849d0d5d6a4df94dddd",
+      "terminals": 3
+    },
+    "serial": {
+      "edges": 7,
+      "loops": 0,
+      "matrices": 16,
+      "sha256": "47d1d0c4f008f10d0f9bced17f2372d1e6e2aa3d2acb2fc3df9a229cfdccaffd",
+      "terminals": 3
+    },
+    "triangle": {
+      "edges": 6,
+      "loops": 1,
+      "matrices": 16,
+      "sha256": "1c5ac5c94fa33457f821dd32f050ba78ed2d601390389b8c5caa3dcb33d8eaef",
+      "terminals": 3
+    },
+    "two_loops": {
+      "edges": 9,
+      "loops": 2,
+      "matrices": 32,
+      "sha256": "af1e04e931bd44959f2928883869341adccee7460efc7d1d752f5b543ee298d1",
+      "terminals": 4
+    }
+  },
+  "total": 224,
+  "total_orders": 46233
+}

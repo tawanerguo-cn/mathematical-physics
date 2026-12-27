@@ -1,0 +1,102 @@
+{
+  "adjoint": {
+    "coefficients": [
+      "2/(1+x)",
+      "-2*x/(1+x)",
+      "-2*(1+x)",
+      "-2*x"
+    ],
+    "probes": [
+      "L_q",
+      "L_p",
+      "R_Q",
+      "R_p"
+    ]
+  },
+  "contact": {
+    "determinant": true,
+    "orders_tested": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "simultaneous_rescaling": true,
+    "two_covariances": true
+  },
+  "current_spin": {
+    "trace": "8*((s+T)**2+(t+T)**2)/(s*t)"
+  },
+  "endpoint": {
+    "each_endpoint": "40*T**2 + 40*E*T + 8*E**2",
+    "ratio": "1/30"
+  },
+  "fermion": {
+    "collinear_matrix_zeros": 4,
+    "signed_ward_contractions": 4
+  },
+  "ghosts": [
+    {
+      "child_h": 1,
+      "child_j": 1,
+      "relative_to_c": -1
+    },
+    {
+      "child_h": 1,
+      "child_j": 1,
+      "relative_to_c": -1
+    }
+  ],
+  "longitudinal_color": [
+    [
+      "-18",
+      "-18"
+    ],
+    [
+      "-27/2",
+      "-27/2"
+    ]
+  ],
+  "longitudinal_ward": {
+    "longitudinal_reciprocity": 4,
+    "transverse_reciprocity": 3
+  },
+  "moments": {
+    "common_factor": "-F*/D",
+    "radial_degrees": 12,
+    "split_moments": 64
+  },
+  "mother": {
+    "combined_current_contraction": 0,
+    "parent_shift_degrees": 12
+  },
+  "soft_ward": {
+    "color_basis": [
+      "A",
+      "B"
+    ],
+    "contact": [
+      "-d*s - d*t + w*x - 2*y*z",
+      "-d*s - d*t - 2*w*x + y*z"
+    ],
+    "cubic": [
+      "d*s + d*t - w*x + 2*y*z",
+      "d*s + d*t + 2*w*x - y*z"
+    ],
+    "total": [
+      0,
+      0
+    ]
+  },
+  "splitting": {
+    "combined": -64,
+    "ghost_per_orientation": 2,
+    "gluon": -68,
+    "longitudinal": -2,
+    "open_tensor_evaluations": 36
+  }
+}

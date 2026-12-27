@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "common": 10817,
+    "common_defect": 302,
+    "rays": 13453,
+    "same": 487,
+    "same_defect": 210
+  },
+  "example": {
+    "first": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "id": [
+      0,
+      101
+    ],
+    "join": 4,
+    "meet": 2,
+    "second": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "slope": 3
+  }
+}

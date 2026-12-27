@@ -1,0 +1,72 @@
+{
+  "assignments": 18,
+  "axes": {
+    "B": 202,
+    "aligned": 235,
+    "cutpow": 137,
+    "int": 262,
+    "mb": 210
+  },
+  "by_A": {
+    "LL": 4,
+    "RL": 7,
+    "RR": 7
+  },
+  "digest": "a5153e230a16683606307a8b29cfd4ee829694b7ac78775ae82fadaaa47d22b3",
+  "independent_of_h": {
+    "(0, 0, 0, 0, 0, 0, 1)": 15,
+    "(0, 0, 0, 0, 1, 0, -1)": 11,
+    "(1, 0, 0, 0, 0, 0, 0)": 25
+  },
+  "minima": {
+    "B_fixed": [
+      1,
+      4
+    ],
+    "D4.5_nu1": [
+      50,
+      200
+    ],
+    "D5.99_nu0.96": [
+      192,
+      200
+    ],
+    "D5.99_nu1": [
+      199,
+      200
+    ],
+    "aligned": [
+      1,
+      4
+    ],
+    "delta_fixed": [
+      1,
+      4
+    ],
+    "delta_joint": [
+      1,
+      4
+    ]
+  },
+  "powers": [
+    "constant",
+    "h",
+    "e",
+    "nu",
+    "g",
+    "j",
+    "r"
+  ],
+  "tensor_columns": [
+    "C01",
+    "C02",
+    "C03",
+    "C12",
+    "C13",
+    "C23",
+    "t1",
+    "t2",
+    "t3"
+  ],
+  "zero_slope_tensor_checks": 459
+}

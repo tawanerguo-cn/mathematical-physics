@@ -16,13 +16,12 @@ REFERENCES = json.loads((ROOT / "references" / "bibliography.json").read_text(en
 
 def local_papers():
     results = {}
-    for catalogue in ("catalogue.json", "catalogue.en.json"):
-        groups = json.loads((ROOT / "preprints" / catalogue).read_text(encoding="utf-8"))
-        for family in groups:
-            for index, data in enumerate(family["papers"], 1):
-                key = family["id"] + "-" + str(index).zfill(2)
-                path = family["path"] + "/" + data["file"]
-                results[path] = (key, data["title"])
+    papers = json.loads((ROOT / "preprints/catalogue.json").read_text(encoding="utf-8"))
+    for paper in papers:
+        for lang in ("en", "zh"):
+            entry = paper[lang]
+            path = paper["path"] + "/" + entry["file"]
+            results[path] = (paper["id"], entry["title"])
     return results
 
 
@@ -89,29 +88,6 @@ def finalize_tex(paper, tex):
     if not sep:
         raise ValueError("Missing front matter")
     body, _, _ = body.rpartition(r"\end{document}")
-    nav = []
-    paragraphs = []
-    for paragraph in body.strip().split("\n\n"):
-        if paragraph.startswith(r"\href{") and "·" in paragraph:
-            # A navigation row consists entirely of links and separators.
-            rest = paragraph
-            while rest.startswith(r"\href{"):
-                match = re.match(r"\\href\{[^{}]*\}\{", rest)
-                if not match:
-                    break
-                rest = rest[href_end(rest, match.end()):]
-                rest = re.sub(r"^(?:\s|·|\\quad\{\})+", "", rest)
-            if not rest:
-                nav.append(paragraph)
-                continue
-        paragraphs.append(paragraph)
-    body = "\n\n".join(paragraphs)
-    if nav:
-        name = "Supplemental material" if paper.language == "en" else "补充材料"
-        body += "\n\n" + r"\section*{" + name + "}\n"
-        join = ". " if paper.language == "en" else "。"
-        for line in nav:
-            body += re.sub(r"(?:\s|\\quad\{\})*·(?:\s|\\quad\{\})*", join, line) + join + "\n"
     entries, numbers = [], {}
     pieces = []
     pos = 0

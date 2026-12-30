@@ -1,21 +1,21 @@
 # Building and checking the manuscripts
 
-The numbered collection consists of 68 manuscripts in two languages. A paper can be typeset from its own TeX file. The full build also uses the two manuscript catalogues, the Markdown sources and the [reference metadata](references/bibliography.json).
+Each of the 17 manuscripts has an English and a Chinese edition. Both can be compiled from a single TeX file. The optional full build starts from the Markdown sources, the [catalogue](preprints/catalogue.json) and the [bibliography](references/bibliography.json).
 
 ## Compile one paper
 
 Use a TeX distribution with REVTeX 4.2 and the APS styles. The English edition uses pdfLaTeX and Latin Modern. The Chinese edition uses XeLaTeX, xeCJK and Fandol. Both use AMS mathematics, mathrsfs, esint, graphicx, array, enumitem, needspace and hyperref.
 
-For example, copy [001.01 in English](preprints/001-Fredkin-chain/en/01.tex) to a new directory as `paper.tex`, then run the following commands there.
+For example, copy [paper 01 in English](preprints/01-Path-chain-spectra/paper.tex) to a new directory as `paper.tex`, then run the following commands there.
 
 ```sh
 pdflatex -no-shell-escape -halt-on-error paper.tex
 pdflatex -no-shell-escape -halt-on-error paper.tex
 ```
 
-For the [Chinese source](preprints/001-Fredkin-chain/全谱隙证明.tex), substitute `xelatex` for `pdflatex`. The second pass resolves internal references. Bibliographies are embedded. No separate BibTeX run, external graphics or numerical data are needed.
+For the [Chinese source](preprints/01-Path-chain-spectra/paper.zh-CN.tex), substitute `xelatex` for `pdflatex`. The second pass resolves internal references. Bibliographies are embedded. No separate BibTeX run, external graphics or numerical data are needed.
 
-The first 21 families use the APS `prb` option. Family 022 uses `prd`. All use single-column REVTeX preprint mode. These choices describe the typesetting only. The repository records no journal acceptance or arXiv submission.
+Papers 01–16 use the APS `prb` option. Paper 17 uses `prd`. All use single-column REVTeX preprint mode. These choices describe the typesetting only. The repository records no journal acceptance or arXiv submission.
 
 ## Rebuild from Markdown
 
@@ -25,9 +25,13 @@ From the repository root, use Python 3.10 or newer, Pandoc 3, and the TeX depend
 python tools/build_papers.py --language all --jobs 4 --work build/logs --output build/edition
 ```
 
-Use `--language en` or `--language zh` to restrict the language. Use `--topic 007` for one family, `--paper 007-16` for one manuscript or `--tex-only` to emit only TeX. Omitting `--output` updates the PDFs and TeX files next to the source material. The script uses the catalogues to preserve the imported EEC tree.
+Use `--language en` or `--language zh` to restrict the language. Select a paper with `--paper 06` or several with `--paper 06 --paper 17`. The `--tex-only` option emits TeX without compiling. Omitting `--output` updates the files next to the Markdown sources.
 
-After editing [the English catalogue](preprints/catalogue.en.json) or [the Chinese catalogue](preprints/catalogue.json), run `python tools/update_catalogue.py` to regenerate the two manuscript maps and the English family pages. The Chinese family notes remain independently editable.
+## Editing the collection
+
+The editable texts are `paper.md` and `paper.zh-CN.md` in each directory. The numbered headings and the section anchors identify the correspondence between editions. Equation numbers include their parent section. Supply each reference as a link in the text and record its metadata in [the bibliography](references/bibliography.json).
+
+After editing, run `python tools/update_catalogue.py` to read titles, abstracts and section names from the papers. It updates both catalogues, all paper guides, the concordance and the overview sources. The short synopses and the mapping from the first edition are edited in [the bilingual index](preprints/catalogue.json). Rebuild the papers if any sources or references change. Run `python tools/update_catalogue.py --check` to compare the generated text without writing files.
 
 The two collection overviews have independent sources. Run each engine twice.
 
@@ -59,13 +63,13 @@ python tools/check_papers.py --language all --work build/logs --output build/edi
 The following tests check particular identities or finite cases. The first three use the standard library. The last uses python-flint 0.9.0.
 
 ```sh
-python -B preprints/010-Three-body-gaps/复核/verify_tail.py
-python -B preprints/011-Torus-zero-modes/复核/count_cycles.py
-python -B preprints/012-Higher-genus-zero-modes/复核/check_matching.py
+python -B supplementary/Three-body-gaps/复核/verify_tail.py
+python -B supplementary/Torus-zero-modes/复核/count_cycles.py
+python -B supplementary/Higher-genus-zero-modes/复核/check_matching.py
 python -m pip install python-flint==0.9.0
-python -B preprints/013-Quasihole-Berry-holonomy/checks/jets/verify.py
+python -B supplementary/Quasihole-Berry-holonomy/checks/jets/verify.py
 ```
 
-The first script checks the scalar tail in the closed-surface gap estimate. The [external positivity certificates](preprints/010-Three-body-gaps/公开证书/) require additional data. The next two tests check torus state counts and higher-genus pairing identities. The last certifies two finite-size determinants.
+The first script checks the scalar tail in the closed-surface gap estimate. The [external positivity certificates](supplementary/Three-body-gaps/公开证书/) require additional data. The next two tests check torus state counts and higher-genus pairing identities. The last certifies two finite-size determinants.
 
 For EEC, the [reproduction guide](preprints/EEC-NNLO/REPRODUCE.md) separates the higher-order manifest check, the v22 coefficient calculation and the regression on the restored v20 files.

@@ -1,0 +1,961 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={二聚化 Lieb 格子上的超流刚度、拆对能隙与磁通周期}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+% Keep a full em before every number. Center the equation on the text
+% block unless that would crowd the tag. In that case shift it just far
+% enough to the left, before considering any change of scale.
+\newsavebox{\papertag}
+\newdimen\papertagspace
+\newdimen\papershift
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \sbox{\papertag}{\if\relax\detokenize{#1}\relax\else\normalfont(#1)\fi}%
+ \papertagspace=\wd\papertag
+ \ifdim\papertagspace>0pt\advance\papertagspace by 1em\fi
+ \paperwidthlimit=\dimexpr\linewidth-\papertagspace\relax
+ \papershift=\dimexpr\wd\paperbox+2\papertagspace-\linewidth\relax
+ \ifdim\papershift<0pt\papershift=0pt\fi
+ \ifdim\papershift>\papertagspace\papershift=\papertagspace\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hskip\papershift\hss
+ \llap{\usebox{\papertag}}}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.md}{二聚化 Lieb 格子上的超流刚度、拆对能隙与磁通周期}}}{二聚化 Lieb 格子上的超流刚度、拆对能隙与磁通周期}}
+\begin{abstract}
+我们研究二维二聚化 Lieb 格子上吸引 Hubbard 模型的零温性质，保留全部三条能带。胞内和跨胞跃迁振幅分别为 $t$ 和 $rt$，固定 $0<r<1$，取充分小的 $U/t>0$。在两自旋粒子数相等、中间平带填充分数为 $0<\nu<1$ 时，以电子扭角定义的超流刚度等于半填充排斥模型中精确单自旋波色散在零动量处的 Hessian 乘以 $4\nu(1-\nu)$。该 Hessian 关于 $U$ 的线性首项正定。有限体积的规范恒等式表明，沿任一方向取长波极限，静态横向响应均为正。将相互作用在半填充处中心化后，加减单个电子和固定总粒子数拆开一对电子的最低代价分别为 $U/4+O_r(U^2/t)$ 和 $U/2+O_r(U^2/t)$，余项对体积一致。对任意扭角，能量相对最近半磁通极小点的增量满足双边二次界。固定内部填充分数时，能垒保持在 $U$ 量级，而磁通平移 $hc/(2e)$ 引起的能量差一致趋于零。证明用同一谱流处理两个自旋扇区，并在全 Fock 空间上比较能量算符。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-1}{}
+\section*{\texorpdfstring{1. 引言}{1. 引言}}
+
+平带中的单电子能量与动量无关。要理解部分填充的平带中超电流的能量代价，就要考察相互作用下的多体态。即使配对密度矩阵已经表现出长程序，仍需单独确定能量响应。某些理想导体的基态能量对均匀边界扭角也有非零曲率。更能区分两者的是波长很长但有限的静态横向矢势所激发的电流。改变穿过环面孔洞的磁通时，基态还可能从一个能量分支转到另一个分支。仅知道零磁通处的曲率，无法确定相邻极小点之间的能垒。
+
+我们在二维二聚化 Lieb 格子的吸引 Hubbard 模型中研究这些问题。固定跨胞与胞内跃迁振幅之比 $r\in(0,1)$，中间平带能量为零，与两侧色散带的间隔至少为 $\sqrt{2}\,t(1-r)$。这一间隔使人自然地想到在弱吸引下将模型投影到平带。然而，相互作用的算符范数随面积增长，中性激发的能量又可随尺寸增大而趋于零。我们在增大体积时固定充分小的吸引强度 $U>0$，并计入向两侧色散带的虚跃迁。
+
+刚度对填充分数的依赖来自自旋对称性。对向下电子作粒子空穴变换后，吸引模型中不同的平衡粒子数对应半填充排斥模型的不同自旋权。在基态自旋多重态内，能量沿任意实场方向的二阶导数都是自旋权平方的仿射函数。因此只需比较最高权和比它低一阶的权。相应激发可用一个向上空穴和一个向下粒子的坐标描述，二者在规范变换下获得同号相位。由此产生的总动量位移与自旋恒等式共同给出精确单自旋波曲率前的因子 $4\nu(1-\nu)$。这里 $\nu$ 是扣除满占的负能带后每种自旋的填充分数。
+
+在非零波矢下，最低自旋波分支对能量二阶导数的贡献含有在长波极限中趋于零的分母。两个中间动量的贡献相加后，所得矩阵的秩至多为一。取极限之前，规范不变性就能从响应的正则部分确定这一矩阵。即使让环面上的非零波矢随体积增大而趋于零，所得横向响应也为正。我们先从两体算符及其场导数的局域性估计推导响应，再用同一酉谱流同时输运参考态和单次自旋翻转的整个低能子空间，证明这些估计。
+
+吸引模型中两种自旋的粒子数之差，对应排斥模型中总电荷偏离半填充的程度。为确定改变这一粒子数之差所需的最低能量，我们在全 Fock 空间中应用谱流，将变换后的相互作用与局域轨道占据数偏离 1 的平方和比较。这个正算符一方面控制电荷偏差，给出两种自旋的粒子数每相差一个所需的能量首项 $U/4$。固定总粒子数翻转一个自旋时，粒子数之差改变两个单位，能量代价的首项为 $U/2$。另一方面，该算符控制局域自旋偏离完全对称态的代价，使我们能在允许任意多个中性激发的条件下估计色散带耦合的影响。
+
+在有限扭角下，每个磁通值都要求在所有竞争态中重新取能量最小值。上述局域比较仍可用于这个问题。在排斥模型中，沿两条在第 $i$ 个方向上绕数相差一周的路径交换两个相反自旋，所得相对相位为 $e^{\pm 2i\theta_i}$，其中 $\theta_i$ 是电子扭角。由交换的能量代价可知，固定填充分数时，相邻半磁通点之间的能垒为 $U\nu(1-\nu)$ 量级。为了比较相邻两段能量曲线，我们另行估计对两种自旋施加同向扭转时的对称二阶差。在边长为 $L$ 的环面上，分别减去相应的极小值后，两段曲线在偏离极小点的任意位置处的相对误差为 $O(L^{-2})$。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-2}{}
+\section*{\texorpdfstring{2. 超流刚度与静态横向响应}{2. 超流刚度与静态横向响应}}
+
+我们在固定粒子数的扇区内对基态能量求导，定义两种响应张量。均匀键场在环面上施加边界扭角，非零波矢的键场则将基态与不同动量的态耦合起来。两种响应需要分别计算。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.1 哈密顿量与静态响应定理}{2.1 哈密顿量与静态响应定理}}
+
+取正方环面 $V_L=(\mathbb Z/L\mathbb Z)^2$，其中 $L\ge2$，共有 $M=L^2$ 个晶胞。每胞有一个中心位置 $c$ 和两个边位置 $x,y$。单粒子跃迁在零场下为
+\paperequation{}{h(k)=t\begin{pmatrix}
+ 0&1+r e^{ik_1}&1+r e^{ik_2}\\
+ 1+r e^{-ik_1}&0&0\\
+ 1+r e^{-ik_2}&0&0
+ \end{pmatrix},\qquad t>0,\quad 0<r<1 .}
+
+在跨胞跃迁 $c^\dagger_{z,c,\sigma}c_{z+e_i,i,\sigma}$ 上乘相位 $e^{iA_i(z)}$，反向取共轭，$i=1,2$ 对应 $x,y$。两个自旋的相位相同。研究三带全部保留的吸引 Hubbard 模型
+\paperequation{2.1}{H_-(A)=\sum_\sigma\mathrm d\Gamma_\sigma(h(A))
+      -U\sum_a(n_{a\uparrow}-1/2)(n_{a\downarrow}-1/2),\qquad U>0 .}
+
+$a$ 遍历全部物理位置。固定 $N_\uparrow=N_\downarrow=M+\ell$，$0\le\ell\le M$。以 $E_{\ell,L}(A)$ 表示此空间的基态能量。求响应的热力学极限时取 $\ell/M\to\nu\in(0,1)$，其中 $\nu=1/2$ 对应每个位置平均一个电子。
+
+\textbf{响应的约定。} 沿两方向的电子扭角为 $\theta$ 时，取 $A_i(z)=\theta_i/L$。用电子电荷绝对值、$\hbar$ 和晶胞边长都为 1 的单位。令 $F_{i,q}(z)=e_i e^{iq\cdot z}$，$q\in(2\pi/L)\mathbb Z^2$，定义静态核
+\paperequation{2.2}{\mathsf K_{\ell,L}(q)_{ij}=
+ \frac1M \,\mathrm d^2 E_{\ell,L}(0)[F_{i,-q},F_{j,q}] .}
+
+实场的 Hessian 在这里作复双线性延拓，等价于分别对正弦、余弦场求响应。电流响应为 $-\mathsf K A$。由于是二维，$\mathsf K_{\ell,L}(0)$ 正好等于 $E_{\ell,L}(\theta/L)$ 对 $\theta$ 的 Hessian。所有导数均在有限体积、固定两种粒子数下先取。若以配对扭角 $2\theta$ 为变量，曲率须除以 4。
+
+\textbf{定理（静态响应）。} 对每个固定 $0<r<1$，存在 $u_*(r)>0$，使以下结论对每个固定 $0<U/t<u_*(r)$ 成立。
+
+\begin{enumerate}[start=1]
+\item 配对密度矩阵有与体积同阶的本征值。均匀电子扭角曲率有正定热力学极限
+\paperequation{2.3}{\boxed{\quad
+ \mathsf D_{\rm e}(\nu,U)=\lim_{L\to\infty}\mathsf K_{\ell,L}(0)
+          =4\nu(1-\nu)\,\mathsf D_{\rm mag}(U) .
+ \quad}}
+
+$\mathsf D_{\rm mag}(U)$ 是下文精确定义的真实单自旋波色散在零动量的 Hessian，量纲为能量。它包含跃迁到其他能带的贡献。
+\item 以 $P$ 表示零场无限格的中间平带投影。取两个边位置的指标 $\alpha,\beta\in\{x,y\}$，置
+\paperequation{}{C_{\alpha\beta}(q)
+  =\sum_{z\in\mathbb Z^2}|P_{0\alpha,z\beta}|^2e^{iq\cdot z},
+ \qquad
+ \mathsf D_0=\nabla^2_q\big[\tfrac12-\lambda_{\max}(C(q))\big]_{q=0}.}
+
+则
+\paperequation{2.4}{\boxed{\qquad \mathsf D_{\rm mag}(U)=U\mathsf D_0+O_r(U^2/t),
+                \qquad \mathsf D_0>0 .\qquad}}
+
+弱耦合余项对已经取过体积极限的系数成立，允许先固定 $U>0$ 再令 $L\to\infty$。
+\item 若 $q\ne0$ 足够小，沿允许波矢 $q_L\to q$ 的极限 $\mathsf K(q)=\lim_{L\to\infty}\mathsf K_{\ell,L}(q_L)$ 存在。给定单位方向 $n$，
+\paperequation{2.5}{\boxed{\quad
+ \lim_{\substack{q\to0,\ q\ne0\\ q/|q|\to n}}\mathsf K(q)
+  =\mathsf D_{\rm e}
+  -\frac{(\mathsf D_{\rm e}n)(\mathsf D_{\rm e}n)^{\mathsf T}}
+         {n^{\mathsf T}\mathsf D_{\rm e}n}.
+ \quad}}
+
+沿非零环面波矢 $q_L\to0$、$q_L/|q_L|\to n$ 直接取极限也得到同一矩阵。对任一与 $n$ 垂直的单位向量 $v$，(2.5) 的二次型为 $\det(\mathsf D_{\rm e})/(n^{\mathsf T}\mathsf D_{\rm e} n)>0$。有限波矢下离散纯规范场 $g_i(q)=1-e^{iq_i}$ 的响应严格为零，式 (2.5) 的零方向是 $n$。
+\end{enumerate}
+
+式 (2.5) 给出电子系统在线性响应意义下的静态长波 Meissner 核。规范不变性确定了它的零方向。横向本征值则检验系统对无法通过规范变换消去的场是否仍有电流响应。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{与已有结果的关系}{与已有结果的关系}}
+
+\href{https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.71.4238}{Shen 与 Qiu}~\cite{ref1}以及 \href{https://arxiv.org/pdf/2509.19780\#page=1}{Goto、Koma、Yoshida}~\cite{ref2}的工作已涉及配对长程序。\href{https://arxiv.org/pdf/1603.03237\#page=3}{Julku 等}~\cite{ref3}研究了该格子的超流权重。\href{https://arxiv.org/abs/2608.27446}{Herzog-Arbeitman、Khalaf、Han}~\cite{ref4}和 \href{https://arxiv.org/abs/2608.26245}{Wu、Li、Yao}~\cite{ref5}讨论了特殊平带模型的精确刚度关系。电子扭角约定下的 $4\nu(1-\nu)$ 因子已有\href{https://arxiv.org/pdf/2608.27446v1\#page=5}{投影模型的推导}~\cite{ref4}，横向张量 (2.5) 的形式也见于\href{https://arxiv.org/pdf/1909.10530v1\#page=5}{相位涨落的平均场理论}~\cite{ref6}。我们从 (2.1) 的精确基态能量得到这两个关系。式 (2.3) 的单自旋波曲率包含两侧色散带的贡献，平带投影只用于求出 (2.4) 中的首项系数。
+
+为了看清各项对体积的依赖，先在有限维空间中用自旋恒等式提取填充因子。此后，只需对两个权空间的能量及其场导数作关于 $L$ 的一致估计。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.2 自旋对称性与填充因子}{2.2 自旋对称性与填充因子}}
+
+在中心和边位置取相反的子格符号 $\tau_a$。只对向下电子作粒子空穴变换 $c_{a\downarrow}\mapsto \tau_a c_{a\downarrow}^\dagger$。式 (2.1) 变为
+\paperequation{}{H_+(A)=\mathrm d\Gamma_\uparrow(h(A))+\mathrm d\Gamma_\downarrow(h(-A))
+       +U\sum_a(n_{a\uparrow}-1/2)(n_{a\downarrow}-1/2).}
+
+因为每条键都连接不同子格，反对易的负号与子格负号抵消，向下跃迁取复共轭。粒子数变成 $3M$，自旋权变成 $m=\ell-S$，其中 $S=M/2$。记该权空间的基态能为 $E_m^+(A)$，于是 $E_{\ell,L}(A)=E_m^+(A)$。
+
+零场下基态是一个总自旋 $S$ 的多重态。对偶数 $L$ 这直接由 \href{https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.62.1201}{Lieb 定理 2}~\cite{ref7}得到。这里实跃迁图连通，两个子格大小为 $M,2M$，排斥为正。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%87\%AA\%E6\%97\%8B\%E6\%97\%8B\%E8\%BD\%AC\%E4\%B8\%8E\%E5\%93\%8D\%E5\%BA\%94.md}{自旋旋转与响应}详述了变换与唯一性。为了同时处理奇偶两种尺寸，我们采用 Lieb 同文中关于吸引模型的定理 1。对任一允许的 $m$，变换回去得到偶数电子的平衡吸引模型，其基态在两个自旋的同一实构型基底下可用严格正定的系数矩阵表示。固定平带的一组实正交归一基。取负带双满，再将该基的某个 $\ell$ 元子集给两个自旋同时占据，对所有这样的子集等权相加。这一试探向量的系数矩阵是非零正半定投影，必与该基态有非零内积。
+
+粒子空穴变换后，试探向量有总自旋 $S$，因为负带双占据，平带上的自旋为完全对称态。具体地，$\eta^+=\sum_a\tau_a c_{a\uparrow}^\dagger c_{a\downarrow}^\dagger$ 在变换后成为总升自旋。子格符号将负带送到正带，且在边位置上的平带为常数。因此负带双满态被 $\eta^-$ 湮灭，对它作用 $(\eta^+)^\ell$ 时，负带参与的产生项因泡利原理消失，余下恰为平带等权配对和的非零倍数。由每个固定权上基态的唯一性及总自旋守恒，真实基态也有总自旋 $S$。
+
+令 $b_a=c_{a\downarrow}c_{a\uparrow}$。总升自旋在吸引模型中对应 $\sum_a \tau_a b_a^\dagger$。故
+\paperequation{}{\sum_{a,b}\tau_a\tau_b\langle b_a^\dagger b_b\rangle
+  =S(S+1)-m(m-1)=\ell(M-\ell+1).}
+
+配对密度矩阵的最大本征值至少为 $\ell(M-\ell+1)/(3M)$。固定内部填充分数时，该下界随 $M$ 线性增长，从而得到定理中的配对长程序。
+
+\textbf{精确的二阶恒等式。} 固定任一实场方向，记 $c_m$ 为 $E_m^+$ 在零场的二阶导数。则
+\paperequation{2.6}{\boxed{\quad c_m=c_S+\frac{S^2-m^2}{2S-1}(c_{S-1}-c_S).\quad}}
+
+为说明它在小多体隙下仍然适用，记零场整组基态投影为 $\Pi$，在其正交补上取 $R=(1-\Pi)(H_+(0)-E_0)^{-1}(1-\Pi)$，这里 $E_0$ 是共同的基态能量。记该方向的一、二阶哈密顿量导数为 $J_z,T$。$J_z$ 是上下自旋电流之差，构成自旋向量算符的一分量，$T$ 是自旋标量。因 $J_z$ 保持 $S^z$，固定权的二阶微扰公式恰是
+\paperequation{}{c_m=\langle S,m|T-2J_z R J_z|S,m\rangle .}
+
+$R$ 与所有自旋旋转对易。两个相同向量分量的乘积只含秩 0 与秩 2 的对称部分。在自旋 $S$ 的单个不可约表示上，这两部分的零分量分别由 $I$ 和 $3(S^z)^2-S(S+1)I$ 张成。因此 $c_m$ 是 $m^2$ 的仿射函数，代入 $S,S-1$ 即得 (2.6)。极化后适用于 (2.2) 的每一对方向。这里只计算有限尺寸的导数，没有对 $R$ 作尺寸一致的算子范数假设。
+
+定义
+\paperequation{}{\mathsf I_L(q)_{ij}=\frac1M\,\mathrm d^2 E_S^+(0)[F_{i,-q},F_{j,q}],\quad
+ \mathsf B_L(q)_{ij}=\mathrm d^2(E_{S-1}^+-E_S^+)(0)[F_{i,-q},F_{j,q}].}
+
+第二项没有除以体积。由 (2.6)，
+\paperequation{2.7}{\mathsf K_{\ell,L}(q)=\mathsf I_L(q)+
+     \frac{\ell(M-\ell)}{M(M-1)}\,\mathsf B_L(q).}
+
+所以只需控制极端权 $S$ 的单位面积响应，以及从它下降一次所增加的总响应。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.3 能量差的两体表示}{2.3 能量差的两体表示}}
+
+式 (2.7) 的第二项对两个广延能量之差求导，且没有体积归一化因子。为了在估计导数以前就完成相减，我们为两个自旋扇区选取共同的参考态。先给出化简所需的结论，待响应公式推导完毕后再证明\hyperlink{sec-3}{两体有效算符的构造}。令 $u=U/t$，辅助算符 $T_L$ 的能量以 $t$ 为单位。对充分小且上限与尺寸无关的 $u$，有
+\paperequation{2.8}{E_{S-1}^+(A)-E_S^+(A)=t\min\operatorname{spec} T_L(A,u),\qquad
+ T_L(A,u)=uT_L^{(1)}(A)+u^2 R_L(A,u).}
+
+$T_L$ 作用于两个晶胞坐标 $(x,y)$。$x$ 是平带向上空穴的标号，$y$ 是平带向下粒子的标号。这只是标记低能子空间的坐标，真实本征态还包括两侧色散带中的任意虚激发。
+
+同一谱流同时分离权 $S$ 的参考态和权 $S-1$ 的 $M^2$ 个低能态。延续时引入辅助塞曼场来打开所需的间隔。这个场在每个扇区内只贡献一个常数，写出 (2.8) 时已将它扣除。减去真空能量后，变换得到的相互作用在二次型意义下由 $Cu N_{\rm ex}$ 控制，$N_{\rm ex}$ 是相对参考真空的激发数。这个估计保证延续过程中的两个间隔都有与体积无关的正下界。
+
+下文使用构造给出的四项性质。
+
+\begin{itemize}
+\item $E_S^+(A)$ 是具有局部极限的单胞贡献之和。$T_L^{(1)}, R_L$ 的核对两个坐标的总位移快于任意幂衰减。其任意固定阶的场导数对最大值有界的方向也满足这些性质。场的有界代表和一致有界的求导方向在每个固定有限区域收敛时，固定位置的核及单胞贡献收敛。界对 $L$ 一致。
+\item 晶胞平移与构造协变。$T_L(-A,u)=\overline{T_L(A,u)}$。加上纯规范场 $\partial_i\chi(z)=\chi(z)-\chi(z+e_i)$，$T_L$ 按乘法 $e^{-i(\chi(x)+\chi(y))}$ 作酉共轭。两个端点能量都保持不变。
+\item 零场下，谱流前的真空 $\Omega$ 对应向上填满负能带和零带，向下填满负能带。$T_L^{(1)}$ 正好是相互作用系数在一空穴一粒子空间中的压缩，减去真空期望。
+\item 全部这些性质只涉及与其他激发带之间的间隔，不要求 $T_L$ 自己的最低两个能级有统一的正间隔。
+\end{itemize}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.4 按总动量分解及热力学极限}{2.4 按总动量分解及热力学极限}}
+
+令
+\paperequation{}{(\mathcal I_p v)(x,y)=M^{-1/2}e^{ip\cdot x}v(y-x) .}
+
+零场下 $T_L$ 与共同平移对易，按 $p$ 分解成相对坐标空间的矩阵 $T_L(p)$。此处及下文省略固定的 $u$，若需同时表示均匀场和动量，写作 $T_L(A;p)$。对零场的一个 Fourier 方向导数
+$\mathcal V_j(q)=\mathrm d T_L(0,u)[F_{j,q}]$
+将 $p$ 送至 $p+q$。两个方向的二阶导数将动量改变两个波矢之和。设 $B$ 表示这种矩阵中任何一个，包括零次导数，动量改变量为 $q$。由平移协变性，
+\paperequation{2.9}{\left(\mathcal I_{p+q}^\dagger B\mathcal I_p\right)_{\alpha,\beta}
+     =\sum_s e^{ip\cdot s}\,B_{(0,\alpha),(s,s+\beta)} .}
+
+$\alpha,\beta$ 现为相对坐标。右端的绝对值求和可再乘以 $|s|^n$，并有对 $\alpha-\beta$ 快速衰减的上界，因为两个坐标的移动距离之和为 $|s|+|s+\beta-\alpha|$，按环面最短距离取值。
+
+把有限相对坐标空间用居中代表嵌入 $\ell^2(\mathbb Z^2)$。当一列允许的 $p_L,q_L$ 趋于 $p,q$ 时，(2.9) 对有限支撑向量收敛，且由统一行列和界延拓为强收敛。伴随也同样收敛。极限算符及其对固定有界均匀场的导数由无限和给出。对 $p$ 求任意固定阶导数只需在无限和中插入 $s$ 的幂，故极限零场矩阵 $T(p)$ 对 $p$ 在算子范数下光滑。$R_L$ 对应的极限矩阵也有统一的动量导数界。对涉及非均匀场导数的矩阵，只需随 $q$ 的强连续性。它来自 (2.9) 的尾界和固定位置的局部收敛，包括 $q_L\to0$。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{2.4.1 一阶项的简单本征值}{2.4.1 一阶项的简单本征值}}
+
+有限环面零场平带投影记 $P_L$。因子格对称性，负带在位置 $a$ 的局域权重为 $(1-p_a)/2$，$p_a=(P_L)_{aa}$。平带在中心位置无支撑，在每个边位置有 $p_a=1/2$，后者由平移、互换两轴和 $\operatorname{Tr}P_L=M$ 得到。将边位置的基向量投影到平带，用两体构造给出的实、平移协变且指数局域的平带正交归一基表示，所得列向量记为 $f_a$，$F_a=|f_a\rangle\langle f_a|$。在向上空穴、向下粒子的两份平带坐标中，
+\paperequation{2.10}{T_L^{(1)}(0)=\tfrac12 I-\sum_{a\ \text{边位置}} F_a\otimes F_a .}
+
+事实上两个自旋的居中密度在该子空间中分别是 $p_a/2-F_a$ 和 $-p_a/2+F_a$，各自作用于相应因子。两种自旋分开压缩后再相乘恰好等于乘积的压缩。扣去真空项 $-p_a^2/4$，用 $\sum_aF_a=I$ 即得。零场为实矩阵，空穴的转置不引入额外相位。
+
+(2.10) 中被减去的正算符，由以 $f_a\otimes f_a$ 为列的矩阵乘其伴随得到。在每个总动量 $p$ 下只剩两列，非零谱由它们的 $2\times2$ Gram 矩阵给出。其 $\alpha,\beta$ 元正是
+$\sum_{z\in V_L}|(P_L)_{0\alpha,z\beta}|^2 e^{ip\cdot z}$，
+这里 $\alpha,\beta$ 又表示两种边位置。有限格投影为无限核的周期化，极限为 $C(p)$。具体地，取纤维列 $W_{p,L}(\eta,\alpha)=\sum_z e^{ip\cdot z} f_{z\alpha}(0) f_{z\alpha}(\eta)$，则纤维上的正算符为 $W_{p,L}W_{p,L}^\dagger$，Gram 矩阵为 $W_{p,L}^\dagger W_{p,L}$。因 $f_a$ 指数局域，所得两列随 $p_L\to p$ 在居中坐标嵌入后强收敛。因此 (2.10) 的非标量部分在每个趋于固定动量的序列上按算子范数收敛。
+
+$C(0)$ 的最大本征值 $1/2$ 单重。行和等于 $1/2$，且交叉项为正，因为投影的非对角 Bloch 函数不恒为零。写 $\epsilon_1(p)=1/2-\lambda_{\max} C(p)$。它在原点附近光滑、偶对称。为看清二次型的正性，对单位向量 $w\in\mathbb C^2$ 有
+\paperequation{}{w^\dagger(\tfrac12 I-C(p))w
+   =\tfrac12\sum_{\alpha,\beta,z}|P_{0\alpha,z\beta}|^2
+                     |w_\alpha-e^{ip\cdot z}w_\beta|^2 .}
+
+两个对角元 $P_{\alpha\alpha}(k)$ 分别为 $Y/(X+Y)$ 与 $X/(X+Y)$，其中
+$X=1+r^2+2r\cos k_1$，$Y=1+r^2+2r\cos k_2$。固定另一坐标后，每一项都是该坐标余弦的严格单调函数。故两条轴上的一阶 Fourier 系数都不为零，这是严格单调函数与其自变量的协方差符号所致。仅保留同类型的单位位移，就有 $\epsilon_1(p)\ge c_r\sum_i\sin^2(p_i/2)$。因此 $\mathsf D_0>0$。
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%A6\%96\%E9\%98\%B6\%E8\%89\%B2\%E6\%95\%A3\%E4\%B8\%8E\%E5\%87\%A0\%E4\%BD\%95\%E7\%B3\%BB\%E6\%95\%B0.md}{系数的独立计算}还给出闭式。令 $\kappa=2r/(1+r^2)$，$K_{\rm ell},E_{\rm ell}$ 分别为以 $\kappa$ 为模数的第一、第二类完全椭圆积分。沿 $e_\pm=(1,\pm1)/\sqrt2$，$\mathsf D_0$ 的本征值为
+\paperequation{}{D_+=\frac{K_{\rm ell}-E_{\rm ell}}{4\pi},\qquad
+ D_-=\frac{K_{\rm ell}}{4\pi}
+       \left(1-\frac{(1-\kappa^2)K_{\rm ell}}{E_{\rm ell}}\right).}
+
+有 $D_->D_+>0$。二聚化保留交换两轴的对称性，允许出现非零的 $xy$ 分量。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{2.4.2 真实单自旋波}{2.4.2 真实单自旋波}}
+
+取原点的一个固定小邻域。令 $T(p)=u T^{(1)}(p)+u^2 R(p)$ 为 (2.9) 定义的极限无量纲算符。$T^{(1)}(p)$ 在该邻域的最低本征值是 $\epsilon_1(p)$，与其余谱有一致正间隔。有限格也如此。取 $u$ 充分小，由 (2.8) 知 $T(p)/u$ 和有限格同类矩阵各有唯一一条最低支，间隔仍有一致正下界。以下把 $T(p)$ 的最低本征值记为 $\epsilon(p)$，有限格的对应值记为 $\epsilon_L(p)$。
+
+这里说明强收敛为何足够。将每个有限格的 $T_L(p)/u$ 在嵌入空间的正交补上延拓为 $I/2$。一阶的孤立本征值及其余谱之间有固定间隔，$uR_L$ 一致小。因而可以用同一个复轮廓将此本征值和其他谱分开。沿轮廓，预解算子有统一范数界，由预解恒等式强收敛。对应的谱投影也强收敛。极限和有限格的投影均为秩一，故可选相位使归一化本征向量按范数收敛，能量一并收敛。在正交补上，去掉该支的约化预解算子在与所有充分大有限格及极限纤维的其余谱均有统一正距离的实参数处也强收敛，特别是实参数零处。可先把该支的能量替换成一个固定的远处常数再求逆。
+
+零场时 $\epsilon_L(0)=0$。为核对动量，最高权态在带基底和谱流下对应真空。物理平移在准粒子空间中的作用是晶胞平移乘以参考 Slater 行列式的平移相位，这个整体相位对各态相同。$S^-$ 不改变物理动量。因此降一次所得的基态在相对真空的坐标中恰属 $p=0$。零能的唯一性来自第 2.2 节，故 $\epsilon_L(q)>0$ 对邻域内的非零允许波矢成立。
+
+在无限体积的 $p$ 纤维上，光滑的 $R(p)$ 具有二阶一致导数界。对 $T(p)/u$ 的孤立谱投影用同一轮廓求导，预解恒等式给出
+\paperequation{}{\|\epsilon/u-\epsilon_1\|_{C^2}\le C_r u .}
+
+例如可将谱投影作用到 $p=0$ 的一阶最低向量上再归一化，取邻域充分小，分母一致远离零。由实结构，$\epsilon(-p)=\epsilon(p)$。又有 $\epsilon(0)=0$。因此真实单自旋波的 Hessian
+\paperequation{2.11}{\mathsf D_{\rm mag}(U):=t\nabla^2\epsilon(0)
+       =U\mathsf D_0+O_r(U^2/t)}
+
+严格正定，且邻域内 $\epsilon(p)\ge c_r u |p|^2$。这就证明了 (2.4)。小动量邻域和允许的 $u_*$ 可以先后选成只依赖 $r$ 的正数。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.5 均匀扭角}{2.5 均匀扭角}}
+
+先处理 (2.7) 的 $\mathsf I_L$。由第 2.3 节的局域性，对一对波矢为 $-q,q$ 的场求二阶导数后，$E_S^+$ 每个单胞的局域贡献相同，因为平移带来的两个相位相消。因此 $\mathsf I_L(q_L)$ 对任意 $q_L\to q$ 都收敛到连续的 $\mathsf I(q)$。对均匀场 $A$，$E_S^+(A)/M$ 的三阶导数一致有界。它对每个方向另有周期 $2\pi/L$，这是环面上的格点规范变换。每个二阶导数沿相应一条坐标轴的周期平均为零，用三阶界得其绝对值为 $O(1/L)$。故
+\paperequation{2.12}{\mathsf I(0)=0,\qquad \mathsf I_L(q_L)\longrightarrow0
+                    \quad\text{只要 }q_L\to0 .}
+
+再处理 $E_{S-1}^+-E_S^+$ 的均匀场导数。固定有限尺寸时，零场基态在 $p=0$ 的能量最低且单重，均匀场保持 $p$。因而只需对 $T_L(A;0)$ 的这一个本征值求导，所需的逆仅用到同一纤维的其他分支。即使随 $L$ 增长，基态保持在此纤维的场区间趋于零，零处 Hessian 仍由该纤维给出。
+
+在无限格上，常数场等于 $\chi(z)=-A\cdot z$ 的梯度 $\partial\chi$。严格地说，在有限环面上先选择居中代表，取上述 $\chi$。所得纯规范只在远处的接缝偏离常数场。接缝上的键相位按模 $2\pi$ 取到 $(-\pi,\pi]$。全部构造只依赖相位的指数，故核不变，场也一致有界。由\hyperlink{sec-3}{两体有效算符的规范协变性}及固定位置核的局部极限，
+\paperequation{}{T_\infty(A)_{(x',y'),(x,y)}
+  =e^{i A\cdot(x'+y'-x-y)}
+                 T_\infty(0)_{(x',y'),(x,y)} .}
+
+这一推理不需要在接缝处对变化很大的规范函数求导。取核的极限后，按 (2.9) 分解得
+\paperequation{2.13}{T(A;p)=e^{iA\cdot\alpha} T(0;p-2A)e^{-iA\cdot\alpha} ,}
+
+两边的相位是相对坐标 $\alpha$ 上的乘法算符。故无限体积 $p=0$ 纤维的这条本征值为 $\epsilon(-2A)$。
+
+第 2.3 节的方向导数界使有限格零场的算符及前两阶均匀场导数在 (2.9) 下分别强收敛。它们的极限确为无限矩阵的导数，例如对有限支撑向量的矩阵元先用带一致三阶余项的差商，再由统一行列和界延拓。由第 2.4.2 节的本征向量收敛和同纤维的约化预解算子收敛，二阶微扰公式逐项收敛。因此
+\paperequation{2.14}{\lim_L\mathsf B_L(0)=4t\nabla^2\epsilon(0)=4\mathsf D_{\rm mag}(U).}
+
+代回 (2.7) 即得 (2.3)。这里的 4 来自两个同号端点的动量移动。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.6 非零波矢及横向响应}{2.6 非零波矢及横向响应}}
+
+非均匀场将基态耦合到邻近动量的最低分支。我们先单独提取这一贡献，然后既可固定 $q\ne0$ 取热力学极限，也可沿非零 $q_L\to0$ 同时取极限。两种情形用到的\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%A8\%AA\%E5\%90\%91\%E5\%93\%8D\%E5\%BA\%94\%E4\%B8\%8E\%E8\%A7\%84\%E8\%8C\%83\%E6\%81\%92\%E7\%AD\%89\%E5\%BC\%8F.md}{规范恒等式的矩阵形式}相同。
+
+对每个充分小的非零允许波矢 $q$，记 $v_0$ 为零场 $T_L$ 的零能本征向量，取实且归一化。记 $v_q$ 为 $q$ 纤维的最低归一化向量，视为全空间中的向量，取 $v_{-q}=\bar v_q$。$\mathcal V_j(q)$ 如 (2.9) 之前所定义。定义列向量 $w(q)$，令
+\paperequation{}{b_j(q)=\langle v_q,\mathcal V_j(q)v_0\rangle,\qquad
+ w_j(q)=\overline{b_j(q)} .}
+
+对 (2.8) 右边用二阶微扰公式。由于中间动量只能为 $q,-q$，先把这两处最低分支的贡献留在外面。把显式的二阶导数和这两个动量上\textbf{其余分支}的预解项之和记作 $\mathsf R_L(q)$，这里已恢复能量单位 $t$。对 $q=0$ 直接去掉基态，定义 $\mathsf R_L(0)=\mathsf B_L(0)$。
+
+由第 2.4.2 节，在被保留的其余谱上有统一下界 $c_r u$（无量纲）。对所有 $q_L\to q$，由 (2.9) 及约化预解算子的强收敛，$\mathsf R_L(q_L)$ 收敛到在原点连续的 $\mathsf R(q)$，且
+\paperequation{2.15}{\mathsf R(0)=4\mathsf D_{\rm mag}(U)>0 .}
+
+特别地，对充分小的 $q$ 和充分大的 $L$，$\mathsf R_L(q)$ 正定。这里固定 $U>0$，允许波矢邻域依赖 $U$。
+
+实结构给出 $\mathcal V_j(-q)=-\overline{\mathcal V_j(q)}$，同时由厄米性有 $\mathcal V_j(-q)=\mathcal V_j(q)^\dagger$。故 $b_j(-q)=-\overline{b_j(q)}$。$q$ 和 $-q$ 两个最低分支项合起来是\textbf{一个秩至多为一的矩阵}，
+\paperequation{2.16}{\mathsf B_L(q)=
+ \mathsf R_L(q)-\frac{2t}{\epsilon_L(q)}\,w(q)w(q)^\dagger .}
+
+例如第 $ij$ 元的两个分子分别为 $\bar b_i(q)b_j(q)$ 与 $\bar b_j(-q)b_i(-q)$，二者相同。分母虽可很小，下一步将它精确消去。
+
+令 $g_i(q)=1-e^{iq_i}$。在实键场上给任一能量加一个纯规范场都不改变其值，因此混合二阶导数在任一方向为纯规范时消失。通过复极化，
+\paperequation{}{\mathsf B_L(q)g(q)=0 .}
+
+令 $D=\mathsf R_L(q)-\mathsf B_L(q)$。由 (2.16) 知 $D$ 半正定且秩至多为一，由规范恒等式知 $Dg=\mathsf R_L g$，$g^\dagger Dg=g^\dagger\mathsf R_L g>0$。秩一矩阵恒等式 $D=(Dg)(Dg)^\dagger/(g^\dagger Dg)$ 随即给出
+\paperequation{2.17}{\boxed{\quad
+ \mathsf B_L(q)=\mathsf R_L(q)-
+ \frac{\mathsf R_L(q)g(q)g(q)^\dagger\mathsf R_L(q)}
+        {g(q)^\dagger\mathsf R_L(q)g(q)} .
+ \quad}}
+
+这是有限体积的等式。它不需用小能隙的渐近式去除另一个小量。
+
+对固定小非零波矢先用 (2.17)、(2.12) 和 (2.7) 取极限。再让 $q\to0$，$g(q)/|q|\to-i n$，由 (2.15) 得 (2.5)。同一证明也适用于任意非零 $q_L\to0$、方向趋于 $n$ 的序列，因为 (2.12)、(2.15) 都允许该序列。二维正定矩阵的行列式恒等式给出 (2.5) 后的横向系数。至此，静态响应定理归结为上述两体表示及其局域性估计。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.7 响应公式的归一化与适用范围}{2.7 响应公式的归一化与适用范围}}
+
+允许的 $U/t$ 上限可依赖 $r$，证明没有给出实用的数值阈值。$r=0$ 时晶胞解耦，$r=1$ 时单粒子能带接触，论证均不覆盖。
+
+式 (2.2) 使用复 Fourier 基。对于峰值为 1 的实横向余弦场，当 $q\ne -q$ 时，单位面积的二阶导数是相应复 Fourier 核二次型的一半，因为 $\cos^2$ 的空间平均为 $1/2$。将相位置于跨胞键上，为均匀场和非均匀场选定了同一晶胞规范。
+
+求导时固定两种自旋的粒子数。在半填充处，若让系统随外场变化在不同总粒子数扇区之间重新选取基态，变分问题也随之改变。响应定理未涉及该问题的二阶导数。
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/checks/full/README.md}{三带模型的小环面计算}核对了粒子空穴变换、曲率插值和一阶展开。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/checks/geometry/README.md}{几何系数的数值核验}分别从实空间投影和动量空间计算有限尺寸系数。取热力学极限和证明 (2.8) 的一致余项界均不依赖这些计算。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-3}{}
+\section*{\texorpdfstring{3. 两体表示的证明}{3. 两体表示的证明}}
+
+推导静态响应时，我们将 $E_{S-1}^+(A)-E_S^+(A)$ 表示为一个两体算符在物理能量单位下的最低本征值。现在需要证明该算符及其场导数都有与体积无关的界。由于参考能量随体积增长，我们对 $H_+(A)$ 的两个扇区作同一个基变换，以便先逐项扣除参考能量，再压缩到两体空间。
+
+本节以 $t$ 为能量单位，令 $u=U/t$，允许在每条跨胞键上独立指定实相位 $A_i(z)$。固定阶的场导数指沿有限个实方向取的混合导数。各方向的最大绝对值均不超过 1 时，估计对方向一致。对复方向作多线性延拓。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1 孤立谱子空间及其局域性估计}{3.1 孤立谱子空间及其局域性估计}}
+
+记晶胞集合为 $V_L=(\mathbb Z/L\mathbb Z)^2$，仍取 $M=L^2$、$S=M/2$。对每个固定的 $0<r<1$，可选取充分小的 $u_*(r)>0$，使下列结论对所有 $0\le u\le u_*(r)$ 成立。
+
+\begin{itemize}
+\item 在 $(N_\uparrow,N_\downarrow)=(2M,M)$ 下有唯一基态及与尺寸和场无关的正隙。其能量 $E_S^+(A)/t$ 是每胞一个局域贡献的和。
+\item 在 $(2M-1,M+1)$ 下，最低 $M^2$ 个态与其余谱之间有一致正隙。存在作用于 $\ell^2(V_L\times V_L)$ 的厄米矩阵 $T_L(A,u)$，其全谱恰为这 $M^2$ 个能量分别减去 $E_S^+(A)$ 再除以 $t$。特别地
+\paperequation{3.8}{(E_{S-1}^+(A)-E_S^+(A))/t=\min\operatorname{spec} T_L(A,u).}
+\item 令 $\Omega$ 表示无相互作用时的参考真空。在其平带中去掉一个向上电子并加入一个向下电子，所得各态张成的子空间对应的正交投影记为 $P_2$。以 $V(A)$ 表示在同一基底下无量纲相互作用的系数，则
+\paperequation{3.9}{T_L(A,u)=u\,P_2\big(V(A)-\langle\Omega,V(A)\Omega\rangle\big)P_2
+           +u^2 R_L(A,u).}
+
+这里 $P_2$ 的像以下面给出的固定基底识别。两项系数及其各固定阶场导数的范数对 $L$ 一致有界。核矩阵元对任意 $p$ 满足
+\paperequation{3.10}{|R_L(A,u)_{(x',y'),(x,y)}|
+ \le C_p(1+d(x',x)+d(y',y))^{-p} .}
+
+同一界适用于第一项的系数和各固定阶导数。$d$ 表示晶胞的周期图距离。当场以模 $2\pi$ 的有界代表表示，求导方向一致有界，且两者在每个固定有限区域逐点收敛时，固定位置的核矩阵元以及单胞真空能量贡献均收敛，极限只依赖极限数据。局部坐标取在环面接缝以外，并可同时平移观察区域及数据。
+\item 构造与晶胞平移协变，$T_L(-A,u)=\overline{T_L(A,u)}$。设 $\partial_i\chi(z)=\chi(z)-\chi(z+e_i)$，$G_\chi$ 表示晶胞上的乘法 $e^{i\chi(z)}$，则
+\paperequation{3.11}{T_L(A+\partial\chi,u)=
+ (\bar G_\chi\otimes\bar G_\chi)T_L(A,u)(G_\chi\otimes G_\chi).}
+
+上式是两个同号单位电荷的规范变换律。式 (3.8) 中的有效算符允许两者之间有任意相互作用，无需假定相对运动可以分离。
+\end{itemize}
+
+在 $u=0$ 时，单粒子带隙和辅助塞曼项给出所需的两个谱间隔。增大 $u$ 时，只要间隔都保持在预定阈值以上，谱流就能输运相应的谱投影。随后在谱流坐标中证明的相对界，将排除任一间隔首次降至阈值的可能。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2 任意键相位下的单粒子分解}{3.2 任意键相位下的单粒子分解}}
+
+以中心、边为两块，写 $h(A)/t=\begin{pmatrix}0&D\\D^\dagger&0\end{pmatrix}$。置
+\paperequation{}{D=(I+r S_1(A),I+r S_2(A)),\qquad
+ (S_i(A)v)(z)=e^{iA_i(z)}v(z+e_i).}
+
+$S_i(A)$ 酉，故 $E=(DD^\dagger)^{1/2}$ 满足
+\paperequation{}{\Delta I\le E\le\sqrt2(1+r)I,\qquad \Delta=\sqrt2(1-r)>0 .}
+
+令 $Y=D^\dagger E^{-1}$，$Y^\dagger Y=I$，边空间上零带投影为 $P_0=I-YY^\dagger$。取等距嵌入
+$Fv=(v,-v)/\sqrt2$，$F_+v=(v,v)/\sqrt2$。$DF_+$ 可逆，最小奇异值至少为 $\Delta$，因为 $(S_1+S_2)/2$ 的范数至多为 1。于是
+\paperequation{}{\|F_+^\dagger Y w\|\ge
+ \frac{1-r}{1+r}\|w\|,\qquad
+ \|F^\dagger Y\|^2\le1-\frac{(1-r)^2}{(1+r)^2}.}
+
+因此 $F^\dagger P_0 F$ 有统一正下界。可在每个场中选取三个以晶胞为标号的等距映射，
+\paperequation{}{V_\pm=2^{-1/2}\binom{I}{\pm Y},\qquad
+ V_0=\binom{0}{P_0F(F^\dagger P_0F)^{-1/2}} .}
+
+像空间正交且完备。用这些映射后的三块分别为 $\pm E,0$，向下自旋取共轭。
+
+这些矩阵及有界场方向的固定阶导数均具有指数衰减的实空间核。这里给出一种验证方法。对正矩阵 $K$，若 $cI\le K\le CI$ 且核指数衰减，则绕 $[c,C]$ 取固定轮廓作解析函数演算。以 $e^{\gamma d(\cdot,x)}$ 作对角共轭后，$K$ 的变化量由行列和界为 $O(\gamma)$，故预解算子在轮廓上仍一致有界。对矩阵元消掉共轭权，得到指数衰减。微分时只需在预解算子之间插入各阶导数矩阵。先用于 $DD^\dagger$，再用于 $F^\dagger P_0 F$。固定位置的极限可由带统一误差的多项式逼近或预解恒等式得到，核乘积使用可求和的指数尾。由于所有公式中只用实系数及规范协变的矩阵，改变键相位的符号使各映射取复共轭。若加 $\partial\chi$，则各映射左侧乘物理胞相位，右侧乘晶胞相位的逆。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.3 参考真空和守恒数}{3.3 参考真空和守恒数}}
+
+临时将无量纲哈密顿量减去 $b(N_\uparrow-N_\downarrow)$，其中 $b=\Delta/8$。此项在每个固定粒子数对中为常数。参考态 $\Omega$ 填满向上自旋的负能带和零带，向下自旋只填负能带。在以上带基底中将已填带改用空穴算符，于是 $\Omega$ 是六种准粒子的真空。将自由部分的真空能 $e_{\rm bare}(A)=-2\operatorname{Tr}E-bM$ 扣除，得到
+\paperequation{}{H_s=H_0+sV(A),\qquad 0\le s\le u .}
+
+$H_0$ 保持各准粒子数。每个平带向上空穴 $h$ 和平带向下粒子 $p$ 能量恰为 $b$，其余四种准粒子的单体能量至少为 $\Delta-b=7b$。特别地
+\paperequation{}{H_0\Omega=0,\qquad H_0\ge b\,N_{\rm ex},}
+
+$N_{\rm ex}$ 为全部准粒子的数算符。两个守恒量是相对电子数 $N_\uparrow-2M,N_\downarrow-M$，\textbf{并不假设} $N_{\rm ex}$ 在 $s>0$ 守恒。
+
+在相对数 $(-1,1)$ 上，若没有后四种准粒子，则必有且只有一个 $h$ 和一个 $p$。这就是 $P_2$，取基 $h_x^\dagger p_y^\dagger\Omega$。在 $P_2$ 上 $H_0=2b$，同相对数空间的正交补上 $H_0\ge7b$。在相对数 $(0,0)$ 上，真空为唯一零模。这个描述对任意实场都成立。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.4 两个谱子空间的同步延续}{3.4 两个谱子空间的同步延续}}
+
+由第 3.2 节的指数核与 $V(A)$ 至多四次的结构，$H_0,V(A)$ 均可展开为以每个晶胞为中心、按支撑半径指数衰减的偶费米项。有界场方向的各固定阶导数也满足该性质。
+
+取实奇核 $f$，使
+\paperequation{}{\widehat f(\omega)=\int_{\mathbb R}f(v)e^{iv\omega}\,dv
+     =i/\omega\quad (|\omega|\ge b/2),\qquad
+ \widehat f=0\quad (|\omega|\le b/4).}
+
+在这两个频率区间之间作光滑插值。可取 $f$ 有界可积且所有绝对多项式矩有限，原点可有跳跃。定义
+\paperequation{3.12}{D_s=\int_{\mathbb R} f(v)e^{iv H_s}V(A)e^{-iv H_s}\,dv,\qquad
+ \dot Y_s=iD_sY_s,\qquad Y_0=I .}
+
+此处 $Y_s$ 是多体谱流，和第 3.2 节无下标的单粒子等距映射分开使用。$D_s$ 厄米且保持两个相对电子数。令 $\widehat H_s=Y_s^\dagger H_sY_s$。有限体积下 (3.12) 对所有 $s$ 都有定义，构造本身无需预设间隙。
+
+在固定有界的 $s$ 区间上，$\widehat H_s$、$D_s$ 及它们关于 $s$ 和有界场方向的任意固定阶导数均可写成
+\paperequation{3.13}{\sum_{z\in V_L}\sum_{R\ge0} B_{z,R},\qquad
+ \operatorname{supp} B_{z,R}\subseteq B(z,R),\qquad
+ \|B_{z,R}\|\le C_p(1+R)^{-p}\quad\text{对每个 }p .}
+
+这些分解可按平移协变的方式选取。局部数据收敛时，每个固定 $z,R$ 的项都有热力学极限。即使场在每条键上都不为零，\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E5\%9F\%9F\%E6\%80\%A7\%E4\%B8\%8E\%E5\%8F\%82\%E6\%95\%B0\%E5\%AF\%BC\%E6\%95\%B0.md}{局域性与参数导数的估计}也能避免引入体积因子，关键如下。
+
+以每个晶胞为中心，依次将局域可观测量投到半径递增的球内。投影由对球外取归一化偏迹给出，将相邻两个投影之差用于分解该可观测量。设初始项支撑在半径为 $l$ 的球内，将 $H_s$ 生成的实时间演化限制在半径扩大 $m$ 的球内。由\href{https://arxiv.org/pdf/1705.08553\#page=5}{费米子 Lieb–Robinson 界}~\cite{ref8}，截断误差至多为原项范数乘以 $C(1+l)^2\min\{1,e^{c_1|v|-c_2m}\}$，其中 $c_1,c_2>0$。在 $m=c_1|v|/c_2$ 处分段求和，便知每个固定阶的空间矩至多随 $|v|$ 多项式增长。
+
+对演化求一次参数导数，会引入一个含生成元导数的对易子及其时间积分。生成元由偶费米项组成，局域分解中仅支集相交的项有贡献。给定两个半径，可能的中心数至多随半径多项式增长。因此求任意固定阶的导数只需有限多个更高阶的空间矩，对 $|v|$ 仍得到多项式界。这些界乘以 $|f(v)|$ 后都可积。再考虑由 $D_s$ 生成的演化，其参数区间有界，空间衰减的幂次可任取充分大。先截到固定球内，再用一致尾界，即得所述局部极限。这里无须假定整个多体谱有隙。
+
+在某个相对数空间中，若一组本征值与其余谱从初始时刻起一直相隔至少 $b/2$，则 (3.12) 将初始谱投影通过酉变换映到当前谱投影。为核对符号，
+\paperequation{}{\dot{\widehat H}_s=Y_s^\dagger\big(V+i[H_s,D_s]\big)Y_s .}
+
+在瞬时本征基上，括号内的跨组矩阵元是
+$(1+i\omega\widehat f(\omega))V_{\alpha\beta}=0$，
+其中 $\omega=E_\alpha-E_\beta$。等价地，对该谱投影 $\Pi_s$，由求导 $[H_s,\Pi_s]=0$ 并取两组间矩阵元可得 $\dot\Pi_s=i[D_s,\Pi_s]$，而投影导数的两个对角块都为零。不同相对数之间没有矩阵元，所以其他空间中任何能级交叉都无妨。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.5 以激发数为参照的相对界}{3.5 以激发数为参照的相对界}}
+
+以下引理解释了为什么 (3.13) 足以给出不含体积因子的能量差估计。
+
+\textbf{引理。} 设 $B=B^\dagger$ 有 (3.13) 的偶项分解，且 $B\Omega=c\Omega$。则
+\paperequation{3.14}{-C N_{\rm ex}\le B-c\le C N_{\rm ex}}
+
+作为二次型成立。常数只需分解中有限多个高阶衰减界。
+
+\textbf{证明。} 先逐项厄米化并减去各自的真空期望，记所得各项为 $B_X$，其中 $X$ 带有中心和半径标签。令 $P_X$ 为 $X$ 中的真空投影，$Q_X=1-P_X$。有 $P_X B_X P_X=0$，$Q_X B_X Q_X$ 的期望绝对值至多为 $\|B_X\|\langle Q_X\rangle$。因 $Q_X\le\sum_{x\in X}N_{{\rm ex},x}$，按 $X$ 求和得到 (3.14) 需要的界。还需处理 $Q_X B_X P_X$ 及其伴随。这些项只能保证求和后湮灭真空，不能逐项假设这一点。
+
+给各晶胞任取一个全序，按局域向量 $B_X\Omega_X$ 中第一个有激发的晶胞 $a$ 作正交分解。将相应的真空至向量矩阵单位记为 $C_{X,a}$。它是偶算符，支集在 $X$，范数至多为 $\|B_X\|$。各局域向量嵌入全系统时，在其余位置补上真空。于是对每个 $a$，
+\paperequation{3.15}{\sum_{X\ni a} C_{X,a}\Omega=0 .}
+
+这正是 $(B-c)\Omega=0$ 在首个激发点为 $a$ 的部分。
+
+按原来的球半径 $r$ 将上式左边的算符分组为 $C_{a,r}$。本段的 $r$ 是求和指标，与跃迁振幅之比无关。它支持在 $B(a,2r)$ 上，范数随 $r$ 快速衰减，因为至多有 $C(1+r)^2$ 个这样的中心。令 $w_{a,r}=\sum_{s\le r} C_{a,s}\Omega$，其范数由 (3.15) 等于尾和向量的范数，因而也快速衰减。取支撑在 $B(a,2r)$ 上的局域算符 $W_{a,r}=|w_{a,r}\rangle\langle0|$，此处只写球内的向量，外面恒等延拓。置 $W_{a,-1}=0$。则
+\paperequation{}{\widetilde C_{a,r}=C_{a,r}-W_{a,r}+W_{a,r-1}}
+
+及其伴随逐项湮灭真空。伴随的断言用到每个 $w_{a,r}$ 都与真空正交。对 $r$ 求和时校正项相消。而 $\widetilde C_{a,r}$ 的范数仍快速衰减，两侧都可插入 $Q_{B(a,2r)}$，再应用首段的估计。证明完毕。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.6 两个谱间隔的稳定性}{3.6 两个谱间隔的稳定性}}
+
+对固定的场和有限环面，从 $s=0$ 出发，考察相对数 $(0,0)$ 的最低态与其余谱的间隔，以及 $(-1,1)$ 中第 $M^2$ 与第 $M^2+1$ 个态的间隔。初始值分别至少为 $b,5b$。先只考虑任一间隔首次降至 $b/2$ 之前。
+
+在这整个区间上，$\widehat H_s$ 保持 $\mathbb C\Omega$ 和 $P_2$。令 $c_s=\langle\Omega,\widehat H_s\Omega\rangle$，则 $\widehat H_s-H_0$ 以 $\Omega$ 为本征向量。由 (3.13) 对 $s$ 的一阶导数界，差除以 $s$ 有一致的 (3.13) 型分解。应用 (3.14)，
+\paperequation{3.16}{H_0-Cs N_{\rm ex}
+ \ \le\ \widehat H_s-c_s\ \le\ H_0+Cs N_{\rm ex}.}
+
+取 $s$ 满足 $Cs<b/8$。在真空正交补上，(3.16) 的下界至少为 $7b/8$。在 $P_2$ 上，能量在 $2b\pm 2Cs$ 之间。在 $(-1,1)$ 中与 $P_2$ 正交的空间上，能量至少为 $(1-Cs/b)7b$。两个待控间隔都严格大于 $b/2$。由有限维谱的连续性，统一选择充分小的 $u_*>0$ 就不会到达前述首次失隙点。
+
+至此才定义
+\paperequation{}{\frac{E_S^+(A)}t=e_{\rm bare}(A)+c_u+bM,\qquad
+ T_L(A,u)=P_2(\widehat H_u-c_u-2b)P_2
+              \big|_{\operatorname{ran}P_2}.}
+
+由 $N_\uparrow-N_\downarrow$ 在两个空间中分别为 $M,M-2$，恢复 塞曼项的差恰是 $-2b$，故 (3.8) 成立。$E_S^+/t$ 是局域真空期望和与单粒子对角元和，具有 (3.13) 给出的局部极限。
+
+在 $s=0$ 时，$T_L(A,0)=0$。由 (3.12)，$\dot{\widehat H}_0=V+i[H_0,D_0]$。由于 $H_0$ 在 $P_2$ 上是标量，在 $\Omega$ 上为零，上述对易子不贡献这两块。因此一阶项正是 (3.9) 所写的压缩。二阶余项可用 $\int_0^1(1-v)\,\partial_s^2\widehat H_s|_{s=vu}\,dv$ 的压缩减去相应真空期望。现在要验证，(3.13) 给出的局域导数界在此压缩中不会损失一个体积因子。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.7 压缩、局部极限与规范协变}{3.7 压缩、局部极限与规范协变}}
+
+逐项对 (3.13) 作真空期望相减，再限制到 $P_2$。若某项支集与输入中的 $x,y$ 都不交，那里是真空，减去真空期望后只会在那里产生额外激发，故压缩后为零。否则球必须包含 $x$ 或 $y$，每个半径上至多有 $C(1+R)^2$ 个中心。若 $x$ 变为 $x'\ne x$，旧点和新点必须都在支集内，对 $y,y'$ 同理。这既给出 (3.10)，也给出任意固定阶位移矩的绝对行和与列和界。各阶场导数仍先逐项减去真空期望，推理完全相同。局部极限由 (3.13) 对每个固定半径成立，尾和对体积一致可控。
+
+最后，在相位变换 $A\mapsto A+\partial\chi$ 下，利用第 3.2 节的基底协变性，准粒子表示中的单粒子相位为向上粒子的 $G_\chi$、向下粒子的 $\bar G_\chi$，空穴取各自的共轭。真空整体相位在共轭算符时抵消，可以把真空相位固定为 1。$H_s$ 的全部项按此变换，故 (3.12) 的 $D_s,Y_s$ 也按同一酉算符变换。在 $P_2$ 上，向上空穴及向下粒子均获得 $\bar G_\chi$，即得 (3.11)。同样的论证用于平移。复共轭将 $H_s(A)$ 送至 $H_s(-A)$，又因 $f$ 为实奇函数，$\overline{D_s(A)}=-D_s(-A)$，所以 $\overline{Y_s(A)}=Y_s(-A)$。这给出 $T_L$ 所需的实结构。
+
+式 (3.12) 的频率截断通过 $b$ 仅依赖跃迁振幅之比，与单次自旋翻转的低能带内部的能级间距无关。相对界 (3.16) 只在辅助场存在时使用。撤去辅助场后，低能带内部仍可无隙。至此，静态响应定理所需的两体表示及其估计全部得证。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-4}{}
+\section*{\texorpdfstring{4. 单电子激发与拆对的能量阈值}{4. 单电子激发与拆对的能量阈值}}
+
+求响应所用的两个自旋权都位于排斥模型的 $3M$ 粒子扇区。在吸引模型中加入一个电子，或固定总粒子数翻转一次自旋，变换后都会离开这个扇区。现在仍使用零场谱流，但将它作用在整个 Fock 空间，保留它所输运的两个子空间以外的态。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1 自旋失衡与电荷隙}{4.1 自旋失衡与电荷隙}}
+
+记 $\mathcal E_\pm(n_\uparrow,n_\downarrow)$ 为 $H_\pm(0)$ 在给定两种自旋粒子数下的最低能量，正号表示排斥，负号表示吸引。两个哈密顿量均使用中心化相互作用。排斥模型中，在总粒子数为 $N$ 的约束下对所有自旋分配取最低能量，记为 $E_+(N)$，并令 $E_*=E_+(3M)$。由粒子空穴变换，
+\paperequation{}{\mathcal E_-(n_\uparrow,n_\downarrow)
+       =\mathcal E_+(n_\uparrow,3M-n_\downarrow).}
+
+再由\hyperlink{sec-2}{半填充的自旋多重态}可知，平衡吸引模型在 $M\le n\le2M$ 时有 $\mathcal E_-(n,n)=E_*$。
+
+\textbf{定理（能量阈值）。} 对每个固定的 $0<r<1$，存在只依赖 $r$ 的 $c,C>0$，使得在 $0<U/t\le c$ 且 $L$ 充分大时，任意粒子数都有
+\paperequation{4.1}{\boxed{\quad
+ \mathcal E_-(n_\uparrow,n_\downarrow)-E_*
+ \ge \left(\frac U4-C\frac{U^2}t\right)|n_\uparrow-n_\downarrow| .
+ \quad}}
+
+若 $M\le n_\uparrow,n_\downarrow\le2M$，还满足
+\paperequation{4.2}{\boxed{\quad
+ \mathcal E_-(n_\uparrow,n_\downarrow)-E_*
+ \le\left(\frac U4+C\frac{U^2}t\right)|n_\uparrow-n_\downarrow| .
+ \quad}}
+
+在平衡填充 $M<n<2M$ 时，加减一个电子后，在所得的整个奇数粒子扇区取最低能量，结果比原来高 $U/4+O_r(U^2/t)$。保持总数 $2n$，将物理自旋分量 $S^z$ 从 0 改为 1 的最低代价为 $U/2+O_r(U^2/t)$。这里指吸引模型的物理自旋，与求刚度时排斥模型中的自旋有别。中心化相互作用确定了化学势的约定。若改用非中心化相互作用，计算单电子能量差时须还原相应的线性项。
+
+\textbf{排斥模型的电荷隙。} 排斥模型对一切 $d=N-3M$ 满足
+\paperequation{}{E_+(3M+d)-E_*\ge\left(\frac U4-C\frac{U^2}t\right)|d|.}
+
+若 $|d|\le M$，有统一展开
+\paperequation{4.3}{\boxed{\qquad E_+(3M+d)-E_*=\frac U4|d|+O_r\!\left(\frac{U^2}t|d|\right).\qquad}}
+
+因此半填充的电荷二阶差为 $U/2+O_r(U^2/t)$。这给出对体积一致的弱耦合电荷隙，适用于任意小的固定正排斥。原点附近的化学势至少在 $|\mu|<U/4-CU^2/t$ 内钉住半填充。
+
+\href{https://arxiv.org/pdf/2612.19847\#page=1}{Grover}~\cite{ref9}给出一般图上强相互作用时的全粒子数界。\href{https://arxiv.org/pdf/2509.19780\#page=19}{Goto、Koma 和 Yoshida}~\cite{ref2}对 Lieb 格子上一类单费米激发的下界有强耦合和低密度条件。这里的困难是极弱相互作用下有大量低能中性涨落。论证将直接在全 Fock 空间中比较两个算符，允许任意个这类涨落。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2 零场谱流的自旋对称性}{4.2 零场谱流的自旋对称性}}
+
+以下在排斥模型中以 $t$ 为能量单位。在零场\hyperlink{sec-3}{正交归一带基底}下，两种自旋使用相同的实轨道。按能量从低到高排列，参考态 $\Omega$ 在每个晶胞三个轨道上的占据数依次为二、一、零，其中平带电子自旋向上。定义
+\paperequation{}{N_{\rm h}=\sum_{x,\sigma}(1-n_{x,-,\sigma}+n_{x,+,\sigma}),\qquad
+ N_0=\sum_{x,\sigma} n_{x,0,\sigma}.}
+
+这里的高能激发数 $N_{\rm h}$ 只计算负带空穴和正带粒子，和前文包含平带激发的 $N_{\rm ex}$ 有别。取 $H_{\rm b}$ 为自由哈密顿量减去它在 $\Omega$ 上的期望，不含辅助磁场。由单粒子间隔 $\Delta=\sqrt2(1-r)$ 有
+\paperequation{4.4}{\Delta N_{\rm h}\le H_{\rm b}\le \sqrt2(1+r) N_{\rm h}.}
+
+令 $V$ 为相互作用系数，$Y_s$ 为上面构造的谱流。虽然构造时暂时加入了 $-b(N_\uparrow-N_\downarrow)$，生成元中的实时间演化却满足
+\paperequation{}{e^{iv(H_{\rm b}+sV-b(N_\uparrow-N_\downarrow))}
+       V e^{-iv(H_{\rm b}+sV-b(N_\uparrow-N_\downarrow))}
+ =e^{iv(H_{\rm b}+sV)}V e^{-iv(H_{\rm b}+sV)} .}
+
+这是因为 $H_{\rm b},V$ 都保持两个自旋的粒子数。右边对所有自旋旋转不变，故 $Y_s$ \textbf{与完整的总自旋及总粒子数对易}。使用已填带的空穴作准粒子只是坐标约定，改回正交带轨道的电子算符后，零场的自旋作用在每一胞内。
+
+将常数按半填充能量扣去，定义
+\paperequation{}{\mathcal K_u=Y_u^\dagger(H_+/t)Y_u-E_*/t .}
+
+谱流将 $\Omega$ 映到最高权扇区的基态。由\hyperlink{sec-2}{基态的总自旋}可知，该态的能量为 $E_*$，故 $\mathcal K_u\Omega=0$。也可以先选取这个最高权态的能量作为扣除的常数，下面的全空间下界同样能证明它是最低能量。
+
+由谱流的局域性，对 $u=U/t$ 作带积分余项的 Taylor 展开，得到
+\paperequation{4.5}{\mathcal K_u=H_{\rm b}+uB+u^2 R_u .}
+
+$B,R_u$ 都守恒粒子数、旋转不变，且 $B\Omega=R_u\Omega=0$。两个算符都可写成以各胞为中心、支撑在半径 $R$ 的球中的偶费米项之和，项范数对任意 $p$ 至多为 $C_p(1+R)^{-p}$。常数对小 $u$ 和尺寸一致。标量部分逐项减去 $\Omega$ 的期望即可。原算符对称时，对每个局域项分别作粒子数相位平均及自旋群平均，得到具有同样对称性的局域分解。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.3 平带中的比较算符}{4.3 平带中的比较算符}}
+
+把负带、正带固定在参考占据，保留零带全部自由度，作部分期望 $\mathbb E_{\rm h}$。对所得的偶算符再按色散带恒等作用延拓到整个系统。由于 $H_{\rm b}$ 在该子空间为零，(4.5) 中 $B$ 的谱流对易子部分在这里消失。因此
+\paperequation{}{\mathbb E_{\rm h}B=\mathbb E_{\rm h} V-\langle\Omega,V\Omega\rangle=:G .}
+
+我们要对 $G$ 作两个估计。以净电荷偏差给出的下界确定能隙的首项系数。以局域占据数和自旋给出的下界则用于控制 (4.5) 的余项，即使净电荷没有偏差也适用。
+
+本节 $P$ 表示有限环面上的平带投影。对每个边位置 $a$，$p_a=P_{aa}=1/2$，$u_a=P|a\rangle/\sqrt{p_a}$。记 $T_a=n_\uparrow(u_a)+n_\downarrow(u_a)-1$。负带在 $a$ 每个自旋的占据期望为 $(1-p_a)/2$。所以居中相互作用的两个密度分别压成 $p_a(n_\sigma(u_a)-1/2)$，而中心位置的平带分量为零。用 $n_\sigma(u_a)^2=n_\sigma(u_a)$，扣掉全极化态的期望得
+\paperequation{4.6}{G=\tfrac12\sum_{a\ \text{边位置}}p_a^2 T_a^2
+    =\tfrac14\sum_a p_a T_a^2,\qquad
+ G\ge\tfrac14|N_0-M| .}
+
+此后涉及 $u_a$ 的和只取边位置。最后一步用 $T_a^2\ge\pm T_a$ 及 $\sum_a p_a T_a=N_0-M$，再按 $N_0$ 分块。
+
+令 $d_x$ 为正交零带轨道 $x$ 为空或双占的投影，$P^-_{xy}$ 为两个相邻零带轨道都单占且自旋呈单态的投影。令
+\paperequation{}{D_0=\sum_x d_x+\sum_{x\sim y}P^-_{xy}.}
+
+此处 $D_0$ 是 Fock 空间上的算符，与曲率矩阵 $\mathsf D_0$ 及 $s=0$ 时的谱流生成元均不同。我们将证明
+\paperequation{4.7}{\boxed{\qquad D_0\le C G .\qquad}}
+
+\hyperlink{sec-2}{计算曲率时用到的平带重叠}把同类边位置沿两条坐标轴与最近邻相连。同一晶胞内的两类边位置之间也有非零重叠。具体地，这两种投影矩阵元的绝对值分别至少为 $r(1-r)^2/[4(1+r)^4]$ 和 $(1-r)^2/[2(1+r)^2]$，见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B9\%B3\%E5\%B8\%A6\%E7\%94\%B5\%E8\%8D\%B7\%E4\%B8\%8E\%E8\%87\%AA\%E6\%97\%8B\%E6\%AF\%94\%E8\%BE\%83.md}{平带电荷与自旋比较}。因此这些短边上的归一化重叠有与 $L$ 无关的正下界。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.md\#sec-2}{带内跃迁的路径估计}~\cite{ref10}，对任意位移 $z$ 和任意两种端点类型，有
+\paperequation{}{\sum_a\|\rho(|u_a\rangle\langle u_{a+z}|)\psi\|^2
+      \le C(1+|z|)^2\langle G\rangle_\psi,\qquad
+ \rho(A)=\mathrm d\Gamma(A)-\operatorname{Tr}A .}
+
+这里 $\mathrm d\Gamma$ 同时作用于平带中的两种自旋，迹只对轨道取。为说明路径估计，令 $X_{ij}=\rho(|u_i\rangle\langle u_j|)$，$b_i=\|T_i\psi\|$。若短边两端的重叠为 $\zeta=\langle u_i,u_j\rangle$，由恒等式 $2\zeta X_{ij}=[T_i,T_j]+[T_i,[T_i,T_j]]+2|\zeta|^2T_i$ 可知 $\|X_{ij}\psi\|\le C(b_i+b_j)$。
+
+沿路径把一个端点从 $i$ 移到 $j$ 时，需要让误差逐步相加。将 $u_i+(\bar\zeta/|\zeta|)u_j$ 归一化为 $v$，关于法向量为 $v$ 的超平面作反射，就把 $u_i$ 送到 $-(\bar\zeta/|\zeta|)u_j$。由短边估计，Fock 空间中实现这一反射的 $\mathcal U=\exp(i\pi\rho(|v\rangle\langle v|))$ 满足 $\|(\mathcal U^\dagger-I)\psi\|\le C(b_i+b_j)$。用它共轭 $X_{ai}$ 时，两个轨道同时反射。第一个轨道的变化贡献了 $\rho(|v\rangle\langle u_j|)$ 的一个倍数，仍由同一短边估计控制。因 $\|X_{ai}\|\le3$，得到 $\|X_{aj}\psi\|\le\|X_{ai}\psi\|+C(b_i+b_j)$。从 $X_{aa}=T_a$ 开始沿路径累加，用 Cauchy–Schwarz 估计平方，再对路径的所有平移求和。平方和统计平移次数各产生一个路径长度因子，因而得到上述关于 $1+|z|$ 的二次界。
+
+现将正交归一轨道 $\eta_x$ 以
+$\eta_x=\sum_a\sqrt{p_a}\langle a|\eta_x\rangle u_a$
+展开。因 $\eta_x$ 指数局域，先固定位移，取关于 $x$ 的 $\ell^2$ 范数，再对两端位移用三角不等式求和，就得到
+\paperequation{}{\sum_x\|\rho(|\eta_x\rangle\langle\eta_{x+e}|)\psi\|^2
+      \le C\langle G\rangle_\psi,\qquad e=0,\pm e_1,\pm e_2.}
+
+$e=0$ 给出 $d_x$。当 $e\ne0$ 时，定向跃迁的模平方算符保持这两个位置各自的占据数，在单占子空间中等于 $2P^-_{x,x+e}$，在其他部分非负。故得 (4.7)。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.4 湮灭整个对称自旋多重态的局域分解}{4.4 湮灭整个对称自旋多重态的局域分解}}
+
+证明两体表示时，相对界计入了相对于单个全极化真空的一切激发。现在需要一个在整个对称自旋多重态上都为零的上界，包括远离最高权的态。
+
+\textbf{引理。} 设 $R$ 是与 (4.5) 中 $B,R_u$ 具有相同局域性及对称性的厄米算符，且 $R\Omega=0$。则对任一单位向量，
+\paperequation{4.8}{\begin{aligned}
+ |\langle R\rangle|&\le C\langle N_{\rm h}+D_0\rangle,\\
+ \big|\langle R-\mathbb E_{\rm h}R\rangle\big|
+       &\le C\sqrt{\langle N_{\rm h}\rangle
+                     \langle N_{\rm h}+D_0\rangle}.
+ \end{aligned}}
+
+第二式比第一式多出一个专门针对色散带的因子。它是 (4.1) 中正确保留 $U/4$ 的关键。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E5\%9F\%9F\%E6\%9C\%80\%E9\%AB\%98\%E8\%87\%AA\%E6\%97\%8B\%E4\%B8\%8E\%E7\%9B\%B8\%E5\%AF\%B9\%E7\%95\%8C.md}{局域最高自旋与相对界}给出独立推导。
+
+\textbf{证明。} 对每个球 $X$，记 $\mathcal G_X$ 为负带和正带均为参考占据、每一零带轨道单占且这些自旋完全对称的局部空间。其最高权向量是 $\Omega_X$，自旋为 $|X|/2$，记投影为 $P_X^{\rm g}$。
+
+先说明可以把 $R$ 写成快速衰减的局域厄米项，使每一项都从两侧湮灭对应的 $\mathcal G_X$。取第 4.2 节的对称分解并逐项扣掉 $\Omega_X$ 期望，和不变。对任一项 $R_X$，向量 $R_X\Omega_X$ 的 $S^z$ 仍为 $|X|/2$。若各胞的三个带轨道均保持参考粒子数 $2,1,0$，这个权只能是 $\Omega_X$，已因减去期望而消失。因此余向量必有某胞的带占据数不再是 $2,1,0$。
+
+固定全序，按第一个出现这种偏差的胞 $a$ 对输出作正交分解，记相应投影为 $D_{X,a}$。它与自旋旋转和粒子数对易。于是
+\paperequation{}{R_X P_X^{\rm g}=\sum_{a\in X} C_{X,a},
+ \qquad C_{X,a}=D_{X,a} R_X P_X^{\rm g}.}
+
+上式先在最高权上成立，对称性使它在整个多重态上成立。减去这些项及其伴随，剩下的局部算符已经两侧湮灭 $\mathcal G_X$。因为 $R\Omega=0$，各 $a$ 分别满足 $\sum_X C_{X,a}\Omega=0$。
+
+按原球半径 $n$ 将这些项分为 $C_{a,n}$，均支持在 $Y=B(a,2n)$ 内，按 $n$ 快速衰减。令 $v_{a,n}=\sum_{s\le n}C_{a,s}\Omega$，它等于负的余尾向量，故范数也快速衰减。去掉球外固定的 $\Omega$ 后，$v_{a,n}$ 在 $Y$ 中的粒子数和自旋权与 $\Omega_Y$ 相同，并被 $S^+_Y$ 湮灭。这是因为每项都与对 $Y$ 内所有轨道作同一自旋旋转的算符对易。它还在 $a$ 处具有占据偏差。
+
+令 $W_{a,n}$ 在 $\mathcal G_Y$ 的正交补上为零，在 $\mathcal G_Y$ 上将 $\Omega_Y$ 送到 $v_{a,n}$，并按同样归一化的连续降自旋确定其余像。两组向量是同一总自旋下的最高权及其后裔，所以这是自旋交织算符，范数恰为 $\|v_{a,n}\|$，且其伴随湮灭 $\Omega_Y$。若 $v_{a,n}=0$，就取零算符。等价地，在球内可直接写作 $W_{a,n}=(\sum_{s\le n}C_{a,s})P_Y^{\rm g}$，因为自旋交织算符在这个不可约表示上的作用由最高权上的像唯一确定。于是
+\paperequation{}{C_{a,n}-W_{a,n}+W_{a,n-1},\qquad W_{a,-1}=0}
+
+及其伴随从两侧湮灭 $\mathcal G_Y$。其中 $W_{a,n-1}$ 在扩大的球上按恒等延拓。最高权上的相消由部分和定义保证，对其余权用旋转对称性。对半径求和时校正项相消。这证明了所需的局域重分解。此处若只使用秩一真空校正，便无法保证零带上所有自旋方向的相同估计。
+
+现在对每个新局部项 $B_X$，令 $Q_X=I-P_X^{\rm g}$。有
+\paperequation{4.9}{Q_X\le
+ \sum_{x\in X}(N_{{\rm h},x}+d_x)+C(1+\operatorname{diam}X)^p
+                         \sum_{\substack{x\sim y\\x,y\in X}}P^-_{xy} .}
+
+只需在占据全部正常时证明。完全对称投影等于所有自旋置换的平均。每个置换可以分解为至多 $|X|$ 个换位，每次换位可沿连通球内一条路径用至多 $2|X|$ 个相邻交换实现。望远镜求和及酉性将 $\|(I-U_\pi)\phi\|^2$ 控制在某个 $|X|$ 的固定多项式乘相邻交换差平方和以内，后者为 $4\sum\langle P^-_{xy}\rangle$。对置换平均给出 (4.9)。环面大球同样连通，体积至多二次增长。
+
+因 $B_X=Q_X B_X Q_X$，其期望绝对值至多为 $\|B_X\|\langle Q_X\rangle$。半径的快速衰减吸收 (4.9) 中的多项式及每个格点被计入的球数，求和即证 (4.8) 第一式。
+
+令 $P_X^{\rm h}$ 为球内负带、正带均无激发的投影。$\mathbb E_{\rm h}B_X$ 仍湮灭 $\mathcal G_X$，且 $B_X'=B_X-\mathbb E_{\rm h}B_X$ 满足
+\paperequation{}{P_X^{\rm h}B_X'P_X^{\rm h}=0,\qquad
+ B_X'=Q_X B_X' Q_X .}
+
+把期望按 $P_X^{\rm h}$ 及其正交补分块，每项至少有一侧含 $1-P_X^{\rm h}$，另一侧可留 $Q_X$。所以
+\paperequation{}{|\langle B_X'\rangle|\le C\|B_X\|
+  \sqrt{\langle1-P_X^{\rm h}\rangle\langle Q_X\rangle}.}
+
+对 $X$ 用带权 Cauchy–Schwarz，利用 $1-P_X^{\rm h}\le\sum_{x\in X}N_{{\rm h},x}$ 和 (4.9)，得 (4.8) 第二式。引理证毕。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.5 对所有粒子数的算符比较}{4.5 对所有粒子数的算符比较}}
+
+在任意单位向量上写 $a=\langle N_{\rm h}\rangle$，$g=\langle G\rangle$。对 (4.5) 的 $B-G$ 用 (4.8) 第二式，对 $R_u$ 用第一式，并用 (4.7)，
+\paperequation{4.10}{\big|\langle\mathcal K_u-H_{\rm b}-uG\rangle\big|
+       \le C u\sqrt{a(a+g)}+C u^2(a+g).}
+
+用 $\sqrt{a(a+g)}\le a+\sqrt{ag}$，再用 $Cu\sqrt{ag}\le(\Delta/4)a+C' u^2 g$。取 $u$ 充分小，利用 (4.4) 得到
+\paperequation{4.11}{\boxed{\qquad
+ \mathcal K_u\ge (\Delta/2)N_{\rm h}+u(1-Cu)G .
+ \qquad}}
+
+而在没有色散带激发的子空间上，(4.10) 直接给出
+\paperequation{4.12}{\boxed{\quad
+ |\langle\mathcal K_u\rangle-u\langle G\rangle|
+                 \le C u^2\langle G\rangle .
+ \quad}}
+
+(4.12) 是压缩后的二次型估计，不要求这个子空间在真实哈密顿量下不变。全空间下界 (4.11) 控制着耦合到其余态后可能发生的额外降能。
+
+在 $N=3M+d$ 上，零带偏差和两侧色散带的净偏差之和等于 $d$，故
+\paperequation{}{|d|\le |N_0-M|+N_{\rm h}.}
+
+这些粒子数算符可同时对角化。由 (4.6)、(4.11) 及 $\Delta/2\ge u(1-Cu)/4$，得到 $\mathcal K_u\ge u(1-Cu)|d|/4$。恢复 $t$ 并反变换，得到 (4.1) 和 (4.3) 的下界。
+
+为证明相合的上界，先看排斥模型。负带双满，正带空。若 $d\le0$，在零带任取 $M+d$ 个正交轨道，全占向上自旋。此时每个 $T_a$ 在无向下电子的空间中只有 $0,-1$ 两种值，(4.6) 的下界取等。若 $d\ge0$，零带向上全满，任添 $d$ 个向下电子，此时每个 $T_a$ 只有 $0,1$ 两种值，下界也取等。这两种态都是最高权态，总自旋为 $(M-|d|)/2$。降自旋得到该多重态的所有权，因 $G$ 与自旋旋转对易，仍有 $g=|d|/4$。由 (4.12) 得到 (4.3) 上界。这里用的是谱流坐标中的试探态，回到真实电子时要对这些态施加 $Y_u$。
+
+更具体地，若排斥模型两种电子数均在 $[M,2M]$，在上述无色散带激发的试探空间中所需零带占据为 $k_\sigma=N_\sigma-M$。由 $0\le k_\sigma\le M$ 及 $k_\uparrow+k_\downarrow=M+d$，有 $|k_\uparrow-k_\downarrow|\le M-|d|$，所需的权正好在上述多重态内。将向下电子数换成 $3M-n_\downarrow$ 不改变区间 $[M,2M]$，而 $d$ 变成原吸引模型中的 $n_\uparrow-n_\downarrow$，故得 (4.2)。定理证毕。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.6 奇数粒子扇区与自旋隙}{4.6 奇数粒子扇区与自旋隙}}
+
+对奇数总电子数，任一自旋分解都有 $|n_\uparrow-n_\downarrow|\ge1$，而在所述内部填充可以选择等号，故全奇数空间的结论成立。固定偶数总电子数且要求总自旋非零时，因自旋旋转对称性，每个允许的非零整数自旋多重态都含有权 1，故相应最低能量正是上述 $S^z=1$ 能量。内部填充增减一整对的能量则恰为零，因为相邻的平衡粒子数仍在同一赝自旋多重态内。
+
+这些最低能量的估计给出了正能隙和对体积一致的弱耦合首项。它们不能说明单电子格林函数在该阈值处有极点，也未证明固定 $U$ 时奇偶能量差随 $L\to\infty$ 收敛。若跃迁破坏二分结构，或取 $r=1$ 的能带接触点，就需另行论证自旋对称性或辅助谱间隔。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-5}{}
+\section*{\texorpdfstring{5. 有限磁通下的能垒与渐近半周期}{5. 有限磁通下的能垒与渐近半周期}}
+
+\hyperlink{sec-2}{静态响应}确定了零扭角处的曲率。即使曲率为正且存在精确的半周期，也不能据此确定能垒。例如，$\sin^2 s/(1+L^2\sin^2 s)$ 的周期为 $\pi$，零点处曲率为 2，但在 $\pi/2$ 处的函数值趋于零。拆对能隙也是在零场下证明的，因而不能直接假定任意背景磁通下都有同样的自旋隙。
+
+可以推广到有限磁通的是证明拆对能隙时用到的局域算符比较。在足够小的球上，选取一个共同规范就能估计色散带激发、平带轨道空占或双占以及相邻自旋形成单态的代价。在更大尺度上，则须计入绕环路径的绕数。这样就能在每个扭角下重新求最低能量，即使发生分支交叉也无须跟踪同一基态。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.1 任意扭角下的能量}{5.1 任意扭角下的能量}}
+
+回到\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E9\%80\%89\%E9\%A2\%98.md}{三带吸引模型}，固定平衡粒子数 $N_\uparrow=N_\downarrow=M+\ell$，其中 $1\le\ell\le M-1$。扭角为 $\theta=(\theta_1,\theta_2)$ 时，将基态能量 $E_{\ell,L}(\theta/L)$ 简记为 $E_L(\theta)$。电子沿第 $i$ 个方向绕行一周获得相位 $e^{i\theta_i}$，故扭角改变 $\pi$ 对应磁通平移 $hc/(2e)$。定义
+\paperequation{}{w=\frac{\ell(M-\ell)}{M^2},\qquad
+ d(\theta)=\operatorname{dist}(\theta,\pi\mathbb Z^2).}
+
+以 $\theta_0$ 表示任一最近的 $\pi\mathbb Z^2$ 点，距离采用欧氏范数。$O(L^{-\infty})$ 表示对每个 $p>0$ 都是 $O_p(L^{-p})$，没有将此记号用作指数界。
+
+\textbf{定理（有限磁通）。} 固定 $0<r<1$ 和充分小的 $0<U/t<u_*(r)$。对充分大的 $L$，以下对全部内部粒子数和全部扭角一致成立。
+\paperequation{5.1}{\boxed{\quad
+ c_r U w\,d(\theta)^2\ \le\ E_L(\theta)-E_L(\theta_0)\
+                  \le C_r U w\,d(\theta)^2 .
+ \quad}}
+
+每个半磁通点都是严格局部极小点，所有全局极小点一定在 $\pi\mathbb Z^2$ 上。不同半磁通点的能量差以及相邻两段曲线的差满足
+\paperequation{5.2}{\begin{aligned}
+ |E_L(\pi n)-E_L(0)|&=t\,O(L^{-\infty}) \quad(n\in\mathbb Z^2),\\
+ |E_L(\theta+\pi e_i)-E_L(\theta)|
+     &\le \frac{C_r U w}{L^2}\,d(\theta)^2+t\,O(L^{-\infty}),
+       \quad i=1,2 .
+ \end{aligned}}
+
+尺寸阈值允许依赖 $r,U/t$。固定内部填充分数时，相邻半磁通点连线中点相对谷底的能量在二维热力学极限中仍为 $U$ 量级。若 $\ell=1$ 或 $M-1$，则中点能量只比最近的谷底高出 $U/L^2$ 量级。式 (5.2) 第二行比较的是磁通平移 $hc/(2e)$ 前后的整条能量曲线，包括远离极小点的扭角。
+
+我们先将零场下的局域比较推广到有磁通的环面，误差比 $L$ 的任意负幂衰减得更快。绕环交换控制能垒，对排斥模型的两种自旋施加同向扭转则可控制相邻两段能量曲线之差。最后，利用各半磁通点处的中性隙，消去 (5.1) 在任意小扭角处的加性误差。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.2 磁通下的局部规范变换}{5.2 磁通下的局部规范变换}}
+
+对向下自旋作粒子空穴变换后，排斥模型中共有 $3M$ 个电子，$(N_\uparrow,N_\downarrow)=(M+\ell,2M-\ell)$。允许给两种自旋分别施加扭角
+\paperequation{}{\theta_\uparrow=\varphi+\theta,\qquad
+ \theta_\downarrow=\varphi-\theta .}
+
+$\varphi$ 为公共角。原问题对应 $\varphi=0$。每种自旋各自加 $2\pi$ 是严格的规范等价。以下只需要在固定有界区间内取所有角。
+
+沿用\hyperlink{sec-4}{单电子隙估计}中的零场带基底和参考态 $\Omega$。以 $t$ 为能量单位，减去同一个零场基态能量后，经保持两种自旋粒子数的谱流变换，零场哈密顿量为
+\paperequation{5.3}{\mathcal K=H_{\rm b}+u B+u^2 R,\qquad G=\mathbb E_{\rm h}B .}
+
+这里省略了 $\mathcal K$ 和 $R$ 的下标 $u=U/t$。自由项 $H_{\rm b}$ 给出色散带激发能，$\mathbb E_{\rm h}$ 将两个色散带固定在参考态并作部分期望。$B,R$ 均在自旋旋转下不变，且精确湮灭 $\Omega$。三项的局域分解都满足如下估计。对每个固定的 $p$，以任一晶胞为中心、支撑在半径为 $s$ 的球上的项，其范数至多为 $C_p(1+s)^{-p}$。
+
+对半径 $s<L/20$ 的局域项 $O_X$，将球提升到无限格，在该球内施行
+\paperequation{5.4}{c_{z,\alpha,\sigma}^\dagger\longmapsto
+      e^{-i\theta_\sigma\cdot\widetilde z/L}
+               c_{z,\alpha,\sigma}^\dagger .}
+
+其中 $\alpha$ 是正交带轨道标号。湮灭算符取共轭。每一项保持两种粒子数，故选取何种整体平移的提升不影响结果。更大的球项直接丢弃，其范数绝对和为 $O(L^{-\infty})$。记此操作为 $\mathfrak t_{\theta,\varphi}$，常简写为上标 $A$。
+
+我们将用到\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E6\%89\%AD\%E8\%BD\%AC\%E4\%B8\%8E\%E9\%85\%89\%E5\%8F\%98\%E6\%8D\%A2.md}{局部扭转与酉变换}证明的两条事实。
+
+\begin{enumerate}[start=1]
+\item 同一算符的不同快速局域分解，逐项施行 (5.4) 后，所得结果相差 $O(L^{-\infty})$ 的总算子范数。对易子也与逐项扭转相容至同阶误差。
+\item 真实排斥模型在给定两种扭角下、按 (5.3) 扣去\textbf{同一零场能量}并除以 $t$ 后，与
+\paperequation{5.5}{\mathcal K^A=H_{\rm b}^A+u B^A+u^2 R^A}
+
+在每个粒子数对上酉等价至 $O(L^{-\infty})$ 的总算子范数。
+\end{enumerate}
+
+环面上的非平凡磁通无法用一次全局规范变换消去。第二条的证明分两步使用局部规范。先对每个晶胞 $a$ 定义抹去该胞算符分量的归一化局部迹 $\mathbb E_a$。按全序依次用 $(I-\mathbb E_a)\prod_{c<a}\mathbb E_c$ 提取首个非标量位置，外加最后的标量项。这些线性映射的范数至多为 2，且保持局域支集。对短球项之和，每个提取结果都支持在以 $a$ 为中心的两倍半径球中，故 (5.4) 对它只要求一次局部酉共轭。扭转一组相消的小球项至多把原和的范数放大 $1+2M$ 倍，足以控制先截去尾项产生的误差。相交小球可用共同提升，不相交球上的偶费米项对易，故对易子可同样处理。
+
+其次，均匀场的单粒子带基可直接从零场 Bloch 基移位 $k\mapsto k+\theta_\sigma/L$ 得到。它的实空间核是加上 (5.4) 相位的无限格核的周期化，非局部绕行项由指数尾控制。因此在分带基中，尚未施加谱流的真实模型就是局部扭转的零场模型至上述精度。将零场谱流的共轭按反向参数时间写成对易子微分方程，对其逐项施行 (5.4)。得到扭转生成元的方程及范数 $O(L^{-\infty})$ 的误差项。生成元厄米，沿有限参数时间用酉演化积分误差，不会出现随体积指数增长的放大因子。这就处理了 (5.5) 中的酉变换。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.3 磁通下的全空间能量比较}{5.3 磁通下的全空间能量比较}}
+
+沿用零场比较中的色散带激发数 $N_{\rm h}$、平带轨道空占或双占投影 $d_z$ 以及最近邻自旋单态投影 $P^-_{xy}$。局部扭转保持占据数不变，但会改变自旋交换的相位，因此取
+\paperequation{5.6}{D_\theta=\sum_z d_z+\sum_{x\sim y}(P^-_{xy})^A .}
+
+这里 $x\sim y$ 是最近邻无向边。$D_\theta$ 与公共角 $\varphi$ 无关，因为相邻的自旋交换不移动总占据。定义 $a=\langle N_{\rm h}\rangle,\ d=\langle D_\theta\rangle$，本节的 $d$ 不表示扭角距离。下文以 $\delta_L$ 表示可逐行变动的非负 $O(L^{-\infty})$，所有界在固定角度范围内一致。
+
+\textbf{引理。} 对任一单位向量有
+\paperequation{5.7}{c(a+u d)-\delta_L\le
+      \langle\mathcal K^A\rangle\le C(a+u d)+\delta_L .}
+
+对任一坐标方向 $e_i$ 还有
+\paperequation{5.8}{\left|\left\langle
+ \frac{\mathcal K^{(\theta,\pi e_i)}+\mathcal K^{(\theta,-\pi e_i)}}2
+                -\mathcal K^{(\theta,0)}
+             \right\rangle\right|
+ \le \frac{C}{L^2}(a+u d)+\delta_L .}
+
+(5.8) 中三项均作用在同一正交带坐标空间。引理要求 $u$ 小于只依赖 $r$ 的正数。证明中直至取全局谱最小值以前不假定态的总粒子数。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{5.3.1 局域最高自旋条件在小球上保持}{5.3.1 局域最高自旋条件在小球上保持}}
+
+先对零场 $B,R$ 分别用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E5\%9F\%9F\%E6\%9C\%80\%E9\%AB\%98\%E8\%87\%AA\%E6\%97\%8B\%E4\%B8\%8E\%E7\%9B\%B8\%E5\%AF\%B9\%E7\%95\%8C.md}{局域最高自旋分解}。每个局域项都从左右两边湮灭色散带无激发、平带在各胞单占且自旋完全对称的局域空间。令该空间的正交补投影为 $Q_X$。在半径为 $s$ 的球上施行局部共轭后，\hyperlink{sec-4}{零场下的局域投影估计}给出
+\paperequation{5.9}{Q_X^A\le\sum_{z\in X}(N_{{\rm h},z}+d_z)
+       +C(1+s)^p\!\sum_{\substack{x\sim y\\x,y\in X}} (P^-_{xy})^A .}
+
+$Q_X^A$ 也与 $\varphi$ 无关，因为这一空间中每个胞的总电荷固定。局部扭转与色散带部分期望相容。于是对同一分解取 $\mathbb E_{\rm h}$ 得到的 $G^A$ 在球内湮灭扭转后的平带完全对称空间，对色散带取恒等。对 $B^A-G^A$ 的每一项，其在球内无色散带激发的两侧压缩为零。
+
+用 (5.9) 按局域范数求和，再如\hyperlink{sec-4}{零场的混合估计}对色散带投影分块并用 Cauchy–Schwarz，得到
+\paperequation{5.10}{|\langle R^A\rangle|\le C(a+d),\qquad
+ |\langle B^A-G^A\rangle|\le C\sqrt{a(a+d)},\qquad
+ |\langle G^A\rangle|\le C d .}
+
+本式各项均采用刚才指定的分解，换其他分解时补上 $\delta_L$ 即可。$H_{\rm b}^A$ 是两个有隙色散带上自由粒子、空穴能的局部扭转，由 Bloch 移位得
+$c a-\delta_L\le\langle H_{\rm b}^A\rangle\le C a+\delta_L$。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{5.3.2 磁通下的平带能量下界}{5.3.2 磁通下的平带能量下界}}
+
+还需证明
+\paperequation{5.11}{\langle G^A\rangle\ge c\,d-\delta_L .}
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%89\%AD\%E8\%A7\%92\%E4\%B8\%8B\%E7\%9A\%84\%E5\%B9\%B3\%E5\%B8\%A6\%E6\%AF\%94\%E8\%BE\%83.md}{扭角下的平带比较}给出细节。这里说明为什么环面上不存在全局实相位也不妨碍这一步。
+
+零场 $G=\frac18\sum_a T_a^2$，$a$ 在此处为物理边位置，$T_a$ 是归一化投影轨道的总占据减一。该轨道指数局域。把每个 $T_a$ 在中心附近截到足够小的固定比例乘 $L$，就可各自局部扭转为 $T_a^A$。截断为球内向量后可重新归一化。这些有限支集算符的平方和满足
+\paperequation{}{\left\|G^A-\tfrac18\sum_a (T_a^A)^2\right\|\le\delta_L}
+
+因为截断误差指数小，并可用第 5.2 节的分解无关性。
+
+为控制正交平带轨道上的一个最近邻跃迁，先把两端表示为归一化投影轨道的指数局域线性组合。将展开截断至距离 $\eta L$，$\eta>0$ 足够小。在保留的任意一对端点之间，可以用长度至多为 $C(1+\text{距离})$ 的短边路径且完全处在同一可提升球中。对\textbf{整条路径}取这一球的同一个局部规范，应用零场的\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.md\#sec-2}{路径估计}~\cite{ref10}。沿路的占据误差都是 $\|T_a^A\psi\|$ 加指数小的截断尾。对所有起点求平方和，再对两端偏移按指数衰减求和，只损失固定常数。由此既控制了零位移处的空占或双占投影，也控制了带相位的最近邻单态投影，得到 (5.11)。整个论证无须给远隔半个环面的两个端点选取相容的全局规范。
+
+把 (5.10)、(5.11) 代入 (5.5)，得到
+\paperequation{}{\langle\mathcal K^A\rangle
+ \ge c_1 a+c_2 u d-Cu\sqrt{a(a+d)}-C u^2(a+d)-\delta_L .}
+
+交叉项中 $C u\sqrt{ad}$ 至多为 $c_1 a/2+C' u^2d$。取 $u$ 充分小即得 (5.7) 下界。上界直接用 (5.10)。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{5.3.3 公共角的对称二阶差}{5.3.3 公共角的对称二阶差}}
+
+对一个支撑在半径 $s$ 球内的局域项，从 $\varphi=0$ 变为 $\varphi=\pm\pi e_i$ 只需进一步共轭以 $\exp(\mp i\pi X_i/L)$。可取
+\paperequation{}{X_i=\sum_{z\in X}(\widetilde z_i-\widetilde z_{*,i})N_z,\qquad
+ \|X_i\|\le C(1+s)^3 ,}
+
+其中 $z_*$ 为球心，$N_z$ 是该胞全部正交带轨道的电子数。减去球心坐标合法，因为局域项守恒总数。两种符号取平均后再减原项，一阶导数相消。由二阶对易子积分，所得项的范数至多为原范数的 $C(1+s)^6/L^2$ 倍。
+
+更重要的是，所得项依然从两边湮灭前一小节的局域对称空间，因为 $X_i$ 和对应投影对易。因此 (5.9) 的求和仍可用。对 $H_{\rm b}$ 可单独使用球内有色散带激发的投影，因为自由项逐个按空穴或粒子正规排序，均湮灭无色散带激发的空间。故自由项只产生 $Ca/L^2$，其余项合计至多 $Cu(a+d)/L^2$，加上换分解的 $\delta_L$ 就得 (5.8)。引理证毕。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.4 自旋交换的绕环代价}{5.4 自旋交换的绕环代价}}
+
+回到两种电子数为 $M+\ell,2M-\ell$ 的扇区。$N_{\rm h}$、各正交平带轨道总占据和 $D_\theta$ 可以同时分块。若 $N_{\rm h}\ge1$，(5.7) 的比较算符已有常数下界。若 $N_{\rm h}=0$ 但有空或双占轨道，则 $D_\theta\ge1$。余下空间恰是每个平带轨道一个自旋且其中 $\ell$ 个向上的自旋空间。
+
+在这个空间中，记 $U_{xy}^A$ 为交换最近邻两个自旋并在相反自旋经过键时附加相位的酉算符。它是自旋张量因子的交换，$I-U_{xy}^A=2(P^-_{xy})^A$。\textbf{自旋引理}为
+\paperequation{5.12}{c\,w\,d(\theta)^2\le
+       \min\operatorname{spec}D_\theta^{\rm spin}
+              \le C\,w\,d(\theta)^2 .}
+
+另外在 $\theta\in\pi\mathbb Z^2$，这个自旋空间有唯一零模，核外隙至少为 $c/L^2$。见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%BB\%95\%E7\%8E\%AF\%E4\%BA\%A4\%E6\%8D\%A2\%E4\%B8\%8E\%E5\%B0\%8F\%E6\%89\%AD\%E8\%A7\%92.md}{绕环交换与小扭角}。
+
+这里给出证明的核心。固定一个方向 $i$ 和两个在该方向坐标不同的端点 $x,y$。先沿这条轴从 $x$ 走到目标坐标，再沿另一轴走到 $y$。第一段可以走顺、逆两条弧，均得到长度 $O(L)$ 的简单路径。沿任一路径逐键交换，再折返但略去最后一个到达终点所用的键，效果是交换两个端点并恢复内部自旋。由 (5.4) 在提升的路径上逐点共轭即可看出，端点自旋相反时两条交换的相位之比为 $e^{\pm2i\theta_i}$，相同时作用相同。因此两交换算符之差作用于 $\psi$ 的范数平方为
+\paperequation{}{4\sin^2(\theta_i)\,\Pr_\psi\{x,y\text{ 自旋相反}\}.}
+
+另一方面，两条路径的交换算符都可分别与恒等算符比较。由酉乘积望远镜求和和 Cauchy–Schwarz，右边至多为 $CL$ 乘两条路径上各键的单态投影期望之和。
+
+对固定位移的所有起点求和，路径按平移选取，每条键计入至多 $CL$ 次。再对所有位移求和，总上界为 $C M L^2\langle D_\theta\rangle$。在每个固定占据的自旋构型上，相反自旋有序点对总数为 $2\ell(M-\ell)$。排除第 $i$ 个坐标相同的点对至多去掉 $2 L\min(\ell,M-\ell)$ 个。所以剩余概率和至少为 $c\ell(M-\ell)$，对一切大 $L$ 和一切内部填充一致。用 $M=L^2$，两方向相加便得 (5.12) 的下界。上界先用单值的自旋转动去掉最近的 $\pi$ 整数部分，再取完全对称的定权态。每键出现相反自旋的概率为 $2\ell(M-\ell)/(M(M-1))$，相位偏离不超过 $2d(\theta)/L$，求和即得。
+
+当 $\theta\in\pi\mathbb Z^2$，去掉相位后同一条路径的比较还给出
+\paperequation{}{\sum_{x<y} P^-_{xy}\le C M L^2 D_0^{\rm spin}.}
+
+左边等于 $\tfrac12[(M/2)(M/2+1)-\mathbf S^2]$，在完全对称子空间外至少为 $M/2$。该子空间在固定权上仅有一个方向，得到引理的隙结论。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.5 能垒与相邻两段曲线的能量差}{5.5 能垒与相邻两段曲线的能量差}}
+
+令 $e_{\theta,\varphi}$ 为排斥模型固定两种粒子数时的真实基态能量，减去 $E_L(0)$ 后除以 $t$。由 (5.5)、(5.7)、(5.12) 和前述分块，因 $w\,d(\theta)^2$ 有统一上界，
+\paperequation{5.13}{c u w\,d(\theta)^2-\delta_L
+      \le e_{\theta,\varphi}\le
+ C u w\,d(\theta)^2+\delta_L .}
+
+对上界只需在 (5.5) 的坐标中取无色散带激发的自旋试探态。对下界无需假设真实的最低态处在这个空间。在半磁通点，(5.13) 已给出 (5.2) 第一行。由自旋引理和极小极大原理，在每个半磁通点真实最低态非简并，且固定两种粒子数下按重数排列的前两个本征值之差至少为 $cU/L^2$。这里用到 $u$ 固定且 $L$ 充分大，以使 $\delta_L$ 远小于 $u/L^2$。
+
+仅靠 (5.13) 直接比较两段曲线会遇到上下界常数不同的问题，改用 (5.8)。由两自旋各自的 $2\pi$ 周期，
+\paperequation{}{e_{\theta+\pi e_i,0}=e_{\theta,\pi e_i}=e_{\theta,-\pi e_i}.}
+
+取 $\mathcal K^{(\theta,0)}$ 的归一化最低态 $\psi$。用 (5.7)、(5.13) 和 (5.5) 的误差得
+\paperequation{}{\langle N_{\rm h}+u D_\theta\rangle_\psi
+        \le C u w\,d(\theta)^2+\delta_L.}
+
+把同一 $\psi$ 代入 $\mathcal K^{(\theta,\pm\pi e_i)}$ 的变分上界，再取平均，利用 (5.8)，得到
+\paperequation{}{e_{\theta+\pi e_i,0}-e_{\theta,0}
+       \le C u w\,d(\theta)^2/L^2+\delta_L .}
+
+将 $\theta$ 平移 $\pi e_i$ 后再用一次，用 $2\pi$ 精确周期得到反向不等式。这证明了 (5.2) 第二行。要点是加减半磁通可以在排斥模型中转化为给两个自旋同向的扭转。其二阶差受局域激发的代价控制，从而在有面积阶个电子的系统中仍然趋于零。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.6 去掉极小角处的加性误差}{5.6 去掉极小角处的加性误差}}
+
+固定最近的半磁通点 $\theta_0$ 和任意实单位方向 $v$，令
+$f(s)=[E_L(\theta_0+sv)-E_L(\theta_0)]/t$。由 (5.13)，只要 $\theta_0$ 仍为最近点，就有
+\paperequation{5.14}{c u w s^2-\delta_L\le f(s)\le C u w s^2+\delta_L .}
+
+取 $h=L^{-12}$。所有内部填充均满足 $w\ge1/(2L^2)$。故当 $|s|\ge h$ 时，$\delta_L=o(u w h^2)$，可直接吸收入 (5.14) 的主项。这里固定 $u>0$。
+
+在 $|s|\le h$ 内用\textbf{原电子哈密顿量}求导。沿任一单位方向的前三阶导数在除以 $t$ 后的算子范数依次至多为 $CL,C,C/L$，因为有 $O(L^2)$ 条跨胞跃迁而每次求导都带来一个 $L^{-1}$。第 5.5 节给出 $s=0$ 处的无量纲基态隙至少为 $c u/L^2$。由极小极大原理，整个小区间的隙仍至少为其一半。基态单重，复共轭和各轴 $2\pi$ 周期使 $f(s)=f(-s)$。从单重本征值三阶微扰公式或两次对本征方程求导可得
+\paperequation{}{\sup_{|s|\le h}|f'''(s)|\le C_u L^7 .}
+
+例如，可以零位移处的基态能量为圆心、初始间隙的一半为半径取积分轮廓。轮廓上的预解算子范数为 $O(L^2/u)$。对谱投影求一阶或二阶导数时，分别至多多出一个或两个预解算子。秩一投影的一阶、二阶导数的秩分别至多为二、三。因此对 $f'$ 的迹公式再求两次导数，不会引入 Hilbert 空间的维数因子。最大的一项含有三个哈密顿量的一阶导数和两个间隙倒数因子，由此得到上述 $L$ 的幂次，详见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%BB\%95\%E7\%8E\%AF\%E4\%BA\%A4\%E6\%8D\%A2\%E4\%B8\%8E\%E5\%B0\%8F\%E6\%89\%AD\%E8\%A7\%92.md}{小扭角估计}。
+
+在 $s=h$ 代入 (5.14)，再除以 $h^2$，所得商与 $f''(0)/2$ 的差至多为 $C_u L^7 h=o(u w)$。因此 $f''(0)/2$ 在 $uw$ 的两个正倍数之间。对任一 $|s|\le h$ 再用同一 Taylor 余项界，即可得到无加性误差的 (5.1)，对方向和内部填充一致。两组结论全部得证。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.7 相对误差与有限尺寸劈裂}{5.7 相对误差与有限尺寸劈裂}}
+
+全角双边界只确定能垒量级。它不要求能量在各个分支相遇处可微，也没有证明全曲线恰为分段抛物线。半磁通点之间的能量劈裂估计来自局域尾项，式 (5.2) 中的 $O(L^{-2})$ 则来自公共相位的对称二阶差。这两种精度不可互换。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{分别减去各自极小值后的曲线比较}{分别减去各自极小值后的曲线比较}}
+
+在分别扣去相应半磁通点的精确能量后，(5.2) 的第二式也可去掉加性误差。令 $F(\theta)=E_L(\theta+\pi e_i)-E_L(\theta)$，则
+\paperequation{5.15}{|F(\theta)-F(\theta_0)|
+        \le C_r U w\,d(\theta)^2/L^2 .}
+
+当 $d(\theta)\ge h=L^{-12}$ 时，对 (5.2) 的右边取 $O(L^{-30})$ 尾界，即可用 $w\ge 1/(2L^2)$ 吸收。更小距离时沿第 5.6 节的方向 $v$，在两个中心各对真实能量作 Taylor 展开。相减后的函数仍在原点为偶函数，三阶导数界多一个因子 2。因此在 $0<|s|<h$ 处与 $h$ 处的对称二阶差商之差至多为 $C_{r,u}tL^7h=o(Uw/L^2)$。这就证明了 (5.15)。由 (5.1)，只要 $d(\theta)>0$，两条扣掉各自谷底的能量曲线相对误差为 $O(L^{-2})$，对全部内部填充一致。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{有限尺寸下一般不存在精确半周期}{有限尺寸下一般不存在精确半周期}}
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Lieb-lattice-superconductivity/\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A\%E6\%9F\%A5\%E6\%96\%B0.md}{有限尺寸的能量劈裂}说明了为何要分别减去两个极小值。固定 $r$，在至多可数个 $U/t>0$ 的例外值以外，所有 $L\ge2$ 和内部 $\ell$ 都满足 $E_L(\pi,0)\ne E_L(0,0)$。
+
+事实上，在 $U=0$ 时，两个自旋都填满负带，占据的平带态能量为零。对固定横向动量 $k_y$，令 $a=2(1+r^2)+2r\cos k_y$。取 $s=0,\pi$，将 $-2t\sqrt{a+2r\cos((2\pi n+s)/L)}$ 对 $0\le n<L$ 求和，就得到这一行的负带总能量。由于 $a>2r$，根式按余弦幂的二项式展开绝对收敛。考察两组网格上余弦的 $m$ 次幂之和的差，只有频率为 $L$ 的奇数倍的谐波有贡献。按 $\pi$ 网格减零网格的次序，每个这样的谐波贡献都为负。$m=L$ 时已有非零项，且所有有贡献的 $m$ 均与 $L$ 同奇偶，故相应二项式系数 $\binom{1/2}{m}$ 同号。这样得到零耦合时劈裂的符号为 $(-1)^{L-1}$。
+
+在这两个扭角处，都可将相位移到接缝上，使跃迁振幅取实值，跃迁图仍连通。由 Lieb 关于吸引模型基态唯一性的定理，固定平衡粒子数时，两处的基态能量在 $U>0$ 上均为单重本征值，因而是 $U$ 的实解析函数。二者之差连续延伸到 $U=0$ 且不恒为零，所以在正半轴上的零点是孤立的。对 $(L,\ell)$ 取并即得至多可数个例外值。该论证没有将零耦合时的劈裂符号外推到正的 $U$。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-6}{}
+\section*{\texorpdfstring{6. 结论}{6. 结论}}
+
+固定二聚化比并取充分弱的吸引时，三带模型在每个固定的内部填充分数下都具有正的零温超流刚度和静态横向响应。粒子空穴变换后的精确单自旋波曲率决定了刚度，平带投影用于计算其弱耦合首项。同一变换把拆对代价与半填充排斥模型的电荷隙联系起来。能量阈值的上下界对体积一致，允许存在低能中性涨落。
+
+有限磁通下，我们比较的是在每个扭角处固定两种自旋粒子数所得的最低能量。固定内部填充分数时，磁通平移 $hc/(2e)$ 引起的能量差一致趋于零，而相邻极小点之间仍有 $U$ 量级的能垒。有限尺寸下各极小点的能量可以不同，双边界也未确定精确的抛物线形状。以上结果针对给定的静态外场，未引入动力学电磁场。论证不涵盖 $r=0$ 的晶胞解耦极限、$r=1$ 的能带接触点或正温相变。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Shun-Qing Shen, Zhao-Ming Qiu, \emph{Exact demonstration of off-diagonal long-range order in the ground state of a Hubbard model}, \href{https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.71.4238}{doi:10.1103/PhysRevLett.71.4238} (1993).
+
+\bibitem{ref2}
+Yukimi Goto, Tohru Koma, Hironobu Yoshida, \emph{Superconductivity and Low Energy Excitations in an Attractive Hubbard Model}, \href{https://arxiv.org/pdf/2509.19780\#page=1}{arXiv:2509.19780} (2025).
+
+\bibitem{ref3}
+Aleksi Julku, Sebastiano Peotta, Tuomas Vanhala, Dong-Hee Kim, Päivi Törmä, \emph{Geometric origin of superfluidity in the Lieb lattice flat band}, \href{https://arxiv.org/pdf/1603.03237\#page=3}{arXiv:1603.03237} (2016).
+
+\bibitem{ref4}
+Jonah Herzog-Arbeitman, Eslam Khalaf, Zhaoyu Han, \emph{Exact Stiffness and Dynamical Responses from Fock-Space Fragmentation}, \href{https://arxiv.org/abs/2608.27446}{arXiv:2608.27446} (2026).
+
+\bibitem{ref5}
+Zhengzhi Wu, Ming-rui Li, Hong Yao, \emph{Exact pair density wave in topological moire flat bands and universal superfluid stiffness}, \href{https://arxiv.org/abs/2608.26245}{arXiv:2608.26245} (2026).
+
+\bibitem{ref6}
+Rufus Boyack, Pedro L. S. Lopes, \emph{Electromagnetic response of superconductors in the presence of multiple collective modes}, \href{https://arxiv.org/pdf/1909.10530v1\#page=5}{arXiv:1909.10530v1} (2019).
+
+\bibitem{ref7}
+Elliott H. Lieb, \emph{Two theorems on the Hubbard model}, \href{https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.62.1201}{doi:10.1103/PhysRevLett.62.1201} (1989).
+
+\bibitem{ref8}
+Bruno Nachtergaele, Robert Sims, Amanda Young, \emph{Lieb-Robinson bounds, the spectral flow, and stability of the spectral gap for lattice fermion systems}, \href{https://arxiv.org/pdf/1705.08553\#page=5}{arXiv:1705.08553} (2017).
+
+\bibitem{ref9}
+Tarun Grover, \emph{Rigorous lower bound on the Mott gap in the Hubbard model on arbitrary graphs}, \href{https://arxiv.org/pdf/2612.19847\#page=1}{arXiv:2612.19847} (2026).
+
+\bibitem{ref10}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.md\#sec-2}{\emph{近乎平带 Hubbard 铁磁体的稳定性与自旋波谱}}, 数学物理手稿集，主文 07 (2026).
+\end{thebibliography}
+\end{document}

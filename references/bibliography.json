@@ -1,10 +1,45 @@
 {
+  "https://arxiv.org/abs/0811.2188": {
+    "authors": "Ivan D. Rodriguez, German Sierra",
+    "title": "Entanglement entropy of integer Quantum Hall states",
+    "year": "2008",
+    "identifier": "arXiv:0811.2188",
+    "verified_from": "https://arxiv.org/abs/0811.2188"
+  },
+  "https://arxiv.org/abs/1006.5435": {
+    "authors": "A. Sterdyniak, N. Regnault, B. A. Bernevig",
+    "title": "Extracting Excitations From Model State Entanglement",
+    "year": "2010",
+    "identifier": "arXiv:1006.5435",
+    "verified_from": "https://arxiv.org/abs/1006.5435"
+  },
   "https://arxiv.org/abs/1012.4723": {
     "authors": "Titus Neupert, Luiz Santos, Claudio Chamon, Christopher Mudry",
     "title": "Fractional quantum Hall states at zero magnetic field",
     "year": "2010",
     "identifier": "arXiv:1012.4723",
     "verified_from": "https://arxiv.org/abs/1012.4723"
+  },
+  "https://arxiv.org/abs/1102.2218": {
+    "authors": "A. Chandran, M. Hermanns, N. Regnault, B. A. Bernevig",
+    "title": "Bulk-Edge Correspondence in the Entanglement Spectra",
+    "year": "2011",
+    "identifier": "arXiv:1102.2218",
+    "verified_from": "https://arxiv.org/abs/1102.2218"
+  },
+  "https://arxiv.org/abs/1111.2810": {
+    "authors": "A. Sterdyniak, A. Chandran, N. Regnault, B. A. Bernevig, Parsa Bonderson",
+    "title": "Real-Space Entanglement Spectrum of Quantum Hall States",
+    "year": "2011",
+    "identifier": "arXiv:1111.2810",
+    "verified_from": "https://arxiv.org/abs/1111.2810"
+  },
+  "https://arxiv.org/abs/1207.7119": {
+    "authors": "J. Dubail, N. Read, E. H. Rezayi",
+    "title": "Edge state inner products and real-space entanglement spectrum of trial quantum Hall states",
+    "year": "2012",
+    "identifier": "arXiv:1207.7119",
+    "verified_from": "https://arxiv.org/abs/1207.7119"
   },
   "https://arxiv.org/abs/1403.2543": {
     "authors": "Nilanjana Datta, Felix Leditzky",
@@ -19,6 +54,27 @@
     "year": "2015",
     "identifier": "arXiv:1509.00907",
     "verified_from": "https://arxiv.org/abs/1509.00907"
+  },
+  "https://arxiv.org/abs/1603.08927": {
+    "authors": "Vittorio Del Duca, Claude Duhr, Adam Kardos, Gábor Somogyi, Zoltán Trócsányi",
+    "title": "Three-jet production in electron-positron collisions using the CoLoRFulNNLO method",
+    "year": "2016",
+    "identifier": "arXiv:1603.08927",
+    "verified_from": "https://arxiv.org/abs/1603.08927"
+  },
+  "https://arxiv.org/abs/1801.03219": {
+    "authors": "Lance J. Dixon, Ming-xing Luo, Vladyslav Shtabovenko, Tong-Zhi Yang, Hua Xing Zhu",
+    "title": "The Energy-Energy Correlation at Next-to-Leading Order in QCD, Analytically",
+    "year": "2018",
+    "identifier": "arXiv:1801.03219",
+    "verified_from": "https://arxiv.org/abs/1801.03219"
+  },
+  "https://arxiv.org/abs/1803.03149": {
+    "authors": "L. Charles, B. Estienne",
+    "title": "Entanglement entropy and Berezin-Toeplitz operators",
+    "year": "2018",
+    "identifier": "arXiv:1803.03149",
+    "verified_from": "https://arxiv.org/abs/1803.03149"
   },
   "https://arxiv.org/abs/2011.07110": {
     "authors": "Khagendra Adhikari, K. S. D. Beach",

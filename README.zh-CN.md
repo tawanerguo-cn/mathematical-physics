@@ -1,32 +1,63 @@
-# 数学物理 · Mathematical Physics
+# 数学物理
 
-[English](README.md)　·　[总览 PDF](overview.zh-CN.pdf)　·　[手稿目录](CONTENTS.zh-CN.md)　·　[专题与源稿](preprints/)　·　[数据下载](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20)　·　[版本记录](history.zh-CN.md)　·　[许可](LICENSE)
+[English](README.md) · [论文提要](overview.zh-CN.pdf) · [分篇目录](CONTENTS.zh-CN.md) · [整套下载](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/papers-v2) · [版本沿革](history.zh-CN.md)
 
-这里收录 **22 个专题、68 份主文**。其中 65 篇研究量子多体哈密顿量，另有 3 份报告和推导研究电子正电子湮没中的能量关联（EEC）。每篇均提供中英文 PDF、可独立编译的 REVTeX 源文件及 Markdown 正文。两个版本按相同的专题号和篇号对应。
+本集收录 17 篇数学物理研究手稿，均有完整的中英文正文。点击题目阅读中文 PDF，点击编号查看各节与补充材料。
 
-## 从问题开始
+## 自旋链
 
-| 方向 | 专题 | 可以从这里读起 |
-| :--- | :--- | :--- |
-| 自旋链与纠缠 | [001–005](CONTENTS.zh-CN.md#spin-chains) | [知道各个对称扇区的全部能级，能否推断基态纠缠？](preprints/005-Isospectral-spin-chains/README.zh-CN.md) |
-| 平带、磁性与超导 | [006–009](CONTENTS.zh-CN.md#electrons) | [在保留三条能带的 Lieb 格子里，弱吸引怎样产生超流刚度？](preprints/009-Lieb-lattice-superconductivity/README.zh-CN.md) |
-| 分数量子霍尔效应 | [010–021](CONTENTS.zh-CN.md#quantum-hall) | [把平面上的谱隙估计搬到闭曲面，需要哪些几何条件？](preprints/010-Three-body-gaps/README.zh-CN.md) |
-| 微扰量子色动力学 | [022](CONTENTS.zh-CN.md#qcd) | [小角展开的每个幂次中，能出现多高次的对数？](preprints/EEC-NNLO/README.zh-CN.md) |
+[01](preprints/01-Path-chain-spectra/README.zh-CN.md) [Fredkin 与 Motzkin 自旋链的路径缺陷和低能谱](preprints/01-Path-chain-spectra/paper.zh-CN.pdf) · [TeX](preprints/01-Path-chain-spectra/paper.zh-CN.tex) · [English](preprints/01-Path-chain-spectra/paper.pdf)
 
-[手稿目录](CONTENTS.zh-CN.md)按问题分组，每个专题先列结论与适用条件，再列各篇摘要。点击专题名可查阅推导之间的关系、文献和引用格式。[机器可读目录](preprints/catalogue.json)记录同一套编号与路径。
+[02](preprints/02-Color-rotations-and-entanglement/README.zh-CN.md) [Motzkin 链的颜色旋转、谱隙与基态纠缠](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.pdf) · [TeX](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.tex) · [English](preprints/02-Color-rotations-and-entanglement/paper.pdf)
 
-## 如何核对
+## 投影平带
 
-[编译与核验步骤](BUILD.md)列出两种语言的排版命令和复算方法。中文稿用 XeLaTeX，英文稿用 pdfLaTeX，均采用 REVTeX 4.2 单栏预印本格式。
+[03](preprints/03-Projected-flat-band-superconductivity/README.zh-CN.md) [两种投影平带超导体的多体能隙与有限磁通响应](preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.pdf) · [TeX](preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.tex) · [English](preprints/03-Projected-flat-band-superconductivity/paper.pdf)
 
-这些手稿借助 AI 完成推导、写作和检查，尚未经过统一的同行评审或形式化验证。目录概括各稿的主张，判断结论时请看原文的假设与证明。文献对照、有限尺寸计算和解析证明各有适用范围。发现问题时，请在 [Issues](https://github.com/tawanerguo-cn/mathematical-physics/issues) 中注明专题号、文件名和具体公式。
+## 量子霍尔铁磁体与 Hubbard 铁磁体
 
-- **量子多体。** 各专题的 `复核/` 收录引理、补充推导和证明检查，部分专题另有 `checks/` 及小规模数据。例如，[闭曲面三体能隙](preprints/010-Three-body-gaps/README.zh-CN.md)使用 Seidel 与 Tang 的平面证书。[原作者的球面结果](references/Moore-Read/外部球面正隙证明.md)与[证书重放记录](preprints/010-Three-body-gaps/公开证书/)分开列出。
-- **能量关联。** [EEC 复现说明](preprints/EEC-NNLO/README.zh-CN.md)区分了无需大文件的 v22 系数复算、NNLO 之后的推导检查和 v20 数据恢复。阅读手稿无需下载 30 个分卷。
-- **未完成稿。** [配对态的零温熵](drafts/Paired-state-entropy/)保留了已推导的下界和仍待证明的取样估计，未计入上述 68 份主文。
+[04](preprints/04-Charge-and-neutral-spectra/README.zh-CN.md) [填充因子为一的量子霍尔铁磁体的电荷隙与中性激发谱](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.pdf) · [TeX](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.tex) · [English](preprints/04-Charge-and-neutral-spectra/paper.pdf)
 
-## 许可与来源
+[05](preprints/05-Skyrmion-binding/README.zh-CN.md) [填充因子为一的量子霍尔铁磁体中的自旋纹理与同号电荷束缚](preprints/05-Skyrmion-binding/paper.zh-CN.pdf) · [TeX](preprints/05-Skyrmion-binding/paper.zh-CN.tex) · [English](preprints/05-Skyrmion-binding/paper.pdf)
 
-本仓库的原创内容按 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 发布。[EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) 的提交历史、[许可](preprints/EEC-NNLO/source/LICENSE)和校验清单均已保留。
+[06](preprints/06-Weak-field-textures/README.zh-CN.md) [量子霍尔铁磁体中带电自旋纹理的弱塞曼劈裂极限](preprints/06-Weak-field-textures/paper.zh-CN.pdf) · [TeX](preprints/06-Weak-field-textures/paper.zh-CN.tex) · [English](preprints/06-Weak-field-textures/paper.pdf)
 
-第三方材料沿用各自许可。[Seidel 与 Tang 的归档](preprints/010-Three-body-gaps/公开证书/)中，文稿和数据按 CC BY 4.0 发布，软件按 MIT 发布。EERAD3、MCFM 及结合其例程的代码遵循 GPL-3.0-or-later，详见[随附声明](preprints/EEC-NNLO/source/eec_nnlo/refs/NOTICE.md)。
+[07](preprints/07-Nearly-flat-band-ferromagnetism/README.zh-CN.md) [近乎平带 Hubbard 铁磁体的稳定性与自旋波谱](preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.pdf) · [TeX](preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.tex) · [English](preprints/07-Nearly-flat-band-ferromagnetism/paper.pdf)
+
+## Lieb 格子上的超导性
+
+[08](preprints/08-Lieb-lattice-superconductivity/README.zh-CN.md) [二聚化 Lieb 格子上的超流刚度、拆对能隙与磁通周期](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.pdf) · [TeX](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.tex) · [English](preprints/08-Lieb-lattice-superconductivity/paper.pdf)
+
+[09](preprints/09-Collective-modes-on-the-Lieb-lattice/README.zh-CN.md) [二聚化 Lieb 格子上的中性激发、光学吸收与低温自由能](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.pdf) · [TeX](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.tex) · [English](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.pdf)
+
+[10](preprints/10-Single-electron-spectrum/README.zh-CN.md) [二聚化 Lieb 格子上的单电子极点与单空穴基态](preprints/10-Single-electron-spectrum/paper.zh-CN.pdf) · [TeX](preprints/10-Single-electron-spectrum/paper.zh-CN.tex) · [English](preprints/10-Single-electron-spectrum/paper.pdf)
+
+## 分数量子霍尔系统
+
+[11](preprints/11-Gaps-and-compression/README.zh-CN.md) [闭曲面最低朗道能级中的 Moore–Read 谱隙与压缩能](preprints/11-Gaps-and-compression/paper.zh-CN.pdf) · [TeX](preprints/11-Gaps-and-compression/paper.zh-CN.tex) · [English](preprints/11-Gaps-and-compression/paper.pdf)
+
+[12](preprints/12-Zero-modes-and-transport/README.zh-CN.md) [Moore–Read 与 Read–Rezayi 模型的微观零模和绝热输运](preprints/12-Zero-modes-and-transport/paper.zh-CN.pdf) · [TeX](preprints/12-Zero-modes-and-transport/paper.zh-CN.tex) · [English](preprints/12-Zero-modes-and-transport/paper.pdf)
+
+[13](preprints/13-Local-Berry-holonomy/README.zh-CN.md) [环面上移动一枚 Moore–Read 准空穴的局部 Berry 群与闭路长度](preprints/13-Local-Berry-holonomy/paper.zh-CN.pdf) · [TeX](preprints/13-Local-Berry-holonomy/paper.zh-CN.tex) · [English](preprints/13-Local-Berry-holonomy/paper.pdf)
+
+[14](preprints/14-Haffnian-low-energy-states/README.zh-CN.md) [Haffnian 模型及其多体变形的低能态与热力学界](preprints/14-Haffnian-low-energy-states/paper.zh-CN.pdf) · [TeX](preprints/14-Haffnian-low-energy-states/paper.zh-CN.tex) · [English](preprints/14-Haffnian-low-energy-states/paper.pdf)
+
+[15](preprints/15-Entanglement-area-laws/README.zh-CN.md) [分数量子霍尔模型中致密零模的实空间纠缠面积律](preprints/15-Entanglement-area-laws/paper.zh-CN.pdf) · [TeX](preprints/15-Entanglement-area-laws/paper.zh-CN.tex) · [English](preprints/15-Entanglement-area-laws/paper.pdf)
+
+[16](preprints/16-Entropy-and-thermal-activation/README.zh-CN.md) [分数量子霍尔接触模型的零温残余熵与热激活](preprints/16-Entropy-and-thermal-activation/paper.zh-CN.pdf) · [TeX](preprints/16-Entropy-and-thermal-activation/paper.zh-CN.tex) · [English](preprints/16-Entropy-and-thermal-activation/paper.pdf)
+
+## 微扰量子色动力学
+
+[17](preprints/EEC-NNLO/README.zh-CN.md) [无质量 QCD 中小角能量关联的幂修正与对数次数上界](preprints/EEC-NNLO/paper.zh-CN.pdf) · [TeX](preprints/EEC-NNLO/paper.zh-CN.tex) · [English](preprints/EEC-NNLO/paper.pdf)
+
+## 版本和复现
+
+[附证与复算程序](supplementary/)按研究对象归档。[配对态零温熵](drafts/Paired-state-entropy/)仍有未证步骤，单列为工作草稿。AI 系统参与了推导、写作、翻译和核验。各篇的证明与原创性尚未经过统一的独立审查。
+
+[第 17 篇](preprints/EEC-NNLO/)保留了 [EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) 的源码和提交历史。[复算说明](preprints/EEC-NNLO/REPRODUCE.md)区分了小角系数、对数上界和需另行下载的 [v20 数值档案](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20)。
+
+[编译和检查](BUILD.md) · [双语目录数据](preprints/catalogue.json) · [参考文献](references/bibliography.json) · [新旧编号对照](history.zh-CN.md)
+
+## 许可
+
+原创内容按 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 发布。第三方材料沿用各自条款，见 [Seidel 与 Tang 的证书归档](supplementary/Three-body-gaps/公开证书/)、[EEC 许可](preprints/EEC-NNLO/source/LICENSE)和[第三方软件声明](preprints/EEC-NNLO/source/eec_nnlo/refs/NOTICE.md)。

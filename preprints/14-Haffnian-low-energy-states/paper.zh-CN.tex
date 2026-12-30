@@ -1,0 +1,519 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Haffnian 模型及其多体变形的低能态与热力学界}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+% Keep a full em before every number. Center the equation on the text
+% block unless that would crowd the tag. In that case shift it just far
+% enough to the left, before considering any change of scale.
+\newsavebox{\papertag}
+\newdimen\papertagspace
+\newdimen\papershift
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \sbox{\papertag}{\if\relax\detokenize{#1}\relax\else\normalfont(#1)\fi}%
+ \papertagspace=\wd\papertag
+ \ifdim\papertagspace>0pt\advance\papertagspace by 1em\fi
+ \paperwidthlimit=\dimexpr\linewidth-\papertagspace\relax
+ \papershift=\dimexpr\wd\paperbox+2\papertagspace-\linewidth\relax
+ \ifdim\papershift<0pt\papershift=0pt\fi
+ \ifdim\papershift>\papertagspace\papershift=\papertagspace\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hskip\papershift\hss
+ \llap{\usebox{\papertag}}}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/14-Haffnian-low-energy-states/paper.zh-CN.md}{Haffnian 模型及其多体变形的低能态与热力学界}}}{Haffnian 模型及其多体变形的低能态与热力学界}}
+\begin{abstract}
+研究平坦环面上由 $N$ 个粒子组成、填充因子为 $1/R$ 的 Haffnian 体系。我们考察母哈密顿量 $H_R$ 及其 $2(t+1)$ 体变形 $K_t$ 的正能谱。允许任意扭转边界条件，最短周期有统一正下界。在 Laughlin 态所在的动量扇区，对固定的 $m$ 和 $t\ge1$，$K_t$ 的第 $m$ 个严格正本征值至多为 $C_m N^{-t}$。证明的关键是估计从 $H_R$ 零模的极点展开中逐次去掉配对后，物理范数如何变化。当最短周期趋于无穷时，固定留数层数上限后，试探空间内与零模正交的归一化态的能量至少为 $c g_{\rm L}^{t+1}N^{-t}$，其中 $g_{\rm L}$ 为两体 Laughlin 能隙。对两个模型，导引中心结构因子的四次下界给出小非零动量处的激发能上界 $C|k|^2$。对 $H=H_R$ 或 $K_t$，利用可分别检测的局部剪切，我们在 $C/N\le E\le c_0N$ 内得到 $\log\operatorname{rank}\mathbf1_{(0,E]}(H)\ge c\sqrt{NE}$。在 $C_1/N\le T\le T_0$ 内，正则自由能和熵满足 $F_N/N\le-c_1T^2$ 和 $S_N/N\ge c_1T$。上述能谱上界和热力学估计均无需假设 Laughlin 能隙有统一正下界。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-1}{}
+\section*{\texorpdfstring{1. 引言}{1. 引言}}
+
+在环面上，一个能量期望很低的试探态可能与分数量子霍尔哈密顿量的零模有很大的重叠。选取不同的动量扇区可以排除这种重叠，基态所在扇区内的正能谱却仍待确定。从能隙闭合推到低温热力学还面临另一重困难。即使找到了随粒子数 $N$ 呈多项式增长的一批正交低能态，只计这些态时，配分函数的对数至多为 $O(\log N)$。要得到与粒子数同阶的贡献，需要控制同一体系中大量激发同时存在时的能量代价。
+
+我们考虑磁通为 $L=RN$ 的最低朗道能级中的 $N$ 个粒子。Haffnian 母哈密顿量 $H_R$ 及其多体变形 $K_t$ 有一个共同特点。两粒子靠近时，Laughlin 态的全纯相对坐标展开从 $R$ 阶开始。$R-2$ 阶通道在该态中振幅为零，但两个哈密顿量都不对这一通道施加两体接触惩罚。各种受罚接触通道的相对次数又都比相应的 Laughlin 消失阶数至少低三阶。因此，微扰可以先在粒子对通道中产生可检测的振幅，受罚通道的响应则要到更高阶才出现。
+
+我们把与 Laughlin 态具有相同联合磁平移特征值的扇区称为动量原点。根据 Jo 对 $H_R$ 零模的分类，除去 Laughlin 粒子对因子后，消失阶数少两阶就表现为一个二阶极点。空间 $V_j$ 允许至多 $j$ 对互不相交的粒子同时出现二阶极点。加入 $2(t+1)$ 体变形后，整个零空间恰为 $V_t$。从极点展开中逐次去掉 $t+1$ 个配对，控制每一步物理范数的变化，就能估计 $V_j\ominus V_t$ 内任意叠加态的能量。由此得到一列严格正的本征值，每个固定序号 $m$ 对应的能量都至多为 $C_m N^{-t}$。当最短周期趋于无穷时，同一试探空间上的反向估计还显式保留了两体 Laughlin 能隙的幂次。
+
+另两种构造都用到同一条粒子对估计。对任意归一化 Laughlin 态，$R$ 阶粒子对通道的积分权重至少为 $cN$。在波矢为 $k$ 的导引中心密度模中，单粒子磁平移以 $|k|^2$ 阶的振幅把该通道耦合到 $R-2$ 阶通道，因而试探态的范数平方至少为 $cN|k|^4$。与 Jo 给出的 $CN|k|^6$ 能量分子上界结合，就得到小非零动量扇区最低激发能的二次上界。该界一直适用到有限环面的第一个非零倒格点。
+
+为估计态数，我们把同一个粒子对通道用作局部探针。我们选取约 $N/r^2$ 个互不相交的区域，在每个区域内单独选择是否施加弱剪切。无论其余区域如何选择，在任一区域内测量都能以固定优势辨别该区的选择，所有区域合计的能量代价至多为 $CN/r^4$。谱投影后仍能读出的信息量给出低能子空间的维数下界。再对磁平移前后的态取差，即可排除全部零模，同时保留局部信号。取 $r$ 与 $(N/E)^{1/4}$ 同阶，在固定粒子数下对全部动量计数，能量不超过 $E$ 的正能态至少有 $\exp(c\sqrt{NE})$ 个。对相应混合态的能量和熵作变分优化，就得到正则自由能和熵的单侧界。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-2}{}
+\section*{\texorpdfstring{2. Laughlin 动量扇区的正能级}{2. Laughlin 动量扇区的正能级}}
+
+\href{https://doi.org/10.5281/zenodo.25756578}{Myunglae Jo 对 Haffnian 模型的研究}~\cite{ref1}利用小非零动量处的试探态证明了中性能隙闭合。在六个和七个玻色子的数值例子中，最低正能量却出现在所有基态共有的动量处。在这个动量扇区内作变分估计，必须先排除扇区中的全部零模。为此，我们构造一族逐层嵌套的子空间，并在其中确定变形后的完整零空间。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.1 接触相互作用与动量原点}{2.1 接触相互作用与动量原点}}
+
+考虑平坦环面 $X=\mathbb C/\Lambda$，取磁长为一，记 $z=(x_{\rm phys}+i y_{\rm phys})/\sqrt2$。在这一坐标下，环面面积为 $\pi L$，积分测度为 $d\mu=d^2z/\pi$。固定整数 $R\ge2$ 和 $t\ge1$，粒子数为 $N$，磁通为 $L=RN$。当 $R$ 为偶数时取玻色统计，为奇数时取费米统计。允许任意平坦酉扭转。最短非零周期满足 $a\ge a_0>0$，因而也允许周长保持有限。
+
+对 $s$ 个粒子，在共同位置选取归一化的局部标架，展开波函数的全纯系数。通过正交变换将粒子坐标分为归一化的质心坐标和 $s-1$ 个相对坐标。选定相对坐标的齐次次数，将相应的归一化 Taylor 系数的范数平方对共同位置积分，就得到 $s$ 体接触项。我们使用有序的湮灭算符乘积，作用于 $N$ 粒子波函数的前 $s$ 个变量时带有因子 $\sqrt{N!/(N-s)!}$。按 Jo 的约定除以 $s!$，或按平面相对投影的约定除以 $(s-1)!$，都只会改变固定的正权重，见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B5\%9D\%E5\%8A\%BF\%E9\%80\%9A\%E9\%81\%93\%E4\%B8\%8E\%E5\%B1\%80\%E9\%83\%A8\%E5\%85\%A8\%E7\%BA\%AF\%E8\%A1\%8C.md}{赝势的归一化}。
+
+令 $D_s=R\binom{s}{2}$，$q=t+1$，$b=2q$。模型为
+\paperequation{}{K_t=H_R+W_t .}
+
+$H_R$ 惩罚所有相对次数 $d<R-2$ 的两体通道及 $d<3R-2$ 的三体通道。$W_t$ 惩罚所有 $d\le D_b-b$ 的 $b$ 体通道。各阶可以使用任意固定正定矩阵，常数可依赖它们。对于半填充玻色模型 $R=2,t=1$，$H_R$ 惩罚三体的 $0,2,3$ 阶，$W_1$ 包括直至第八阶的四体通道。
+
+沿用 Jo 的环面动量约定，将所有粒子分别沿两条基本周期共同磁平移各自周期的 $1/N$。我们把这两个平移算符的特征值均与 Laughlin 空间相同的联合扇区称为\textbf{原点}。这一定义也允许非零扭角。将原点的严格正本征值按重数排列为 $\lambda_1\le\lambda_2\le\cdots$。
+
+\textbf{定理 2.1。} 对固定 $R,t,a_0$，存在 $\delta,C>0$，对充分大的 $N$ 和一切上述环面，
+\paperequation{2.1}{\boxed{\displaystyle
+ \lambda_{R(j-t)}
+ \le C\frac{j^{\,t+1}}{N^t},
+ \qquad t<j\le\frac{\delta N}{(1+\log(1+a))^2}.}}
+
+因此对每个固定 $m$ 都有 $0<\lambda_m\le C_m N^{-t}$。对 $C_1N^{-t}\le E\le1$，原点扇区内还满足
+\paperequation{2.2}{\#\{0<\lambda\le E\}\ \ge\
+ c(E N^t)^{1/(t+1)}.}
+
+因此，四体、六体和八体变形在固定序号处的能量上界依次为 $N^{-1}$、$N^{-2}$ 和 $N^{-3}$ 阶。态数计入简并度，这一估计未比较不同动量扇区的能量高低。在式 (2.1) 中取 $j$ 为 $(EN^t/C)^{1/(t+1)}$ 的整数部分，并选取 $C_1$ 使 $j\ge2t+2$，就得到式 (2.2)。最短周期满足 $a\le C_R\sqrt N$，故此 $j$ 最终在允许范围内。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.2 两种粒子对估计}{2.2 两种粒子对估计}}
+
+根据 \href{https://doi.org/10.5281/zenodo.25756578}{Jo 补充材料第 II 和 VIII 节}~\cite{ref1}，将 $H_R$ 零模除以完整的 Laughlin 粒子对因子 $J_R$ 后，只能在两两碰撞时有至多二阶极点。令 $V_j\subset\ker H_R$ 由下述条件定义。任取 $j+1$ 对互不相交的粒子，它们同时出现二阶极点的系数均为零。由 Jo 的\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E5\%92\%8C\%E7\%A2\%B0\%E6\%92\%9E\%E7\%B3\%BB\%E6\%95\%B0.md}{留数层分类}，
+\paperequation{2.3}{\ker K_t=V_t,\qquad
+ V_j\ \text{在原点扇区},\quad
+ \dim V_j=R(j+1)\quad(2j<N).}
+
+特别地，$V_0$ 是 Laughlin 空间。当 $t<j$ 且 $2j<N$ 时，$V_t$ 在 $V_j$ 内的正交补已经具有所需的维数。还须在整个正交补上给出一致的能量界。留数展开的不同项未必正交，因此单独估计每一项还不够。
+
+记相对次数为 $m$ 的有序两粒子湮灭算符为 $B_m(x)$，$U_m[v]=\int_X\|B_m(x)v\|^2 d\mu(x)$。对 $v\in V_j$，我们分别估计 $R-2$ 阶通道的权重上界和 $R$ 阶通道的权重下界，得到
+\paperequation{2.4}{U_{R-2}[v]\le C_0j\|v\|^2,\qquad
+ U_R[v]\ge (c_0N-C_0j)\|v\|^2.}
+
+第一条来自\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{有限留数层的粒子对估计}。将 $U_{R-2}$ 对应的算符平方，把产生算符向左移，没有收缩的项会把问题降至 $V_{j-1}$ 所满足的更低一级消失条件。其余项带有空间可积的核，代价至多为一次 $U_{R-2}$ 的固定倍数。
+
+第二条来自所有 $H_R$ 零模都满足的广延下界
+\paperequation{2.5}{\sum_{m<R+2}U_m[v]\ge c_0N\|v\|^2 .}
+
+事实上，$m<R-2$ 的项已为零，奇偶性再除去两项，式 (2.5) 与第一条就给出第二条。式 (2.5) 的证明按环面的几何形状分成两种情形。
+
+\begin{enumerate}[start=1]
+\item 若 $a\to\infty$，应用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/11-Gaps-and-compression/paper.zh-CN.md\#sec-4}{多体压缩能定理 4.1}~\cite{ref2}中 $k=1,M=R$ 的情形。再加一个受罚的粒子对阶数，临界填充由 $1/R$ 降到 $1/(R+2)$，而粒子数和磁通保持不变。这给出式 (2.5)，甚至无需假设 $H_R v=0$。
+\item 若 $a$ 落在远离零的固定有界区间内，使用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E5\%91\%A8\%E9\%95\%BF\%E4\%B8\%8B\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BB\%A3\%E4\%BB\%B7.md}{有限周长下的粒子对代价}。其证明在长圆柱段上取局部极限，利用一个粒子对零点在覆盖平面上产生整列周期像。粒子密度过高时，这些零点的密度会与全纯函数的增长上界矛盾。
+\end{enumerate}
+
+若在 $a\ge a_0$ 上没有统一的 $c_0>0$，可取令左侧除以 $N\|v\|^2$ 趋零的序列，再取上述两种子列之一，均矛盾。因此式 (2.4) 覆盖全部几何。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.3 留数降阶映射的范数}{2.3 留数降阶映射的范数}}
+
+对 $2j<N$ 的任一 $v\in V_j$，写
+\paperequation{}{v=J_R\sum_{l=0}^j\Theta_l P_l,\qquad
+ \mathcal L v=J_R\sum_{l=1}^j\Theta_l P_{l-1}.}
+
+映射 $\mathcal L$ 将匹配中的边数减少一条，同时保持粒子数不变。这里 $\Theta_l$ 是质心截面，$P_l$ 是由 $l$ 条不交边组成的所有匹配的权重之和。边权取\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%95\%99\%E6\%95\%B0\%E9\%99\%8D\%E9\%98\%B6\%E7\%9A\%84\%E8\%8C\%83\%E6\%95\%B0.md}{降阶估计式 (3)}中主部为 $1/z^2$ 的椭圆函数。固定 $s$ 个粒子的坐标，乘上有序场的归一化因子 $\sqrt{N!/(N-s)!}$，并从匹配中排除所有涉及这 $s$ 个粒子的边。将所得的向量值场记为 $F_s(v)$。
+
+由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%95\%99\%E6\%95\%B0\%E9\%99\%8D\%E9\%98\%B6\%E7\%9A\%84\%E8\%8C\%83\%E6\%95\%B0.md}{留数降阶的范数命题}，式 (2.4) 蕴含
+\paperequation{2.6}{\|\mathcal L v\|\le C\sqrt{j/N}\|v\|,\qquad
+ \sup_{x_1,\ldots,x_s}\|F_s(v;x_1,\ldots,x_s)\|\le C^s\|v\| .}
+
+这里 $j$ 在式 (2.1) 的范围内。每次只标记一个新粒子。每个匹配中至多有一条边与它相连，扣除含有这条边的项时，需要把 $\mathcal L v$ 的场在两个端点处都作标记，再乘上边权，对第二个端点积分。边权的绝对积分在去掉主部的奇性后至多为 $C(1+\log(1+a))$。用式 (2.4) 把这一误差吸收，就得到对 $V_j$ 中任意线性组合都成立的式 (2.6)。特别地，
+\paperequation{2.7}{\|\mathcal L^q v\|^2\le
+ C^{2q}\frac{j(j-1)\cdots(j-q+1)}{N^q}\|v\|^2 .}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.4 多体碰撞系数与极小极大估计}{2.4 多体碰撞系数与极小极大估计}}
+
+由于 $b=2q$，要把 $b$ 个粒子碰撞时的相对次数降至 $D_b-b$，必须在这 $b$ 个粒子内部取满 $q$ 条边，每条边都只取其二阶极点的主部。因而在 $V_j$ 上，$W_t$ 中比 $D_b-b$ 更低的次数都消失。唯一能留下的相对多项式方向是
+\paperequation{}{\prod_{i<l\le b}(u_i-u_l)^R
+ \sum_{\text{完美匹配 }M}
+ \prod_{\{i,l\}\in M}(u_i-u_l)^{-2},\qquad
+ \sum_{i=1}^b u_i=0 .}
+
+由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E5\%92\%8C\%E7\%A2\%B0\%E6\%92\%9E\%E7\%B3\%BB\%E6\%95\%B0.md}{碰撞系数公式}，其系数来自 $F_b(\mathcal L^q v)$ 的第 $D_b$ 阶相对系数。记沿归一化 $\prod_{i<l\le b}(u_i-u_l)^R$ 的这一系数为 $T_b(\mathcal L^q v;x)$，则
+\paperequation{2.8}{\langle v,K_t v\rangle
+ =\langle v,W_t v\rangle
+ =c_{R,t,W}\int_X\|T_b(\mathcal L^q v;x)\|^2d\mu(x) ,
+ \qquad c_{R,t,W}>0 .}
+
+所有参与的方向均在固定的 $b$ 体相对空间中，常数与 $N$ 无关。以固定半径对 $b$ 个变量应用全纯 Cauchy 估计，式 (2.6) 给出每个 $x$ 处的被积式至多为 $C\|\mathcal L^q v\|^2$。由 $\mu(X)=RN$ 和式 (2.7)，
+\paperequation{2.9}{\langle v,K_t v\rangle
+ \le C N\|\mathcal L^q v\|^2
+ \le C j^{t+1}N^{-t}\|v\|^2 .}
+
+现在取 $V_j\ominus V_t$。由式 (2.3) 它在原点扇区中，维数为 $R(j-t)$，且与整个零空间正交。式 (2.9) 适用于此空间的每个向量，由极小极大原理即得式 (2.1)。$\square$
+
+证明并未假定 $K_t$ 保持 $V_j$。若把 $W_t$ 乘以任意 $g>0$，式 (2.1) 的右侧再乘 $g$ 即可，因为 $H_R$ 在整个试探空间上恒为零。令 $g=0$ 会改变所需排除的零空间，不能用此论证判断未变形 $H_R$ 的原点正谱。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-3}{}
+\section*{\texorpdfstring{3. 留数试探空间上的能量比较}{3. 留数试探空间上的能量比较}}
+
+\hyperlink{sec-2}{原点处的变分上界}还留下一个问题。在 $V_j\ominus V_t$ 内改变各层之间的叠加系数，能否进一步降低能量的量级？为此，我们把这个空间上的能量与两体 Laughlin 母哈密顿量的能隙作比较。只有这一步比较额外要求最短周期满足 $a\to\infty$。
+
+定义两体 Laughlin 母哈密顿量
+\paperequation{}{D_{\rm L}=\sum_{m<R}\int_X B_m(x)^* B_m(x)d\mu(x)}
+
+记 $g_{\rm L}$ 为它在相同粒子数、磁通、环面形状和边界扭转下的最低正本征值。根据粒子对的消失阶数，$\ker D_{\rm L}=V_0$。仍取 $q=t+1$，必要时缩小原点变分上界中的常数 $\delta$。此时有
+\paperequation{3.1}{\boxed{\displaystyle
+ c\,g_{\rm L}^{\,q} N^{-t}\|v\|^2
+ \le\langle v,K_t v\rangle
+ \le C j^q N^{-t}\|v\|^2,\qquad
+ v\in V_j\ominus V_t,\quad
+ q\le j\le\frac{\delta N}{(1+\log(1+a))^2}.}}
+
+特别地，若同一列环面上的参考能隙有统一正下界，对任意固定 $j>t$，限制到 $V_j\ominus V_t$ 的二次型上下界有相同的 $N$ 幂次。即使参考能隙随 $N$ 增大而缩小，式 (3.1) 中显式保留 $g_{\rm L}$ 的比较依然成立。该下界只约束试探空间上的二次型，无法据此给出整个动量扇区的正谱下界。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1 重复降阶映射的右逆}{3.1 重复降阶映射的右逆}}
+
+将\hyperlink{sec-2}{碰撞公式与标记场上界}用于单个粒子对，即在这两个公式中取 $b=2$，对 $v\in V_j$ 有
+\paperequation{}{\langle v,D_{\rm L}v\rangle=\int\|B_{R-2}(x)v\|^2d\mu
+ \le C N\|\mathcal L v\|^2 .}
+
+$\mathcal L:V_l\to V_{l-1}$ 满射，核为 $V_0$。故限制到 $V_l\ominus V_0$ 后的逆映射 $S_l$ 满足 $\|S_l\|\le(C N/g_{\rm L})^{1/2}$。复合 $S_j\cdots S_{j-q+1}$ 是 $\mathcal L^q$ 在 $V_{j-q}$ 上的右逆。它未必把向量送入 $V_j\ominus V_t$，但再正交投影到 $V_j\ominus V_t$ 上只会减小或保持范数。因为 $\ker(\mathcal L^q|_{V_j})=V_t$，对 $v\in V_j\ominus V_t$ 得
+\paperequation{3.2}{\|\mathcal L^q v\|\ge(g_{\rm L}/(C N))^{q/2}\|v\| .}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2 普通成团通道与标记成团通道}{3.2 普通成团通道与标记成团通道}}
+
+回到 $b=2q$ 的情形，令 $w=\mathcal L^qv\in V_{j-q}$。要把式 (3.2) 转化为能量下界，还需证明标记场的碰撞系数具有至少 $cN\|w\|^2$ 的积分权重。令 $\Delta_b(u)=\prod_{1\le i<l\le b}(u_i-u_l)$。记 $C_b(x)$ 为普通 $b$ 粒子场沿相对多项式 $\Delta_b^R/\|\Delta_b^R\|$ 的第 $D_b$ 阶系数。对 $w$ 使用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8D\%95\%E4\%B8\%80\%E6\%88\%90\%E5\%9B\%A2\%E9\%80\%9A\%E9\%81\%93.md}{单一成团通道的压缩能}，取 $M=R,k=b-1$。粒子对相对阶数低于 $R$ 的部分正是 $D_{\rm L}$。该模型的临界填充
+\paperequation{}{\nu_*=\frac{b-1}{R(b-1)+2}<\frac1R}
+
+比当前填充因子低一个固定的正数。因此，沿上述环面序列，当粒子数充分大时有
+\paperequation{}{\int\|C_b(x)w\|^2d\mu+\langle w,D_{\rm L}w\rangle\ge c_1 N\|w\|^2 .}
+
+由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{粒子对估计}，第二项至多为 $C j\|w\|^2$。取充分小的 $\delta$ 后，第一项至少为 $(c_1/2)N\|w\|^2$。
+
+标记场排除了涉及所选 $b$ 个粒子的全部配对。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%95\%99\%E6\%95\%B0\%E9\%99\%8D\%E9\%98\%B6\%E7\%9A\%84\%E8\%8C\%83\%E6\%95\%B0.md}{留数降阶的范数命题}的固定阶系数估计，
+\paperequation{}{\sup_x \|T_b(w;x)-C_b(x)w\|
+ \le C (1+\log(1+a))\sqrt{j/N}\|w\|\le C\sqrt\delta\,\|w\| .}
+
+进一步缩小 $\delta$，在关于 $x$ 的 $L^2$ 范数下运用三角不等式，得到
+$\int\|T_b(w;x)\|^2d\mu\ge c_2 N\|w\|^2$。
+代入 $\langle v,K_t v\rangle$ 的碰撞系数恒等式，得到能量下界 $cN\|\mathcal L^qv\|^2$。再用式 (3.2) 和 $1-q=-t$ 即得式 (3.1) 的下界。上界已在原点变分估计中证明。$\square$
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-4}{}
+\section*{\texorpdfstring{4. 导引中心结构因子与长波激发}{4. 导引中心结构因子与长波激发}}
+
+在非零动量处，即使对未变形的 $H_R$，也能借助动量选择使密度涨落态与全部零模正交。现在恢复一般的几何条件 $a\ge a_0>0$，允许周长保持有限。估计瑞利商需要给出密度模的范数下界，所需的关键输入正是 $R$ 阶粒子对通道的广延权重。
+
+令波矢 $k$ 为物理坐标中的非零倒格矢，$\rho_k$ 为导引中心密度算符。单粒子平面波投影到最低朗道能级后，等于 $e^{-|k|^2/4}$ 乘以相应的酉磁平移。对任意归一化 Laughlin 零模 $\psi$，令 $\varphi=\rho_k\psi$。在下述非零动量范围内，导引中心结构因子为 $S(k)=\|\varphi\|^2/N$。
+
+\textbf{定理。} 存在 $k_0,c,C>0$，对所有充分大的 $N$ 及 $0<|k|\le k_0$，
+\paperequation{4.1}{\boxed{\displaystyle
+ \frac{\|\rho_k\psi\|^2}{N}\ge c|k|^4,\qquad
+ 0<E_H(k)\le C|k|^2,\qquad H=H_R\ \text{或}\ K_t .}}
+
+这里 $E_H(k)$ 是从 Laughlin 动量偏移 $k$ 的扇区内最低能量。常数可依赖 $R$、最短周期下界以及固定的相互作用，包含固定 $t$。这两个界一直适用到有限环面的第一个非零倒格点，无需预设小动量展开、热力学极限存在或两体 Laughlin 能隙有正下界。
+
+\href{https://doi.org/10.5281/zenodo.25756578}{Jo 的单模估计，式 (1)–(3)}~\cite{ref1}已证明 $E_H(k)\le C|k|$ 及 $E_H(k)d_{\rm L}(k)\le C'|k|^2$，其中 $d_{\rm L}$ 是同一动量下的 Laughlin 参考能量。我们沿用 Jo 的单模试探态、按动量排除零模的论证及能量分子估计，并直接证明试探态的范数下界。
+
+\href{https://arxiv.org/pdf/0906.1854\#page=4}{Haldane 的长波系数界}~\cite{ref3}和\href{https://arxiv.org/pdf/2304.14991\#page=5}{关于饱和条件的研究}~\cite{ref4}讨论了不可压缩流体的结构因子与黏滞系数。式 (4.1) 给出了在有限环面上对形状、离散动量和粒子数都一致的正下界，四次项系数的精确值仍未确定。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1 单粒子平移下的粒子对零点}{4.1 单粒子平移下的粒子对零点}}
+
+记 $a(x)$ 为点值场，$B_m(x)$ 为有序两粒子场在相对振子坐标 $u=(z_1-z_2)/\sqrt2$ 上的 $u^m/\sqrt{m!}$ 系数。写 $A=B_{R-2}$，$D=\int A^*A\,d\mu$。对 $\varphi$ 有
+\paperequation{}{a(x)^3\varphi=0,\qquad A(x)A(y)\varphi=0 \quad\text{对所有 }x,y .}
+
+逐项看 $\rho_k$，每一项只平移一个粒子。任取三个粒子，其中至少有两个未动，因而保留了这对粒子的 $R$ 阶零点。任意两对互不相交的粒子中至少有一对全未动，故该对第 $R-2$ 阶系数为零。固定其余粒子的坐标后，这些全纯恒等式也适用于两个中心重合的情形。因此 $\varphi$ 属于\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{粒子对估计中的 $\mathcal E_1$}，即使它不属于 $H_R$ 的零空间。由该处的正规序估计，
+\paperequation{4.2}{\int_X\|A(x)\varphi\|^2d\mu(x)\le C\|\varphi\|^2.}
+
+对原来的 Laughlin 态，在\hyperlink{sec-2}{原点处的粒子对估计}中取 $j=0$，得到
+\paperequation{4.3}{\int_X\|B_R(x)\psi\|^2d\mu(x)\ge c_0 N .}
+
+若要求每一对粒子的消失阶数再提高两阶，临界填充因子就会从 $1/R$ 降到 $1/(R+2)$。因此在当前填充下，仅这一条未受罚的粒子对通道就必须有与粒子数同阶的权重。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2 密度算符对两体通道的首阶贡献}{4.2 密度算符对两体通道的首阶贡献}}
+
+将 $k$ 写为复数 $k_x+i k_y$。在以下计算中，用 $\delta=-i k/\sqrt2$ 表示单粒子位移。在对称规范中，单粒子平移对全纯系数的作用为
+\paperequation{}{T_\delta f(z)=e^{z\bar\delta-|\delta|^2/2} f(z-\delta).}
+
+对物理倒格矢，该式保持扭角，$\rho_k=\sum_i T_\delta^{(i)}$。在粒子对的中心 $x$ 处作相对坐标展开，记 $p=x-\delta/2$，$\zeta=\delta/\sqrt2$。令 $G_p(u)$ 为 $\psi$ 在共同位置 $p$ 的有序两粒子场的相对全纯函数，带上共同中心的度量因子，满足
+\paperequation{}{G_p(u)=\sum_{m\ge R,\ m\equiv R\ (2)}
+    B_m(p)\psi\ \frac{u^m}{\sqrt{m!}} .}
+
+它是剩余粒子空间中的向量值函数。对 $A(x)\varphi$，平移旁观粒子的项全为零。平移第一个或第二个粒子时，归一化质心均移动 $\delta/\sqrt2$，相对振子移动 $\pm\zeta$。提取共同的质心相位 $e^{i\theta}$，其中 $\theta=\operatorname{Im}(x\bar\delta)$，得到
+\paperequation{}{A(x)\varphi=e^{i\theta-|\zeta|^2/2}\sqrt{(R-2)!}\,
+ [u^{R-2}]\left(e^{u\bar\zeta}G_p(u-\zeta)+
+                      e^{-u\bar\zeta}G_p(u+\zeta)\right).}
+
+这是覆盖平面上的局部等式，从 $x$ 到 $p$ 的平移无须保持扭角。直接将两个原变量写成 $x\pm u/\sqrt2$ 代入即可。
+
+从 $u^R$ 项到目标次数至少要用两个 $\zeta$，其余各项至少需要四次。故
+\paperequation{4.4}{A(x)\varphi=e^{i\theta}\sqrt{R(R-1)}\,\zeta^2 B_R(p)\psi+
+ O_{\|\cdot\|}(|k|^4).}
+
+这里的余项逐点对 $N$ 一致。事实上，在 $u$ 的任意固定圆盘上，$G_p(u)$ 的范数由两个点值湮灭的界再乘有界高斯因子控制，见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{局部场式 (7)}。在稍大的圆盘上应用 Cauchy 估计即可控制四阶余项。主项系数为 $2\binom R2\sqrt{(R-2)!/R!}$。
+
+对式 (4.4) 用 $L^2(d\mu)$ 的三角不等式。$x\mapsto p$ 保持测度，$\mu(X)=RN$，$|\zeta|=|k|/2$。由式 (4.3) 得
+\paperequation{}{\left(\int_X\|A(x)\varphi\|^2d\mu\right)^{1/2}
+ \ge (c_1|k|^2-C_1|k|^4)\sqrt N .}
+
+把 $k_0$ 取小，再用式 (4.2)，得到式 (4.1) 的第一部分。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.3 能量分子与正交性}{4.3 能量分子与正交性}}
+
+以下复述 \href{https://doi.org/10.5281/zenodo.25756578}{Jo 的单模估计}~\cite{ref1}所用的两个事实。对任一 $s$ 体接触通道，$\psi$ 中相应的 $s$ 粒子相对全纯函数的起始次数为 $D_s=R\binom{s}{2}$ 或更高。$\rho_k$ 中平移组外粒子的项对受罚通道没有贡献。平移组内一个粒子时，在分出共同质心平移之后，对相对函数施加一个参数为 $O(|k|)$ 的振子平移。因此投到次数 $d<D_s$ 的振幅至多为 $C|k|^{D_s-d}$。这与上面两体通道的计算相同。平移的指数乘子只能提升次数，靠自变量的移动才能降低次数。固定个数的点值场在紧盘上有一致界，故余项仍可按固定阶数估计。
+
+对 $H_R,K_t$ 的所有受罚通道都有 $D_s-d\ge3$。积分即得
+\paperequation{4.5}{\langle\varphi,H\varphi\rangle\le C N|k|^6.}
+
+另一方面，取约化的两条物理周期 $\ell_1,\ell_2$，令 $m_i=k\cdot\ell_i/(2\pi)$。用 $T_{-\ell_i/(\sqrt2 N)}$ 对所有粒子作磁拉回（把物理周期写成复数），$\rho_k$ 给出的相位偏移为 $e^{2\pi i m_i/N}$。因为 $|\ell_i|\le C L/a$，取 $k_0$ 足够小可使两个 $|m_i|/N$ 都小于 $1/2$，且至少一个 $m_i$ 非零。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E5\%92\%8C\%E7\%A2\%B0\%E6\%92\%9E\%E7\%B3\%BB\%E6\%95\%B0.md}{留数分类}表明，对 $H_R$ 的任一零模，其两个磁平移特征值与相应的 Laughlin 特征值各自至多相差一个符号。因而 $\varphi$ 所在扇区不含任何 $H_R$ 或 $K_t$ 零模。特别地，结构因子中无需另减基态期望。
+
+将式 (4.5) 除以式 (4.1) 中的范数平方下界，得到式 (4.1) 的第二部分。$\square$
+
+\textbf{推论。} 若物理最短周期记作 $a_{\rm phys}=\sqrt2 a$，取垂直于它的第一个非零倒格矢，$|k|=a_{\rm phys}/L$。对这两个模型，在全部动量扇区中取最小的严格正能量 $\Delta_N$，均有
+\paperequation{}{\Delta_N\le C(a_{\rm phys}/L)^2 .}
+
+固定形状时右边为 $O(N^{-1})$，固定有限周长时为 $O(N^{-2})$。当 $K_t$ 的原点上界更小时，可取两者较小值。\hyperlink{sec-2}{原点结论}还控制同一动量中多个正能级。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-5}{}
+\section*{\texorpdfstring{5. 局部剪切、正能态计数与热力学界}{5. 局部剪切、正能态计数与热力学界}}
+
+在每个小的非零倒格点处选取一个态，再加上原点估计所保证的正能级，在固定能窗内仍只保证得到随 $N$ 呈多项式增长的态数。这个限制来自构造方法，并未给出实际态数的上界。为了在固定正能量密度下获得与粒子数同阶的熵，我们在同一试探态中同时激发许多互不相交的区域，利用 $R-2$ 阶粒子对通道区分所得的态。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.1 谱计数与正则系综中的热力学界}{5.1 谱计数与正则系综中的热力学界}}
+
+沿用\hyperlink{sec-2}{动量原点处引入的环面模型}，仍取 $L=RN$，允许任意平坦酉扭转，最短周期满足 $a\ge a_0>0$。现在固定粒子数，对所有动量扇区合并计数。
+
+\textbf{定理 5.1。} 取 $H=H_R$ 或 $K_t$。所有迹、谱投影与态数均限于这 $N$ 个粒子的最低朗道能级。对足够大的 $N$，存在仅依赖固定模型和 $a_0$ 的正常数，使
+\paperequation{5.1}{\boxed{\displaystyle
+ \log\operatorname{rank}\mathbf1_{[0,E]}(H)\ \ge\ c\sqrt{NE},
+ \qquad C/N\le E\le c_0 N .}}
+
+两种模型都可把式 (5.1) 的窗口换成 $(0,E]$，即完全扣除真正的零能态，能量范围不变，正常数可以调整。
+
+令温度为 $T$，取玻尔兹曼常数为一。正则系综的自由能与熵满足
+\paperequation{5.2}{\boxed{\displaystyle
+ F_N(T)=-T\log\operatorname{Tr} e^{-H/T}\le-c_1 N T^2,
+ \qquad S_N(T)\ge c_1NT,\qquad C_1/N\le T\le T_0 .}}
+
+这给出自由能的单侧界。未证明低温主项恰好二次，也不能对该不等式连续求导来断言比热的幂次。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{可检测的剪切所需的能量}{可检测的剪切所需的能量}}
+
+从任一归一化 Laughlin 态 $\psi$ 出发。选 $m$ 个互不相交的区域，每个面积约为 $r^2$，$m$ 与 $N/r^2$ 同阶。每区可以独立决定是否施加弱剪切。施加剪切后，两体 $R-2$ 阶振幅在检测区内的均方根达到 $1/r$ 量级，因而振幅平方在该区的积分有与尺寸无关的正下界。再用二阶矩估计，可以给检测概率一个固定的正下界。各受罚通道的次数比相应的 Laughlin 消失阶数至少低三阶，因此振幅至多为 $C/r^2$。所有区域一起操作，能量代价至多为 $CN/r^4$。
+
+每种选择对应一个 $N$ 粒子态。每个区域各有一种测量，能以固定优势读出相应的比特。这些测量无需对易。可读出的信息量保证相应低能子空间的维数至少为 $\exp(cm)$。整个证明不使用 Laughlin 两体正隙或远距离关联的因子化。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.2 由投影后的标量势生成剪切}{5.2 由投影后的标量势生成剪切}}
+
+记 $P$ 为单粒子全纯投影，$u_n(p)$ 为以 $p$ 为中心的第 $n$ 个归一化 Taylor 泛函代表向量。取实函数 $f$，定义
+\paperequation{}{U_f=\exp(iP f P|_{\operatorname{Ran}P}),\qquad
+ \psi_f=\Gamma(U_f)\psi .}
+
+$\Gamma(U_f)$ 对所有粒子同时施加同一单粒子酉变换，保持范数、粒子数和磁边界条件。把作用于 $\psi_f$ 的场移回 $\psi$ 时，湮灭算符 $c(u)$ 中的向量变为 $U_f^*u$，这里 $c$ 对向量反线性。
+
+我们使用两类函数。它们的二阶导数一致为 $O(1/r)$，三阶导数为 $O(1/r^2)$。第一类的一阶导数一致有界。第二类只依赖沿长轴的坐标，允许一阶导数很大。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-thermodynamics/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BA\%8C\%E7\%BB\%B4\%E7\%BC\%93\%E5\%8F\%98\%E5\%8A\%BF\%E7\%9A\%84\%E5\%8D\%95\%E7\%B2\%92\%E5\%AD\%90\%E5\%89\%AA\%E5\%88\%87.md}{二维剪切引理}和\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-thermodynamics/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%BB\%86\%E9\%95\%BF\%E7\%8E\%AF\%E9\%9D\%A2\%E7\%9A\%84\%E5\%8D\%95\%E7\%B2\%92\%E5\%AD\%90\%E5\%89\%AA\%E5\%88\%87.md}{细长环面剪切引理}，两者都满足
+\paperequation{5.3}{\begin{aligned}
+ U_f^*u_n(p)&=e^{i\theta(p)}\left(\mathcal P D_{p'}(e_n-i T_{q_p}e_n)+R_n(p)\right),\\
+ \|R_n(p)\|_{L^1(d\mu)}&\le C_n/r^2,\qquad q_p(w)=\tfrac12D^2 f(p)[w,w].
+ \end{aligned}}
+
+$e_n(w)=w^n/\sqrt{n!}$ 是平面全纯振子态，$D$ 为磁平移，$\mathcal P$ 为带扭转的周期化，$T_{q_p}$ 是平面 Toeplitz 算符。纤维范数含高斯因子。$p\mapsto p'$ 为 $\dot p_s=i\partial_{\bar z} f(p_s)$ 的单位时间流，保持面积。相位和中心均与 $n$ 无关。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{5.2.1 玻色与费米统计下的逐项余项估计}{5.2.1 玻色与费米统计下的逐项余项估计}}
+
+将仅由湮灭算符作用于 Laughlin 态所得的态称为其后代，记作 $\xi$。在任一这样的态上，在同一点连续湮灭两个粒子所得的向量都为零。因此无论取玻色统计还是费米统计，点值场满足 $\|c(u_0(p))\xi\|\le C\|\xi\|$。由点值的恒等分解，对最低朗道能级中的任一轨道 $v$，
+\paperequation{5.4}{\|c(v)\xi\|\le C\|v\|_{L^1(d\mu)}\|\xi\| .}
+
+固定阶的 $u_n(p)$ 有一致的 $L^1$ 界，这是周期化高斯展开的直接结果。每次湮灭后所得的态仍满足式 (5.4)。故任何固定长度的乘积只要含式 (5.3) 的一个余项，且其余因子均为固定阶的有界项或其他余项，作用在 $\psi$ 上所得向量的范数就至多为 $C/r^2$。这个推导没有把玻色湮灭算符当作全空间上的有界算符。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{5.2.2 一阶修正中的相对次数}{5.2.2 一阶修正中的相对次数}}
+
+记 $C_{s,d,\gamma}(p)$ 为有序 $s$ 粒子场在 $p$ 处沿相对次数 $d$、单位多项式方向 $\gamma$ 的系数，质心振子取真空态。记 $\widehat C$ 为经 $\Gamma(U_f)$ 拉回的算符。其行向量由固定阶 $u_n(p)$ 的张量积线性组合构成。将式 (5.3) 代入每个张量因子，先保留零阶和一阶。除去整体相位，平面相对测试向量 $v$ 变成
+\paperequation{}{v-i\sum_{i=1}^s T_{q_p}^{(i)}v .}
+
+这一有限多项式恒等式在周期化之前就成立，不要求环面轨道正交。用 $Z$ 表示乘以振子变量，
+\paperequation{}{T_{q_p}=\tfrac12 f_{zz}(p) Z^2+
+ f_{z\bar z}(p)(Z\partial+1)+
+ \tfrac12 f_{\bar z\bar z}(p)\partial^2 .}
+
+从单粒子坐标到质心与相对坐标的变换是实正交的，因而二次项之和在新坐标下保持原来的形式。于是相对次数至多增加二。Laughlin 态 $\psi$ 的相对次数至少为 $D_s$，即使对质心坐标再作任意固定阶的求导，这一下界也保持不变。所有由湮灭算符生成的后代也有这一性质。故对 $d\le D_s-3$，零阶和一阶均消失。其余各项都含有至少两个一阶修正或至少一个余项。由式 (5.4) 得
+\paperequation{}{\|\widehat C_{s,d,\gamma}(p)\psi\|\le C/r^2 .}
+
+$H_R$ 与 $K_t$ 的受罚次数全部在此范围内，因而
+\paperequation{5.5}{\langle\psi_f,H\psi_f\rangle\le C N/r^4 .}
+
+对粒子对通道 $A=B_{R-2}$，相对次数与 $R$ 仅相差二。将 $e_{R-2}$ 乘以相对坐标的平方就得到 $\sqrt{R(R-1)}e_R$。用湮灭算符的反线性得
+\paperequation{5.6}{\widehat A(p)\xi=
+ e^{-2i\theta(p)}\,\frac{i\sqrt{R(R-1)}}2
+ f_{\bar z\bar z}(p)\, B_R(p')\xi+\mathcal E_p\xi,\qquad
+ \|\mathcal E_p\xi\|\le C r^{-2}\|\xi\| .}
+
+式 (5.6) 对每个上述后代 $\xi$ 成立，$\widehat A(q)\psi$ 本身也是这样的后代。因此
+\paperequation{5.7}{\|\widehat A(p)\psi\|\le C/r,\qquad
+ \|\widehat A(p)\widehat A(q)\psi\|\le C/r^2 .}
+
+这两条估计将分别用于控制局部粒子对测量的一阶矩和二阶矩。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.3 宽环面与细长环面上的检测区}{5.3 宽环面与细长环面上的检测区}}
+
+用函数 $b(p)=\|B_R(p)\psi\|^2$ 表示粒子对通道的强度，以区别于整数 $b=2(t+1)$。在\hyperlink{sec-2}{原点处的粒子对估计}中取 $j=0$，再用点值场估计，得到
+\paperequation{5.8}{0\le b(p)\le C,\qquad \int_X b(p)d\mu(p)\ge c N.}
+
+取 $r_*\le r\le c_*\sqrt N$，$r_*$ 充分大，$c_*>0$ 充分小。下面选出 $m\ge cN/r^2$ 个检测区 $D_i$，面积与 $r^2$ 同阶，另有支撑两两不交的实函数 $f_i$。指定任意比特串 $\sigma\in\{0,1\}^m$，令
+\paperequation{}{f=\sum_i\sigma_i f_i .}
+
+称 $\sigma_i=0$ 的区域为关闭区，$\sigma_i=1$ 的区域为开启区。在每个关闭区 $D_i$ 上有 $f=0$。在每个开启区 $D_i$ 上，要求同时满足
+\paperequation{5.9}{|f_{\bar z\bar z}|=1/r,\qquad
+ \int_{D_i} b(p')d\mu(p)\ge c r^2 .}
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{5.3.1 短周期 $a\ge8r$ 时}{5.3.1 短周期 a\ensuremath{\ge}8r 时}}
+
+对所有中心 $z_0$ 考察内盘 $B(z_0,r/2)$ 中 $b$ 的积分。按中心平均，由式 (5.8) 其均值至少为 $c r^2$，且每个值至多为 $C r^2$。所以有固定正比例的中心满足积分下界，常数可减半。在这些中心中选取一个极大点集，使任意两点的距离至少为 $4r$。其半径 $4r$ 的盘覆盖全部合格中心，故个数至少为 $cN/r^2$。
+
+检测区取 $D_i=B(z_i,r)$。用 $w=z-z_i$ 表示局部坐标，取一个固定光滑截断 $\chi$，在单位盘内等于一，支撑在半径二以内。令
+\paperequation{}{f_i(z)=\frac{\operatorname{Re}(w^2)}r\,\chi(w/r).}
+
+支撑两两不交，所有比特串都满足二维剪切引理。流在单位时间内的位移至多为固定常数，故每个 $D_i$ 的像包含同心半径 $r/2$ 的盘。由保面积性和内盘选择，式 (5.9) 成立。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{5.3.2 短周期 $a<8r$ 时}{5.3.2 短周期 a<8r 时}}
+
+旋转后以 $a$ 和 $\beta+i h$ 为基周期，$a h=\pi RN$。取纵向坐标 $y=\operatorname{Im}z$ 模 $h$，令 $w=r^2/a>r/8$。取 $c_*$ 足够小，使 $8w<h$。检测区改为绕短周期一整圈、纵向满足 $|y-y_i|<w$ 的条带。每个条带在 $d\mu$ 下的测度为 $2r^2/\pi$。利用式 (5.8) 对条带积分按 $y_i$ 取平均，再从符合条件的中心中选出纵向距离至少为 $4w$ 的极大点集，如前即得至少 $cN/r^2$ 个检测区，每区的 $b$ 积分至少为 $c r^2$。
+
+用实轴上的同类截断 $\chi$，取
+\paperequation{}{f_i(z)=2(y-y_i)^2\chi((y-y_i)/w)/r .}
+
+支撑区域内用 $y-y_i$ 最短的提升。二阶导数为 $O(1/r)$，三阶为 $O(1/(rw))=O(1/r^2)$。虽然一阶导数可很大，但此时流只改变横向坐标，各整圈条带保持不变。细长环面剪切引理适用，且 $|f_{\bar z\bar z}|=1/r$ 在开启的检测区内成立。由此式 (5.9) 同样成立。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.4 单个区域内信号的概率下界}{5.4 单个区域内信号的概率下界}}
+
+在每个区域定义如下正算符
+\paperequation{}{X_i=\int_{D_i} A(p)^*A(p)d\mu(p) .}
+
+它是将粒子对的共同位置限制在检测区内的两体接触项。记 $\langle\cdot\rangle_\sigma$ 为态 $\psi_f$ 上的期望。若 $\sigma_i=0$，由式 (5.6) 仅剩余项。若 $\sigma_i=1$，由式 (5.6)、(5.9) 在 $L^2(D_i)$ 中用三角不等式，主项范数至少为正常数，余项范数至多为 $C/r$。所以 $r_*$ 足够大后有
+\paperequation{5.10}{\langle X_i\rangle_\sigma\le C/r^2\quad(\sigma_i=0),\qquad
+ \langle X_i\rangle_\sigma\ge c_2>0\quad(\sigma_i=1).}
+
+两者均对其他位的一切选择一致。
+
+二阶矩也有一致上界。按产生算符在前的次序展开 $X_i^2$。不含收缩的项给出
+\paperequation{}{\int_{D_i^2}\|A(q)A(p)\psi_f\|^2d\mu(p)d\mu(q)
+ \le C\mu(D_i)^2/r^4\le C ,}
+
+其中用了式 (5.7)。剩下的项是
+\paperequation{}{\int_{D_i^2}\langle A(p)\psi_f,[A(p),A(q)^*]A(q)\psi_f\rangle\,
+ d\mu(p)d\mu(q).}
+
+由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{局部场收缩公式}第 2、3 节，每一项包含一个或两个受
+$C G(p-q)=C\sum_{\lambda\in\Lambda} e^{-|p-q+\lambda|^2/4}$
+控制的收缩核，余下至多各有一个固定阶湮灭算符作用在两侧。把这些算符也拉回 $\psi$。由式 (5.3)、(5.4) 它们作用在 $\widehat A(p)\psi$ 等后代上的代价至多为固定倍数。
+
+由式 (5.7)，被积式的模至多为 $C G(p-q)/r^2$，这里还用了 $\sup G\le C(a_0)$。核 $G$ 的积分为四，故收缩部分至多为 $C\mu(D_i)/r^2\le C$。合起来有 $\langle X_i^2\rangle_\sigma\le C_2$。
+
+取二值测量 $M_i=\mathbf1_{[c_2/2,\infty)}(X_i)$。若 $\sigma_i=1$，由 Cauchy–Schwarz，
+\paperequation{}{c_2\le\langle X_i\rangle_\sigma
+ \le c_2/2+\sqrt{C_2\langle M_i\rangle_\sigma}.}
+
+故 $\langle M_i\rangle_\sigma\ge p_*=c_2^2/(4C_2)>0$。若 $\sigma_i=0$，由 Markov 不等式，$\langle M_i\rangle_\sigma\le 2C/(c_2 r^2)\le p_*/2$，最后只需再增大固定的 $r_*$。这样得到与 $N,r$ 无关的测量优势。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.5 熵、态数与自由能}{5.5 熵、态数与自由能}}
+
+对全部比特串取均匀混合，得到 $\bar\omega$。将检测投影 $M_i$ 作为\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-thermodynamics/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%80\%90\%E4\%BD\%8D\%E6\%B5\%8B\%E9\%87\%8F\%E4\%B8\%8E\%E6\%80\%81\%E6\%95\%B0\%E4\%B8\%8B\%E7\%95\%8C.md}{逐位测量引理}中的效应，取 $p=p_*$，结合式 (5.5)，有
+\paperequation{}{\begin{aligned}
+ \operatorname{Tr}(H\bar\omega)&\le C N/r^4,\qquad
+ S(\bar\omega)\ge p_*^2m/8\ge c' N/r^2,\\
+ \log\operatorname{rank}\mathbf1_{[0,C'N/r^4]}(H)&\ge p_*^2m/32\ge c'' N/r^2 .
+ \end{aligned}}
+
+这两个下界所需的步骤有所不同。记每个试探态的能量期望上界为 $E_0=CN/r^4$。对每个均匀分布的比特，猜对的概率至少为 $1/2+p_*/4$。固定此前各位的取值，对下一位所对应的两个条件混合态应用 Holevo 界，再对所有前缀求平均并对各位求和，得到 $S(\bar\omega)\ge 2m(p_*/4)^2$。论证中每次只使用一个测量，无须对整个比特串作联合测量。
+
+估计谱投影的秩还需将每个试探态投影到能量不高于 $E_{\rm cut}=64E_0/p_*^2$ 的子空间，并将所得向量归一化。投影损失的概率至多为 $E_0/E_{\rm cut}$。新旧纯态之间的迹距离至多为 $\sqrt{E_0/E_{\rm cut}}=p_*/8$，因而平均猜对概率仍比随机猜测至少高 $p_*/8$。对投影后的系综再次应用上述熵估计，此时熵的上界为谱投影的秩的对数，即得第二个不等式。取 $r=(C'N/E)^{1/4}$，由 $r_*\le r\le c_*\sqrt N$ 即得式 (5.1) 的能量范围。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{排除全部零模}{排除全部零模}}
+
+在这个能量范围的下端，直接从谱投影的秩下界中减去零空间的维数，可能使整个估计失效。为此我们采用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-thermodynamics/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{磁平移差分}。取约化周期 $a$ 和 $\ell=\beta+ih$，令 $U$ 将所有粒子共同磁平移 $\ell/N$，记它在 Laughlin 空间上的特征值为 $\lambda$。根据前述动量分类，$U$ 在 $\ker H_R$ 上的特征值只可能为 $\pm\lambda$。取偶数 $j$ 使 $|j-N/2|\le1$，则 $V=\lambda^{-j}U^j$ 在两个模型的零空间上都等于恒等算符，并与两个哈密顿量对易。
+
+由于 $ah=\pi RN$，且 $a\le C_R\sqrt N$，缩小 $c_*$ 就能使每个支撑区域的纵向半宽小于 $h/32$。圆盘和条带的这一半宽分别为 $2r$ 和 $2r^2/a$。把纵向周期等分为四段，只保留中心数最多的一段中的区域。把任一保留的检测区沿纵向平移 $\pm jh/N$ 后，它就与所有保留的支撑区域不相交。固定其中一个区域始终开启。进一步缩小 $c_*$ 后，仍有至少 $cN/r^2$ 个比特可以自由选择。
+
+记 $\phi_\sigma=\psi_f$，则差分态 $v_\sigma=(I-V)\phi_\sigma$ 与 $\ker H_R$ 正交，因而也与 $\ker K_t$ 正交。由磁平移协变性和关闭区的估计，$\|M_iV\phi_\sigma\|\le C/r$。因此，对开启区有 $\|M_i v_\sigma\|\ge\sqrt{p_*}-C/r$，对关闭区有 $\|M_i v_\sigma\|\le 2C/r$。取充分大的 $r_*$，始终开启的区域就保证 $\sqrt{p_*}/2\le\|v_\sigma\|\le2$。归一化后，各测量仍有固定的判别优势。由于 $V$ 与 $H$ 对易，$\|H^{1/2}v_\sigma\|^2\le4\|H^{1/2}\phi_\sigma\|^2\le CN/r^4$。把测量效应压缩到 $(\ker H)^\perp$ 上，在这个子空间中重复计数论证，就证明了式 (5.1) 对能窗 $(0,E]$ 同样成立。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{正则自由能与熵}{正则自由能与熵}}
+
+最后，按 Gibbs 变分原理，
+\paperequation{}{F_N(T)\le C N/r^4-c'T N/r^2 .}
+
+取 $r^2=2C/(c'T)$，在式 (5.2) 所列温区内可保证 $r$ 在允许范围，得到所需的自由能界。热态能量非负，$TS_N(T)=\langle H\rangle_T-F_N(T)\ge-F_N(T)$。定理得证。$\square$
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-6}{}
+\section*{\texorpdfstring{6. 结论}{6. 结论}}
+
+利用粒子对通道与受罚接触通道对微扰响应的阶数差异，我们得到两类能谱估计。对 $2(t+1)$ 体变形，Laughlin 动量扇区内每个固定序号的正能级都有 $N^{-t}$ 阶的上界。若最短周期趋于无穷，且 Laughlin 能隙有统一正下界，则在留数层数固定、已扣除零模的试探空间内，这一幂次不能改进。全扇区正谱下端的相应下界仍待确定。小非零动量处的二次上界也适用于未变形的母哈密顿量。
+
+在全部动量扇区中计入简并度，对固定的小正能量密度 $e=E/N$，能量不超过 $E$ 的严格正能态数的对数至少为 $cN\sqrt e$。在给定的有限尺寸温区内，同一剪切构造给出 $F_N(T)/N\le-c_1T^2$ 和 $S_N(T)/N\ge c_1T$。确定低温主项还需要反向估计。这些不等式也未确定精确色散关系或比热幂次。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Myunglae Jo, \emph{Neutral Gap Closure for the Haffnian Parent and Its Four-Body Deformation}, \href{https://doi.org/10.5281/zenodo.25756578}{doi:10.5281/zenodo.25756578} (2026).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/11-Gaps-and-compression/paper.zh-CN.md\#sec-4}{\emph{闭曲面最低朗道能级中的 Moore–Read 谱隙与压缩能}}, 数学物理手稿集，主文 11 (2026).
+
+\bibitem{ref3}
+F. D. M. Haldane, \emph{"Hall viscosity" and intrinsic metric of incompressible fractional Hall fluids}, \href{https://arxiv.org/pdf/0906.1854\#page=4}{arXiv:0906.1854} (2009).
+
+\bibitem{ref4}
+Prashant Kumar, F. D. M. Haldane, \emph{A numerical study of bounds in the correlations of fractional quantum Hall states}, \href{https://arxiv.org/pdf/2304.14991\#page=5}{arXiv:2304.14991} (2023).
+\end{thebibliography}
+\end{document}

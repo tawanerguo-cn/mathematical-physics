@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build standalone REVTeX sources and PDFs from the repository catalogues.
+"""Build standalone REVTeX sources and PDFs from the repository catalogue.
 
 Run in the repository root with Python 3.10+, Pandoc 3 and TeX Live or MiKTeX.
     python tools/build_papers.py --language all --jobs 4
-    python tools/build_papers.py --language en --paper 001-01 --paper 022-03
-    python tools/build_papers.py --language en --topic 007 --only-existing
+    python tools/build_papers.py --language en --paper 01 --paper 17
+    python tools/build_papers.py --language en --paper 04
 Use --output DIR to stage under DIR/preprints instead of beside the sources.
 English uses pdfLaTeX. Chinese uses XeLaTeX, xeCJK and Fandol. Both need
 REVTeX 4.2, Latin Modern, AMS, mathrsfs, esint, array, enumitem, graphicx,
@@ -65,12 +65,23 @@ PREAMBLE = r"""% !TeX program = @ENGINE@
    \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
    \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
  \else\usebox{\paperbox}\fi}
+% Keep a full em before every number. Center the equation on the text
+% block unless that would crowd the tag. In that case shift it just far
+% enough to the left, before considering any change of scale.
+\newsavebox{\papertag}
+\newdimen\papertagspace
+\newdimen\papershift
 \newcommand{\paperequation}[2]{%
  \[\sbox{\paperbox}{$\displaystyle #2$}%
- \paperwidthlimit=\linewidth
- \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
- \hbox to \linewidth{\hss\fitpaperbox\hss
- \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+ \sbox{\papertag}{\if\relax\detokenize{#1}\relax\else\normalfont(#1)\fi}%
+ \papertagspace=\wd\papertag
+ \ifdim\papertagspace>0pt\advance\papertagspace by 1em\fi
+ \paperwidthlimit=\dimexpr\linewidth-\papertagspace\relax
+ \papershift=\dimexpr\wd\paperbox+2\papertagspace-\linewidth\relax
+ \ifdim\papershift<0pt\papershift=0pt\fi
+ \ifdim\papershift>\papertagspace\papershift=\papertagspace\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hskip\papershift\hss
+ \llap{\usebox{\papertag}}}\]}
 \newcommand{\papertable}[1]{%
  \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
  \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
@@ -203,7 +214,10 @@ class Paper:
                 result.append(r"{\small\ttfamily " + code + "}")
             elif kind == "Link":
                 target = value[2][0]
-                link = r"\href{" + href(self.path, target) + "}{" + self.inline(value[1]) + "}"
+                if re.fullmatch(r"#sec-\d+", target):
+                    link = r"\hyperlink{" + target[1:] + "}{" + self.inline(value[1]) + "}"
+                else:
+                    link = r"\href{" + href(self.path, target) + "}{" + self.inline(value[1]) + "}"
                 result.append(link)
             else:
                 raise ValueError(f"Unsupported inline: {node}")
@@ -216,16 +230,16 @@ class Paper:
         formats = ["r" if c[0]["t"] == "AlignRight" else "l" for c in columns]
         # Paragraph columns allow long descriptions and math to share a page.
         mixed = {
-            ("001", 3): [0.224, 0.335, 0.38],
-            ("019", 4): [0.203, 0.276, 0.237, 0.214],
-            ("020", 6): [0.177, 0.125, 0.261, 0.134, 0.098, 0.104],
-            ("021", 3): [0.228, 0.396, 0.323],
-            ("022", 3): [0.379, 0.235, 0.333],
+            ("01", 3): [0.224, 0.335, 0.38],
+            ("15", 4): [0.203, 0.276, 0.237, 0.214],
+            ("16", 6): [0.177, 0.125, 0.261, 0.134, 0.098, 0.104],
+            ("16", 3): [0.228, 0.396, 0.323],
+            ("17", 3): [0.379, 0.235, 0.333],
         }.get((self.topic, len(columns)))
         if self.language == "en":
-            if self.topic == "004" and len(columns) == 4:
+            if self.topic == "02" and len(columns) == 4:
                 mixed = [0.201, 0.173, 0.295, 0.257]
-            if self.topic == "014" and len(columns) == 5 and self.key == "014-01":
+            if self.topic == "12" and len(columns) == 5:
                 mixed = [0.141, 0.291, 0.138, 0.142, 0.213]
         if mixed:
             formats = [r">{\raggedright\arraybackslash}p{" + str(w) + r"\linewidth}" for w in mixed]
@@ -258,7 +272,13 @@ class Paper:
                 if level == 3 and not self.has_sections:
                     level = 2
                 command = {2: "section", 3: "subsection", 4: "subsubsection"}[level]
-                result.append(r"\Needspace{4\baselineskip}" + "\n" +
+                anchor = ""
+                if level == 2:
+                    m = re.match(r"(\d+)\.", text)
+                    if not m:
+                        raise ValueError(f"Section number missing: {text[:100]}")
+                    anchor = r"\hypertarget{sec-" + m[1] + r"}{}" + "\n"
+                result.append(r"\Needspace{4\baselineskip}" + "\n" + anchor +
                               "\\" + command + r"*{\texorpdfstring{" + text + "}{" + label + "}}")
             elif kind in ("OrderedList", "BulletList"):
                 if kind == "OrderedList":
@@ -285,26 +305,16 @@ class Paper:
     def log_name(self):
         return f"{self.language}-{self.key}"
 
-    def front_matter_spacing(self):
-        # A small adjustment to display spacing keeps the final references
-        # together in these manuscripts. Body type and margins stay unchanged.
-        compact = {
-            "en-006-04", "en-007-09", "en-007-14", "en-019-01",
-            "zh-007-13", "zh-008-02", "zh-009-07", "zh-017-01", "zh-018-01",
-        }
-        if self.log_name not in compact:
-            return ""
-        leading = {"en-006-04": "0.985", "en-019-01": "0.975", "zh-009-07": "1.13"}
-        spacing = (r"\linespread{" + leading[self.log_name] + r"}\selectfont" + "\n"
-                   if self.log_name in leading else "")
-        return (spacing + r"\addtolength{\abovedisplayskip}{-1.5pt}" + "\n" +
-                r"\addtolength{\belowdisplayskip}{-1.5pt}" + "\n" +
-                r"\addtolength{\belowdisplayshortskip}{-1pt}" + "\n\n")
-
     def render(self, text):
         if "$" not in text:
             text = re.sub(r"\\\((.*?)\\\)", lambda m: "$" + m[1] + "$", text)
             text = re.sub(r"(?<!\\)\\\[([\s\S]*?)\\\]", lambda m: "$$" + m[1] + "$$", text)
+        text = re.sub(r'^<a name="sec-\d+"></a>\s*', "", text, flags=re.M)
+        marker = "**Abstract.** " if self.language == "en" else "**摘要**　"
+        abstract = marker + self.abstract
+        if abstract not in text:
+            raise ValueError("The source abstract differs from the catalogue")
+        text = text.replace(abstract, "", 1)
         blocks = markdown(text)
         if not blocks or blocks[0]["t"] != "Header" or blocks[0]["c"][0] != 1:
             raise ValueError("Expected a top-level title at the start")
@@ -325,14 +335,14 @@ class Paper:
         if [" ".join(m.split()) for m in expected] != [" ".join(m.split()) for m in self.maths]:
             raise ValueError("Pandoc changed or omitted a math expression")
         header = (PREAMBLE.replace("@ENGINE@", self.engine)
-                  .replace("@JOURNAL@", "prd" if self.topic == "022" else "prb")
+                  .replace("@JOURNAL@", "prd" if self.topic == "17" else "prb")
                   .replace("@FONTS@", EN_FONT if self.language == "en" else ZH_FONT)
                   .replace("@TITLE@", title))
         url = href(self.path, self.path.name)
         front = (r"\title{\texorpdfstring{\balancedtitle{\href{" + url + "}{" + body_title + "}}}{" + title + "}}\n"
                  + r"\begin{abstract}" + "\n" + summary + "\n" + r"\end{abstract}" + "\n"
                  + r"\maketitle" + "\n" + r"\thispagestyle{plain}" + "\n\n"
-                 + self.front_matter_spacing())
+                 + "")
         # A blank paragraph before a standalone display adds an unwanted line.
         body = re.sub(r"(?<=\S)\n\n(?=\\paperequation)", "\n", body)
         if self.language == "en":
@@ -387,13 +397,11 @@ def build(paper, options, engines):
 
 
 def add_selection(parser):
-    parser.add_argument("--language", choices=["zh", "en", "all"], default="zh")
-    parser.add_argument("--topic", action="append", help="Three-digit topic, repeatable")
-    parser.add_argument("--paper", action="append", help="ID such as 001-01 or Markdown filename, repeatable")
+    parser.add_argument("--language", choices=["zh", "en", "all"], default="en")
+    parser.add_argument("--paper", action="append", help="Paper number, e.g. 01 (repeatable)")
     parser.add_argument("--root", type=Path, default=Path.cwd(), help="Repository root")
     parser.add_argument("--output", type=Path, help="Output tree, defaults to repository root")
     parser.add_argument("--work", type=Path, help="Keep TeX and logs in this folder")
-    parser.add_argument("--only-existing", action="store_true", help="Skip manuscripts not yet available")
 
 
 def selected_papers(args):
@@ -404,39 +412,24 @@ def selected_papers(args):
         args.work.mkdir(parents=True, exist_ok=True)
     papers, destinations = [], set()
     missing = set(args.paper or [])
-    languages = ("zh", "en") if args.language == "all" else (args.language,)
-    for language in languages:
-        name = "catalogue.en.json" if language == "en" else "catalogue.json"
-        catalogue = json.loads((args.root / "preprints" / name).read_text(encoding="utf-8-sig"))
+    catalogue = json.loads((args.root / "preprints/catalogue.json").read_text(encoding="utf-8"))
+    for language in (("en", "zh") if args.language == "all" else (args.language,)):
         for topic in catalogue:
-            code = topic["id"]
-            if args.topic and code not in args.topic:
+            key = topic["id"]
+            if args.paper and key not in args.paper:
                 continue
-            for ix, item in enumerate(topic["papers"], 1):
-                stem = Path(item["file"]).stem
-                number = int(stem) if language == "en" and stem.isdigit() else ix
-                key = f"{code}-{number:02d}"
-                selectors = {key, item["file"]}
-                if args.paper and selectors.isdisjoint(args.paper):
-                    continue
-                missing.difference_update(selectors)
-                path = Path(topic["path"]) / item["file"]
-                if path.is_absolute() or ".." in path.parts or path.suffix != ".md":
-                    raise ValueError(f"Invalid manuscript path: {path}")
-                if args.only_existing and not (args.root / path).is_file():
-                    print(f"Skipped missing {language}-{key}: {path}", file=sys.stderr)
-                    continue
-                pdf = Path(item.get("pdf", str(Path(item["file"]).with_suffix(".pdf"))))
-                if not pdf.parts or pdf.parts[0] != "preprints":
-                    pdf = Path(topic["path"]) / pdf
-                if pdf.is_absolute() or ".." in pdf.parts or pdf.suffix != ".pdf" or pdf in destinations:
-                    raise ValueError(f"Invalid or duplicate PDF path: {pdf}")
-                destinations.add(pdf)
-                papers.append(Paper(code, path, pdf, language, key, item["abstract"]))
-    if missing:
-        raise ValueError("Unknown paper(s): " + ", ".join(sorted(missing)))
-    if not papers:
-        raise ValueError("No matching manuscripts")
+            missing.discard(key)
+            item = topic[language]
+            path = Path(topic["path"]) / item["file"]
+            pdf = Path(topic["path"]) / item["pdf"]
+            if path.is_absolute() or ".." in path.parts or path.suffix != ".md":
+                raise ValueError(f"Invalid manuscript path: {path}")
+            if pdf.is_absolute() or ".." in pdf.parts or pdf.suffix != ".pdf" or pdf in destinations:
+                raise ValueError(f"Invalid or duplicate PDF path: {pdf}")
+            destinations.add(pdf)
+            papers.append(Paper(key, path, pdf, language, key, item["abstract"]))
+    if missing or not papers:
+        raise ValueError("Invalid paper selection " + str(sorted(missing)))
     return papers
 
 

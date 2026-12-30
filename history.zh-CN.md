@@ -1,27 +1,33 @@
-# 版本记录
+# 版本沿革
 
-[English](history.md) · [首页](README.zh-CN.md) · [手稿目录](CONTENTS.zh-CN.md)
+[首页](README.zh-CN.md) · [目录](CONTENTS.zh-CN.md) · [English](history.md)
 
-## 2026-12-30　数学物理手稿集首版
+## 合订版，2026 年 12 月 30 日
 
-中英文版共用同一套专题号和篇号。68 份主文各有两种语言的全文、摘要、PDF 和独立 TeX 文件。共计 136 份 PDF，均采用 REVTeX 4.2 单栏格式。
+[本版](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/papers-v2)按物理问题编为 17 篇中英文手稿。同一论证中的模型定义、引理、主定理、推广和数值核对共同构成一篇文章。第 01 篇第 7 节还纳入了原放在附证中的多尺度证明。新公式号的第一部分为所在节号，例如 (5.3) 表示第 5 节的第 3 式。
 
-首次合并量子多体和能量关联两个方向。专题编号用于定位材料，版本由 Git 提交号标识。
+[第一版](https://github.com/tawanerguo-cn/mathematical-physics/tree/manuscripts-2026-12-30)按推导阶段形成 22 个专题下的 68 份文稿。[第一版 PDF 和 TeX](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/manuscripts-2026-12-30)及旧版引文均可追溯。对照表按本版正文顺序排列，每个旧编号指向新稿中的对应节。引言、结论和若干证明已重写，故两版公式号不能直接互换。
 
-- [001–005　自旋链与纠缠](CONTENTS.zh-CN.md#spin-chains)收录 9 篇主文，包括形变链的谱隙、临界慢模和等谱链的纠缠差异。
-- [006–009　平带、磁性与超导](CONTENTS.zh-CN.md#electrons)收录 34 篇主文，涉及投影平带模型、量子霍尔铁磁体、近乎平带的 Hubbard 模型与三带 Lieb 格子。
-- [010–021　分数量子霍尔效应](CONTENTS.zh-CN.md#quantum-hall)收录 22 篇主文，研究闭曲面上的能隙、零模、输运、压缩能、纠缠与低温行为。球面正隙的外部证明和用于曲面推广的平面证书均注明了原作者。
-- [022　微扰量子色动力学](CONTENTS.zh-CN.md#qcd)收录 EEC 的 3 份主文及原项目的全部 12,508 个跟踪文件。[导入提交](https://github.com/tawanerguo-cn/mathematical-physics/commit/b789f86)保留原提交历史。原 v20 的 30 个数据分卷在本仓库以 [eec-v20](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20) 发布。
+| 本版 | 旧编号对应的新稿章节 |
+| --- | --- |
+| [01](preprints/01-Path-chain-spectra/paper.zh-CN.pdf) | [001.01](preprints/01-Path-chain-spectra/paper.zh-CN.md#sec-2) · [001.02](preprints/01-Path-chain-spectra/paper.zh-CN.md#sec-3) · [002.01](preprints/01-Path-chain-spectra/paper.zh-CN.md#sec-4) · [002.02](preprints/01-Path-chain-spectra/paper.zh-CN.md#sec-5) · [003.01](preprints/01-Path-chain-spectra/paper.zh-CN.md#sec-6) · [多尺度附证](preprints/01-Path-chain-spectra/paper.zh-CN.md#sec-7) · [003.02](preprints/01-Path-chain-spectra/paper.zh-CN.md#sec-8) |
+| [02](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.pdf) | [004.01](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.md#sec-2) · [004.02](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.md#sec-3) · [005.01](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.md#sec-4) |
+| [03](preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.pdf) | [006.01](preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.md#sec-2) · [006.02](preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.md#sec-3) · [006.03](preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.md#sec-4) · [006.04](preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.md#sec-5) |
+| [04](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.pdf) | [007.01](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.md#sec-2) · [007.02](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.md#sec-3) · [007.03](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.md#sec-4) · [007.04](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.md#sec-5) · [007.05](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.md#sec-6) · [007.06](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.md#sec-7) |
+| [05](preprints/05-Skyrmion-binding/paper.zh-CN.pdf) | [007.07](preprints/05-Skyrmion-binding/paper.zh-CN.md#sec-2) · [007.08](preprints/05-Skyrmion-binding/paper.zh-CN.md#sec-3) · [007.09](preprints/05-Skyrmion-binding/paper.zh-CN.md#sec-4) · [007.10](preprints/05-Skyrmion-binding/paper.zh-CN.md#sec-5) · [007.11](preprints/05-Skyrmion-binding/paper.zh-CN.md#sec-6) |
+| [06](preprints/06-Weak-field-textures/paper.zh-CN.pdf) | [007.12](preprints/06-Weak-field-textures/paper.zh-CN.md#sec-2) · [007.13](preprints/06-Weak-field-textures/paper.zh-CN.md#sec-3) · [007.16](preprints/06-Weak-field-textures/paper.zh-CN.md#sec-4) · [007.17](preprints/06-Weak-field-textures/paper.zh-CN.md#sec-5) · [007.18](preprints/06-Weak-field-textures/paper.zh-CN.md#sec-6) · [007.14](preprints/06-Weak-field-textures/paper.zh-CN.md#sec-7) · [007.15](preprints/06-Weak-field-textures/paper.zh-CN.md#sec-8) |
+| [07](preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.pdf) | [008.01](preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.md#sec-2) · [008.02](preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.md#sec-3) · [008.03](preprints/07-Nearly-flat-band-ferromagnetism/paper.zh-CN.md#sec-4) |
+| [08](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.pdf) | [009.01](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.md#sec-2) · [009.02](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.md#sec-3) · [009.03](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.md#sec-4) · [009.04](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.md#sec-5) |
+| [09](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.pdf) | [009.05](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.md#sec-2) · [009.06](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.md#sec-3) · [009.09](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.md#sec-4) |
+| [10](preprints/10-Single-electron-spectrum/paper.zh-CN.pdf) | [009.07](preprints/10-Single-electron-spectrum/paper.zh-CN.md#sec-2) · [009.08](preprints/10-Single-electron-spectrum/paper.zh-CN.md#sec-3) |
+| [11](preprints/11-Gaps-and-compression/paper.zh-CN.pdf) | [010.01](preprints/11-Gaps-and-compression/paper.zh-CN.md#sec-2) · [015.01](preprints/11-Gaps-and-compression/paper.zh-CN.md#sec-3) · [016.01](preprints/11-Gaps-and-compression/paper.zh-CN.md#sec-4) |
+| [12](preprints/12-Zero-modes-and-transport/paper.zh-CN.pdf) | [011.01](preprints/12-Zero-modes-and-transport/paper.zh-CN.md#sec-2) · [011.02](preprints/12-Zero-modes-and-transport/paper.zh-CN.md#sec-3) · [012.01](preprints/12-Zero-modes-and-transport/paper.zh-CN.md#sec-4) · [012.02](preprints/12-Zero-modes-and-transport/paper.zh-CN.md#sec-5) · [014.01](preprints/12-Zero-modes-and-transport/paper.zh-CN.md#sec-6) · [014.02](preprints/12-Zero-modes-and-transport/paper.zh-CN.md#sec-7) · [014.03](preprints/12-Zero-modes-and-transport/paper.zh-CN.md#sec-8) |
+| [13](preprints/13-Local-Berry-holonomy/paper.zh-CN.pdf) | [013.01](preprints/13-Local-Berry-holonomy/paper.zh-CN.md#sec-2) · [013.02](preprints/13-Local-Berry-holonomy/paper.zh-CN.md#sec-3) |
+| [14](preprints/14-Haffnian-low-energy-states/paper.zh-CN.pdf) | [017.01](preprints/14-Haffnian-low-energy-states/paper.zh-CN.md#sec-2) · [017.02](preprints/14-Haffnian-low-energy-states/paper.zh-CN.md#sec-3) · [017.03](preprints/14-Haffnian-low-energy-states/paper.zh-CN.md#sec-4) · [018.01](preprints/14-Haffnian-low-energy-states/paper.zh-CN.md#sec-5) |
+| [15](preprints/15-Entanglement-area-laws/paper.zh-CN.pdf) | [019.01](preprints/15-Entanglement-area-laws/paper.zh-CN.md#sec-2) · [019.02](preprints/15-Entanglement-area-laws/paper.zh-CN.md#sec-3) · [019.03](preprints/15-Entanglement-area-laws/paper.zh-CN.md#sec-4) |
+| [16](preprints/16-Entropy-and-thermal-activation/paper.zh-CN.pdf) | [020.01](preprints/16-Entropy-and-thermal-activation/paper.zh-CN.md#sec-2) · [020.02](preprints/16-Entropy-and-thermal-activation/paper.zh-CN.md#sec-3) · [021.01](preprints/16-Entropy-and-thermal-activation/paper.zh-CN.md#sec-4) |
+| [17](preprints/EEC-NNLO/paper.zh-CN.pdf) | [022.01](preprints/EEC-NNLO/paper.zh-CN.md#sec-2) · [022.02](preprints/EEC-NNLO/paper.zh-CN.md#sec-3) · [022.03](preprints/EEC-NNLO/paper.zh-CN.md#sec-4) |
 
-[配对态的零温熵](drafts/Paired-state-entropy/)尚有未证步骤，单列为草稿。
+## EEC 项目
 
-## EEC 项目的早期版本
-
-下列链接指向合并前的文件布局。最新入口见[专题 022](preprints/EEC-NNLO/)。
-
-| 日期 | 版本 | 收录内容 |
-| :--- | :--- | :--- |
-| 2026-12-27 | [c78d590](https://github.com/tawanerguo-cn/mathematical-physics/commit/c78d590bbea529acb19878022f325fb7df381eff) | NNLO 之后的逐幂小角对数上界、推导索引和复算程序 |
-| 2026-12-26 | [v22](https://github.com/tawanerguo-cn/mathematical-physics/commit/cdbd788) | 小角展开第二个幂修正的 21 个解析系数与合表检查 |
-| 2026-12-20 | [v20](https://github.com/tawanerguo-cn/mathematical-physics/tree/eec-v20) | NNLO 研究快照、分卷校验清单和恢复程序 |
-| 2026-12-20 | [03927b0](https://github.com/tawanerguo-cn/mathematical-physics/commit/03927b0) | MITNC-1.0 与原有 GPL 许可声明 |
+[第 17 篇](preprints/EEC-NNLO/README.zh-CN.md)沿用 [EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) 的四次提交。[合并](https://github.com/tawanerguo-cn/mathematical-physics/commit/b789f86)保留了 [c78d590](https://github.com/tawanerguo-cn/mathematical-physics/commit/c78d590bbea529acb19878022f325fb7df381eff) 的 12,508 份源文件。另见 [v22 系数](https://github.com/tawanerguo-cn/mathematical-physics/commit/cdbd788)、[v20 数据](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20)和[最初的许可声明](https://github.com/tawanerguo-cn/mathematical-physics/commit/03927b0)。

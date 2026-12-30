@@ -60,6 +60,14 @@ def verify(paper, options):
     generated_tags = re.findall(r"\\paperequation\{([^{}]+)\}", latex)
     if generated_tags != expected_tags:
         issues.append("Source and TeX equation numbers differ")
+    if len(set(expected_tags)) != len(expected_tags):
+        issues.append("Duplicate equation numbers")
+    internal = set(re.findall(r"\\hyperlink\{(sec-[0-9]+)\}", latex))
+    sections = set(re.findall(r"\\hypertarget\{(sec-[0-9]+)\}", latex))
+    if internal - sections:
+        issues.append("Unresolved section links")
+    if set(re.findall(r"\\cite\{([^}]+)\}", latex)) != set(re.findall(r"\\bibitem\{([^}]+)\}", latex)):
+        issues.append("Citation and bibliography keys differ")
     data["tags"] = len(expected_tags)
     headings = re.findall(r"^#{1,4}\s+", text, re.M)
     expected_uris = {unquote(re.sub(r"\\([%#&])", r"\1", raw))
@@ -111,7 +119,7 @@ def verify(paper, options):
                     issues.append(f"Text outside margins on p. {i}")
                     break
                 # REVTeX preprint has a 6.5 inch text block on US letter paper.
-                if abs(x1 - (page.rect.width / 2 + 233)) < 2 and re.fullmatch(r"\([0-9A-Z]+\)", word):
+                if abs(x1 - (page.rect.width / 2 + 233)) < 2 and re.fullmatch(r"\([0-9]+\.[0-9A-Z]+\)", word):
                     tags.append(word[1:-1])
             if any(s["color"] != 0 for block in page.get_text("dict")["blocks"]
                    if block["type"] == 0 for line in block["lines"] for s in line["spans"]):
@@ -139,7 +147,7 @@ def verify(paper, options):
                     issues.append("Missing repository link target: " + file)
     if "$" not in text:
         text = re.sub(r"\\\((.*?)\\\)|(?<!\\)\\\[([\s\S]*?)\\\]", " ", text)
-    prose = re.sub(r"\$\$[\s\S]*?\$\$|\$[^$\n]*\$|\]\([^)\n]*\)", " ", text + "\n" + paper.abstract)
+    prose = re.sub(r"\$\$[\s\S]*?\$\$|\$[^$\n]*\$|\]\([^)\n]*\)", " ", text)
     required = prose_words(prose, paper.language)
     extracted = prose_words("\n".join(strings), paper.language)
     data["prose_coverage"] = round(sum((required & extracted).values()) / max(sum(required.values()), 1), 4)

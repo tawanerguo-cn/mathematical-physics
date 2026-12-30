@@ -1,0 +1,1259 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Fredkin 与 Motzkin 自旋链的路径缺陷和低能谱}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+% Keep a full em before every number. Center the equation on the text
+% block unless that would crowd the tag. In that case shift it just far
+% enough to the left, before considering any change of scale.
+\newsavebox{\papertag}
+\newdimen\papertagspace
+\newdimen\papershift
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \sbox{\papertag}{\if\relax\detokenize{#1}\relax\else\normalfont(#1)\fi}%
+ \papertagspace=\wd\papertag
+ \ifdim\papertagspace>0pt\advance\papertagspace by 1em\fi
+ \paperwidthlimit=\dimexpr\linewidth-\papertagspace\relax
+ \papershift=\dimexpr\wd\paperbox+2\papertagspace-\linewidth\relax
+ \ifdim\papershift<0pt\papershift=0pt\fi
+ \ifdim\papershift>\papertagspace\papershift=\papertagspace\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hskip\papershift\hss
+ \llap{\usebox{\papertag}}}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/01-Path-chain-spectra/paper.zh-CN.md}{Fredkin 与 Motzkin 自旋链的路径缺陷和低能谱}}}{Fredkin 与 Motzkin 自旋链的路径缺陷和低能谱}}
+\begin{abstract}
+我们研究具有 $s$ 种颜色的 Fredkin 与 Motzkin 开链，取单位边界罚并固定面积形变参数 $t>1$。对长 $2n$ 的 Fredkin 链，全空间能隙满足 $-\log_t\Delta=n^2/2+n+O_t(1)$，余项对颜色数一致有界。我们求出依赖于 $n$ 奇偶性的首项系数。充分长时，第一正能级恰有 $2s^2$ 重，另有 $s^2-1$ 个态的能量渐近为能隙的两倍。对长 $N$ 的 Motzkin 链，固定 $s$ 时能隙为 $(K_N+o(1))t^{-N^2/4-N-1/2}$，其中 $K_N$ 的最小周期为四。最低的 $2s$ 个激发态各有一个未配对步。若要求每种颜色的磁化分别为零，$s\ge2$ 时最低激发的结构随之改变，我们求出其半链熵直至常数项。两种链的能隙系数均由峰或平步越过缺陷时的路径电导给出。固定 $s,A_0$，在 $|\log t|\le A_0N^{-3/2}$ 内，选取彼此分开的弧跨度区间构造试探态并取平均，得到两种开链能隙的一致上界 $C_{s,A_0}/(N^3\log N)$。对 $s\ge2$，逐色零磁化扇区也满足这个界。在 $t=1$ 的环上，多出两个下降步时，Fredkin 链在动量 $\pi$ 处、两个缺陷颜色不同的 Motzkin 链在动量零处均有同阶上界。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-1}{}
+\section*{\texorpdfstring{1. 引言}{1. 引言}}
+
+Fredkin 链与 Motzkin 链的基态可以直接用路径写出。这些路径能否也给出第一激发，取决于如何选取计算能隙的空间。基态只支撑在始终非负、最终回到零高度且配对两端颜色相同的路径上。一条多出两个下降步的路径与整个基态支撑空间正交，但第一个未配对步和左端之间可能隔着几乎整条链。要让这个未配对步触发边界罚，路径可能要损失很大的面积。固定 $t>1$ 时，即使只有一种颜色，充分长的 Fredkin 链的最低激发也来自这类路径。
+
+用 $N$ 表示总格点数，$A$ 表示路径面积，即每步结束时的高度之和。Fredkin 链长 $N=2n$，一次移动把相邻的上升步和下降步组成的峰搬过一个格点，面积改变两个单位。Motzkin 链还允许平步。平步能与相邻的非平步交换，两个相邻平步也能合成一个峰，每次移动只改变一个单位的面积。因此在局域振幅比同为 $t$ 的约定下，单条着色路径的基态振幅在两种链中分别正比于 $t^{A/2}$ 和 $t^A$。将这一振幅因子提取出来，局域移动的能量就可写成函数差平方的加权和。我们把每条边的权重称为电导。
+
+固定 $t>1$ 时，长的配平区间偏好接近单座山的形状，其中各对括号层层嵌套。Fredkin 链的峰越过一个未配对步时，两侧的配对数接近相等处电导最小。通过估计任意路径的重排代价及颜色涨落，我们得到相应的全谱隙下界。要进一步求得首项系数，需沿穿过中央各层的路径累加电阻。这个辅助问题中的一个未配对步既可代表两个未配对步中的第一个，也可代表一条标记弧的端点。标记表示这条弧上的颜色态与同色等幅叠加正交。在两个未配对步同向的情形，两种方向和 $s^2$ 种颜色组合使第一正能级恰有 $2s^2$ 重。标记弧的两端则各贡献一次能量，由此得到 $s^2-1$ 个能量渐近为第一正能级两倍的态。再高一层的能量与能隙之比随链长指数增长，两者本身却都趋于零。
+
+在 Motzkin 链中，一个平步就能独自越过缺陷。删去这个平步后，两侧区间各有自己的长度奇偶性，两个区间的极限配分和共同决定 $\Delta_N=(K_N+o(1))t^{-N^2/4-N-1/2}$ 中的四周期系数 $K_N$。当两端罚强度相同且不小于一，或两端都施加硬约束时，充分长链的第一正能级恰有 $2s$ 重。贡献这个能级的 $2s$ 个扇区都携带非零色荷。取单位边界罚且 $s\ge2$，若限制每种颜色的磁化分别为零，最低激发态便含有一条标记弧。在指数小的范数误差内，弧的两端占据首尾格点，弧内处于长 $N-2$ 的基态。由此可以分离出首尾颜色对半链熵的贡献。
+
+当 $t$ 趋近一时，围绕单座山的估计失去一致性。我们另行考察 $|\log t|\le A_0N^{-3/2}$ 的窗口，固定 $A_0$ 和 $s$。先用配对弧跨度的平方和衡量各区间的大小，再用这些量的比值构造试探态。借助分母的负矩估计，可以得到与链长三次方成反比的能量上界。接下来，改用长弧内部较短的弧来定位长弧的两个端点。把用于定位的内弧按跨度分组，使各组之间留有足够的间隔，一次局域移动就至多影响一个尺度。对数量与 $\log N$ 同阶的试探函数取平均，能隙上界由此降为 $C_{s,A_0}/(N^3\log N)$。若有 $1\le r\le R\sqrt N$ 个同向未配对步，Fredkin 链另要求 $r$ 为偶数，则试探能量至多为 $C_{s,R,A_0}r/(N^3\log N)$。再对未配对步的颜色序列计数，得到 $s\ge2$ 时至少有 $\exp(c_s\sqrt N)$ 个正特征值不超过 $C_{s,A_0}N^{-5/2}/\log N$。
+
+将首尾相接后，边界罚消失，含有未配对步的扇区本身也可能有零模。我们在 $t=1$ 时利用交换两个可区分区间的反对称性，使试探态与这个零模正交。所得态的动量取决于平移一格是否交换两个未配对步的标号。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-2}{}
+\section*{\texorpdfstring{2. 面积损失与 Fredkin 链的能隙}{2. 面积损失与 Fredkin 链的能隙}}
+
+先估计把路径缺陷移到受罚位置所需的能量。搬运一个峰时，峰的高度和路径其余部分的面积都会变化。即使只求能隙对数中正比于链长的那一项，也需要追踪峰在越过缺陷时的位置。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.1 全谱隙的双边估计}{2.1 全谱隙的双边估计}}
+
+取长 $2n$ 的 Zhang–Klich 形变 Fredkin 链，保留两端罚项。$s$ 为颜色数，$t$ 是三格投影中的振幅比。记 $\Delta_{n,s}(t)$ 为整个希尔伯特空间的第一正特征值。
+
+\textbf{定理。} 每个 $t>1$ 都存在 $0<c_t\le C_t<\infty$，使所有整数 $n\ge2,\ s\ge1$ 满足
+\paperequation{2.1}{c_t\,t^{-B_n}\le\Delta_{n,s}(t)\le C_t\,t^{-B_n},
+\qquad B_n=\left\lfloor\frac{(n+1)^2}{2}\right\rfloor-2 .}
+
+因而 $-\log_t\Delta_{n,s}=n^2/2+n+O_t(1)$。乘法常数也可取成与颜色数无关。$t$ 趋近 1 时不要求常数一致。取整和减 2 用来记录下文路径恰好达到的面积差，(2.1) 本身只确定对数至有界余项。
+
+单色链已有这一能量尺度。设两个未配对的下降步都在右端，其左侧有 $n-1$ 对嵌套括号。要让第一个未配对步受到左端罚项，必须把这些括号逐对搬过它。途中两侧的配对数一度接近相等，且穿过分界的那一对必须缩到相邻两格。这同时解释了二次项和线性项。下界还要证明任意其他缺陷和正确配对空间内的涨落都能以至多这个代价消除。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.2 模型与二次型}{2.2 模型与二次型}}
+
+采用 \href{https://arxiv.org/pdf/1702.03581}{Zhang 与 Klich，式 (2.1)–(2.7)}~\cite{ref1} 的均匀参数。格点指标与颜色求和按 \href{https://hexagonmath.org/pdf/2612.06287v1\#page=2}{Pei，式 (1.1)}~\cite{ref2} 的明确约定。单格基底为 $u^c,d^c$，$1\le c\le s$。记 $[v]=|v\rangle\langle v|$，方括号不含归一化因子，$p_c=u^cd^c$。每个连续三格上对 $a,b,c$ 求和，加入
+\paperequation{2.2}{\frac{[u^a u^b d^c-t u^b d^c u^a]+[u^b d^c d^a-t d^a u^b d^c]}{1+t^2}.}
+
+每个相邻两格上加入 $\sum_{b\ne c}[u^b d^c]+\frac12\sum_{b,c}[p_b-p_c]$。最左格加入 $\sum_c[d^c]$，最右格加入 $\sum_c[u^c]$。这些项的和就是 $H$。式 (2.2) 允许相邻的 $ud$ 跨过一个字母，整对颜色随之移动。即使两个三格项连接了同一对词，也都计入。
+
+忽略颜色，将 $u,d$ 分别读作 $+1,-1$，从高度 0 出发。以 $h_i$ 表示第 $i$ 步后的高度，定义有符号面积 $A(w)=\sum_{i=1}^{2n}h_i$。在固定净高度下这与梯形面积只差一个常数。令
+\paperequation{}{\mu(w)=t^{A(w)},\qquad \psi(w)=\sqrt{\mu(w)}f(w),\qquad
+\mathcal E(f)=\langle\psi,H\psi\rangle .}
+
+式 (2.2) 的高、低面积端 $x,y$ 满足 $A(x)-A(y)=2$。相应能量为
+\paperequation{2.3}{c(x,y)|f(x)-f(y)|^2,\qquad
+c(x,y)=\frac{\mu(x)}{1+t^2}=\frac{t^2}{1+t^2}\mu(y).}
+
+相邻同色峰换色的每条无向边给 $\mu(x)|f(x)-f(y)|^2$。相邻错色峰、首格 $d$、末格 $u$ 每出现一次就给 $\mu(w)|f(w)|^2$。下文 $C_t$ 可逐行增大。
+
+按后进先出规则匹配括号，下降步遇空栈就记为未配对。称一个从自身基线出发、不降到其下、最终回到基线且每对括号两端同色的词为\textbf{好块}。空块也算。记全长好词集为 $G$。式 (2.2) 的移动保留被运送的那一对和其余字母之间原有的配对，换色也保留好坏，故没有边连通 $G$ 与其补集。向量 $\sqrt{\mu}\,\mathbf1_G$ 被 $H$ 湮灭。只须证明
+\paperequation{2.4}{\inf_{z\in\mathbb C}\sum_{w\in G}\mu(w)|f(w)-z|^2+
+\sum_{w\notin G}\mu(w)|f(w)|^2\le C_t\,t^{B_n}\mathcal E(f).}
+
+这个不等式本身也证明零模唯一。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.3 把好块整理成一座山}{2.3 把好块整理成一座山}}
+
+称 $M_a=u^a d^a$ 为 $a$ 对的山，此处幂表示重复字母，暂略去每对的颜色。令 $q=t^{-2}$，$P_t=\prod_{j\ge1}(1-q^j)^{-1}<\infty$。给定 $a$ 对的无色 Dyck 形状 $D$，有
+\paperequation{2.5}{A(D)=a^2-2I(D),\qquad \sum_D t^{A(D)-a^2}\le P_t ,}
+
+其中 $I(D)$ 统计位于某个 $u$ 左边的 $d$ 与该 $u$ 组成的逆序对。依次记下每个 $u$ 左边的 $d$ 数，得到非降整数列，其和为 $I$，并唯一确定形状。去掉前导零并反序得到整数分拆，证明 (2.5)。把好块放回原词时，基线和外部对相对面积无影响。
+
+固定好块的位置和长度。下面的整理过程给出从任意形状 $D$ 到 $M_a$ 的路径，终点记为 $\widehat w$。每一步只运输颜色。对固定起始形状，在任意固定步骤，初始着色与当前着色之间都是双射。
+
+\begin{itemize}
+\item 一个不可再分的非空 Dyck 词形如 $uD'd$，递归整理内部。可分者按首次回到基线分成两段，分别整理。
+\item 两座相邻的山合并时，从较小的一座取走顶部的相邻峰 $ud$，沿斜坡搬到另一座的顶端。对数为 $x\ge y\ge1$ 时，一次搬运使面积变化 $(x+1)^2+(y-1)^2-x^2-y^2\ge2$。途中的损失最多是 $2(y-1)$。重复至较小的一座消失。两山等大时固定从右山取峰。
+\end{itemize}
+
+递归每个完成的阶段都不降面积，故路径始终满足 $A\ge A(w)-2a$。空块直接返回。$a\ge1$ 时，每次合并至多用 $a^2$ 步，合并次数至多 $a-1$，总长至多 $a^3$。
+
+对任意固定位置和长度，允许外部字母任意取值。令 $\mathcal W_a$ 为该处是好块的词，$\mathcal M_a$ 为该处是正确配色山的词。由 (2.3)–(2.5) 得
+\paperequation{2.6}{\begin{aligned}
+\sum_{\mathcal W_a}\mu(w)|f(w)-f(\widehat w)|^2
+  &\le R_a\mathcal E(f),\qquad R_a=C_t(1+a)^6(4t^2)^a,\\
+\sum_{\mathcal W_a}\mu(w)|g(\widehat w)|^2
+  &\le P_t\sum_{\mathcal M_a}\mu(v)|g(v)|^2 .
+\end{aligned}}
+
+第一行对固定形状沿路径用 Cauchy–Schwarz，代价至多为路径长度的平方乘 $C_t t^{2a}$。在每一步把外部和着色加起来时，当前词唯一确定初始着色和外部，故只需一次总能量。最后至多有 $4^a$ 个形状。第二行先固定外部和终点颜色，对每个起始形状恰有一种着色，再用 (2.5)。如果对外部另有限制，两行都可在同一限制下使用。第一行的粗指数代价仅用于整理，第二行的常数对最后的尺度至关重要。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.4 越过一个下降步}{2.4 越过一个下降步}}
+
+考虑指定位置的 $M_a d$，分隔步的颜色任意。反复把左山的顶部峰移到右山的顶端，直至得到 $dM_a$。外部字母保持原样。设已搬完 $k$ 对，$0\le k<a$。下一对先越过 $a-k-1$ 个 $d$，再越过分隔步 $d$，然后越过 $k$ 个 $u$。前半段每步面积减 2，后半段每步加 2。以初始面积为原点，最大损失恰在刚越过分隔步时，等于
+\paperequation{2.7}{L_a(k)=a^2-(a-k-1)^2-k^2+2k+1
+       =\frac{a^2}{2}+2a-2(k-a/2)^2 .}
+
+确实，此时两山大小为 $a-k-1$ 和 $k$，右山连同移动峰的基线低一格。移动峰自身贡献 $1-2=-1$，分隔步贡献在相减时抵消。定义
+\paperequation{}{D_a=\lfloor a^2/2\rfloor+2a=B_{a+1}.}
+
+对 $a\ge1$，(2.7) 在整数 $0\le k<a$ 上的最大值为 $D_a$。终点损失为 $2a\le D_a$。对于每条边 $e$，记 $\ell_e$ 为起点面积减去这条边两端较低的面积。按一次搬运内的等比级数和各次搬运间的高斯和求和，得到
+\paperequation{2.8}{\sum_e t^{\ell_e/2}+t^a\le C_t\,t^{D_a/2}.}
+
+具体地，每次搬运的边和至多是 $2t^{L_a(k)/2}/(1-t^{-1})$，而 $\sum_{k=0}^{a-1}t^{(L_a(k)-D_a)/2}$ 对任意 $a$ 都有界。$a=0$ 只有终点，(2.8) 仍成立。
+
+假定这些起点的终点都触发一个指定的罚项。将所有起点以初始权重作 $\ell^2$ 范数。对每一步，着色和外部字母到当前词是单射，由 (2.3) 得到该步差分的范数至多为 $\sqrt{1+t^{-2}}\,t^{\ell_e/2}\sqrt{\mathcal E(f)}$。终点函数值的范数至多为 $t^a\sqrt{\mathcal E(f)}$。沿路径使用 $\ell^2$ 的三角不等式和 (2.8)，平方即得
+\paperequation{2.9}{\sum_{\text{指定起点 }v}\mu(v)|f(v)|^2
+\le C_t\,t^{D_a}\mathcal E(f).}
+
+这里无需假设沿途不同时间使用的边互不重叠。反转词序并互换 $u,d$ 的变换 $\sigma$ 满足 $A(\sigma w)=A(w)-(2n+1)h_{2n}(w)$。每条路径净高度固定，可按净高度分组镜像后相加，或直接在镜像路径上用原词权重作同一估计，故 $uM_a\to M_a u$ 同样适用。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.5 含未配对步或配色错误的路径}{2.5 含未配对步或配色错误的路径}}
+
+每个坏词至少属于以下一类。
+
+\begin{enumerate}[start=1]
+\item 若有配色错误的匹配对，取一个内部没有其他错配的。它形如 $u^i W d^j$，$i\ne j$，$W$ 是好块。整理 $W$ 后用 (2.9) 把山搬过 $d^j$，使 $u^i d^j$ 相邻。这里 $i,j$ 表示颜色。
+\item 若所有匹配都同色且有未配对的 $d$，第一个这样的 $d$ 之前是好块 $W$。整理后把它搬过 $d$，触发左端罚项。
+\item 剩下的坏词有未配对的 $u$。最后一个这样的 $u$ 之后是好块，使用镜像路径触发右端罚项。
+\end{enumerate}
+
+对给定类别、位置与 $a=|W|/2$，用 $|f(w)|^2\le2|f(w)-f(\widehat w)|^2+2|f(\widehat w)|^2$，再用 (2.6) 与 (2.9)，得到代价至多 $(2R_a+C_t t^{D_a})\mathcal E(f)$。所有颜色已经一起求和，无需按 $i,j$ 再乘一个颜色因子。最多有 $2(n-a)-1$ 个错配位置和两个端点选择，且 $0\le a\le n-1$。因此
+\paperequation{2.10}{\sum_{w\notin G}\mu(w)|f(w)|^2
+\le \sum_{a=0}^{n-1}(2(n-a)+1)(2R_a+C_t t^{D_a})\mathcal E(f)
+\le C_t t^{B_n}\mathcal E(f).}
+
+最后一步用到 $R_a/t^{D_a}$ 一致有界，且 $D_{a+1}-D_a\ge2$。重复计入同一个坏词只会增大右侧。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.6 正确配对空间中的涨落}{2.6 正确配对空间中的涨落}}
+
+对全长好词先用 (2.6)。剩下只需控制山形上的颜色方差。令 $z$ 为 $s^n$ 种山形着色上 $f$ 的均值。取一座有 $n$ 对的山，依次把左山的峰移到右山顶部，这次中间没有分隔步。每一对在经过两山之间的基线时独立地均匀重选颜色，每次都预留一个换色步骤，同色时记为零差分。搬完后再次得到一座山。每对恰好重选一次，终点颜色独立于起点且均匀。
+
+已搬 $k$ 对时，下一对落到基线的损失为
+\paperequation{2.11}{J_n(k)=n^2-(n-k-1)^2-k^2-1
+       =\frac{n^2}{2}+n-\frac32-2(k-(n-1)/2)^2 .}
+
+故 $\max_k J_n(k)=B_n$。每次搬运至多增加一次基线换色，同 (2.8) 有 $\sum_e t^{\ell_e/2}\le C_t t^{B_n/2}$，换色边按相同面积计算。
+
+令 $X,Y$ 为独立均匀的起终山形着色。固定步骤时，中间词在当前形状的全部好着色上均匀，因为每对仍取自不同的独立均匀变量。移动步骤由 (2.3) 控制。换色步骤中，给定其他颜色，旧色和新色独立均匀，故 $s^n$ 倍的平均平方差等于对所有其余颜色求和后再取 $\frac1s\sum_{i,j}|f_i-f_j|^2$，不超过换色项相应无向边平方差之和的两倍。于是
+\paperequation{2.12}{\begin{aligned}
+\left(\sum_{v\in\mathcal M_n}\mu(v)|f(v)-z|^2\right)^{1/2}
+&=\left(\tfrac12 s^n t^{n^2}\,\mathbb E|f(X)-f(Y)|^2\right)^{1/2}\\
+&\le C_t\sum_e t^{\ell_e/2}\sqrt{\mathcal E(f)}
+\le C_t t^{B_n/2}\sqrt{\mathcal E(f)} .
+\end{aligned}}
+
+在 (2.6) 第二行取 $g=f-z$，结合第一行、(2.12) 和 $R_n\le C_t t^{B_n}$，得到 (2.4) 的好词项。与 (2.10) 合并，证明了全谱下界。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.7 含两个未配对步的试探态}{2.7 含两个未配对步的试探态}}
+
+取恰有两个未配对 $d$、没有未配对 $u$、其余括号全部正确配色的词。两个未配对步各固定为颜色 1。按匹配规则唯一写成
+\paperequation{}{w=A\,d\,B\,d\,C,\qquad |A|/2=k,\quad |B|/2=h,\quad |C|/2=l,\quad k+h+l=m=n-1 .}
+
+此集合对所有移动和换色封闭。取 $K$ 为最接近 $m/2$ 的正整数之一，$f=\mathbf1_{\{k\ge K\}}$ 限在此集合上，其他地方置零。其支撑与零模正交，首格为 $u$，末格为 $d$，无任何对角罚项。只有第一分隔步与峰交换才改变 $k$，穿出支撑的高面积端必为
+\paperequation{2.13}{A'\,(ud)\,d\,B\,d\,C,\qquad |A'|/2=K-1,\quad h+l=b=m-K .}
+
+这里峰两端同色。第一分隔步恰在第 $2K+1$ 格，每个高端恰有一个越界投影。可能导致重边的 $uudd$ 需要峰左侧为 $u$，而 $A'$ 为空或以 $d$ 结尾。令 $\mu_*$ 为任一 $M_m d d$ 的权重，则 $\|\psi\|^2\ge s^m\mu_*$。固定 $h,l$ 时，(2.13) 的最大面积相对 $M_m d d$ 为
+\paperequation{2.14}{(K-1)^2+1+h^2-2h+l^2-4l-m^2
+=-D_m+2-2l(h+1).}
+
+这是 (2.7) 在 $k=b$ 的高面积端，最后一段低了两层。每个形状正好有 $s^m$ 种着色。由 (2.3)、(2.5)、(2.14)，
+\paperequation{2.15}{\frac{\mathcal E(f)}{\|\psi\|^2}
+\le \frac{P_t^3}{1+t^2} t^{-D_m+2}
+       \sum_{l=0}^{b}t^{-2l(b-l+1)}
+\le \frac{P_t^3}{(1+t^{-2})(1-t^{-2})}\,t^{-B_n}.}
+
+由此得到 (2.1) 的上界。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.8 与已知界的关系}{2.8 与已知界的关系}}
+
+\href{https://arxiv.org/pdf/1702.03581}{Zhang 与 Klich，定理 3、4}~\cite{ref1} 对多色给出带 $(4s)^n$ 因子的 $t^{-n^2/2}$ 型上界，对单色给出 $t^{-n+1}$ 上界。单色情形下不等式的方向可从 Zhang 与 Klich 原文的式 (4.10) 直接读出。\href{https://arxiv.org/pdf/1701.00346}{Udagawa 与 Katsura，第 3 节}~\cite{ref3} 给出 $O_t(t^{-2n})$ 的变分上界。该文第 9 页结合图 4 推测单色链能隙的负对数随长度线性增长。(2.1) 给出二次增长，与该文的变分不等式相容。我们的试探态沿用含两步净不平衡的思路，在第一段的长度上截断，并在过界形状中剥除移动峰。下界的主要工作是把任意缺陷消除和好词内部换色同时控制到这个尺度。
+
+即使在 $s=1$ 时，全空间与配平路径子空间的差别也已显现。对单色 Dyck 子空间，第 2.3 节的重排估计给出更大的正能隙下界 $1/R_n$。含两个未配对步的试探态在这个子空间之外。对全链而言，(2.1) 仍留下一个有界的乘法因子。要分辨\hyperlink{sec-3}{最低一组能级}，还须算出缺陷能量的\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{奇偶系数}。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-3}{}
+\section*{\texorpdfstring{3. Fredkin 链低能级的奇偶效应与重数}{3. Fredkin 链低能级的奇偶效应与重数}}
+
+上面的双下降步试探态在一道切口处突变。若把这一变化分摊到附近几道切口以及各切口两侧的斜坡上，就能进一步降低能量。对\hyperlink{sec-2}{全谱隙估计 §2.2 中定义的 Fredkin 哈密顿量}，相应的局域问题只有一个未配对步，且只在一端设罚。所得\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{奇偶系数}也决定了标记弧的能量，其中弧的两个端点各贡献一次。
+
+\textbf{最低能级及其重数。} 仍取 $t>1$，$q=t^{-2}$。令 $m=n-1$，$\epsilon=m\bmod2$。以配对数 $r$ 为指标定义尺度 $\rho_r$，使 $\rho_m=t^{-B_n}$。所用尺度与系数为
+\paperequation{}{\rho_r=q^{r+\lfloor r^2/4\rfloor},\qquad
+P=\prod_{a\ge1}(1-q^a)^{-1},\qquad
+C_\epsilon=\frac{(1-q)P}{2(1+q)\sum_{j\in\mathbb Z}q^{j(j-\epsilon)}} .}
+
+按重数从 $E_0=0$ 开始为长度 $2n$ 的全空间特征值编号。对充分大的 $n$，有
+
+\papertable{\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.224\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}@{}}
+\textbf{序号} & \textbf{能量} & \textbf{态所在的空间} \\
+\noalign{\vskip .25em}
+$0$ & $0$，单重 & 等幅配色的加权 Dyck 态 \\
+$1,\ldots,2s^2$ & 完全相等，为 $(C_\epsilon+o(1))\rho_m$ & 恰有两个同向未配对步，每个匹配对的颜色都取等幅向量 \\
+$2s^2+1,\ldots,3s^2-1$ & 各为 $(2C_\epsilon+o(1))\rho_m$ & 完全配平，恰有一个匹配对的颜色与等幅向量正交 \\
+$3s^2$ & $\asymp_t\rho_{m-1}$ & 第一组低能级之外的最低能量 \\
+\end{tabular}}
+
+单色时第三行为空。多色时，第三行中异色的 $s(s-1)$ 个方向与同色正交的 $s-1$ 个方向有相同的领先项，我们不主张它们在有限尺寸下能量相等。所有比较常数、误差界和充分大的尺寸阈值都可对 $s\ge1$ 一致选取。
+
+因此 $E_{3s^2}$ 与能隙之比随链长指数增长，因为 $\rho_{m-1}/\rho_m=q^{-1-\lfloor m/2\rfloor}$。高一层的能量本身仍趋于零。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1 单向吸收估计及一个带约束的版本}{3.1 单向吸收估计及一个带约束的版本}}
+
+固定上升步与下降步的个数后，$t^{A(v)}$ 与 $q^{I(v)}$ 成正比，其中 $I(v)$ 统计 $d$ 在 $u$ 之前的逆序对。利用这个公共因子，可以将单山的权重归一为一。把振幅写成 $q^{I(v)/2}f(v)$ 后，每条三格边的电导就是两个端点中较小的权重除以 $1+q$。下文以 $|X|_p$ 表示 Dyck 词 $X$ 的配对数。
+
+记 $\lambda_r$ 为 $X d Y$ 上所有三格项与 $X$ 为空时的单位罚项之和的最低能量，$X,Y$ 为总共 $r$ 对的 Dyck 词。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{奇偶系数的推导 §3–4}，
+\paperequation{3.1}{\lambda_r=(C_{r\bmod2}+o(1))\rho_r,\qquad
+\inf_{0\le r\le h}\lambda_r\ge c_t\rho_h .}
+
+\textbf{首项系数的来源。} 标记弧的两个端点都要用到同一局域估计，先说明其中的电阻计算。写 $r=2a+\eta$，$\eta\in\{0,1\}$，以未配对 $d$ 左侧的配对数 $k$ 分层。令 $Z_l=\sum_{X:|X|_p=l}q^{I(X)}$，求和遍历有 $l$ 对括号的 Dyck 词。随 $l$ 增大，逆序计数中允许的整数分拆逐渐穷尽所有有限分拆，故 $Z_l\uparrow P$。第 $k$ 层的权重为 $q^{(k+1)(r-k)}Z_k Z_{r-k}$，除 $k=r$ 外的所有层总重为 $O_t(rq^r)$。
+
+从第 $k$ 层到第 $k-1$ 层，先删去跨过分隔步的峰。若余下两段 $U,V$ 分别有 $k-1,r-k$ 对括号，则跨层边电导为 $\rho_r q^{-e_k+I(U)+I(V)}/(1+q)$，其中 $e_k=\lfloor r^2/4\rfloor-k(r-k)$，$e_{a+j}=j(j-\eta)$。从这条边的两端出发，把峰沿两侧斜坡各向上移 $J$ 步。以跨层边电阻为单位，串联总电阻是 $R_J=1+\sum_{h=1}^J(q^h+q^{h-1})$，趋于 $2/(1-q)$。
+
+为求上界，在 $|j|\le K$ 时取增量 $\delta_{a+j}=q^{j(j-\eta)}/\Theta_{\eta,K}$，其中 $\Theta_{\eta,K}=\sum_{|j|\le K}q^{j(j-\eta)}$，其余增量取零。写 $F_k=\sum_{l\le k}\delta_l$。当 $0\le i<J$ 时，令 $x_i=R_J^{-1}\sum_{h=i+1}^Jq^h$，$y_i=R_J^{-1}\sum_{h=i+1}^Jq^{h-1}$，其余下标取零。若 $a_X$ 是 $X$ 末尾连续下降步数，$b_Y$ 是 $Y$ 开头连续上升步数，则在 $X d Y$ 上取试探值 $F_k-\delta_k x_{a_X-1}+\delta_{k+1}y_{b_Y-1}$。当两侧余段相应的连续步数都超过 $J$ 时，保留的这段路径上各步的增量与电阻成正比。剥去移动峰后，只有余段的连续头长或尾长很短时，重复投影才可能有贡献。含 $l$ 对括号的 Dyck 词若开头的连续上升步或末尾的连续下降步至多为 $J$ 个，则逆序数至少为 $l-J$，故固定 $J$ 时这部分权重趋零。合计跨层边与两侧斜坡，得到能量 $(P^2/((1+q)R_J\Theta_{\eta,K})+o(1))\rho_r$，范数平方为 $P+o(1)$。右侧再有一个未配对 $d$ 时，同一上界依然成立。此时右段的配分和变成 $\sum_{b=0}^l q^{(b+1)(l-b)}Z_bZ_{l-b}=Z_l+o(1)$，开头的单个峰越过第二个分隔步所占的权重可以忽略。
+
+为求下界，取能量为 $O_t(\rho_r)$ 的非负单位向量，用下文的平方误差估计将每层的函数值替换为两段均为山形时的取值。端点罚迫使 $k=0$ 处的值为 $o(1)$。相邻两层山形之间的电阻估计表明，窗口 $|k-a|\le K$ 之外的增量有可求和的高斯尾界。归一化条件由此确定 $k=r$ 处的值为 $P^{-1/2}+o(1)$。窗口内只保留 $I(U),I(V)\le L$ 的路径。由左段尾长或右段头长可读出步号，剥去移动峰便能还原两个词，因此这些路径不共用投影。把峰继续移向山顶，再整理长度有界的偏离区，可知路径端值与相应山形值之差为 $O_{t,L}(q^{J/2})+o(1)$。先对各路径再对各层使用加权 Cauchy–Schwarz 不等式，得到归一化能量的下界。除去端值误差和高斯尾项，其系数为 $P_L^2/((1+q)R_J\Theta_{\eta,K}P)$。这里 $P_L$ 只计逆序数不超过 $L$ 的分拆，因子 $1/P$ 来自两端取值之差的平方极限。先固定奇偶性令 $r$ 趋于无穷，再依次令 $J,L,K$ 趋于无穷，即得单向吸收估计。
+
+\textbf{端点处的修改。} 即使把 $Y$ 为空这一层内部的三格能量乘以 $1/2$，第一式仍成立。下界证明中，形状整理的能量代价至多增一倍，连接相邻单山的电阻也至多增一倍。最后给出领先系数的有限深度路径全都在 $|X|_p=r/2+O(1)$ 的各层，电阻完全不变。上界由减小能量直接得到。以下把修改后的最低能量记作 $\widetilde\lambda_r$。
+
+还需要对任意 $r\ge1$ 的函数证明
+\paperequation{3.2}{f(M_r d)=0\quad\Longrightarrow\quad
+ \|q^{I/2}f\|^2\le C_t\rho_{r-1}^{-1}\mathcal E_r(f).}
+
+其中 $\mathcal E_r$ 为未修改的单向吸收能量。设 $F_k=f(M_k dM_{r-k})$。先用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{同一推导式 (12)}把每层函数替为 $F_k$，总的加权平方误差至多为 $C_t(r+1)^7(4/q)^r\mathcal E_r$。由逐峰搬运的路径电阻，
+\paperequation{}{|F_k-F_{k-1}|\le C_t\,q^{(\lfloor r^2/4\rfloor-k(r-k))/2}
+              \sqrt{\mathcal E_r/\rho_r}.}
+
+高斯和有界且 $F_r=0$，故所有 $|F_k|^2\le C_t\mathcal E_r/\rho_r$。其余层的总权重为 $O_t(rq^r)$。结合 $rq^r/\rho_r=O_t(1/\rho_{r-1})$ 和粗指数误差 $(r+1)^7(4/q)^r=O_t(1/\rho_{r-1})$，得到 (3.2)。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2 候选低能子空间之外的能量下界}{3.2 候选低能子空间之外的能量下界}}
+
+用栈匹配形状。在每个匹配对上，取 $s^{-1/2}\sum_c|cc\rangle$ 及其正交补的一组标准正交基。正交补可细分为 $s(s-1)$ 个异色方向和 $s-1$ 个同色方向。称正交补上的标签为\textbf{标记}。相邻峰上的罚能在无标记、异色、同色正交三个部分分别为 $0,1,s$。三格项搬运整对的标签，证明见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8B\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{颜色分解}。以下做限制时只保留完整的非负投影，始终保留它所连接的两个端点。
+
+\textbf{无标记。} 全配平的空间只有一个零模，正交补上的能量由形状整理给出至少 $c_t(n+1)^{-7}(q/4)^n\gg\rho_{m-1}$。若有未配对 $d$，则词首可写成 $X d Y$，其中 $d$ 是第一个未配对下降步，$Y$ 伸到第二个未配对步之前。固定后缀，保留这个区间的三格项和左端罚项，得到 (3.1)。至少有四个未配对步时 $r=|X|_p+|Y|_p\le m-1$。若未配对方向是 $d,u$，则后缀是 $uZ$。$Z$ 空时直接有右端罚 1，非空时仍有 $r\le m-1$。只有未配对 $u$ 时，反序并互换上下步即可。
+
+余下的是 $X d Y d Z$ 及其镜像。每个方向、每组未配对颜色给一个独立而相同的矩阵。$Z$ 非空时仍可用 (3.1) 取得 $c_t\rho_{m-1}$。在 $Z$ 为空的块内，若 $f(M_m d d)=0$，则 (3.2) 给出同一下界。在每个矩阵上只加了一个线性约束，故由极小极大原理至多有一个特征值低于 $c_t\rho_{m-1}$。由 (3.1) 和\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{双下降步试探函数}，该值为 $(C_\epsilon+o(1))\rho_m$。由于这 $2s^2$ 个矩阵完全相同，特征值也完全相等。
+
+\textbf{有标记。} 若有 $a\ge1$ 个标记，对每个基矢把其中一个指定为要追踪的标记。对所有 $a$ 种选择取系数 $1/\sqrt a$，得到等距嵌入。三格移动同步运输选择，因而保持三格二次型。只保留指定标记成相邻峰时的单位罚。给定形状和指定弧的位置，把其余标签振幅组成的向量换成它的范数。由于三格边上的置换酉且 $\|v-tUw\|\ge|\|v\|-t\|w\||$，这不增大能量，也不改变任何由指定弧位置定义的子集上的总质量。
+
+把指定弧写为 $\underline u\,X\,\underline d$。在 $\underline d$ 右边取最长的 Dyck 前缀 $Y$，冻结 $\underline u$ 以及更左侧的词，冻结 $Y$ 之后的词。区间 $X\,\underline d\,Y$ 中，$\underline d$ 是唯一未配对的下降步，$X$ 为空时恰有峰罚。区间内的三格移动保留整条词的指定弧关系和两侧冻结的部分。这样得到互不重叠的一组单向吸收问题。若全词有未配对步，$r\le m-1$。即使全词配平，也只有指定弧从第一格出发时才能有 $r=m$。于是
+\paperequation{3.3}{\mathcal E\ge c_t\rho_{m-1}\,
+\|\mathbf1_{\{\text{指定弧不从首格出发}\}}\psi\|^2 .}
+
+反射得末格版本。$a\ge2$ 时，指定弧从首格出发的质量至多占 $1/a$，故整个空间已有目标下界。
+
+只剩完全配平且恰有一个标记。分别固定其 $s^2-1$ 种标签。若该块在 $\underline u M_m\underline d$ 上的振幅为零，则在 $r=m$ 块用 (3.2)，在其他块用 (3.1)，得到 $c_t\rho_{m-1}$ 下界。至此，在零模以外至多留下 $2s^2+(s^2-1)$ 个低能方向。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.3 单标记态两端的能量下界}{3.3 单标记态两端的能量下界}}
+
+在单标记块取范数 1、能量 $O_t(\rho_m)$ 的向量。由 (3.3) 及镜像，标记从首格出发的质量和在末格结束的质量各为 $1-o(1)$。前一个块以 $\underline u X\underline d Y$ 为坐标，后一个块以 $L\underline u X\underline d$ 为坐标。各自保留单向吸收问题的所有边和单位罚。两个块只有在标记联系首尾时才相交，共有的边只在 $X$ 内部。把每块中这些边的电导各减半，便不会重复使用能量。$m\ge1$ 时交集内不存在相邻标记的罚项。应用 (3.1) 的减半版本，得
+\paperequation{3.4}{\mathcal E\ge(2-o(1))\widetilde\lambda_m=(2C_\epsilon-o(1))\rho_m .}
+
+这个论证对相邻标记的罚系数取任何不小于 1 的数都成立。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.4 达到两倍系数的试探态}{3.4 达到两倍系数的试探态}}
+
+为标记弧的两端分别构造一个函数。只要标记仍包住至少一对括号，它就不能被整个搬走。若它不在其他弧内，把它的左端删掉，右端就变成一个未配对下降步。左端越过相邻峰的移动在删掉它以后完全消失，因而只需支付另一端的移动能量。反向也能这样做。
+
+具体地，记 $\phi(X d Y)$ 为\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{单向试探函数式 (9)}，取没有第二个分隔步的情形（该式中 $h=0$），固定截断宽度 $K,J$。有 $0\le\phi\le1$，因为其值在 $F_{|X|_p-1}$ 和 $F_{|X|_p+1}$ 之间，边界指标取相邻端值。对某个仅依赖于 $K$ 的常数 $c_K$，它在 $|Y|_p<m/2-c_K$ 时为 1，在 $|Y|_p>m/2+c_K$ 时为 0。只有 $|Y|_p=m/2+O_K(1)$ 附近的边上函数值会改变。
+
+在没有外层括号包住指定弧的词中，唯一写成
+\paperequation{}{L\,\underline u\,A\,\underline d\,R,\qquad
+i=|L|_p,\quad k=|A|_p,\quad j=|R|_p,\quad i+k+j=m .}
+
+$L,A,R$ 都是 Dyck 词。记星号为反序并互换上下步。在这些词上取
+\paperequation{3.5}{g=\mathbf1_{\{k\ge\lceil m/4\rceil\}}\,
+    \phi(LA\,d\,R)\,\phi(R^* A^*\,d\,L^*).}
+
+其余位置取零。相邻标记罚恒无贡献。因 $i=j=0$ 时 $g=1$，范数平方至少为 $Z_m=\sum_{A:|A|_p=m}q^{I(A)}\to P$。下分三步估计试探能量。
+
+\textbf{截断处的边。} 当标记本身不是相邻峰时，搬运其他峰不会改变包住标记的弧的集合。可直接删掉移动峰来验证。因此支撑的额外边界仅在 $k=\lceil m/4\rceil+O(1)$。若其中一端函数非零，则 $i,j\le m/2+O_K(1)$，而 $i+j=3m/4+O(1)$。权重满足
+\paperequation{3.6}{q^{I(L\underline u A\underline d R)}
+=q^{(k+1)(i+j)+ij+I(L)+I(A)+I(R)} .}
+
+此时 $ij\ge m^2/8-O_K(m)$，所以指数至少为 $5m^2/16-O_K(m)$。对每个三元组，形状权重之和至多另乘 $P^3$。三元组数与每词度数都是多项式，故截断处总能量为 $o(\rho_m)$。
+
+\textbf{每条其余的边至多改变一个因子。} 第一个因子改变要求 $j=m/2+O_K(1)$，第二个改变要求 $i=m/2+O_K(1)$，两者与 $k\ge m/4-O(1)$ 不相容。因此乘积的边能量至多为变化的那个因子的边能量。
+
+\textbf{删去端点后的重数。} 只算第一个因子，另一个由镜像得到。删去 $\underline u$ 后，越过它的移动变成恒等，其余三格移动保持为 $LA\,d\,R$ 中的一个三格项。记 $V=LA$。由 (3.6) 得
+\paperequation{3.7}{q^{I(L\underline u A\underline d R)}=q^i q^{I(VdR)} .}
+
+对固定的像边，指定 $i$ 后，切分 $V=LA$ 的位置固定，原边至多一条。这里按具体三格投影计数，删去点两侧原来不相邻的字母不可能同在原来的连续三格中。故 $i=0$ 的贡献至多为整个 $\mathcal E_m(\phi)$。
+
+令 $b=\lceil m/4\rceil$。若 $i\ge1$，任何原边都要求 $V$ 在第 $2i$ 步回到基线。对能量非零的像边，按\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{单向试探函数的计数}剥去移动峰。跨层边和改变 $V$ 尾长的边只在末尾 $J+2$ 格内剥峰。改变 $R$ 头长时，左词原样保留。因 $|A|_p\ge b$，剥峰后左词仍以 $L$ 开头。若其对数为 $a$，则 $a-i\ge b-1$。它由两段 Dyck 词拼接而成，总权重至多为 $P^2q^{i(a-i)}$。对固定 $J,K$，剥峰得到的电导因子均为 $O_{q,J,K}(\rho_m)$，右词总权重有界，每个剥峰形状至多对应有界个投影。再乘 (3.7) 的 $q^i$，所有正 $i$ 的额外贡献至多为 $C_{q,J,K}\rho_m\sum_{i\ge1}q^{ib}=o(\rho_m)$。
+
+第一个因子的能量至多为 $\mathcal E_m(\phi)+o(\rho_m)$。将两端的贡献相加，利用式 (3.5) 后给出的范数平方下界，最后令 $J,K$ 趋于无穷，得到
+\paperequation{}{\limsup_{m\bmod2=\epsilon}\frac{\inf\operatorname{spec} H_{\text{单标记，固定标签}}}{\rho_m}
+\le 2C_\epsilon .}
+
+结合 (3.4)，恰有 $s^2-1$ 个这样的低能态，与两个未配对步的激发分开。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.5 下一能量尺度}{3.5 下一能量尺度}}
+
+第 3.2 节给出 $E_{3s^2}\ge c_t\rho_{m-1}$。反向取四个未配对 $d$，其余 $m-1$ 对都无标记，词形为 $A d B d C d D d E$。沿用\hyperlink{sec-2}{全谱隙估计 §2.7 中两个未配对步的试探态}中的单切口构造，按 $|A|_p$ 是否达到最靠近 $(m-1)/2$ 的正整数切开。跨切口仍须剥出一个相邻峰。此时第一分隔步的右部带三个未配对下降步，含 $l$ 对的总逆序权重一致有界。事实上若 $Z_l^{(b)}$ 表示带 $b$ 个未配对下降步、没有未配对上升步的总权重，按第一个分隔步拆开即得
+\paperequation{}{Z_l^{(b)}=\sum_{a=0}^l q^{(a+1)(l-a)}Z_a Z_{l-a}^{(b-1)} .}
+
+从 $Z_l^{(0)}\le P$ 归纳，每次至多乘 $P/(1-q)$。所以单切的 Rayleigh 商为 $O_t(\rho_{m-1})$。该向量与此前所有低能态所在的不变空间正交，给出所需上界。证毕。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-4}{}
+\section*{\texorpdfstring{4. 平步与 Motzkin 链能隙的四周期系数}{4. 平步与 Motzkin 链能隙的四周期系数}}
+
+Fredkin 链的分隔步只能与一个峰交换。允许平步后，越过缺陷的最小单元和可选的缺陷扇区都发生了变化。无论总长是奇是偶，都能只留下一个未配对下降步，而一个平步就能与它交换。因此在 Motzkin 链的计算中，区间长度一律按格点数计。仍用 $q=t^{-2}$，以下的 $\rho_N$ 改指以格点数为指标的 Motzkin 能量尺度。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1 键哈密顿量与能隙渐近式}{4.1 键哈密顿量与能隙渐近式}}
+
+采用 \href{https://arxiv.org/pdf/1606.07795\#page=6}{Zhang、Ahmadain 与 Klich，定理 1}~\cite{ref4} 的最近邻相互作用。原定理讨论偶数链长，这里将相同的局域项沿用到奇数链长。沿用 $[v]$ 的记号，取单格基为 $0,u^a,d^a$，$1\le a\le s$。总长 $N$，每条键取
+\paperequation{4.1}{h=\frac{1}{1+t^2}\sum_{a=1}^s
+\bigl([u^a0-t0u^a]+[0d^a-td^a0]+[u^ad^a-t00]\bigr)
++\sum_{a\ne b}[u^ad^b] .}
+
+若左端为 $d$，则罚 1。若右端为 $u$，也罚 1。两端独立计罚。记此哈密顿量的第一正特征值为 $\Delta_N$。基态在配色正确的 Motzkin 路径上的振幅正比于 $t^A$。每次移动的面积差为一，因而振幅平方的权重为 $t^{2A}$。硬边界表示将整个二次型压缩到两个边界罚项的公共核，跨到禁止状态的投影仍保留其对角贡献。
+
+\textbf{定理。} 固定 $t>1$ 和整数 $s\ge1$。以下结论对单位端点罚、分别增大至任意系数 $\ge1$、以及硬边界都成立。链长 $N$ 可以取奇数或偶数。令 $q=t^{-2}$，则
+\paperequation{4.2}{\Delta_N=(K_N+o(1))\,\rho_N,\qquad
+\rho_N=q^{N^2/8+N/2+1/4}.}
+
+$K_N$ 是正的四周期序列，由下文 (4.5) 给出。因此
+\paperequation{}{-\log_t\Delta_N=N^2/4+N+O_{s,t}(1).}
+
+单位罚与两端相同的增强罚（包括硬边界）在充分大 $N$ 时的最低正能级恰有 $2s$ 重，每个态都只有一个未配对步，向上与向下各有 $s$ 种颜色选择，所有匹配对的颜色均在等幅方向。若两端强度不同，这 $2s$ 个能量仍有相同的领先项。计入唯一零模后，第 $2s+2$ 个能级按重数计与 $\rho_{N-1}$ 同阶。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{奇偶链长的配分和}{奇偶链长的配分和}}
+
+记 $\mathcal M_l$ 为长 $l$ 的无色 Motzkin 路径，允许平步，起终高度同为 0，全程非负。对 $X\in\mathcal M_l$，$p(X)$ 是匹配对数，$A(X)$ 是面积。定义
+\paperequation{4.3}{w_l(X)=s^{p(X)-l/2}q^{\,l^2/4-A(X)},\qquad
+Z_l=\sum_{X\in\mathcal M_l}w_l(X),\qquad
+P_\eta=\lim_{a\to\infty}Z_{2a+\eta}\quad(\eta=0,1).}
+
+$P_{[a]}$ 中 $[a]$ 表示 $a\bmod2$。令 $F(x)=1+s^{-1/2}x+x^2$，$[z^0]$ 取 Laurent 展开的常数项。两个极限可计算为
+\paperequation{4.4}{\begin{aligned}
+P_0&=[z^0]\prod_{h=0}^\infty F(q^{h+1/2}z)F(q^{h+1/2}/z),\\
+P_1&=q^{1/4}[z^0](z+s^{-1/2}+z^{-1})
+          \prod_{h=1}^\infty F(q^hz)F(q^h/z).
+\end{aligned}}
+
+用这两个数给出
+\paperequation{4.5}{\boxed{\;
+K_N=\frac{1-q}{2(1+q)\sqrt{s}\,P_{[N-1]}}
+\left(\sum_{j\in\mathbb Z}
+\frac{q^{(j-N/2)^2/2}}{P_{[N-2-j]}P_{[j]}}\right)^{-1}.
+\;}}
+
+当 $N$ 为奇数，分母乘积恒为 $P_0P_1$。偶数时根据 $N/2$ 的奇偶交换两组格点，产生模 4 的依赖。求和在所有情况下都绝对收敛。下文沿固定的 $N\bmod4$ 取极限。
+
+事实上 4 是最小周期。记 (4.4) 第一行常数项内的乘积为 $G(z)=\sum_r g_r z^r$。由 $F(x)=x^2F(x^{-1})$ 得 $G(qz)=q^{-1}z^{-2}G(z)$。(4.4) 中的 $P_1$ 又等于 $q^{1/4}[z^0]zG(q^{1/2}z)=q^{-1/4}g_{-1}$，故 $g_r=P_{[r]}q^{r^2/4}$。在 $z=-q^{1/4}$ 处配对 $r=2l$ 和 $r=-2l-1$，得到
+\paperequation{}{0<G(-q^{1/4})=(P_0-P_1)\sum_{l\in\mathbb Z}q^{l^2+l/2}.}
+
+正性来自每个因子 $F(-x)>0$ 及乘积的绝对收敛。故 $P_0>P_1$。而 $\sum_{r\in\mathbb Z}(-1)^r q^{r^2/2}>0$，例如对高斯函数用泊松求和即得。代回 (4.5) 得 $K_{4a}>K_{4a+2}$，排除了周期 2。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2 步与弧标签构成的不变序列}{4.2 步与弧标签构成的不变序列}}
+
+先跳过平步，对其余字母用栈匹配。每条弧的颜色空间仍分成 Fredkin 链中的三个子空间。现在相邻峰可以消失。为判断哪些弧能保留下来，对两个端点的颜色选取如下正交基。
+
+\begin{itemize}
+\item $e=s^{-1/2}\sum_a|aa\rangle$。
+\item 同色子空间中垂直于 $e$ 的 $s-1$ 个方向。
+\item 异色基 $|ab\rangle$，$a\ne b$。
+\end{itemize}
+
+后两类称为有标记。三类局域作用直接由 (4.1) 得到。
+
+\begin{enumerate}[start=1]
+\item 平步与非平步交换时只移动端点，配对关系和标签不变。
+\item 相邻峰与 $00$ 的耦合只在 $e,00$ 上非零。此两维内局域项为 $[e-\sqrt{s}t\,00]/(1+t^2)$。相邻有标记峰在同色正交、异色情形的罚能各为 $1/(1+t^2)$、$1$。
+\item 未配对步永不消失。带标记弧不能消失，包住它的所有外弧都不可能收缩成相邻峰，故也不能消失。
+\end{enumerate}
+
+称未配对步、被标记弧的端点及其所有外弧的端点为固定字母，固定的是相对顺序和颜色标签，位置可以移动。删去平步及所有不在此列的匹配对，所得带标签的有序词是一个不变量。确实，新生弧来自相邻两个平步，既无标记也不含原有的固定字母。反向消灭也只作用于这样的弧。其余弧不会跨过任何固定字母，否则它会跨过未配对步、与固定弧相交或成为标记的外弧。因而相邻固定字母之间和两端都填入普通的 $\mathcal M_l$，其中每对取 $e$。反过来，任意这种填入都保留同一个固定词。
+
+每个固定词给出独立的形状问题。任一空隙内的普通路径可从最内弧逐次将平步移出、把峰变成 $00$，直至全为平步。之后平步可以跨过任何固定字母，所以固定词内的图连通。没有固定字母时，下节的正权重零模唯一。有固定字母时，可以露出一个最内层标记，或把首个未配对 $d$ 推到左端，或对 $u$ 做镜像处理，故该块有正罚并且无零模。压缩到硬边界后亦无额外零模。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.3 权重和单山附近的计数}{4.3 权重和单山附近的计数}}
+
+对一个固定词的整个形状图，令 $p$ 只计可消灭的匹配对，$A$ 为从高度 0 起步的有符号面积。取权重 $w=s^p q^{-A}$，允许按块乘公共常数。将振幅写为 $\sqrt w f$，则范数平方为 $\sum w|f|^2$。由 (4.1)，每次移动的二次型为两端函数差平方乘电导。记面积较低的端点为 $v$，则
+\paperequation{4.6}{c=\begin{cases}
+ w(v)/(1+q), &\text{平步与非平步交换},\\
+ s\,w(v)/(1+q),&00\longleftrightarrow ud .
+\end{cases}}
+
+两种边的面积差均为 1，第二种边同时改变可消灭对数。对角罚项照常乘上 $w|f|^2$。
+
+现证 (4.4)。长度 $l$ 的平衡词有步值 $\sigma_i\in\{1,0,-1\}$，故 $A=\sum_{i=1}^l((l+1)/2-i)\sigma_i$。与最高山相比，中心左边每个位置损失 $(1-\sigma_i)|(l+1)/2-i|$，右边损失 $(1+\sigma_i)|(l+1)/2-i|$。最高山为
+\paperequation{}{T_l=u^{\lfloor l/2\rfloor}0^{l\bmod2}d^{\lfloor l/2\rfloor},
+\qquad A(T_l)=\lfloor l^2/4\rfloor .}
+
+每个平步另给 $s^{-1/2}$ 因子。以 $z$ 记录左侧偏离全上升的步值总量减去右侧偏离全下降的步值总量。偶数长的总步值为 0 恰选出常数项。奇数长时还要加入中心步，得到 $z+s^{-1/2}+z^{-1}$，并因 $l^2/4$ 与最大面积相差 $1/4$ 而多乘 $q^{1/4}$。
+
+放掉非负限制得到相应的有限乘积。乘积在 $|z|=1$ 上绝对收敛，所有系数非负。每个只在距中心有限远的位置有偏离、总步值为零的配置，加上足够多的首部 $u$ 和尾部 $d$ 后必在 $\mathcal M_l$ 中。因此非负限制不改变极限，且 $Z_l$ 一致有界，奇偶两种长度序列都存在正下界。记 $P_{\eta,L}$ 为只在距中心不超过 $L$ 处允许偏离的极限权重，则 $P_{\eta,L}\uparrow P_\eta$。特别地，对任意固定 $J$，长词中头部连续 $u$ 或尾部连续 $d$ 不超过 $J$ 的部分总权重趋零。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.4 跨过单个未配对步的电导}{4.4 跨过单个未配对步的电导}}
+
+先在恰有一个未配对 $d$、其余无标记的块内工作。令 $m=N-1$，形状为 $A d B$，$|A|=k,\ |B|=j=m-k$。左端罚在 $k=0$ 时生效。取左端罚系数为任意固定 $\beta>0$，最低能量记为 $\lambda_N(\beta)$。将分隔步自身的面积常数移去，选归一化
+\paperequation{4.7}{w(A d B)=q^{(k/2+1)j}w_k(A)w_j(B).}
+
+这来自右段基线低一格及 $m^2/4-k^2/4-j^2/4=kj/2$。全块权重为 $P_{[m]}+o(1)$。除 $k=m$ 外的层总重为 $O_{s,t}(m q^{(m+1)/2})$，因为 $1\le j\le m$ 时 $(k/2+1)j\ge(m+1)/2$。
+
+跨第 $k$ 层到第 $k-1$ 层只有一种移动，
+\paperequation{4.8}{H_0=X\,0\,d\,Y\quad\longleftrightarrow\quad L_0=X\,d\,0\,Y,
+\quad |X|=i=k-1,\quad |Y|=j=m-k.}
+
+低端面积除去分隔步自身后为 $A(X)+A(Y)-j-1$。由 (4.6)，电导为
+\paperequation{4.9}{\begin{aligned}
+ c_{X,Y}&=a_k\,w_i(X)w_j(Y),\\
+ a_k&=\frac{q^{m^2/4-i^2/4-j^2/4+j+1}}{(1+q)\sqrt s}
+ =\frac{\rho_N}{(1+q)\sqrt s\, b_k},\qquad b_k=q^{(j-N/2)^2/2}.
+\end{aligned}}
+
+因 $i+j=N-2$，最后一步只是配方。这给出 (4.2) 的二次项和线性项。$1/\sqrt s$ 来自跨界的一格是平步，独自不带颜色。
+
+把 $H_0$ 中的平步向左越过 $r$ 个连续的 $d$ 得 $H_r$；把 $L_0$ 中的平步向右越过 $r$ 个连续的 $u$ 得 $L_r$。两侧第 $r$ 步的电导分别为 $c_{X,Y} q^{-r}$、$c_{X,Y} q^{1-r}$。若两侧各走 $J$ 步，整条路径的串联电阻为 $R_J/c_{X,Y}$，其中
+\paperequation{4.10}{R_J=1+\sum_{r=1}^J(q^r+q^{r-1})\longrightarrow 2/(1-q).}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.5 由互不共边的路径得到下界}{4.5 由互不共边的路径得到下界}}
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{4.5.1 每层函数可用山顶值代替}{4.5.1 每层函数可用山顶值代替}}
+
+长度 $l$ 的任一普通路径可以用 $O((l+1)^3)$ 个内部移动整理为 $T_l$。途中的面积至多比起点低 $3l+3$，对数 $p$ 至多比起点少 1。具体操作如下。
+
+\begin{itemize}
+\item 若至少有两个平步，选在平步序列中相邻的两个，把高度较低的移到较高的旁边。途中越过的都是非平步，暂时损失不超过 $l$，到达时面积不减。再把 $00$ 变成峰，面积加 1。重复至只剩零个或一个平步。
+\item 将剩余的单个平步暂置最左端，损失至多 $l$。对其余 Dyck 词按首次回返递归整理成单山。每次合并相邻两山时，从较小山的峰顶向较大山顶搬一对，途中最多下降 $l$，完成后净增加面积。相邻峰越过单个字母可用 (4.1) 实现，先将峰变为 $00$，逐一移过该字母，再变回峰。中间面积至多比这次交换的较低端再低 1。最后把余下平步移到山顶。
+\end{itemize}
+
+每层内先后整理两段，终点面积各自最大。写 $F_k=f(T_k d T_{m-k})$。按 (4.6) 将差沿路径相加，平方后代价至多为路径长度的平方乘 $C_{s,t}q^{-3m-3}$。总起点数至多 $(m+1)3^m$，所以
+\paperequation{4.11}{\sum w(A d B)|f(A d B)-F_k|^2
+ \le C_{s,t}(m+1)^7 3^m q^{-3m}\,\mathcal E(f).}
+
+同一证明对单个平衡区间成立。减去加权均值比减去指定山顶值的平方误差小，故无固定字母块的正隙至少为 $\exp[-O_{s,t}(N)]$。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{4.5.2 每次移过一个平步的能量代价}{4.5.2 每次移过一个平步的能量代价}}
+
+取正归一化向量，能量 $O_{s,t}(\rho_N)$。取绝对值不增加能量。若最低能高于这一阶，下界自动成立。由 (4.11)，加权范数下的层内误差趋零。对 (4.8) 取 $X=T_i,Y=T_j$。沿两侧斜坡把平步移至山顶，若出现两个平步就变成一对。路径两端为相邻层的单山组合，电阻至多 $C_{s,t}/a_k$，因为 $w_i(T_i),w_j(T_j)$ 一致有正下界，(4.10) 收敛，最后一次峰转换也受 (4.6) 控制。沿路径作带权 Cauchy–Schwarz 得
+\paperequation{4.12}{|F_k-F_{k-1}|\le C_{s,t}\sqrt{b_k}\sqrt{\mathcal E(f)/\rho_N}.}
+
+若路径重复使用某条边，可对两侧的 $c^{-1/2}$ 分别按等比级数求和，结论相同。边界罚给出 $\beta q^m w_m(T_m)|F_0|^2\le \mathcal E(f)$，故 $F_0=o(1)$。$\sum_k\sqrt{b_k}$ 一致有界，由此所有山顶值一致有界。由 (4.7)、(4.11) 和归一化，
+\paperequation{4.13}{F_m=P_{[m]}^{-1/2}+o(1).}
+
+固定 $K,J,L\ge1$，保留中央切口 $\mathcal K=\{1\le k\le m:\ |m-k-N/2|\le K\}$。对每个切口只取距中心 $L$ 以外全为山形的 $X,Y$，走 (4.10) 的有限段 $H_J\to L_J$。充分大 $N$ 时，这些步都存在，且不同路径不共用边。跨层边由唯一的未配对步确定。左侧内部边在 $A$ 尾部移动一个平步，尾部连续 $d$ 数确定步号，删掉这个平步即恢复 $X$。右侧内部边同理。相邻切口即使在同一层内也分别使用不同区间的边。
+
+有限段的端值满足
+\paperequation{4.14}{|f(H_J)-F_k|+|f(L_J)-F_{k-1}|
+ \le C_{s,t,L}q^{J/2}+o(1).}
+
+证明时把平步继续沿斜坡向中心移动，直至距中心 $L+2$ 以内。由 (4.10)，后续步的总电阻至多为 $C_t q^J/c_{X,Y}$，且 $w_i(X)w_j(Y)$ 有只依赖 $s,t,L$ 的正下界。这些移动结束时，两段均只在距中心 $O(L+1)$ 的位置偏离单山。去掉两端相同数目的 $u$ 和 $d$，留下长度 $O(L+1)$ 的平衡小词。可在偏离区两侧多留 $2L+4$ 格，保证小词非负，因为所有步值偏差的绝对值之和有界，且两段仍各自配平。更直接地，若偏离区长度为 $b$，在两侧各留 $b$ 个上升和下降步就足够。对小词使用 §4.5.1 的整理。增加的步数以及面积和配对数的损失都仅依赖 $L$。这些边的电阻总和分别至多为常数乘 $q^{-(k/2+1)j}$ 和 $q^{-((k-1)/2+1)(j+1)}$。在固定中央窗口内二者乘 $\rho_N$ 都趋零，因为指数差为 $N/4+O_K(1)$。这就证明 (4.14)。延长部分只比较函数值，允许重叠。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{4.5.3 合计贡献}{4.5.3 合计贡献}}
+
+用 (4.10) 对各条互不共边的有限路径分别估计，代入 (4.14)，再按 (4.9) 求和，得到
+\paperequation{4.15}{\frac{\mathcal E(f)}{\rho_N}\ge
+\frac{1}{(1+q)\sqrt{s}\,R_J}
+\sum_{k\in\mathcal K}
+ \frac{P_{[i],L}P_{[j],L}}{b_k}|F_k-F_{k-1}|^2
+-O_{s,t,K,L}(q^{J/2})-o(1).}
+
+设 $k_-,k_+$ 是窗口的两端。再用一次 Cauchy–Schwarz，求和部分至少为
+\paperequation{}{\frac{|F_{k_+}-F_{k_- -1}|^2}
+{\displaystyle\sum_{k\in\mathcal K} b_k/(P_{[i],L}P_{[j],L})}.}
+
+由 (4.12)，舍弃的两尾增量之和至多为 $C_{s,t}\sum_{k\notin\mathcal K}\sqrt{b_k}$，在 $K\to\infty$ 时一致趋零。按 $N\to\infty,\ J\to\infty,\ L\to\infty,\ K\to\infty$ 的顺序取极限，由 (4.13) 得
+\paperequation{4.16}{\lambda_N(\beta)\ge (K_N-o(1))\rho_N .}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.6 达到精确系数的试探函数}{4.6 达到精确系数的试探函数}}
+
+在同一窗口中置
+\paperequation{}{S_K=\sum_{k\in\mathcal K}\frac{b_k}{P_{[i]}P_{[j]}},
+\qquad
+\delta_k=\frac{b_k}{P_{[i]}P_{[j]}S_K}\quad(k\in\mathcal K).}
+
+窗口外和层范围外的 $\delta_k$ 均为零。令 $G_k=\sum_{l\le k}\delta_l$。定义
+\paperequation{}{x_r=R_J^{-1}\sum_{h=r+1}^J q^h,\qquad
+ y_r=R_J^{-1}\sum_{h=r+1}^J q^{h-1}\qquad (r\ge0),}
+
+空和为 0。记 $a(A)$ 为尾部连续 $d$ 数，$b(B)$ 为头部连续 $u$ 数，空词取 0。在第 $k$ 层取
+\paperequation{4.17}{g(A d B)=G_k-\delta_k x_{a(A)}+\delta_{k+1}y_{b(B)} .}
+
+函数在 0 与 1 之间，在 $k=0$ 时恒为零，在 $k=m$ 时恒为 1，故平方范数趋于 $P_{[m]}$。它直接满足硬边界。以下估计先固定 $K,J$。所有相关层都在中央窗口或其相邻层中。
+
+\textbf{分隔步移动。} 在 (4.8) 的边上，高端减低端的函数差为
+\paperequation{}{\delta_k(1-x_0-y_0)+\delta_{k+1}y_{b(Y)}+\delta_{k-1}x_{a(X)} .}
+
+由 (4.4) 下的尾部估计，后两项只在剥去平步后仍有短头或短尾的词上非零，总电导为 $o(\rho_N)$。主项的总电导为 $a_k Z_i Z_j$。
+
+\textbf{左段尾长改变。} 只有 $0d\leftrightarrow d0$ 或 $ud\leftrightarrow00$ 能改变尾部连续 $d$ 数。对前者，尾长 $r$ 与 $r-1$ 间的边恰把一个平步沿 $X$ 末端的 $d$ 移动，其中 $1\le r\le J$，$a(X)\ge r$。电导为 $c_{X,Y}q^{-r}$。对后者，低端形如 $U00d^{r-1}dY$，最后显示的单个 $d$ 是分隔步。删去第二个平步得 $X=U0d^{r-1}$，故 $a(X)=r-1$。由 (4.6)，这条转换边的电导是 $s q^{-r}c_{X,Y}$。这里多出的 $s$ 固定，短尾权重趋于零，所以两种边合计的电导为
+\paperequation{}{a_k q^{-r}(P_{[i]}P_{[j]}+o(1)).}
+
+两类的函数差平方均为 $\delta_k^2(x_r-x_{r-1})^2$。
+
+\textbf{右段头长改变。} 对第 $k-1$ 层作镜像。交换边的电导为 $c_{X,Y}q^{1-r}$，$b(Y)\ge r$。峰转换边的低端右词为 $u^{r-1}00U$，删一平步后 $Y=u^{r-1}0U$，故 $b(Y)=r-1$，电导为 $s q^{1-r}c_{X,Y}$，仍可忽略。总电导为 $a_k q^{1-r}(P_{[i]}P_{[j]}+o(1))$，函数差平方为 $\delta_k^2(y_r-y_{r-1})^2$。不改变这些头尾数的层内项在 (4.17) 上能量为零。
+
+利用 $1-x_0-y_0=1/R_J$，将三类相加，得到
+\paperequation{4.18}{\begin{aligned}
+\mathcal E(g)
+&=\sum_{k\in\mathcal K}a_k P_{[i]}P_{[j]}\delta_k^2
+\left[\frac1{R_J^2}+\sum_{r=1}^J\frac{q^r+q^{r-1}}{R_J^2}\right]+o(\rho_N)\\
+&=\frac{\rho_N}{(1+q)\sqrt{s}\,R_J S_K}+o(\rho_N).
+\end{aligned}}
+
+除以平方范数，先令 $N\to\infty$，再放开 $J,K$，得到与 (4.16) 相合的上界。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.7 由一个未配对步到全谱}{4.7 由一个未配对步到全谱}}
+
+先取两端单位罚。设不变词中恰有 $D$ 个固定字母。由 (4.16)、(4.18) 和各有限块的严格正性，对 $\beta_0=1/(1+t^2)$ 有
+\paperequation{4.19}{\min_{1\le l\le N-1}\lambda_l(\beta_0)\ge c_{s,t}\rho_{N-1}.}
+
+若 $D\ge2$ 且有标记，选一个内部没有其他标记的标记弧。它的两个端点在固定词中相邻。令 $A$ 为内部普通路径，$B$ 为右端点紧接的普通路径，直至下一个固定字母之前或链末。在选定的弧颜色基下冻结左端点及其左侧和 $B$ 之后的形状与标签，保留整条标记弧的颜色因子。保留 $A\,\underline d\,B$ 内的所有两格项和 $A$ 为空时的标记罚。此块正是单未配对步问题，长度 $l\le N-D+1$，罚系数至少 $\beta_0$。区间内部的 $0\underline d\leftrightarrow\underline d0$ 只移动右端点，允许两段改变长度，故这里保留了整个单步问题。冻结数据不同的块正交，被丢弃的每个投影非负。
+
+如果没有标记，所有固定字母都是未配对步，顺序为若干 $d$ 后接若干 $u$。有 $d$ 时取第一个 $d$ 与它左右相邻的两段普通路径，用最左端罚作同样的分块。否则取镜像。于是 $D\ge2$ 的所有块都有 (4.19) 的下界。$D=0$ 的正能部分由 (4.11) 后的估计排除。
+
+$D=1$ 恰给 $2s$ 个独立块。只需证明每个块的第二个特征值至少为 $c_{s,t}\rho_{N-1}$。在下降步块加一个线性约束 $f(T_m d)=0$。对上升步块用其镜像。(4.12) 对任意能量都可以使用。由 $F_m=0$ 及高斯和有界，各 $|F_k|^2\le C_{s,t}\mathcal E/\rho_N$。再用 (4.7) 的层权重和 (4.11)，得
+\paperequation{}{\|\psi\|^2\le C_{s,t}
+\left[(m+1)^7 3^m q^{-3m}+\frac{m q^{(m+1)/2}}{\rho_N}\right]\mathcal E
+\le C'_{s,t}\rho_{N-1}^{-1}\mathcal E .}
+
+这里 $\rho_N/\rho_{N-1}=q^{N/4+3/8}$。由极小极大原理每块至多留下一个更低的特征值。由 (4.16)–(4.18)，每块都恰有一个。单位罚时这些块在颜色置换与反序互换上下步下等价，所以第一正特征值恰为 $2s$ 重。
+
+最后给出下一能量尺度的上界。取两个未配对下降步的块 $A d B d C$，总普通长度为 $N-2$。令 $g$ 按 $|A|$ 在最靠近 (4.9) 中央位置的单一切口从 0 跳到 1，这里将 (4.9) 中的 $N$ 换成 $N-1$。将第二分隔步自身的面积常数也移去，第一分隔步右侧普通总长为 $j$ 时，$B d C$ 贡献的归一化总权重是
+\paperequation{}{\sum_{l=0}^j q^{((j-l)/2+1)l}Z_{j-l}Z_l .}
+
+该和一致有界，因额外指数至少为 $l$。故跨界电导的计算与 (4.9) 相同，只需用这项替换 $Z_j$。平方范数由 $T_{N-2}d d$ 的权重给出正下界，商为 $O_{s,t}(\rho_{N-1})$。它与所有更低块正交。
+
+若增大端点罚，或压缩到硬边界，零模仍在，所有下界由极小极大原理保留。上述两个试探函数均在受罚词上为零，故所有上界也保留。相同端点条件仍使镜像块等价。定理得证。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.8 尺寸与颜色数的限制}{4.8 尺寸与颜色数的限制}}
+
+Fredkin 链的能隙估计对颜色数一致。Motzkin 链的渐近误差则允许依赖于固定的颜色数和 $t>1$，在 $t\downarrow1$ 或 $s\to\infty$ 时均不要求一致。充分大尺寸条件不能直接删除。例如硬边界 $N=2$ 时，$u^a0$、$0d^a$ 与同色峰正交补都在 $1/(1+t^2)$，重数为 $3s-1$。本证明没有对所有小尺寸的最低激发排序作统一断言。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-5}{}
+\section*{\texorpdfstring{5. Motzkin 链的中性激发和半链熵}{5. Motzkin 链的中性激发和半链熵}}
+
+在给出 Motzkin 链第一正能级的 $2s$ 个不变块中，每个块都只有一个未配对步，因而有一种颜色的磁化不为零。若要求每种颜色的磁化分别为零，这些态就全部被排除，第一激发能升至下一尺度。新激发态的结构还决定了链的两个端点之间有多少纠缠。\href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{Logarić 等，图 2 和 §II.3}~\cite{ref5} 在这一扇区数值观察到了体积律。我们计算半链熵的广延项和常数项，再用同一个激发态估计该文式 (20) 中的局域厄米形变下的能量方差。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.1 逐色零磁化扇区的能隙和本征态}{5.1 逐色零磁化扇区的能隙和本征态}}
+
+以 $H_0$ 表示取单位边界罚的 \hyperlink{sec-4}{Motzkin 哈密顿量}，固定 $s\ge2$ 和 $t>1$。沿用 Motzkin 链的能量尺度 $\rho_l=q^{l^2/8+l/2+1/4}$ 及上文式 (4.5) 的四周期系数 $K_l$。记归一化基态为 $\Omega_N$。各色荷及相应的中性子空间为
+\paperequation{}{Q_a=\sum_i\bigl([u^a]_i-[d^a]_i\bigr),\qquad
+\mathcal H_{\rm neu}=\bigcap_a\ker Q_a .}
+
+$H_0$ 保持这个空间。记其第一正特征值为 $\delta_N$。以下熵用自然对数。
+
+\textbf{定理。} 当 $N$ 充分大时，$\delta_N$ 的重数恰为 $s-1$，且
+\paperequation{5.1}{\delta_N=(2K_{N-1}+o(1))\rho_{N-1}.}
+
+按总格点数 $N$，(5.1) 给出 $\delta_N/(8Ns\,t^{-N^2/3})\to\infty$，与 \href{https://arxiv.org/html/2610.32037v1\#S2.E19}{Logarić 等式 (19)}~\cite{ref5} 的转述不符。被引的 \href{https://arxiv.org/pdf/1611.03147\#page=13}{Levine 与 Movassagh 定理 1}~\cite{ref6} 用半链长 $n$，故 $N=2n$ 时上界为 $4Ns\,t^{-N^2/12}$，详见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Motzkin-chain/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{链长约定的换算}。
+
+每个归一化的第一激发态可以用一个单位向量 $\alpha\in\mathbb C^s$、$\sum_a\alpha_a=0$ 表示，适当选取整体相位后有
+\paperequation{5.2}{\left\|\psi_{N,\alpha}-\sum_{a=1}^s\alpha_a
+ |u^a\rangle_1\,|\Omega_{N-2}\rangle_{2,\ldots,N-1}\,|d^a\rangle_N\right\|
+ \le C_{s,t}\,e^{-c_t N}.}
+
+记 $S$ 为取前半链的 von Neumann 熵，$\mathsf H$ 为 Shannon 熵。于是
+\paperequation{5.3}{S(\psi_{N,\alpha})=S(\Omega_N)-\log s+\mathsf H((|\alpha_a|^2)_a)+o(1)
+ =\lfloor N/2\rfloor\log s+O_{s,t}(1).}
+
+第 5.5 节给出常数项的收敛表达。特别地，\textbf{$s=2$ 时该扇区最低激发唯一，且半链熵与基态之差趋于零}。其首尾颜色系数为 $(1,-1)/\sqrt2$。全空间第一激发带一个未配对步，不属于这个扇区。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.2 排除其余中性扇区}{5.2 排除其余中性扇区}}
+
+沿用 Motzkin 能隙计算 §4.2 的弧分解。删去平步和所有能化为平步的无标记对后，所剩字母的方向、标签和顺序固定。单标记有两种，异色 $|ab\rangle$ 的荷为 $\mathbf e_a-\mathbf e_b$，同色正交方向 $\sum_a\alpha_a|aa\rangle$ 的荷为零。标记峰出现时，后者的罚系数为 $\beta_*=1/(1+t^2)$。令 $D$ 为固定字母数。
+
+\begin{itemize}
+\item $D=0$ 块除唯一零模外，能量至少为 $\exp[-O_{s,t}(N)]$，这由形状重排估计 (4.11) 得到。$D=1$ 块有一个非零色荷。
+\item $D\ge3$ 时，由上述能隙计算 §4.7 的分块法，每个块的能量至少为 $c_{s,t}\rho_{N-2}$。
+\item $D=2$ 且有两个未配对步时，中性要求方向依次为 $d,u$ 且同色。写成 $A d B u C$。若 $C$ 为空，末格罚为 1。$C$ 非空时，固定 $uC$，保留左段 $A d B$ 和首格罚，其长度至多 $N-2$，下界仍为 $c_{s,t}\rho_{N-2}$。跨组的非负投影可丢弃。
+\end{itemize}
+
+因此只剩下恰有一条标记弧、且没有其他弧包住它的情形。标记落在同色子空间中与等幅向量正交的方向上。每个基方向对应的矩阵都相同。与 Fredkin 链的单标记扇区一样，形状为
+\paperequation{5.4}{L\,\underline u\,A\,\underline d\,R,\qquad
+|L|=i,\quad |A|=k,\quad |R|=j,\qquad i+k+j=m=N-2 .}
+
+三段普通词都允许为空。在此块内，标记不能变成平步，只有 $k=0$ 时才受罚。下文所有长度均按格点计。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.3 两个端点各贡献一次}{5.3 两个端点各贡献一次}}
+
+设该块的单位向量有能量 $O(\rho_{N-1})$。固定 $L\underline u$ 并保留 $A\underline d R$ 内的所有投影及标记罚。$i>0$ 时这是长度至多 $N-2$ 的单未配对步问题。因此
+\paperequation{5.5}{\Pr(i>0)+\Pr(j>0)\le C_{s,t}\,\rho_{N-1}/\rho_{N-2}.}
+
+第二项用镜像证明。右侧指数小。
+
+以下分块时丢弃跨组投影的整个二次型，包括它的对角贡献。这样 $i=0$ 块等于长度 $N-1$、左罚 $\beta_*$ 的单步问题，$j=0$ 块是其镜像。两个块的公共边仅在 $i=j=0$ 的层内。各自把这一层内部的电导减半，两个二次型之和就不超过原二次型。减半后单步最低能量仍为 $(K_{N-1}+o(1))\rho_{N-1}$。这是因为单步问题的重排、电阻和端值估计 (4.11)、(4.12)、(4.14) 至多损失固定倍数，而给出最终下界的 (4.15) 只求和中央窗口内的边，完全避开被减半的层。上界直接由能量单调性得到。由 (5.5)，两块内的范数平方之和为 $2-o(1)$，从而得到 (5.1) 的下界。
+
+下面给出匹配上界。取式 (4.17) 中只有一个未配对步的试探函数 $\phi$，总长 $N-1$，先固定其中的 $K,J$。以星号表示反序并互换 $u,d$，令 $b=\lceil m/4\rceil$，取
+\paperequation{5.6}{g=\mathbf1_{\{k\ge b\}}\,
+     \phi(LA\,d\,R)\,\phi(R^*A^*\,d\,L^*).}
+
+第一个因子将标记起点删去，第二个因子将终点删去并作反射。在 $i=j=0$ 时两个因子都是 1。采用式 (4.3) 定义的配平路径权重 $w_l$，把 (5.4) 上的形状权重归一化为
+\paperequation{5.7}{w=q^{(k/2+1)(i+j)+ij/2} w_i(L) w_k(A) w_j(R)
+   =q^i w_{\rm one}(LA\,d\,R),}
+
+其中 $w_{\rm one}$ 为单个未配对步的权重，见式 (4.7)。第一式来自内部比外侧高一格，第二式用 $A(LA)=A(L)+A(A)$。故范数平方至少为 $Z_m\to P_{[m]}$。标记峰罚在试探态上为零。
+
+截断边的 $k=m/4+O(1)$。若有一端函数值非零，则 $i,j\le m/2+O_K(1)$，$i+j=3m/4+O(1)$。由此 $ij\ge m^2/8-O_K(m)$，(5.7) 的显式指数至少为 $5m^2/32-O_K(m)$。式 (4.3) 所定义的配分和一致有界，长度三元组与每词的边数均至多多项式。截断边总能量为 $o(\rho_{N-1})$。
+
+在保留区域内，第一因子变化要求 $j=m/2+O_K(1)$，第二因子变化要求 $i=m/2+O_K(1)$。由于 $k\ge b$，不可能同时发生。两个因子都在 $[0,1]$，故可分别按变化的因子估计能量。
+
+考虑第一因子。平步跨过标记的左端时，删除该端后词不变。其余边投到 $LA\,d\,R$ 中的真实两格边，且由 (5.7) 电导乘以 $q^i$。固定 $i$ 时，像边至多有一个原像，因为切分 $V=LA$ 的位置随即确定。$i=0$ 的贡献至多是单步试探能量。若 $i\ge1$，按 Motzkin 能隙计算 §4.6 中的电导计数方法删去移动平步。在峰转换边上，选 $00$ 端删去其中指定的一个平步。删去的位置如在左词，就只能距其末尾 $O(J+1)$。故所得左词仍以 $L$ 为首段。设其长度为 $a$，则 $a-i\ge b-1$，而在第 $i$ 格回到基线的左词总权重为
+\paperequation{}{q^{i(a-i)/2} Z_i Z_{a-i}\le C_{s,t}q^{i(b-1)/2}.}
+
+右词总权重有界，固定窗口和深度时剥离平步后的电导系数为 $O_{s,t,K,J}(\rho_{N-1})$，每个剩余形状对应有界个投影。再乘 (5.7) 的 $q^i$ 并对 $i\ge1$ 求和，额外贡献为 $O_{s,t,K,J}(\rho_{N-1} q^{(b+1)/2})$。第二因子完全对称。将单步试探能量 (4.18) 除以 $Z_m$，先令 $N\to\infty$，再令 $J,K\to\infty$，就得到 (5.1) 的上界。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.4 标记弧的两端向链端集中}{5.4 标记弧的两端向链端集中}}
+
+由前面 §4.2 对固定标签序列的论证可知，标记位置之间的图连通。在每个固定标记方向内，非对角元非正，最低态由 Perron–Frobenius 定理知单重。不同标记方向有完全相同的形状矩阵，故中性最低激发恰为 $s-1$ 重。
+
+由 (5.5)，投影到 $i=j=0$ 以外的范数为 $O_{s,t}((\rho_{N-1}/\rho_{N-2})^{1/2})$。在 $i=j=0$ 内只保留 $A$ 的内部项。式 (4.11) 后对单个配平区间的估计给出该段无标记、配平形状空间中基态正交补的能量至少为 $\exp[-O_{s,t}(N)]$。所以投到该正交补的范数平方至多为 $\exp[O_{s,t}(N)]\delta_N$。其余方向只能是 $A$ 的加权 Motzkin 基态。映回原始颜色基，标记的颜色因子为 $\sum_a\alpha_a|aa\rangle$，由此得到 (5.2)。
+
+研究局域形变下的能量方差还需要知道各类键项对能量的贡献。令 $\mathcal E_{\rm swap}$ 为原哈密顿量中全部平步与非平步交换项的期望。在精确的最低中性激发态上，
+\paperequation{5.8}{\mathcal E_{\rm swap}=(1-o(1))\delta_N.}
+
+在 §5.3 的下界里，单步问题的所有领先贡献均来自式 (4.15) 中求和的中央窗口内的短路径。这些路径只使用平步交换，延长部分和整理步骤仅用于控制端值。两个限制块各自的短路径都在中央窗口，边不重叠。故两组交换能量之和已经有 $(2K_{N-1}-o(1))\rho_{N-1}$ 的下界。总能量和其余项非负给出 (5.8)。论证对标记方向的线性组合仍成立，因为整组交换项保持标记标签。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.5 半链熵及其常数项}{5.5 半链熵及其常数项}}
+
+对中间切口，左段长 $a=\lfloor N/2\rfloor$，右段长 $a+\eta$，$\eta=N\bmod 2$。给定切口高度 $h$ 和穿过切口的有序颜色串，分别叠加所有允许的左半路径和右半路径。两半在这个条件下相互独立，因为面积可加。不同高度或不同颜色串的叠加在左右两侧都正交，固定高度的 $s^h$ 个权重相同。计算熵时，$D$ 改指高度亏损 $a-h$，此前计数固定字母的记号不再使用。以 $p_N$ 表示这一亏损在基态中的分布。这个 Schmidt 分解给出
+\paperequation{5.9}{S(\Omega_N)=a\log s+\mathsf H(p_N)-\mathbb E_{p_N}D\log s .}
+
+从式 (4.4) 中两个配分和的乘积表示可读出 $D$ 的极限分布。令 $F(x)=1+s^{-1/2}x+x^2$，定义
+\paperequation{}{u_r=[z^r]\prod_{h=0}^\infty F(q^{h+1/2}z),\qquad
+ v_r=[z^r]\prod_{h=1}^\infty F(q^hz).}
+
+下标为负时系数记为零。则极限分布为
+\paperequation{5.10}{p^{(0)}_r=\frac{u_r^2}{P_0},\qquad
+ p^{(1)}_r=\frac{q^{1/4}v_r(v_{r-1}+s^{-1/2}v_r+v_{r+1})}{P_1}.}
+
+左半段相对全上升少的步值就是 $D$。若 $N$ 为偶数，右半段相对全下降的偏差也为 $D$。若为奇数，中央步在右半段，其步值为 $1,0,-1$ 时，余下右半段的偏差依次为 $D-1,D,D+1$，中央平步另乘 $s^{-1/2}$。任意固定中心窗口的配置，在加长两端后都满足非负限制，故 (5.10) 给出逐点极限。
+
+这些幂级数在任意固定正实数处收敛。用 $z=2$ 放大左半偏差，在分母用单山给出正下界，得 $\sup_N\mathbb E[2^D]<\infty$。于是均值与熵均收敛，后者可用 $-x\log x\le C\sqrt{x}$ 作一致尾估计。因此
+\paperequation{5.11}{S(\Omega_N)=a\log s+\mathsf H(p^{(\eta)})
+                  -\mathbb E_{p^{(\eta)}}D\log s+o(1).}
+
+(5.2) 中的近似态有直积结构，熵为 $S(\Omega_{N-2})+\mathsf H((|\alpha_a|^2)_a)$。约化密度矩阵的迹距离至多为 (5.2) 的范数误差。由\href{https://arxiv.org/abs/quant-ph/0610146}{有限维熵连续性界}~\cite{ref7}，熵误差至多为该距离乘 $a\log(2s+1)$ 再加二元熵，趋于零。$N$ 与 $N-2$ 奇偶相同，(5.11) 的常数相消，得到 (5.3)。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.6 局域厄米形变下的能量方差}{5.6 局域厄米形变下的能量方差}}
+
+按 \href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{Logarić 等式 (20)}~\cite{ref5}，记第 $i$ 条键上的完整体项为 $D_i$，取同一个两格厄米矩阵 $h$，令
+\paperequation{}{H_{\rm S}=H_{\partial}+\sum_i D_i h D_i .}
+
+$s>1$ 时 $D_i$ 一般不是投影，因为不同颜色的峰项共享 $00$。由 Motzkin 能隙计算 §4.2 中的局域颜色分解，$0\le D_i\le M I$，$M=(1+st^2)/(1+t^2)$。记 $B=\|h\|$，以下所有期望均在 $\psi=\psi_{N,\alpha}$ 上。写
+\paperequation{}{\Phi_c=(|u^c0\rangle-t|0u^c\rangle)/\sqrt{1+t^2},\qquad
+ \Psi_c=(|0d^c\rangle-t|d^c0\rangle)/\sqrt{1+t^2}.}
+
+定义 $b(h)$ 为下列 $2s$ 个非负数中的最小值，对每个颜色 $c$ 各取两个数，
+\paperequation{}{\sum_{a\ne b,\ a\ne c}|\langle u^a d^b|h|\Phi_c\rangle|^2,\qquad
+ \sum_{a\ne b,\ b\ne c}|\langle u^a d^b|h|\Psi_c\rangle|^2 .}
+
+若 $b(h)>0$，则
+\paperequation{5.12}{(b(h)-o(1))\,\delta_N
+ \ \le\ \operatorname{Var}_\psi(H_{\rm S})\
+ \le B^2 M^2(\delta_N^2+4 M\delta_N).}
+
+对角元为零的实对称或复厄米矩阵空间里，例外集合 $b(h)=0$ 是有限个真线性子空间的并，Lebesgue 测度为零。每一列至少有一个允许行，且相关矩阵元可以独立于对角线取为非零。这也解释了为何要给出条件，例如 $h=0$ 时没有正的方差下界。
+
+\textbf{上界。} 将两个端罚也视为单独的正项，仍用 $D_i$ 作统一记号。它们在 $\psi$ 上为零。对体项写 $R_i=D_i h D_i$，对端罚写 $R_i=D_i$。有 $|\langle H_{\rm S}\rangle|\le BM\delta_N$，且
+$\sum_i\|R_i\psi\|^2\le B^2 M^3\delta_N$。
+每项至多有两个不同的相交邻项。故平方展开中自身与相交项的总贡献至多为 $3B^2 M^3\delta_N$。对不相交的体项，由 $-BM D_i\le R_i\le BM D_i$ 和分离的张量支撑，
+\paperequation{}{|\langle R_iR_j\rangle|\le B^2 M^2\langle D_iD_j\rangle .}
+
+含端罚的不相交期望为零。展开 $\|H_0\psi\|^2=\delta_N^2$，相交的不同有序对贡献至少为 $-2\sum_i\|D_i\psi\|^2$。扣除自身项后，不相交的 $D_iD_j$ 之和至多为 $\delta_N^2+\sum_i\|D_i\psi\|^2\le\delta_N^2+M\delta_N$。合并给出 (5.12) 右侧。
+
+\textbf{下界。} 投影到总磁化 $\sum_a Q_a=\pm1$，且完整色荷向量不等于任何 $\pm\mathbf e_c$ 的空间。该投影消去 $\psi$，所以投后 $H_{\rm S}\psi$ 的范数平方是方差下界。外侧的两个 $D_i$ 分别限制输入、输出的两格类型。$\psi$ 的物理词全部正确配色。局部输入只可能是 $\Phi_c,\Psi_c$ 或荷为零的同色峰与双平步组合。若输入荷为零，交换型输出的总色荷必为 $\pm\mathbf e_c$，因此被排除。若两端都是交换类型，总磁化变化只可能为 $0,\pm2$。
+
+剩下的正是交换输入到异色相邻峰的输出。$\Phi_c\to u^a d^b$ 的总色荷为 $\mathbf e_a-\mathbf e_b-\mathbf e_c$，当 $a\ne c$ 时被保留。$\Psi_c$ 情形为 $\mathbf e_a-\mathbf e_b+\mathbf e_c$，当 $b\ne c$ 时被保留。$D_i$ 在这些输入、输出方向上均为恒等。每个输出词恰有一处相邻异色峰，因为插入的 $ud$ 不能在相邻键上再构成峰，其余相邻字母保持原样。由这一处读出 $i,a,b$，再由色荷读出输入类型和 $c$，故这些贡献两两正交。于是投影所得范数平方至少为 $b(h)\mathcal E_{\rm swap}$。代入 (5.8) 即得 (5.12) 左侧。
+
+作为不需要随机性的例子，取颜色下标循环，并令
+\paperequation{}{h_*=\sum_c |u^{c+1}d^c\rangle(\langle0d^c|+\langle u^c0|)+\text{厄米共轭}.}
+
+这里 $b(h)>0$ 只是充分条件。$h_*$ 的 $\Psi_c$ 输出中第二个颜色恰为 $c$，故 $b(h_*)=0$。共轭项在输入上为零，其余输出以错色峰位置、颜色及总磁化符号区分。即使不做前述色荷投影，它们也两两正交，故
+$\operatorname{Var}_\psi H_{\rm S}(h_*)=\mathcal E_{\rm swap}/(1+t^2)$。
+
+取 $\hbar=1$，由 $1-\cos x\le x^2/2$ 对谱分布的两份独立样本作差可得
+$1-|\langle\psi,e^{-i\tau H_{\rm S}}\psi\rangle|^2\le \tau^2\operatorname{Var}_\psi H_{\rm S}$。因此，保真度损失达到任意固定正值所需的时间至少为 $c\,\delta_N^{-1/2}$，其中 $c>0$ 与链长无关。方差给出初期曲率和这个下界，不能据此断言实际弛豫时间有匹配上界，或长时间保真度服从指数衰减。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-6}{}
+\section*{\texorpdfstring{6. 临界窗口内的弧跨度与低能态}{6. 临界窗口内的弧跨度与低能态}}
+
+固定 $t>1$ 时，前面的证明把低能向量在每个区间上的取值与单山形状上的取值比较。当 $q=t^{-2}$ 从下方趋于一时，估计中出现的配分和发散。进入临界窗口后，我们保留按缺陷划分区间的做法，允许区间内的形状充分涨落。考察一个区间的弧跨度平方和在全链中所占的份额，便能给出初步的变分上界。其中的区间长度估计也将用于下一节分尺度选取内弧的构造。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.1 开链的一致变分上界}{6.1 开链的一致变分上界}}
+
+沿用前面 \hyperlink{sec-2}{Fredkin 链}与 \hyperlink{sec-4}{Motzkin 链}的单格基、颜色项和端点罚。两种模型都用 $N$ 表示总格点数，$\Delta_N$ 表示整个希尔伯特空间中的第一正特征值。Fredkin 链要求 $N$ 为偶数。以下取充分大的 $N$，先考察 $t=1$，再允许 $|\log t|\le A_0N^{-3/2}$，其中 $A_0$ 固定。
+
+\textbf{定理 6.1。} 对任意固定颜色数 $s\ge1$，两种链均有
+\paperequation{6.1}{\boxed{\quad \Delta_N\le C_s N^{-3}.\quad}}
+
+结论涵盖单位端点罚、任意正的端点罚强度及其硬边界压缩。对 $s\ge2$，即使限制在每种颜色的上下步数分别相等的空间，第一正能量仍至多为 $C_s N^{-3}$。对任意固定 $A_0<\infty$，所有这些界在 $|\log t|\le A_0 N^{-3/2}$ 时一致成立，常数可依赖 $A_0,s$。
+
+\textbf{定理 6.2。} 固定 $R>0$。若 $1\le r\le R\sqrt N$，Fredkin 另要求 $r$ 为偶数，则在恰有 $r$ 个未配对下降步、没有未配对上升步的空间里，每个给定的未配对颜色序列都有一个归一化试探态满足
+\paperequation{6.2}{\langle H\rangle\le C_{s,R,A_0}\, r N^{-3}.}
+
+镜像的全上升方向也满足。故对于 $s\ge2$，有至少 $\exp(c_s\sqrt N)$ 个正特征值不超过 $C_{s,A_0}N^{-5/2}$，重数计入其中。单色时这个计数至少为 $c\sqrt N$。对每个固定的 $k$，第 $k$ 个正特征值都是 $O_{k,s,A_0}(N^{-3})$。以上均指充分大 $N$，常数不要求在 $R$ 或 $A_0$ 趋于无穷时一致。
+
+若全谱隙有 $\Delta_N=N^{-z+o(1)}$ 形式，(6.1) 蕴含 $z\ge3$。没有假设幂律存在，也未证明 $z=3$。带端点罚的全谱隙、每色零磁化的隙和周期链的特定动量激发需要分别陈述。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{用弧跨度衡量区间大小}{用弧跨度衡量区间大小}}
+
+把未配对步当作分隔符，左右两侧常有一大一小两段配平路径。分隔符的坐标在一次局域移动中可变一两格，但大片嵌套的括号仍保持原样。我们用段长加上段内所有配对弧跨度的平方和来衡量这一段。移动分隔符只搬走一个平步或一对相邻括号，对这个量的影响有界。想明显改变两个大段之间的比例，许多长弧也必须改变。下面的能量估计将长弧的局域变化与多个大段同时出现的概率合在一起。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.2 平衡块的正矩与负矩}{6.2 平衡块的正矩与负矩}}
+
+记 $X$ 为从 0 出发、非负、回到 0 的 $\ell$ 步路径。Fredkin 只有 $u,d$，Motzkin 还允许 $0$。忘掉颜色，在每个匹配对取同色归一化等幅向量。均匀彩色路径对应的形状权重为 $s^{p(X)}$，$p(X)$ 是匹配对数。令 $W_\ell$ 为这些权重之和。若
+\paperequation{}{\Lambda=2\sqrt s+\mathbf1_{\rm Motzkin},
+ \qquad \Pr(\xi=1)=\Pr(\xi=-1)=\sqrt s/\Lambda ,}
+
+其余概率给零步，则 $W_\ell/\Lambda^\ell$ 是独立增量随机游走成为该长度非负桥的概率。下文对 Fredkin 只取允许的偶数长度。令
+\paperequation{6.3}{G(X)=\ell+\sum_{\alpha\subset X}d_\alpha^2,\qquad
+ d_\alpha=\text{右端序号}-\text{左端序号}+1,}
+
+其中对全部匹配弧求和。空词取 $G=0$。
+
+\textbf{引理 6.1。} 对任意固定 $p>0$，有
+\paperequation{6.4}{W_\ell/\Lambda^\ell\asymp_s(1+\ell)^{-3/2},\qquad
+ \sup_{\ell\ge1}\mathbb E_\ell
+ \left[\left(\frac{G}{\ell^{5/2}}\right)^p+
+ \left(\frac{\ell^{5/2}}G\right)^p\right]<\infty .}
+
+这里 $\mathbb E_\ell$ 以平衡路径为条件。若给形状权重再乘 $\exp(\theta A(X))$，在 $|\theta|\ell^{3/2}\le C$ 范围内，配分函数与未倾斜值的比有一致的正下界和有限上界，(6.4) 中的矩界也保持一致。$A(X)$ 为路径面积。
+
+\textbf{证明。} 独立增量随机游走的终点概率记为 $p_a(x)$。从 0 到非负 $x$ 且始终非负的概率为 $K_a(0,x)=p_a(x)-p_a(x+2)$，由首次到达 $-1$ 时的反射得到。于是
+\paperequation{6.5}{\sum_{x\ge0}K_a(0,x)\le C_s(1+a)^{-1/2},\qquad
+ \sup_{x\ge0}K_a(0,x)\le C_s(1+a)^{-1}.}
+
+第一式望远镜求和为 $p_a(0)+p_a(1)$。傅里叶反演中，步长特征函数 $\varphi(u)=1-2p_+(1-\cos u)$，其中 $p_+=\sqrt{s}/\Lambda$。$|\varphi|$ 在 $[-\pi,\pi]$ 上只在 0 以及无平步时的 $\pm\pi$ 达到 1，各点附近均有高斯上界。第二式额外乘了在这些点一阶消失的 $1-e^{2iu}$。积分便给出 (6.5) 的两个阶。
+
+给长度 $\ell$ 的非负桥接一个 $d$。对总步值 $-1$ 的 $\ell+1$ 步序列，恰有一个循环移位在最后一步前保持非负，起点在累计高度第一次达到全局最小值之后。故
+\paperequation{}{W_\ell/\Lambda^\ell=p_{\ell+1}(-1)/((\ell+1)p_+).}
+
+在允许长度上，$p_{\ell+1}(-1)\asymp_s(1+\ell)^{-1/2}$。无平步时这是中心二项式估计；有平步时按非平步个数分解，它服从二项分布，以有正下界的概率为奇数且与 $\ell+1$ 同阶，再用相同二项式估计即可。上界由傅里叶反演给出。
+
+这个循环移位也给出最大高度 $H$ 的尾界。对和为 $-1$ 的桥的前半段，其任一增量事件相对于独立增量的密度至多是常数，因为余下半段末值概率的上界与 $p_{\ell+1}(-1)$ 同阶。反向读后半段同理。利用增量有界且均值为零的随机游走最大值的指数鞅界，再用循环移位后的高度至多为原桥极差加 1，得到
+\paperequation{6.6}{\Pr_\ell(H>x\sqrt\ell)\le C_s e^{-c_s x^2}\quad(x\ge0).}
+
+由于 $\sum_\alpha d_\alpha=A+p(X)$，$G\le \ell+\ell(A+p(X))$，而 $A\le\ell H$，正矩和面积指数矩的结论成立。
+
+负矩需要防止 $G$ 太小。中间约 $\ell/2$ 步的任一增量事件，在平衡路径下的概率至多为独立增量下的常数倍。确实，给定中段增量及其净位移 $y$，左右余段长 $a,b$ 均至少为 $\ell/5$ 时，拼接概率至多为
+\paperequation{}{\sum_{x\ge0} K_a(0,x)K_b(0,x+y)\le C_s \ell^{-3/2}}
+
+（负终点取零），由 (6.5) 得到。除以非负桥概率，密度一致有界。
+
+把中段分成 $h$ 个不重叠的等长小段，舍去余数，每段长度 $l\asymp\ell/h$。取 $1\le h\le c\ell$，使 $l$ 足够大。对无约束随机游走，各段独立，且每段都有概率至少 $p_s>0$ 发生下列事件。前半段净上升至少 $3\sqrt l$，后半段相对于半程时刻的最低位移不低于 $-2\sqrt l$。第一项由中心极限定理有正下界，第二项由 Kolmogorov 最大不等式有正下界。若任一段成功，则在整条非负桥中，从该段起点的高度向上至少 $\lfloor\sqrt l\rfloor$ 层，各有一条在前半段开启、跨过整个后半段的弧。取对应层的最后一次上穿即可。由此 $G\ge c' l^{5/2}$。中段密度界给出
+\paperequation{6.7}{\Pr_\ell\{G<c''(\ell/h)^{5/2}\}\le C_s(1-p_s)^h.}
+
+这个尾界足以积分出所有负矩。更具体地，$(\ell^{5/2}/G)^{2/5}$ 确定地不超过 $\ell^{3/5}$，所以对充分大的 $\ell$，(6.7) 覆盖其非平凡尾部。小长度只改变常数。
+
+最后，当 $|\theta|\ell^{3/2}\le C$ 时，(6.6) 给 $\mathbb E_\ell e^{2|\theta|A}\le C_{s,C}$。Jensen 不等式给出归一化的正下界，Cauchy–Schwarz 把任意阶矩转到两倍阶的未倾斜矩。引理得证。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.3 多个分隔步之间的块长分布}{6.3 多个分隔步之间的块长分布}}
+
+令 $b$ 个普通块的总长为 $L$。在临界点将各段长度视为独立随机变量 $X_i$，分布
+\paperequation{}{\pi_l=\frac{W_l/\Lambda^l}{\sum_{a\ge0}W_a/\Lambda^a},}
+
+再条件化到 $S_b=\sum_i X_i=L$。分母有限。由 (6.4)，在允许长度上 $\pi_l\asymp_s(1+l)^{-3/2}$。取 $2\le b\le C_0\sqrt L$，令 $M=\max_i X_i$，用 $I$ 表示取到最大值的一个编号，平局时取第一个。
+
+\textbf{引理 6.2。} 常数只依赖 $s,C_0$。在允许的充分大 $L$ 上，
+\paperequation{6.8}{\begin{aligned}
+ \Pr(S_b=L)&\asymp bL^{-3/2},\\
+ \Pr(X_1\ge 3L/4\mid S_b=L)&\ge c/b,\\
+ \mathbb E[M^{-5}\mid S_b=L]&\le C L^{-5},\\
+ \mathbb E[M^{-5}\sum_{i\ne I}X_i^{5/2}\mid S_b=L]&\le C bL^{-3}.
+\end{aligned}}
+
+\textbf{证明。} 先让除指定一段以外的各段长度均不超过 $\varepsilon L$。其概率至少为 $(1-C/\sqrt{\varepsilon L})^{b-1}$，对固定 $\varepsilon>0$ 及充分大 $L$ 有正下界。条件于此，余段总长度的均值不超过 $C b\sqrt{\varepsilon L}$。取 $\varepsilon$ 充分小，余段之和不超过 $L/4$ 的条件概率至少为 $1/2$。指定段补足长度，其概率至少为 $cL^{-3/2}$。Fredkin 情形余下长度自动是偶数。这些事件对于不同指定段不相交，给出第一行下界。
+
+把最大段按 $m/2<M\le m$ 分组，其中 $m=L, L/2, L/4,\ldots$，只计 $m\ge1$。指定最大段后，它的长度已由其他段确定，概率因子至多为 $C m^{-3/2}$。其余段均不超过 $m$，且和至少为 $L-m$。用
+\paperequation{}{\mathbb E[e^{X_1/m};X_1\le m]\le 1+C/\sqrt m,\qquad
+ \mathbb E[X_1^{5/2}e^{X_1/m};X_1\le m]\le C m^2 ,}
+
+第一式由 $e^x-1\le(e-1)x$（$0\le x\le1$）得出，第二式直接求和。故每组未条件化的总概率至多为
+\paperequation{6.9}{C b m^{-3/2}\exp(-L/m+C b/\sqrt m)
+ \le C' b m^{-3/2}e^{-L/(2m)} .}
+
+若插入 $\sum_{i\ne I}X_i^{5/2}$，只需再乘 $C b m^2$，这是对每个可能的余段用上面第二个截断矩。平局时按所有可能的最大段过计是安全的。对 (6.9) 作二进求和，得到第一行上界，结合指定段构造得到第二行。再乘 $M^{-5}\le 32m^{-5}$，除以第一行下界后求和，就得到后两行。这里使用了对每个固定 $a$ 都有 $\sum_m(L/m)^a e^{-L/(2m)}=O_a(1)$。证毕。
+
+\textbf{小形变。} $r$ 个同向未配对步形成 $b=r+1$ 个空隙，$L=N-r$。未配对步本身以及各段基线对总面积的贡献绝对值至多为 $rN$。在本定理的参数内，这些因素对未归一权重之比的影响有固定上下界。各普通块的内部则乘 $e^{\theta A_i}$，其中 Fredkin 的 $\theta=\log t$，Motzkin 的 $\theta=2\log t$。为了防止逐块常数相乘，令 $u_i=(X_i/N)^{3/2}$，则 $\sum_i u_i\le1$。条件于长度，由 (6.6) 和凸性，
+\paperequation{6.10}{\mathbb E\exp\left(|\theta|\sum_i A_i\right)
+ \le 1-\sum_i u_i+\sum_{i:X_i>0}u_i\,\mathbb E\exp(2A_0 A_i/X_i^{3/2})\le C .}
+
+反向估计由 Jensen 不等式给出。故长度的联合分布与临界点的条件分布之比有一致上下界。给定长度后，各段仍独立并服从引理 6.1 所述的倾斜分布。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.4 试探态与局域能量}{6.4 试探态与局域能量}}
+
+按栈规则，恰有 $r$ 个未配对下降步，没有未配对上升步的词写为
+\paperequation{}{A_1 d A_2 d\cdots d A_b,\qquad b=r+1.}
+
+固定未配对步的有序颜色串，各普通匹配对取 $s^{-1/2}\sum_a|aa\rangle$。对 Fredkin，三格项保持整弧颜色，换色在等幅方向上为零。对 Motzkin，两平步与一个峰的项只在等幅峰方向耦合，矩阵为 $[e-\sqrt s t\,00]/(1+t^2)$。所以每个颜色串给出一个不变空间，形状权重可取
+\paperequation{}{\mu(w)\propto s^{\sum_i p(A_i)}e^{\theta A(w)},\qquad \sum_w\mu(w)=1 .}
+
+将振幅写为 $\sqrt{\mu(w)}f(w)$，每个移动项给两端函数差平方乘电导，电导至多是任一端权重的 $C_{s,A_0}$ 倍。这由\hyperlink{sec-2}{三格投影的变换}与\hyperlink{sec-4}{两格投影的变换}直接得到。相同形状间的重复投影分别计数。
+
+写 $g_i=G(A_i)$，$G_*=\sum_i g_i$，取试探函数
+\paperequation{6.11}{f=\frac{g_1}{G_*}.}
+
+若首格为未配对 $d$，则 $A_1$ 空且 $f=0$。末格不可能是 $u$。所以边界罚恒无贡献，硬边界也允许同一试探。该空间无零模，这一点在第 6.5 节给出论证。
+
+\textbf{范数。} 给定 $X_1\ge3L/4$ 的长度构型，引理 6.1 的负矩保证 $g_1\ge cL^{5/2}$ 的条件概率至少为 $3/4$，而正矩和 $\sum_i X_i^{5/2}\le L^{5/2}$ 保证 $G_*\le C L^{5/2}$ 的概率至少为 $3/4$。由 (6.8)、(6.10) 得
+\paperequation{6.12}{\mathbb E_\mu f^2\ge c/b .}
+
+\textbf{内部移动。} 在第 $i$ 段内部，记单步变化量为 $d g_i$。对每个固定词，
+\paperequation{6.13}{\sum_{\text{第 }i\text{ 段的内部移动}} |d g_i|^2\le C_s g_i .}
+
+Fredkin 的相邻峰跨过另一个字母时，该峰自身跨度仍为 2，被跨过的字母是某一条其他弧的端点。仅该弧跨度改变 2，因而 $|d g_i|$ 至多是这条弧原跨度的常数倍。每个端点只邻接有界个可动峰。Motzkin 的平步跨端点只改变一条弧的跨度 1，双平步变峰或反向只增减一项 $2^2$，位置数由段长控制。这就证明了 (6.13)。
+
+移动前后总量 $G_*,G_*'$ 可用常数倍互控，因为二者都至少是 $L$，一次变化至多 $C L$。记 $B=G_*-g_1$。若变化在第一段，$|df|=B|d g_1|/(G_*G_*')$。其他各段用 $g_1$ 代替 $B$。结合 (6.13)，内部移动产生的平方差之和至多为
+\paperequation{6.14}{C\frac{B^2g_1+g_1^2 B}{G_*^4}=C\frac{g_1 B}{G_*^3}.}
+
+\textbf{跨分隔符移动。} Fredkin 每次搬过一个跨度 2 的峰，一个 $g_i$ 减少 $2+4=6$，另一个增加 6。Motzkin 每次搬过一个平步，增减量为 1。$G_*$ 不变，只有第一个分隔符旁的移动会改变 (6.11)，所以平方差之和至多为 $C/G_*^2$。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.5 总能量与低能级计数}{6.5 总能量与低能级计数}}
+
+由 (6.10)，估计非负量时，可用一个固定常数换回临界点的长度分布，同时保留各段给定长度后的倾斜形状分布。这个混合分布在置换 $b$ 个块时完全对称，记它的期望为 $\mathbb E'$。于是
+\paperequation{6.15}{\mathbb E_\mu\frac{g_1 B}{G_*^3}
+ \le \frac{C}{b}\mathbb E'\frac{\sum_i g_i(G_*-g_i)}{G_*^3}
+ \le \frac{2C}{b}\mathbb E'\frac{\sum_{i\ne I}g_i}{g_I^2}.}
+
+最后一步只须注意每个乘积 $g_i g_j$（$i\ne j$）至少含一个非 $I$ 指标。给定所有长度后，$I$ 已确定，$g_i$ 相互独立。由 (6.4) 及 (6.8)，最右端至多为
+\paperequation{}{\frac{C'}b\ \mathbb E\!\left[M^{-5}\sum_{i\ne I}X_i^{5/2}\,\middle|\,S_b=L\right]
+ \le C'' L^{-3}.}
+
+同样 $\mathbb E_\mu G_*^{-2}\le C\mathbb E [M^{-5}\mid S_b=L]\le C' L^{-5}$。因此总能量分子为 $O(L^{-3})$。结合 (6.12)，$L=N-r\asymp N$，得到 (6.2)。
+
+镜像方向的估计相同。不同未配对方向、数目、颜色序列给出正交不变空间。原模型的零能关系在同一空间中按正比值传播，内部可以逐段整理并把未配对步露到边界，故这些空间都没有零模。于是按极小极大原理可逐个计入正谱。任选符合奇偶且为 $\Theta(\sqrt N)$ 的 $r$，得到 $2s^r$ 个低能方向。单色时对全部允许的 $r$ 求和。对固定的正能级编号只需取有限多个固定 $r$。令 Fredkin 的 $r=2$、Motzkin 的 $r=1$ 就证明了 (6.1) 的全谱部分。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.6 每色零磁化}{6.6 每色零磁化}}
+
+设 $s\ge2$。按配对的两个端点构造颜色基。普通弧用等幅方向 $e=s^{-1/2}\sum_a|aa\rangle$，另取 $e'=(|11\rangle-|22\rangle)/\sqrt2$。只给一条弧标记 $e'$，其余仍为 $e$。这一空间中的每个物理词都逐色配平，并与所有弧均为 $e$ 的基态正交。
+
+给标记处于最外层的词赋振幅，其形状为
+\paperequation{}{L_1\,\underline u\,L_2\,\underline d\,L_3 .}
+
+求和指标是形状与指定弧。在同一形状中标记不同的弧，得到的颜色向量因 $e\perp e'$ 互相正交。三个平衡块总长为 $N-2$。取平方权重正比于 $s^{\sum_i p(L_i)}e^{\theta A}$，再将其平方根乘以 $G(L_2)/\sum_i G(L_i)$。标记不在最外层时取零。标记弧成峰时 $L_2$ 为空，故标记罚无贡献。各物理词满足原端点约束。
+
+在 Motzkin 链中标记弧不能消灭。Fredkin 中只有标记自身作为相邻峰跨步时才可能改变其外层关系，此时移动前后函数同为零。若搬运的是另一座峰，删除该峰后其余字母在两端的词中完全相同，外层关系保持。于是所有有贡献的移动都在三段内部或跨过两个指定端点。分别用 (6.13)、(6.14) 和跨分隔符估计。标记导致的高度平移只改变常数，长度分布仍满足 (6.10)，取 $b=3$ 并让第二段代替第一段即可。由 (6.12)–(6.15) 得商为 $O_{s,A_0}(N^{-3})$。最后，标记内的普通弧可在 Fredkin 链上逐峰搬出，在 Motzkin 链上逐峰化为平步再移出，直至标记两端相邻。此时 $e'$ 的罚能分别为 $s$ 和 $1/(1+t^2)$。任意零模的对应系数必为零，沿非零振幅比传回原词即可。对硬边界投影 $P$，正半定性给 $\ker(PHP|_{\mathrm{ran}P})=\ker H\cap\mathrm{ran}P$。这些试探态因而与整个零空间正交。定理 6.1 得证。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.7 与已有能量界的比较}{6.7 与已有能量界的比较}}
+
+\href{https://arxiv.org/pdf/1408.1657\#page=5}{Movassagh 与 Shor，式 (2)–(3)}~\cite{ref8} 对每种颜色分别加入 $00\leftrightarrow u^a d^a$ 投影，得到的正是这里 $t=1$ 时的 Motzkin 模型。他们在\href{https://arxiv.org/pdf/1408.1657\#page=42}{第四节开放问题第 6 条}~\cite{ref8}提出带边界模型能否将上界改进至 $O(n^{-3})$。他们的总链长为 $2n$，因而定理 6.1 给出的开链上界达到了所提的阶。
+
+\href{https://github.com/CraneBW/fredkin-gap/blob/main/paper/main.tex\#L73-L100}{CraneBW 公开稿，定理 1.1–1.2}~\cite{ref9} 已在开链的无色 Dyck 子空间使用弧长的二次函数，并讨论对所有弧加性求和的试探函数的局限。这里的试探函数在未配对步或单个标记分开的多个区间上取非线性比值，因而超出了上述加性空间。估计用到了分母的负矩与多个大块同时出现的概率。
+
+\href{https://arxiv.org/abs/2407.11110}{McCarthy 等}~\cite{ref10} 的 $5/2$ 界讨论周期链中的相关守恒量和激发。式 (6.1) 的开链结论不能直接替代周期零磁化扇区的结论。\href{https://arxiv.org/abs/2011.07110}{Adhikari 与 Beach}~\cite{ref11} 对 Fredkin 链的数值估计约为 $3.16$。这里的上界与该估计相容，尚不能区分 $3$ 与 $3.16$。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-7}{}
+\section*{\texorpdfstring{7. 用嵌套弧改进临界能隙上界}{7. 用嵌套弧改进临界能隙上界}}
+
+缺陷数固定时，上一节用弧跨度的平方和构造比值，把能量控制在 $N^{-3}$ 阶以内。要进一步降低上界，可以用长弧内部较短的弧来估计长弧的跨度。这样就能对数量与 $\log N$ 同阶的长度区间取平均，并使不同尺度的能量贡献来自互不重叠的边。
+
+沿用前面的开链与局域项归一化。固定颜色数 $s\ge1$，取充分大的 $N$。Fredkin 链长为偶数，Motzkin 链长可奇可偶。在 $t=1$ 时，全谱隙满足
+\paperequation{7.1}{\boxed{\displaystyle \Delta_N\le \frac{C_s}{N^3\log N}.}}
+
+用于此界的试探态在两端罚项上都为零，因此增大端点罚或压缩到硬边界后结论仍成立。当 $s\ge2$ 时，配色正确的配平路径子空间和逐色零磁化扇区也都满足 (7.1)。若进一步限制每个形状的所有正确着色有相同振幅，记这个配平子空间的第一正能量为 $\Delta_N^{\mathrm{bal}}$。此时无需颜色标记就能得到
+\paperequation{7.2}{\boxed{\displaystyle \Delta_N^{\mathrm{bal}}\le \frac{C_s}{N^{5/2}\log N}.}}
+
+特别地，(7.2) 适用于单色配平扇区。固定 $B$ 时，上述两个界在 $|\log t|\le B N^{-3/2}$ 内一致成立，常数可依赖于 $s,B$。因子 $1/\log N$ 本身不能推出动力学指数严格增大。
+
+在每个选定的长度区间内，用最靠近长弧两端的两组内弧来定位长弧的端点。峰或平步跨过长弧的端点时，这两组内弧的位置保持不变。只有负责定位的内弧受影响时，估计值才可能改变。将不同的长度区间适当隔开，就能保证一次局域移动至多改变一个尺度上的估计值。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{7.1 由内弧估计跨度}{7.1 由内弧估计跨度}}
+
+在长度为 $m$ 的配平块 $W$ 中，记匹配弧 $e=(i_e,j_e)$ 的跨度为 $\ell_e=j_e-i_e+1$。记 $x\prec e$ 表示 $x$ 严格嵌套在 $e$ 内。取连续分段线性函数 $b$，在 $[5/4,7/4]$ 上等于一，在 $[1,2]$ 外为零，其余两段线性插值。这里的 $L$ 改指弧的长度尺度。取
+\paperequation{}{\mathcal L_N=\{4^j:L_0\le4^j\le\sqrt N\},\qquad
+L\in\mathcal L_N,\qquad K=\sqrt L,\qquad
+w_x=b(\ell_x/L)^2 .}
+
+其中 $L_0$ 是充分大的固定常数。对每条弧 $e$，只在其严格内弧的\textbf{左端点}放置权重，得到测度
+\paperequation{}{\mu_e=\sum_{x\prec e}w_x\,\delta_{i_x}.}
+
+在整数间隙 $u$（第 $u$ 步和第 $u+1$ 步之间）两侧分别记
+\paperequation{}{A_e(u)=\mu_e((-\infty,u]),\qquad B_e(u)=\mu_e((u,\infty)).}
+
+令 $\rho(v)=\min(1,v/K)$，定义
+\paperequation{7.3}{T_e=\sum_{u\in\mathbb Z}
+\big[\rho(A_e(u))+\rho(B_e(u))-1\big]_+,\qquad
+G_L(W)=\sum_e T_e^2,\qquad G_*(W)=\sum_e\ell_e^2 .}
+
+两侧质量都至少为 $K$ 时，这个间隙贡献一。若某一侧没有质量，贡献为零。于是 $0\le T_e\le\ell_e$。空块的 $G_L$ 为零，整个块平移不改变 $G_L$。这里的 $G_*(W)$ 改指单个块内全部弧的跨度平方和，仅用于比较。
+
+Fredkin 链的局域移动把一个相邻峰搬过一个字母。Motzkin 链的局域移动让平步跨过一个字母，或让两个平步与同色峰相互转换。峰的换色、生成和消失都不改变 (7.3) 中的 $G_L$。若被跨过的字母属于匹配弧 $x$，则只有 $x$ 的跨度可能改变，改变量至多为两格。被搬运的峰权重为零。$x$ 的严格内弧中所有带权端点保持原位，故 $T_x$ 不变。只有严格包住 $x$ 的外弧 $e$ 才可能有 $\Delta T_e\ne0$，且必须有
+\paperequation{7.4}{\ell_x\in [L-2,2L+2].}
+
+若被跨过的是块间的缺陷字母，峰或平步只从一个块的边缘移到另一个块的边缘，所有 $G_L$ 都保持不变。不同 $L$ 对应的区间 (7.4) 互不相交。因此各尺度的增量逐边正交，无须假设不同尺度的观测量在统计上独立。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{7.2 单个尺度的确定性梯度估计}{7.2 单个尺度的确定性梯度估计}}
+
+记 $\mathcal D_L(W)=\sum_{W'\sim W}|G_L(W')-G_L(W)|^2$，其中计入块内各个允许的局域移动。固定 $s$ 时局域系数和每个端点所对应的移动数均有常数上界。
+
+以 $a$ 标明左侧或右侧。在弧 $e$ 的内部位置 $i_e+1,\ldots,j_e-1$ 中，记从 $a$ 侧出发、$\mu_e$ 质量不超过 $v$ 的最长连续段为 $I_e^a(v)$。写 $D_e^a(v)=|I_e^a(v)|$。令
+\paperequation{}{M=K+6,\qquad D_e^a=D_e^a(2M),\qquad
+R_e^a=\text{在 }I_e^a(2M)\text{ 上的路径高度极差},}
+
+计算极差时计入这一段第一步开始之前的高度。下面证明
+\paperequation{7.5}{\mathcal D_L(W)\le C_s\sum_e\ell_e^2\,Q_e,\qquad
+Q_e=\sum_a(1+D_e^a/L)^3\,\frac{1+R_e^a}{\sqrt L}.}
+
+先考察一次局域移动，用移动前的量估计。令 $V_x=w_x+L^{-2}$。由 $b$ 的 Lipschitz 性，
+\paperequation{}{|w'_x-w_x|\le C\sqrt{V_x}/L,\qquad w_x+w'_x\le C\sqrt{V_x}.}
+
+除左端点扫过的至多两个间隙外，单个间隙的贡献至多改变 $C\sqrt{V_x}/(KL)$。若变化来自左侧质量 $A_e(u)$，则贡献发生变化的必要条件是 $A_e(u)\le K+1$ 且 $i_x\le u$。此时 $u$ 和 $i_x$ 都在 $I_e^{\text{左}}(M)$ 内。右侧质量的情形相同，计数时用间隙右邻的位置 $u+1$。在被扫过的间隙，贡献至多改变 $C\sqrt{V_x}/K$，且至少一侧原有的质量至多为 $K+1$，否则两侧始终饱和。每个位置的质量至多为一，因此向 $i_x$ 多走至多两步，质量仍不超过 $M$。由此得到
+\paperequation{7.6}{|\Delta T_e|\le\frac{C\sqrt{V_x}}{K}
+\sum_a {\bf1}_{i_x\in I_e^a(M)}
+\left(1+\frac{D_e^a(M)}L\right).}
+
+对给定的 $x$，严格包住它的所有弧按包含关系全序排列。由 $|\Delta(T_e^2)|\le2\ell_e|\Delta T_e|$，对两侧分别估计平方，得到
+\paperequation{7.7}{\mathcal D_L(W)\le \frac{C_s}{K^2}
+\sum_a\sum_x V_x
+\left[
+\sum_{e\succ x}\ell_e\,{\bf1}_{i_x\in I_e^a(M)}
+\left(1+\frac{D_e^a(M)}L\right)
+\right]^2 .}
+
+展开平方，把每一对外弧按较外层的 $e$ 归类，较内层记为 $e'$，允许 $e'=e$。固定 $a$，若两项都出现，便有以下两个界。
+
+\begin{itemize}
+\item $D_{e'}^a(M)\le D_e^a(2M)$。从 $e$ 的这一侧走到 $e'$ 的内部以前，经过的质量至多为 $M$，因为尚未走到 $i_x$。在 $e'$ 的严格内部，$\mu_e$ 与 $\mu_{e'}$ 相同，接着走完 $I_{e'}^a(M)$ 最多又经过 $M$。
+\item 给定 $e,x$，可选的 $e'$ 至多有 $1+R_e^a$ 条。以左侧为例，严格内层的 $e'$ 都在该前缀里开弧，到 $i_x$ 前仍未闭合。这些未闭合上升步的个数不超过前缀的高度极差。右侧反向读路径即可得到同一估计。
+\end{itemize}
+
+再利用 $\ell_{e'}\le\ell_e$ 以及
+\paperequation{}{\sum_{x\prec e\,:\,i_x\in I_e^a(M)} V_x
+\le M+D_e^a/L^2}
+
+代入 (7.7) 即得 (7.5)。先对同一外弧的交叉项求和，就能保留弧内的条件分布，后面无需在所有位置上取最大值。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{7.3 配平块上的一致矩估计}{7.3 配平块上的一致矩估计}}
+
+记 $\mathbb E_m$ 为对允许长度 $m$ 的所有正确着色配平块均匀取样所得的期望。与上一节的块估计相同，忽略颜色后得到独立增量的对称随机游走，条件是始终非负且在第 $m$ 步回到零。Fredkin 链的上、下步概率各为 $1/2$。Motzkin 链的上、下步概率各为 $\sqrt s/(1+2\sqrt s)$，其余概率分给平步。下文常数允许依赖于 $s$ 和固定的矩阶 $p$。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{7.3.1 随机游走的局部估计}{7.3.1 随机游走的局部估计}}
+
+记 $S_k$ 为未加条件的游走，$p_k(j)=\Pr(S_k=j)$。反射原理给出从 0 出发保持非负并在时刻 $k$ 到达 $j\ge0$ 的概率 $p_k(j)-p_k(j+2)$。因此非负存活概率至多 $C/\sqrt{1+k}$，带终点权重 $j+1$ 的存活概率之和等于 1。另有
+\paperequation{7.8}{p_k(j)-p_k(j+2)\le C(j+1)(1+k)^{-3/2},\qquad
+p_m(0)-p_m(2)\asymp (1+m)^{-3/2}.}
+
+没有平步时，这些式子由二项系数比和 Stirling 估计直接得到。有平步时先固定非平步数，再用该数的二项分布集中性与取偶数的概率即可。
+
+在长 $m$ 的条件路径上，取一段 $r$ 步，之前至少有 $c r$ 步，之后至少有 $c m$ 步，$c>0$ 固定。对只依赖这段增量的事件 $E$，有
+\paperequation{7.9}{\Pr_m(E)\le C_c\,\mathbb E\big[{\bf1}_E(1+|S_r|/\sqrt r)\big]
+\le C'_c\Pr(E)^{1/2}.}
+
+给定这段的增量和起始高度 $j$，余下路径从 $j+S_r$ 回到零且保持非负的概率由 (7.8) 控制。按非负前缀的权重对起始高度求和，$j+1$ 项给出一，$|S_r|$ 项乘上前缀的存活概率。除以 (7.8) 中非负桥的概率便得第一步估计，再用 Cauchy–Schwarz 不等式得到第二步。
+
+无条件随机游走的最大偏差有高斯上尾。将前半段按位置 $[2^k,2^{k+1})$ 拆开，对各段使用 (7.9) 后再将极差相加，得到条件路径前 $r\le m/2$ 步的高度极差的 $L^p$ 范数至多为 $C_p\sqrt r$。首步单独估计，末段可截短。反向读路径并交换上下步，后缀也满足这个界。将前后两半相加，便得到任意 $1\le r\le m$ 时的前缀和后缀极差界。各段的常数都可取为 $C\sqrt p$，因此最高高度 $H_m$ 满足
+\paperequation{7.10}{\|H_m\|_{L^p(\Pr_m)}\le C\sqrt{pm},\qquad p\ge1 .}
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{7.3.2 内弧数目的下界}{7.3.2 内弧数目的下界}}
+
+存在常数 $\eta>0$，使得无条件随机游走中任意连续的 $2h$ 步以至少 $\eta$ 的概率在段内产生超过 $4\sqrt h$ 条匹配弧。每条弧在前 $h/8$ 步内开启，在第 $3h/2$ 至第 $13h/8$ 步之间闭合。这里 $h$ 是充分大的整数，端点取整不影响以下估计。
+
+为看出这一点，将时间除以 $h$，高度相对起点除以 $\sqrt h$。取一条折线，在 $1/8$ 时从 0 升到 10，在 $3/2$ 以前保持 10，再在 $13/8$ 时降回 0，随后保持为 0。游走在整段上离折线小于 $1/4$ 的概率有一致正下界，这是随机游走不变原理和布朗运动对这条折线的任意开邻域赋正概率的直接推论。对从 $\sqrt h$ 到 $7\sqrt h$ 的每个整数高度，取平台前最后一次上穿和平台后第一次下穿。这两步配成一弧，且配对不受段外步子的影响。所得弧长落在 $[5h/4,7h/4]$。
+
+特别地，取 $h=L$ 时，上述成功段内的权重总和超过 $2M$。在长 $m$ 的条件路径前 $r$ 步中，取约从第 $r/4$ 步到第 $r/2$ 步的一段，在其中放入互不相交的 $2L$ 步小段。未加条件时各小段独立，由 (7.9) 可知在条件路径上所有小段都失败的概率至多为 $C\exp(-c r/L)$。给定某条弧 $e$ 出现，其严格内部恰好服从相同长度的条件路径分布。从任一端应用上述论证，得到
+\paperequation{7.11}{\Pr(D_e^a\ge r\mid e\text{ 出现})\le C\exp(-c r/L).}
+
+对 $D_e^a$ 按 $L,2L,4L,\ldots$ 分段，在各段用 Cauchy–Schwarz、(7.11) 和前后缀极差的矩界，得到
+\paperequation{7.12}{\mathbb E_m(Q_e^p\mid e\text{ 出现})\le C_p .}
+
+这里指定的 $e$ 可为任意一对可匹配的位置。常数与 $L,m,e$ 都无关。
+
+\Needspace{4\baselineskip}
+\subsubsection*{\texorpdfstring{7.3.3 正矩与负矩}{7.3.3 正矩与负矩}}
+
+弧跨度之和不超过 $m(1+H_m)$。结合 (7.10) 和梯度估计，得到
+\paperequation{7.13}{\|G_L\|_p\le\|G_*\|_p\le C_p(1+m)^{5/2},\qquad
+\|\mathcal D_L\|_p\le C_p(1+m)^{5/2}.}
+
+第二个估计可由 (7.5) 对 $p\ge1$ 直接推出。具体地，用加权 Hölder 不等式和 Cauchy–Schwarz 得
+\paperequation{}{\begin{aligned}
+\mathbb E_m\left(\sum_e\ell_e^2 Q_e\right)^p
+&\le \mathbb E_m\sum_e\ell_e^2 G_*^{p-1}Q_e^p\\
+&\le(\mathbb E_mG_*^{2p-1})^{1/2}
+\left(\mathbb E_m\sum_e\ell_e^2 Q_e^{2p}\right)^{1/2}.
+\end{aligned}}
+
+对所有可能的位置对逐个使用 (7.12)，第二个根号里的量至多为 $C_p\mathbb E_mG_*$，得到所需的幂次。
+
+固定 $c_0>0$。对于 $m\ge c_0N$、$L\le\sqrt N$，还有
+\paperequation{7.14}{\mathbb E_m(1+G_L)^{-p}\le C_{p,c_0}m^{-5p/2}.}
+
+为证 (7.14)，在无条件随机游走的 $2h$ 步中先要求前述高平台事件，再要求平台内的 $[h/4,h/2]$ 和 $[h,5h/4]$ 各有至少 $K$ 的权重，且所用弧完整落在各自区间内。当 $h\ge C_0L$ 时，这两个区间中任一个未达到权重要求的无条件概率至多为 $C\exp(-c h/L)$，这是在相应区间放入独立的 $2L$ 步小段得到的。取 $C_0$ 充分大，并集界保证三个要求同时成立的概率至少为 $\eta-2C\exp(-c h/L)\ge\eta/2$。每条跨过平台的弧都有 $T_e\ge h/2-O(1)$，这些弧合计贡献至少 $c h^{5/2}$。
+
+在整块中间一半放入 $k$ 个互不相交的上述试验段，取 $h=\lfloor m/(8k)\rfloor$。用独立性和 (7.9)，有
+\paperequation{7.15}{\Pr_m\left(G_L<c_1(m/k)^{5/2}\right)
+\le C e^{-c_2 k},\qquad 1\le k\le k_*=\lfloor c_3m/L\rfloor ,}
+
+其中 $c_3>0$ 取小以保证 $h\ge C_0L$。对这些阈值逐段求和，最小阈值以下用 $(1+G_L)^{-p}\le1$，其贡献至多 $C e^{-c_2 k_*}$。因 $k_*\ge c\sqrt N$，得到 (7.14)。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{7.4 缺陷数固定的开链}{7.4 缺陷数固定的开链}}
+
+取固定个数 $d$ 的正确着色配平块 $W_1,\ldots,W_d$，用给定次序的缺陷字母隔开。用 $a$ 表示这样一个块的编号，只有该块非空时试探函数才可能非零。具体选取如下。
+
+\begin{itemize}
+\item Fredkin 链取 $W_1 d^1 W_2 d^1 W_3$，令 $a=1$。
+\item Motzkin 链取 $W_1 d^1 W_2$，令 $a=1$。
+\item 两种链在 $s\ge2$ 时还可取 $W_1 u^1 W_2 u^2 W_3 d^1 W_4 d^2 W_5$，令 $a=3$。两条嵌套弧都错色，但每种颜色的上升步和下降步数目相等。只有内弧可能成为相邻错色峰。
+\end{itemize}
+
+未配对步或错色弧唯一确定了上述分解。Fredkin 链中相邻错色峰也能跨过其他字母，这种移动需要单独处理。若内层错色弧的端点已经相邻，则把这两个字母一起搬移时，去掉该峰后其余字母的匹配关系不变，搬移后仍有相邻错色峰。反向边也有同样的性质。令试探函数在所有含相邻错色峰的词上为零，这类边就不贡献能量。其余移动均保持缺陷序列，只会在块内移动或让同色峰、平步跨过缺陷字母。相邻错色罚项和两端罚项都只作用在取值为零的词上。
+
+在 $t=1$ 时，对符合这一分解的着色词取均匀测度。写 $g_i=G_L(W_i)$，令
+\paperequation{7.16}{f_L=\frac{g_a}{1+\sum_i g_i},\qquad
+f=\frac1{|\mathcal L_N|}\sum_{L\in\mathcal L_N} f_L.}
+
+所选分解以外取零。若内层错色弧的端点相邻，$W_3$ 为空，(7.16) 确实为零。这些试探态与整个零空间正交。对任意 $t>0$，零能振幅沿移动边按非零比值传播。逐个移峰或把峰化为平步后移出，可使未配对步触及边界，或使最内错色弧的两端相邻，故相应坐标都为零。正确配色的配平路径在 Fredkin 链中通过移峰和换色连通，在 Motzkin 链中通过移动平步以及同色峰与双平步的相互转化连通，因而零模唯一。对硬边界投影 $P$，正半定性给出 $\ker(PHP|_{\mathrm{ran}P})=\ker H\cap\mathrm{ran}P$。
+
+给定各块长度 $m_i$ 后，各块独立，分别在相应长度所有配色正确的路径上均匀取样。若忽略颜色，每种形状的权重就是它的正确着色数。记 $n_i=1+m_i$，$Y_i=1+\sum_{j\ne i}g_j$。一条会改变 $f_L$ 的边只改变一个 $g_i$。从总分母较小的端点出发给边定向，用该端点的量估计，得到
+\paperequation{}{|\Delta f_L|\le
+\frac{Y_i|\Delta g_i|}{(1+\sum_jg_j)^2}.}
+
+在各边求和时可用全部定向移动作上界。由 (7.13)、(7.14) 和 Hölder 不等式，固定长度时的每词平均能量至多为
+\paperequation{7.17}{\begin{aligned}
+C_s\sum_i\mathbb E\left[
+\frac{Y_i^2\mathcal D_L(W_i)}{(1+\sum_jg_j)^4}\,\middle|\,(m_j)\right]
+&\le C_s N^{-10}\sum_i n_i^{5/2}\left(1+\sum_{j\ne i} n_j^5\right).
+\end{aligned}}
+
+最长块的长度至少为 $c_d N$，可对它使用 (7.14)。例如，对期望中的三个因子可以分别取三阶矩。
+
+再对长度取平均。去掉每格相同的指数增长因子以后，配平块计数由 (7.8) 给出，在允许长度上与 $(1+m)^{-3/2}$ 同阶。固定总长的 $d$ 重卷积与 $N^{-3/2}$ 同阶。求下界时让一个块占据全部可用长度，求上界时选一个最长块并对其余可求和的因子求和。因此指定块独占全部长度的概率有正常数下界。在这个事件上，(7.14) 给出 $\mathbb E f_L\ge1-CN^{-5/2}$。于是对给定缺陷序列的所有词取平均，有 $\mathbb E f^2\ge c_s$。
+
+令 $R$ 为各 $n_i$ 中第二大的数。选出最长块，余下各块长度的联合概率由 $C_d\prod_{i\ne\text{最长}}n_i^{-3/2}$ 控制，故 $\Pr(R\ge r)\le C_d r^{-1/2}$。于是对任意矩阶 $q>1/2$ 都有 $\mathbb E R^q\le C_q N^{q-1/2}$。(7.17) 的平均值至多为
+\paperequation{}{C_s N^{-10}\left[N^{5/2}(1+\mathbb E R^5)+N^5\mathbb E R^{5/2}\right]
+\le C_sN^{-3}.}
+
+由 (7.4)，每条有贡献的边上各尺度的差分至多一项非零，所以 (7.16) 的能量恰为各尺度能量之和除以 $|\mathcal L_N|^2$。结合范数下界及 $|\mathcal L_N|\asymp\log N$，得到 (7.1)。
+
+对 $s\ge2$，即使限制到正确配色的配平子空间，(7.1) 仍然成立。沿用\hyperlink{sec-6}{上一节的最外层标记弧构造}，在一条最外层弧上取同色正交向量 $e'=(|11\rangle-|22\rangle)/\sqrt2$，其余弧取同色等幅向量。求和遍历形状和标记弧的位置，各项相互正交。三段取式 (7.16) 的 $a=2$。该弧两端相邻时，中间块空，故标记罚不贡献。Fredkin 链的标记峰即使移入其他弧内，移动前后的振幅也都为零。Motzkin 链的标记方向与 $00$ 解耦。其余块内移动或跨端点移动都沿用上述估计。固定的 $e'$ 已经给出了标记的颜色态。这样所得态逐词配色正确，且与零模正交。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{7.5 按形状等幅着色的配平子空间}{7.5 按形状等幅着色的配平子空间}}
+
+现在去掉所有缺陷和颜色标记。令 $\bar G=|\mathcal L_N|^{-1}\sum_L G_L$。由 (7.4)、(7.13)，其每词平均能量至多为 $C_sN^{5/2}/\log N$。由 (7.14) 和 Jensen 不等式，$\mathbb E_N\bar G\ge c_sN^{5/2}$。在 $H_N\le\delta\sqrt N$ 的事件上，$\bar G\le G_*\le N^2(1+\delta\sqrt N)$。固定充分小的 $\delta>0$，则对充分大的 $N$，右边至多是均值的一半。
+
+该低高度事件的条件概率有仅依赖于 $\delta,s$ 的正常数下界。确实，将游走转移矩阵压缩到 $0,\ldots,h$，$h=\lfloor\delta\sqrt N\rfloor$。记上步概率为 $p$，矩阵的第一个正弦模对第 $N$ 次幂的 $(0,0)$ 元贡献为
+\paperequation{}{\frac{2}{h+2}\sin^2\!\frac{\pi}{h+2}
+\left(1-2p+2p\cos\frac{\pi}{h+2}\right)^N
+\ge c_{\delta,s} N^{-3/2}.}
+
+偶长时其余各模贡献非负。奇长只需考虑 Motzkin 链，此时负特征值的绝对值一致小于一，其总贡献指数小。除以 (7.8) 中非负桥的概率即得所需下界。故 $\operatorname{Var}_N(\bar G)\ge c_sN^5$。用 $\bar G-\mathbb E_N\bar G$ 作试探函数，得到 (7.2)。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{7.6 临界窗口内的一致估计}{7.6 临界窗口内的一致估计}}
+
+用 $B$ 表示上一节的窗口参数 $A_0$。固定 $B$ 时，以上证明在 $|\log t|\le B N^{-3/2}$ 内仍给出一致上界，常数允许依赖 $B$。按两种模型各自的基态变换，给着色词的试探振幅乘上 Fredkin 链的 $t^{A/2}$ 或 Motzkin 链的 $t^A$，其中 $A$ 为全词的有符号面积。每条边的能量是有界的局域系数乘以函数差的平方，再乘以该边一端的面积权重。这个权重在 Fredkin 链中为 $t^A$，在 Motzkin 链中为 $t^{2A}$。给定缺陷序列及各块长度，
+\paperequation{}{|A|\le N(C_d+\max_i H_{m_i}).}
+
+由 (7.10)，振幅因子的平方及其倒数的任意固定阶矩均有一致上界。因此给定长度的归一化因子在两个正常数之间，对 (7.17) 用四因子 Hölder 不等式即可保留同一幂次。由倒数矩和 Cauchy–Schwarz 不等式，原测度下概率有正下界的事件，在新测度下仍有正下界。用 Hölder 不等式也可保留新测度下的 (7.14)。因此块长估计、范数下界和配平子空间的方差下界全部沿用。在该子空间中应减去新测度下的均值。不同尺度的增量逐边正交，与所选测度无关。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{7.7 多个未配对步与低能级计数}{7.7 多个未配对步与低能级计数}}
+
+同一对数改进也适用于\hyperlink{sec-6}{有多个未配对步的试探态}。固定 $R>0$，取 $1\le r\le R\sqrt N$ 个同向未配对步，Fredkin 链另要求 $r$ 为偶数。对每个给定的未配对步颜色序列，都有归一化试探态满足
+\paperequation{7.18}{\langle H\rangle\le C_{s,R,B}\frac{r}{N^3\log N}.}
+
+在同一临界窗口内，不超过 $C_{s,B}N^{-5/2}/\log N$ 的正特征值按重数计，$s\ge2$ 时至少有 $\exp(c_s\sqrt N)$ 个，$s=1$ 时至少有 $c\sqrt N$ 个。
+
+取 $d=r+1$ 个块，记 $m_*=\max_i m_i$，$I$ 为取到最大长度的一个编号。仅在这里把取平均的范围缩小到 $L_0\le L=4^j\le N^{1/5}$。由于 $m_*\ge c_R\sqrt N$，当 $N$ 充分大时必有 $L\le\sqrt{m_*}$。因此在 (7.14) 中将总长度取为 $m_*$，$c_0=1$，即可用于最长块。记 $S=1+\sum_i g_i$。在同一条块内边上同时计算所有 $f_{L,a}=g_a/S$ 的差分，选 $S$ 较小的一端作起点。若移动发生在块 $i$，
+\paperequation{}{\sum_a|\Delta f_{L,a}|^2
+\le 2\frac{(S-g_i)^2|\Delta g_i|^2}{S^4}.}
+
+对于 $i\ne I$，右边用 $2|\Delta g_i|^2/S^2$ 控制。对于 $i=I$，用 $2(1+\sum_{j\ne I}g_j)|\Delta g_I|^2/S^3$ 控制。空块的 $G_L$ 和 $\mathcal D_L$ 恒为零，因此 (7.13) 中这两个量的上界都可写为 $C_pm_i^{5/2}$。给定各块长度，利用 (7.13)、(7.14) 和 Hölder 不等式，把各个分子选择对应的块内能量相加，其平均值至多为
+\paperequation{}{C m_*^{-5}\left(1+\sum_{i\ne I}m_i^{5/2}\right).}
+
+跨块移动保持所有 $g_i$ 不变。这里对 $a$ 求和只涉及块内移动，不把其他 $a$ 的函数用于边界罚项。
+
+由上一节关于多个区间长度的引理，对长度取平均后上式至多为 $CdN^{-3}$。在临界点，从分母较小的一端给边定向，再放宽到所有定向内部边，所得能量上界在块置换下对称。每个 $a$ 分到总上界的 $1/d$，所以未配对下降步实际使用的 $a=1$ 只需 $CN^{-3}$。在临界窗口内，先把长度分布换回临界点下的分布，保留给定长度后各块各自的面积倾斜，代价为有界常数。这个混合分布仍然对称，(7.13)、(7.14) 仍然适用。与上一节的块长估计相同，常数的一致性可由 $\sum_i(m_i/N)^{3/2}\le1$ 和指数函数的凸性得到。
+
+第一个块占可用长度至少 $3/4$ 的概率下界为 $c/d$。给定这样的长度，(7.14) 使 $g_1\ge c'N^{5/2}$ 的概率至少为 $3/4$，而 (7.13) 及 $\sum_i m_i^{5/2}\le N^{5/2}$ 使 $S\le C'N^{5/2}$ 的概率至少为 $3/4$。因此给定这些长度，各尺度 $f_{L,1}$ 的均值都有正常数下界。由 Jensen 不等式，取平均后函数的平方范数至少为 $c''/d$。对未配对上升步取镜像的末块。保留的尺度数仍与 $\log N$ 同阶，再用 (7.4) 的逐边正交性即得 (7.18)。不同未配对方向、数目和颜色串给出彼此正交的不变空间，故低能级计数随之成立。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-8}{}
+\section*{\texorpdfstring{8. 临界环上两个可区分的未配对步}{8. 临界环上两个可区分的未配对步}}
+
+开链中，我们靠端点罚排除了含未配对步的各扇区中的零模。现在取 $t=1$，去掉端点罚，按同样的局域公式将体项沿环求和。考察下降步比上升步多两个的扇区，对单色 Fredkin 链即总 $S^z=-1$ 的扇区。对任意固定颜色数的 Fredkin 链，我们在动量 $\pi$ 处得到能量至多为 $C_s/(N^3\log N)$ 的正能量本征态。对 Motzkin 链，要求 $s\ge2$ 并取两个未配对步颜色不同，此时动量零处有同阶上界。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{8.1 环形匹配与标号}{8.1 环形匹配与标号}}
+
+反复删去平步以及循环相邻的 $ud$ 对，最终留下两个 $d$。匹配及这两个位置唯一。确实，任意两对可删的相邻括号不共享字母，删去其中一对不会妨碍删去另一对，归纳即可。等价地，从每个 $u$ 出发沿正向走，第一次回到此步之前的高度时闭合。每个 $u$ 都能找到闭合位置，因为绕一圈净高度为负。两个剩余 $d$ 之间是两个配平块。
+
+Fredkin 链中，这两个 $d$ 之间的块长都是偶数，故它们所在格点一奇一偶。未配对步移动时一次只移两格。取两者颜色相同，以偶数格那个为第一个。Motzkin 链允许平步，改取不同颜色 1、2，以颜色 1 的为第一个。所有其他配对取同色等幅向量。以 $A,B$ 为从第一个 $d$ 后开始的两个配平块，按环的正方向读。给定第一个 $d$ 的位置和 $A,B$，整词唯一。位置有 $N/2$ 种（Fredkin）或 $N$ 种（Motzkin），与两段长度无关。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{8.2 所选不变扇区的零模}{8.2 所选不变扇区的零模}}
+
+所取子空间不变。在给定两个分隔步的位置时，块内的普通形状移动连通，Motzkin 可把每个块化为全平步，Fredkin 可把块化为相邻峰的串。把一个峰或一个平步从一侧移到另一侧，便连通所有允许的块长。进一步，让同一峰或平步越过两个分隔步并回到原先的块，可同时移动两个分隔步两格或一格。普通块内可把这枚峰或平步送到指定端。充分大 $N$ 时至少有一枚可搬运。于是可在允许的全部位置中移动第一个 $d$，图连通。
+
+在等幅颜色基下，零模是形状系数正比于 $s^{(p(A)+p(B))/2}$ 的唯一方向。形状坐标与第一个 $d$ 的位置都包含在内。因子来自一条普通弧可以有 $s$ 种正确配色，在 Fredkin 链上为常数。其正交补与全空间任何其他零模正交，因为该子空间是自伴矩阵的不变空间。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{8.3 反对称试探态}{8.3 反对称试探态}}
+
+环上没有边界来选定其中一个块。我们把两个块的观测量相减，使试探态在交换两个未配对步的标号时反号。由于只有两个块，上一节的\hyperlink{sec-7}{嵌套弧观测量}可用完整的尺度范围 $L_0\le L=4^j\le\sqrt N$。将所选扇区的归一化零模乘以
+\paperequation{}{f=\frac{1}{|\mathcal L_N|}\sum_{L\in\mathcal L_N}
+ \frac{G_L(A)-G_L(B)}{1+G_L(A)+G_L(B)} .}
+
+交换两块使 $f$ 反号，测度对称，所以与零模正交。取其中一块为空的事件，其概率有一致正下界。长块的负矩估计保证该事件上的绝对值均值趋于 1，故平方范数有正下界。分隔步的移动只转移边缘平步或相邻峰，所有 $G_L$ 不变。
+
+对块内移动，使用两块情形的条件能量界 (7.17)。固定尺度和两段的长度 $m_1,m_2$，记 $n_i=1+m_i$。条件平均能量至多为 $C_s N^{-10}\sum_{i=1}^2 n_i^{5/2}(1+n_{3-i}^5)$。由平衡块计数，两个 $n_i$ 中较小者超过 $r$ 的概率至多为 $C_s r^{-1/2}$。因此对长度取平均后，每个尺度的能量为 $O_s(N^{-3})$。由于每条边至多在一个尺度上有贡献，平均后的能量就是各尺度的能量之和除以 $|\mathcal L_N|^2$。将 $|\mathcal L_N|\asymp\log N$ 和范数下界代入，得到试探态的 Rayleigh 商为 $O_s(N^{-3}/\log N)$。
+
+对 Fredkin，平移一个格点交换奇偶标号，使 $f$ 反号，故动量为 $\pi$。对用不同颜色标号的 Motzkin 链，平移不交换标号，动量为零。在相应的动量扇区内使用变分原理，即得上述正能量本征态。
+
+这个结论与周期零磁化、最小非零动量的试探问题不同。对多色周期模型，其他磁化扇区可有更小的能量。例如 \href{https://arxiv.org/abs/2612.18751}{Srinivasan、Kundu 与 Balram}~\cite{ref12} 在多色周期 Motzkin 链的高磁化扇区给出了四次幂上界。这里的界只适用于指定扇区。
+
+\Needspace{4\baselineskip}
+\hypertarget{sec-9}{}
+\section*{\texorpdfstring{9. 结论}{9. 结论}}
+
+固定 $t>1$ 时，缺陷穿过配平区间所需的局域移动决定了能隙的面积代价与首项系数。Fredkin 链每次搬运一个峰，最低激发含有两个同向未配对步。Motzkin 链的平步能独自越过分隔步，最低激发只需一个未配对步。对 $s\ge2$ 的 Motzkin 链取单位边界罚，最低中性激发能渐近等于链长减一后全谱隙的两倍。双色时，该激发态与基态的半链熵之差趋于零。
+
+对嵌套弧的不同长度尺度取平均，得到临界窗口内开链能隙一致的 $1/(N^3\log N)$ 阶上界。若 $t=1$ 时的能隙可写成 $N^{-z+o(1)}$，则 $z\ge3$。对数因子仍与 $z=3$ 相容。动力学指数的确切值及从临界窗口到固定 $t>1$ 渐近区域的过渡规律尚未确定。环上的能量界适用于多出两个下降步的特定动量扇区，周期链的零磁化问题仍有待研究。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Zhao Zhang, Israel Klich, \emph{Entropy, gap and a multi-parameter deformation of the Fredkin spin chain}, \href{https://arxiv.org/pdf/1702.03581}{arXiv:1702.03581} (2017).
+
+\bibitem{ref2}
+Yan Ru Pei, \emph{The deformed Fredkin chain is gapped for every area weight below one}, \href{https://hexagonmath.org/pdf/2612.06287v1\#page=2}{hexagon:2612.06287v1} (2026).
+
+\bibitem{ref3}
+Takuma Udagawa, Hosho Katsura, \emph{Finite-size Gap, Magnetization, and Entanglement of Deformed Fredkin Spin Chain}, \href{https://arxiv.org/pdf/1701.00346}{arXiv:1701.00346} (2017).
+
+\bibitem{ref4}
+Zhao Zhang, Amr Ahmadain, Israel Klich, \emph{Quantum phase transition from bounded to extensive entanglement entropy in a frustration-free spin chain}, \href{https://arxiv.org/pdf/1606.07795\#page=6}{arXiv:1606.07795} (2016).
+
+\bibitem{ref5}
+Leonard Logarić, Shane Dooley, Tsuyoshi Okubo, Nobuyuki Yoshioka, \emph{Asymptotic scars arising from the remnants of quantum phase transitions}, \href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{arXiv:2610.32037v1} (2026).
+
+\bibitem{ref6}
+Lionel Levine, Ramis Movassagh, \emph{The gap of the area-weighted Motzkin spin chain is exponentially small}, \href{https://arxiv.org/pdf/1611.03147\#page=13}{arXiv:1611.03147} (2016).
+
+\bibitem{ref7}
+Koenraad M. R. Audenaert, \emph{A Sharp Fannes-type Inequality for the von Neumann Entropy}, \href{https://arxiv.org/abs/quant-ph/0610146}{arXiv:quant-ph/0610146} (2006).
+
+\bibitem{ref8}
+Ramis Movassagh, Peter W. Shor, \emph{Power law violation of the area law in quantum spin chains}, \href{https://arxiv.org/pdf/1408.1657\#page=5}{arXiv:1408.1657} (2014).
+
+\bibitem{ref9}
+CraneBW Research Notes, \href{https://github.com/CraneBW/fredkin-gap/blob/main/paper/main.tex\#L73-L100}{\emph{Subdiffusive Gap Bounds for the Open Dyck–Fredkin Chain and Sharp $z = 5/2$ Variational Barriers for Periodic Fredkin and Motzkin Chains}} (2026).
+
+\bibitem{ref10}
+Catherine McCarthy, Hansveer Singh, Sarang Gopalakrishnan, Romain Vasseur, \emph{Subdiffusive transport in the Fredkin dynamical universality class}, \href{https://arxiv.org/abs/2407.11110}{arXiv:2407.11110} (2024).
+
+\bibitem{ref11}
+Khagendra Adhikari, K. S. D. Beach, \emph{Slow dynamics of the Fredkin spin chain}, \href{https://arxiv.org/abs/2011.07110}{arXiv:2011.07110} (2020).
+
+\bibitem{ref12}
+Adishree Srinivasan, Ritajit Kundu, Ajit C. Balram, \emph{MacMahon necklaces meet Motzkin spin chains}, \href{https://arxiv.org/abs/2612.18751}{arXiv:2612.18751} (2026).
+\end{thebibliography}
+\end{document}

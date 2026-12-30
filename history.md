@@ -1,25 +1,33 @@
 # Version history
 
-[Home](README.md) · [Manuscript catalogue](CONTENTS.md) · [中文](history.zh-CN.md)
+[Home](README.md) · [Catalogue](CONTENTS.md) · [中文](history.zh-CN.md)
 
-## December 30, 2026
+## Second edition, December 30, 2026
 
-The first bilingual edition comprises 68 manuscripts in 22 families. Each manuscript has an English edition and a Chinese source text with a corresponding PDF and a self-contained REVTeX file. References and code are linked from the individual papers. The two editions share identifiers of the form `007.16`, where the first part is the family and the second is the manuscript within that family.
+The [second edition](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/papers-v2) organizes the material around 17 physical questions. Each manuscript integrates the model, estimates and applications that enter its main argument. Section 7 of paper 01 incorporates a multiscale proof previously found in the supplements. In an equation number such as (5.3), the first integer identifies the section.
 
-- [001–005. Spin chains and entanglement](CONTENTS.md#spin-chains) includes nine manuscripts on gaps, critical dynamics and isospectral chains.
-- [006–009. Flat bands, magnetism and superconductivity](CONTENTS.md#electrons) includes 34 manuscripts on projected models, quantum Hall ferromagnets, nearly flat bands and the three-band Lieb lattice.
-- [010–021. The fractional quantum Hall effect](CONTENTS.md#quantum-hall) includes 22 manuscripts on closed surfaces, spectral gaps, zero modes, transport, compression, entanglement and thermodynamics.
-- [022. Perturbative quantum chromodynamics](CONTENTS.md#qcd) brings together three reports and the full [EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) source tree. The [merge](https://github.com/tawanerguo-cn/mathematical-physics/commit/b789f86) preserves all four commits and the original 12,508 files. The [30 v20 data archives](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20) are byte-identical to the original release.
+The [first edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/manuscripts-2026-12-30) recorded the derivations as 68 texts in 22 groups. The [original PDFs and TeX sources](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/manuscripts-2026-12-30) remain available. The entries in each row below follow the new argument. Each earlier identifier links to its corresponding section in the second edition. Introductions, conclusions and parts of the proofs have been rewritten, so equation numbers need to be checked in the cited edition.
 
-The [draft on paired-state entropy](drafts/Paired-state-entropy/README.en.md) remains open and is excluded from this edition.
+| Paper | Earlier identifiers linked to the corresponding sections |
+| --- | --- |
+| [01](preprints/01-Path-chain-spectra/paper.pdf) | [001.01](preprints/01-Path-chain-spectra/paper.md#sec-2) · [001.02](preprints/01-Path-chain-spectra/paper.md#sec-3) · [002.01](preprints/01-Path-chain-spectra/paper.md#sec-4) · [002.02](preprints/01-Path-chain-spectra/paper.md#sec-5) · [003.01](preprints/01-Path-chain-spectra/paper.md#sec-6) · [multiscale supplement](preprints/01-Path-chain-spectra/paper.md#sec-7) · [003.02](preprints/01-Path-chain-spectra/paper.md#sec-8) |
+| [02](preprints/02-Color-rotations-and-entanglement/paper.pdf) | [004.01](preprints/02-Color-rotations-and-entanglement/paper.md#sec-2) · [004.02](preprints/02-Color-rotations-and-entanglement/paper.md#sec-3) · [005.01](preprints/02-Color-rotations-and-entanglement/paper.md#sec-4) |
+| [03](preprints/03-Projected-flat-band-superconductivity/paper.pdf) | [006.01](preprints/03-Projected-flat-band-superconductivity/paper.md#sec-2) · [006.02](preprints/03-Projected-flat-band-superconductivity/paper.md#sec-3) · [006.03](preprints/03-Projected-flat-band-superconductivity/paper.md#sec-4) · [006.04](preprints/03-Projected-flat-band-superconductivity/paper.md#sec-5) |
+| [04](preprints/04-Charge-and-neutral-spectra/paper.pdf) | [007.01](preprints/04-Charge-and-neutral-spectra/paper.md#sec-2) · [007.02](preprints/04-Charge-and-neutral-spectra/paper.md#sec-3) · [007.03](preprints/04-Charge-and-neutral-spectra/paper.md#sec-4) · [007.04](preprints/04-Charge-and-neutral-spectra/paper.md#sec-5) · [007.05](preprints/04-Charge-and-neutral-spectra/paper.md#sec-6) · [007.06](preprints/04-Charge-and-neutral-spectra/paper.md#sec-7) |
+| [05](preprints/05-Skyrmion-binding/paper.pdf) | [007.07](preprints/05-Skyrmion-binding/paper.md#sec-2) · [007.08](preprints/05-Skyrmion-binding/paper.md#sec-3) · [007.09](preprints/05-Skyrmion-binding/paper.md#sec-4) · [007.10](preprints/05-Skyrmion-binding/paper.md#sec-5) · [007.11](preprints/05-Skyrmion-binding/paper.md#sec-6) |
+| [06](preprints/06-Weak-field-textures/paper.pdf) | [007.12](preprints/06-Weak-field-textures/paper.md#sec-2) · [007.13](preprints/06-Weak-field-textures/paper.md#sec-3) · [007.16](preprints/06-Weak-field-textures/paper.md#sec-4) · [007.17](preprints/06-Weak-field-textures/paper.md#sec-5) · [007.18](preprints/06-Weak-field-textures/paper.md#sec-6) · [007.14](preprints/06-Weak-field-textures/paper.md#sec-7) · [007.15](preprints/06-Weak-field-textures/paper.md#sec-8) |
+| [07](preprints/07-Nearly-flat-band-ferromagnetism/paper.pdf) | [008.01](preprints/07-Nearly-flat-band-ferromagnetism/paper.md#sec-2) · [008.02](preprints/07-Nearly-flat-band-ferromagnetism/paper.md#sec-3) · [008.03](preprints/07-Nearly-flat-band-ferromagnetism/paper.md#sec-4) |
+| [08](preprints/08-Lieb-lattice-superconductivity/paper.pdf) | [009.01](preprints/08-Lieb-lattice-superconductivity/paper.md#sec-2) · [009.02](preprints/08-Lieb-lattice-superconductivity/paper.md#sec-3) · [009.03](preprints/08-Lieb-lattice-superconductivity/paper.md#sec-4) · [009.04](preprints/08-Lieb-lattice-superconductivity/paper.md#sec-5) |
+| [09](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.pdf) | [009.05](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.md#sec-2) · [009.06](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.md#sec-3) · [009.09](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.md#sec-4) |
+| [10](preprints/10-Single-electron-spectrum/paper.pdf) | [009.07](preprints/10-Single-electron-spectrum/paper.md#sec-2) · [009.08](preprints/10-Single-electron-spectrum/paper.md#sec-3) |
+| [11](preprints/11-Gaps-and-compression/paper.pdf) | [010.01](preprints/11-Gaps-and-compression/paper.md#sec-2) · [015.01](preprints/11-Gaps-and-compression/paper.md#sec-3) · [016.01](preprints/11-Gaps-and-compression/paper.md#sec-4) |
+| [12](preprints/12-Zero-modes-and-transport/paper.pdf) | [011.01](preprints/12-Zero-modes-and-transport/paper.md#sec-2) · [011.02](preprints/12-Zero-modes-and-transport/paper.md#sec-3) · [012.01](preprints/12-Zero-modes-and-transport/paper.md#sec-4) · [012.02](preprints/12-Zero-modes-and-transport/paper.md#sec-5) · [014.01](preprints/12-Zero-modes-and-transport/paper.md#sec-6) · [014.02](preprints/12-Zero-modes-and-transport/paper.md#sec-7) · [014.03](preprints/12-Zero-modes-and-transport/paper.md#sec-8) |
+| [13](preprints/13-Local-Berry-holonomy/paper.pdf) | [013.01](preprints/13-Local-Berry-holonomy/paper.md#sec-2) · [013.02](preprints/13-Local-Berry-holonomy/paper.md#sec-3) |
+| [14](preprints/14-Haffnian-low-energy-states/paper.pdf) | [017.01](preprints/14-Haffnian-low-energy-states/paper.md#sec-2) · [017.02](preprints/14-Haffnian-low-energy-states/paper.md#sec-3) · [017.03](preprints/14-Haffnian-low-energy-states/paper.md#sec-4) · [018.01](preprints/14-Haffnian-low-energy-states/paper.md#sec-5) |
+| [15](preprints/15-Entanglement-area-laws/paper.pdf) | [019.01](preprints/15-Entanglement-area-laws/paper.md#sec-2) · [019.02](preprints/15-Entanglement-area-laws/paper.md#sec-3) · [019.03](preprints/15-Entanglement-area-laws/paper.md#sec-4) |
+| [16](preprints/16-Entropy-and-thermal-activation/paper.pdf) | [020.01](preprints/16-Entropy-and-thermal-activation/paper.md#sec-2) · [020.02](preprints/16-Entropy-and-thermal-activation/paper.md#sec-3) · [021.01](preprints/16-Entropy-and-thermal-activation/paper.md#sec-4) |
+| [17](preprints/EEC-NNLO/paper.pdf) | [022.01](preprints/EEC-NNLO/paper.md#sec-2) · [022.02](preprints/EEC-NNLO/paper.md#sec-3) · [022.03](preprints/EEC-NNLO/paper.md#sec-4) |
 
-## Earlier EEC releases
+## EEC history
 
-The links below lead to the original directory layout. Use [family 022](preprints/EEC-NNLO/) for current paths and reproduction instructions.
-
-| Date | Revision | Contents |
-| :--- | :--- | :--- |
-| 2026-12-27 | [c78d590](https://github.com/tawanerguo-cn/mathematical-physics/commit/c78d590bbea529acb19878022f325fb7df381eff) | Bounds on post-NNLO small-angle logarithms and cut checks |
-| 2026-12-26 | [v22](https://github.com/tawanerguo-cn/mathematical-physics/commit/cdbd788) | All 21 coefficients of the second small-angle power correction at NNLO |
-| 2026-12-20 | [v20](https://github.com/tawanerguo-cn/mathematical-physics/tree/eec-v20) | NNLO research snapshot, checksums and data loader |
-| 2026-12-20 | [03927b0](https://github.com/tawanerguo-cn/mathematical-physics/commit/03927b0) | MITNC-1.0 and the original GPL notices |
+[Paper 17](preprints/EEC-NNLO/) retains the four original [EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) commits. The [merge](https://github.com/tawanerguo-cn/mathematical-physics/commit/b789f86) preserved all 12,508 files at [c78d590](https://github.com/tawanerguo-cn/mathematical-physics/commit/c78d590bbea529acb19878022f325fb7df381eff). See also the [v22 coefficients](https://github.com/tawanerguo-cn/mathematical-physics/commit/cdbd788), [v20 data](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20) and [original license notices](https://github.com/tawanerguo-cn/mathematical-physics/commit/03927b0).

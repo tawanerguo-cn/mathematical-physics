@@ -1,12 +1,13 @@
 """Check the publication index, case-sensitive local links and source imports."""
 import ast
-from collections import Counter
 import json
 import posixpath
 import re
 import subprocess
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+
+from update_catalogue import documents, refresh
 
 ROOT = Path(__file__).resolve().parents[1]
 EEC = "preprints/EEC-NNLO/source/"
@@ -32,84 +33,98 @@ def links(text):
     text = re.sub(r"\$\$.*?\$\$|\$[^\n$]+\$", "", text, flags=re.S)
     for found in re.finditer(r"\[[^\n\[\]]*\]\(([^)\n]+)\)", text):
         loc = urlsplit(found[1])
-        if not loc.scheme and loc.path:
-            yield unquote(loc.path)
+        if not loc.scheme and (loc.path or loc.fragment):
+            yield unquote(loc.path), unquote(loc.fragment)
 
 
-def main():
-    files = set(git("ls-files", "-z").strip("\0").split("\0"))
+def displays(text):
+    return [" ".join(block.split()) for block in re.findall(r"\$\$(.*?)\$\$", text, re.S)]
+
+
+def check_documents(files):
+    catalog = refresh()
+    require(len({p["id"] for p in catalog}) == len(catalog), "duplicate paper number")
+    for path, expected in documents(catalog):
+        require(path in files and read(path) == expected.strip() + "\n", f"stale file {path}")
+    defined = {p["path"] for p in catalog}
+    require(defined == {str(Path(p).parent.as_posix()) for p in files
+                        if p.startswith("preprints/") and p.endswith("/paper.md") and not p.startswith(EEC)},
+            "unexpected paper directory")
+    previous = []
+    formulas, labels, tag_count = 0, 0, 0
+    for p in catalog:
+        previous.extend(p["sources"])
+        require([x for x in p["section_sources"] if x in p["sources"]] == p["sources"], p["id"])
+        for source in set(p["section_sources"]) - set(p["sources"]):
+            require(source in files, f"missing supplementary source {source}")
+        texts = []
+        for lang, ext in (("en", ""), ("zh", ".zh-CN")):
+            entry = p[lang]
+            index = read("CONTENTS" + ext + ".md")
+            for field in ("file", "tex", "pdf"):
+                file = p["path"] + "/" + entry[field]
+                require(file in files and f"({file})" in index, f"missing {file}")
+            md = read(p["path"] + "/" + entry["file"])
+            require(re.findall(r'^<a name="sec-(\d+)"></a>$', md, re.M) ==
+                    [str(n) for n in range(1, 3 + len(entry["sections"]))], f"sections {file}")
+            headings = re.findall(r"^#{2,4} ([0-9.]+)[ 　]", md, re.M)
+            require(len(headings) == len(set(headings)), f"duplicate heading {file}")
+            tags = re.findall(r"\\tag\{([^{}]+)\}", md)
+            require(len(set(tags)) == len(tags), f"duplicate equation in {file}")
+            tex = read(p["path"] + "/" + entry["tex"])
+            require(r"\begin{thebibliography}" in tex, f"missing references in {file}")
+            require(tags == re.findall(r"\\paperequation\{([^{}]+)\}", tex), f"TeX tags {file}")
+            texts.append(md)
+        en, zh = texts
+        for pattern in (r"\\tag\{([^{}]+)\}", r"\]\((https?://[^)\n]+)\)"):
+            require(re.findall(pattern, en) == re.findall(pattern, zh), "translation mismatch " + p["id"])
+        tag_count += len(tags)
+        # A small number of displayed equations have translated text labels.
+        # Inline formulas can move when a sentence is translated.
+        for a, b in zip(displays(en), displays(zh), strict=True):
+            formulas += 1
+            if a != b:
+                require(re.search(r"[\u3400-\u9fff]", b), "display mismatch " + p["id"])
+                labels += 1
+    require(len(previous) == len(set(previous)), "a first-edition entry occurs twice")
+    print(f"Checked {len(catalog)} papers in two languages and {len(previous)} earlier entries.")
+    print(f"Compared {formulas} display pairs including {labels} with translated labels and {tag_count} tags.")
+
+
+def check_links(files):
     folders = {str(p).replace("\\", "/") for name in files for p in Path(name).parents}
-    require(len(files) == len({s.casefold() for s in files}), "case-insensitive path collision")
-    collection = json.loads(read("preprints/catalogue.json"))
-    idx = read("CONTENTS.zh-CN.md")
-    english = json.loads(read("preprints/catalogue.en.json"))
-    other = read("CONTENTS.md")
-    formulas, labels = 0, 0
-    numbers = set()
-    papers = set()
-    for family, translated in zip(collection, english, strict=True):
-        number = family["id"]
-        require(number not in numbers, f"duplicate identifier {number}")
-        numbers.add(number)
-        require(f'name="family-{number}"' in idx, f"missing anchor {number}")
-        require(family["path"] + "/README.md" in files, f"missing overview for {number}")
-        require(number == translated["id"] and family["path"] == translated["path"],
-                f"mismatched family {number}")
-        require(f'name="family-{number}"' in other, f"missing English anchor {number}")
-        require(family["path"] + "/README.zh-CN.md" in files, f"missing Chinese notes {number}")
-        for item, en in zip(family["papers"], translated["papers"], strict=True):
-            path = family["path"] + "/" + item["file"]
-            require(path in files and f"({path})" in idx, f"unlisted manuscript {path}")
-            require(path not in papers, f"duplicate manuscript {path}")
-            papers.add(path)
-            require(item["file"] == en["original"], f"mismatched translation {path}")
-            prefix = family["path"] + "/"
-            for paper, index in ((item, idx), (en, other)):
-                pdf = prefix + paper.get("pdf", paper["file"][:-3] + ".pdf")
-                for target in (prefix + paper["file"], pdf, pdf[:-4] + ".tex"):
-                    require(target in files and f"({target})" in index, f"missing edition {target}")
-            original, target = read(path), read(prefix + en["file"])
-            if path.startswith(EEC):
-                for old, new in ((r"\(", "$"), (r"\)", "$"), (r"\[", "$$"), (r"\]", "$$")):
-                    original = original.replace(old, new)
-            expr = re.compile(r"\$\$.*?\$\$|\$[^$\n]+\$", re.S)
-            # Newlines within a displayed formula can be reflowed in translation.
-            a, b = ([re.sub(r"\s+", " ", formula) for formula in expr.findall(text)]
-                    for text in (original, target))
-            require(len(a) == len(b), f"formula count differs {path}")
-            # Inline variables may change order with English word order. Text
-            # labels inside formulas are translated and checked separately.
-            missing = Counter(a) - Counter(b)
-            require(all(re.search(r"[\u3400-\u9fff]", m) for m in missing),
-                    f"missing math expression {path}")
-            displays = [[m for m in values if m.startswith("$$")] for values in (a, b)]
-            for x, y in zip(*displays, strict=True):
-                require(x == y or re.search(r"[\u3400-\u9fff]", x), f"display mismatch {path}")
-            for pattern in (r"\\tag\{([^{}]+)\}", r"^#+(?= )", r"\]\((https?://[^)\n]+)\)"):
-                require(re.findall(pattern, original, re.M) == re.findall(pattern, target, re.M),
-                        f"translation structure differs {path}")
-            formulas += len(a)
-            labels += sum(missing.values())
-    counted = 0
+    cache = {}
     problems = []
+    counted = 0
     for name in sorted(files):
         if name.startswith(EEC):
             continue
         if name.endswith(".py"):
             ast.parse(read(name), filename=name)
         if name.endswith(".md"):
-            for url in links(read(name)):
-                dest = posixpath.normpath(posixpath.join(posixpath.dirname(name), url))
+            for url, anchor in links(read(name)):
+                dest = posixpath.normpath(posixpath.join(posixpath.dirname(name), url)) if url else name
                 counted += 1
                 if dest not in files and dest not in folders:
                     problems.append(f"{name} -> {url}")
+                elif anchor and dest in files and dest.endswith(".md") and not dest.startswith(EEC):
+                    if dest not in cache:
+                        cache[dest] = read(dest)
+                    if (anchor.startswith(("sec-", "paper-")) or dest.startswith("CONTENTS")) and \
+                            f'name="{anchor}"' not in cache[dest]:
+                        problems.append(f"{name} -> {url}#{anchor}")
     require(not problems, "\n".join(problems))
-    # A shallow clone may lack the parents of the imported EEC snapshot.
+    print(f"Checked {counted} relative links and all paper and section anchors.")
+
+
+def main():
+    files = set(git("ls-files", "-z").strip("\0").split("\0"))
+    require(len(files) == len({s.casefold() for s in files}), "case-insensitive path collision")
+    check_documents(files)
+    check_links(files)
     require(git("rev-parse", "HEAD:" + EEC[:-1]) == TREE, "EEC snapshot differs from source")
     if git("rev-parse", "--is-shallow-repository") == "false":
         git("merge-base", "--is-ancestor", SOURCE_COMMIT, "HEAD")
-    print(f"Checked {len(numbers)} families, {len(papers)} manuscripts and {counted} local links.")
-    print(f"Compared {formulas} mathematical expressions per language, including {labels} translated labels.")
     print("EEC archive tree matches", TREE)
 
 

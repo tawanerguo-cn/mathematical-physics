@@ -1,543 +1,832 @@
 [
   {
-    "id": "001",
-    "path": "preprints/001-Fredkin-chain",
-    "group": "自旋链与纠缠",
-    "title": "形变 Fredkin 链的能隙与最低激发",
-    "summary": "在长 $2n$、带端点罚的 Fredkin 链上，固定形变参数 $t>1$。单色链的基态纠缠熵有界，多色链的半链熵随链长线性增长，两者的能隙却有相同的渐近式。最低激发含两个同向的未配对步，移动配对自旋越过它们时损失的路径面积决定了能隙的衰减速度。",
-    "papers": [
-      {
-        "file": "全谱隙证明.md",
-        "title": "高面积相的能隙上下界",
-        "abstract": "逐对搬运配对自旋，估计路径面积的损失，得到全空间能隙 $-\\log_t\\Delta=n^2/2+n+O_t(1)$。余项的界对所有颜色数一致。"
-      },
-      {
-        "file": "最低一组能级.md",
-        "title": "最低激发的重数与能级分离",
-        "abstract": "对充分长的 $s$ 色链，第一正能级恰有 $2s^2$ 重，另有 $s^2-1$ 个态的能量渐近为能隙的两倍。其余能级与能隙之比至少随链长指数增长。"
-      }
+    "id": "01",
+    "group": "Spin chains",
+    "path": "preprints/01-Path-chain-spectra",
+    "sources": [
+      "001.01",
+      "001.02",
+      "002.01",
+      "002.02",
+      "003.01",
+      "003.02"
+    ],
+    "en": {
+      "title": "Path defects and low-energy spectra of Fredkin and Motzkin spin chains",
+      "abstract": "We determine the lowest excitations of open Fredkin and Motzkin spin chains with $s$ colors, unit boundary penalties and fixed area deformation $t>1$. For a Fredkin chain of length $2n$, the gap satisfies $-\\log_t\\Delta=n^2/2+n+O_t(1)$ uniformly in $s$. We compute the parity-dependent prefactor. For sufficiently large $n$, the first positive level has multiplicity $2s^2$, and a further $s^2-1$ states have energies asymptotic to twice the gap. For the Motzkin chain of length $N$ and fixed $s$, the gap is $(K_N+o(1))t^{-N^2/4-N-1/2}$, where $K_N$ has least period four. A single unmatched step accounts for the $2s$ lowest excitations. For $s\\ge2$ we also determine the half-chain entropy of the lowest excitation at zero magnetization in every color, including the constant term. The prefactors follow from the conductances of paths that transfer a peak or a flat step past a defect. For fixed $s,A_0$ and $|\\log t|\\le A_0N^{-3/2}$, averaging over separated arc scales bounds both open-chain gaps by $C_{s,A_0}/(N^3\\log N)$. For $s\\ge2$ this bound also holds at zero magnetization in every color. For two excess down-steps on a critical ring we obtain the same order at momentum $\\pi$ in Fredkin and at momentum zero in Motzkin with distinct defect colors.",
+      "sections": [
+        "Area loss and the Fredkin gap",
+        "Parity and multiplicities of the lowest Fredkin levels",
+        "Flat steps and the period-four Motzkin gap coefficient",
+        "Neutral Motzkin excitations and half-chain entropy",
+        "Arc spans and low-energy states in the critical window",
+        "A logarithmic improvement from nested arcs",
+        "Two distinguishable unmatched steps on a critical ring"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "In open chains with a fixed area deformation $t>1$, moving a peak or a flat step past a path defect determines the first positive energy. The Fredkin prefactor depends on parity, and the Motzkin prefactor has period four. In the separate critical window $|\\log t|\\le A_0 N^{-3/2}$ we obtain the upper bound $C/(N^3\\log N)$ at fixed color number."
+    },
+    "zh": {
+      "title": "Fredkin 与 Motzkin 自旋链的路径缺陷和低能谱",
+      "abstract": "我们研究具有 $s$ 种颜色的 Fredkin 与 Motzkin 开链，取单位边界罚并固定面积形变参数 $t>1$。对长 $2n$ 的 Fredkin 链，全空间能隙满足 $-\\log_t\\Delta=n^2/2+n+O_t(1)$，余项对颜色数一致有界。我们求出依赖于 $n$ 奇偶性的首项系数。充分长时，第一正能级恰有 $2s^2$ 重，另有 $s^2-1$ 个态的能量渐近为能隙的两倍。对长 $N$ 的 Motzkin 链，固定 $s$ 时能隙为 $(K_N+o(1))t^{-N^2/4-N-1/2}$，其中 $K_N$ 的最小周期为四。最低的 $2s$ 个激发态各有一个未配对步。若要求每种颜色的磁化分别为零，$s\\ge2$ 时最低激发的结构随之改变，我们求出其半链熵直至常数项。两种链的能隙系数均由峰或平步越过缺陷时的路径电导给出。固定 $s,A_0$，在 $|\\log t|\\le A_0N^{-3/2}$ 内，选取彼此分开的弧跨度区间构造试探态并取平均，得到两种开链能隙的一致上界 $C_{s,A_0}/(N^3\\log N)$。对 $s\\ge2$，逐色零磁化扇区也满足这个界。在 $t=1$ 的环上，多出两个下降步时，Fredkin 链在动量 $\\pi$ 处、两个缺陷颜色不同的 Motzkin 链在动量零处均有同阶上界。",
+      "sections": [
+        "面积损失与 Fredkin 链的能隙",
+        "Fredkin 链低能级的奇偶效应与重数",
+        "平步与 Motzkin 链能隙的四周期系数",
+        "Motzkin 链的中性激发和半链熵",
+        "临界窗口内的弧跨度与低能态",
+        "用嵌套弧改进临界能隙上界",
+        "临界环上两个可区分的未配对步"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "固定面积形变 $t>1$ 时，峰或平步跨越路径缺陷的代价决定开链的第一正能级。Fredkin 链的前因子依赖奇偶性，Motzkin 链的前因子以四为周期。在临界窗口 $|\\log t|\\le A_0 N^{-3/2}$ 内，固定颜色数，两种链的能隙都不超过 $C/(N^3\\log N)$。"
+    },
+    "extra_section": {
+      "section": 7,
+      "supplement": "supplementary/Critical-path-chains/复核/进一步幂次.md"
+    },
+    "supplements": [
+      "supplementary/Fredkin-chain",
+      "supplementary/Motzkin-chain",
+      "supplementary/Critical-path-chains"
+    ],
+    "section_sources": [
+      "001.01",
+      "001.02",
+      "002.01",
+      "002.02",
+      "003.01",
+      "supplementary/Critical-path-chains/复核/进一步幂次.md",
+      "003.02"
     ]
   },
   {
-    "id": "002",
-    "path": "preprints/002-Motzkin-chain",
-    "group": "自旋链与纠缠",
-    "title": "形变 Motzkin 链的能隙与零磁化激发",
-    "summary": "固定形变参数 $t>1$，让 Motzkin 路径的基态振幅正比于 $t^A$，其中 $A$ 是路径面积。全链最低激发含一个未配对步，能隙的首项系数随链长以四为周期变化。若要求每种颜色的磁化分别为零，多色链的最低激发由首尾自旋的颜色叠加决定，其半链纠缠熵服从体积律。",
-    "papers": [
-      {
-        "file": "全谱隙与奇偶系数.md",
-        "title": "奇偶链长下的全谱隙与四周期系数",
-        "abstract": "对总长 $N$ 的链，求出 $-\\log_t\\Delta_N=N^2/4+N+O(1)$ 中的四周期修正。单位端点罚与硬边界给出相同的首项，充分长时第一正能级均为 $2s$ 重，其中 $s$ 是颜色数。"
-      },
-      {
-        "file": "零磁化激发态与纠缠.md",
-        "title": "逐色零磁化的第一激发态与半链熵",
-        "abstract": "对带单位端点罚的长链，颜色数 $s\\ge2$ 时第一中性激发恰有 $s-1$ 重。由首尾自旋的颜色叠加求出半链熵的常数项，证明双色时激发态与基态的熵差趋于零。"
-      }
+    "id": "02",
+    "group": "Spin chains",
+    "path": "preprints/02-Color-rotations-and-entanglement",
+    "sources": [
+      "004.01",
+      "004.02",
+      "005.01"
+    ],
+    "en": {
+      "title": "Color rotations, spectral gaps, and ground-state entanglement in Motzkin chains",
+      "abstract": "We study open Motzkin spin chains in which a single local projector couples two flat steps to a normalized color pair. A joint color basis on each matching arc reduces the Hamiltonian to graph Laplacians with diagonal penalties. For a maximally entangled pair of $s\\ge2$ colors, penalizing only mismatched peaks in addition to the pairing, exchange, and boundary constraints leaves exponentially many ground states. We bound the first positive energy between $cN^{-15/2}$ and $C/(N^3\\log N)$ for chain length $N$, with constants independent of $s$. The normalized projection of the vacuum has half-chain entropy $(2\\log s/\\sqrt{3\\pi})\\sqrt N+\\tfrac12\\log N+O(1)$, whereas a Haar-typical pure ground state obeys a volume law. Penalizing the entire orthogonal complement of the pair state $e$ gives a unique ground state. In this family a single unitary rotates $e$ on every arc and conjugates all bond projectors simultaneously. At fixed area deformation $t>1$, the entropy across cut $k$ is $\\min(k,N-k)S(e)+O_{s,t}(1)$, where $S(e)$ is the pair entanglement. The spectrum stays fixed as the optimal matrix product bond dimension at fixed global fidelity varies from bounded to exponential in $N$.",
+      "sections": [
+        "The gap above the full ground space",
+        "Ground-state degeneracy and entanglement",
+        "Isospectral chains with unique ground states"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "A local constraint on the colors of a peak determines whether the ground state is unique or exponentially degenerate. In the family with a unique ground state, rotating the color pair on every arc preserves the full spectrum. At fixed $t>1$ this rotation can change the ground-state entropy from bounded to extensive."
+    },
+    "zh": {
+      "title": "Motzkin 链的颜色旋转、谱隙与基态纠缠",
+      "abstract": "我们研究一类开边界 Motzkin 自旋链，其中单个局域投影将两个平步与一个归一化的颜色配对态耦合。为每条匹配弧的两端选取联合颜色基后，哈密顿量分解成带对角惩罚项的图拉普拉斯算子。若配对态是 $s\\ge2$ 种颜色的最大纠缠态，在成对、交换和边界约束之外只惩罚异色峰，则基态简并度随链长 $N$ 指数增长。第一正能量介于 $cN^{-15/2}$ 和 $C/(N^3\\log N)$ 之间，常数与 $s$ 无关。全空态投影到基态空间并归一化后，半链熵为 $(2\\log s/\\sqrt{3\\pi})\\sqrt N+\\tfrac12\\log N+O(1)$，按 Haar 测度抽取的典型纯基态则满足体积律。对配对态 $e$ 的整个颜色正交补施加正的能量惩罚后，基态唯一。在相应的投影链族中，逐弧旋转 $e$ 得到的同一个酉算子可同时共轭所有键投影。固定面积形变参数 $t>1$ 时，第 $k$ 格后切口的熵为 $\\min(k,N-k)S(e)+O_{s,t}(1)$，其中 $S(e)$ 是单对纠缠熵。在能谱保持不变的条件下，以固定全态保真度逼近基态所需的最小矩阵乘积态键维数可从一致有界变到随 $N$ 指数增长。",
+      "sections": [
+        "整个基态空间上方的谱隙",
+        "基态简并度与纠缠",
+        "基态唯一的等谱链"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "对峰的颜色加上不同的局域约束，基态可以唯一，也可以有指数简并。在基态唯一的模型族中，同时旋转各条弧上的颜色对，整个能谱保持不变。固定 $t>1$ 时，这一旋转可使基态纠缠熵从有界变为随链长线性增长。"
+    },
+    "supplements": [
+      "supplementary/Entangled-pair-chains",
+      "supplementary/Isospectral-spin-chains"
+    ],
+    "section_sources": [
+      "004.01",
+      "004.02",
+      "005.01"
     ]
   },
   {
-    "id": "003",
-    "path": "preprints/003-Critical-path-chains",
-    "group": "自旋链与纠缠",
-    "title": "临界 Fredkin 与 Motzkin 链的低能态",
-    "summary": "临界点附近的局部移动很少改变长弧的分布。用弧长构造试探态，再对多个长度尺度取平均，得到两种开链的能隙上界 $C/(N^3\\log N)$。该界在 $\\lvert\\log t\\rvert=O(N^{-3/2})$ 的范围内一致成立，也适用于硬边界，精确的动力学指数仍待确定。",
-    "papers": [
-      {
-        "file": "三次幂上界.md",
-        "title": "开链能隙的三次幂上界与低能态计数",
-        "abstract": "用弧长平方和构造试探态，证明临界点附近的开链能隙至多为 $C/N^3$。多色链至少有 $\\exp(c\\sqrt N)$ 个正能态的能量低于 $C/N^{5/2}$。"
-      },
-      {
-        "file": "周期链的两个未配对步.md",
-        "title": "周期链上两个未配对步的动量与能量",
-        "abstract": "在临界环上，按格点奇偶或颜色区分两个未配对下降步。Fredkin 链在动量 $\\pi$、多色 Motzkin 链在动量零处，均有能量至多为 $C/(N^3\\log N)$ 的正能态。"
-      }
+    "id": "03",
+    "group": "Quantum magnetism and superconductivity",
+    "path": "preprints/03-Projected-flat-band-superconductivity",
+    "sources": [
+      "006.01",
+      "006.02",
+      "006.03",
+      "006.04"
+    ],
+    "en": {
+      "title": "Many-body gaps and finite-flux response in two projected flat-band superconductors",
+      "abstract": "We study two attractive Hubbard models projected onto a dispersionless band on an $L\\times L$ torus. One uses a topological checkerboard band and the other has tunable quantum geometry with fixed $\\xi\\ne0$. For all sufficiently large $L$ and every even electron number $2k$ with $1\\le k<L^2$, the zero-flux many-body gap equals the single-pair gap exactly. Pseudospin raising from the four shortest nonzero pair momenta generates the entire first excited space. Writing $g$ for the attraction strength and $ga$ for the quadratic coefficient of the pair dispersion, we find a gap of $4\\pi^2ga/L^2+O(gL^{-4})$. In fixed windows of $L^2E/g$ with upper endpoints outside the limiting spectrum, the levels converge uniformly in filling to sums of $4\\pi^2a|n|^2$ with Bose multiplicities. A discrete gradient estimate rules out concentration near pair collisions. For the sum of squared projected spin-density differences, comparison of paths with different winding numbers bounds the energy cost of every electronic twist $\\theta$ above and below by constant multiples of $g\\nu(1-\\nu)\\operatorname{dist}(\\theta,\\pi\\mathbb Z)^2$, where $\\nu=k/L^2$. On odd checkerboard tori the directly projected four-fermion interaction has lower energy at $\\theta=\\pi$ than at zero.",
+      "sections": [
+        "Band projectors and the two projected interactions",
+        "Pseudospin sectors and the energy of a boundary twist",
+        "Single-pair dispersion and the first excited momenta",
+        "The many-body gap and the complete low-energy spectrum"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "In two projected attractive Hubbard models on sufficiently large tori, the many-body gap at every nontrivial even filling equals the single-pair gap at zero flux. At finite flux the prescription for projecting the interaction matters. A direct four-fermion projection can lower the ground energy at a twist of $\\pi$ on odd checkerboard tori."
+    },
+    "zh": {
+      "title": "两种投影平带超导体的多体能隙与有限磁通响应",
+      "abstract": "我们研究正方形 $L\\times L$ 环面上两种投影到无色散能带的吸引 Hubbard 模型。一个模型取棋盘格拓扑能带的投影，另一个模型的量子几何可调，参数 $\\xi\\ne0$ 固定。当 $L$ 充分大时，对每个满足 $1\\le k<L^2$ 的偶电子数 $2k$，零磁通下的多体能隙都精确等于单对能隙。对四个最短非零动量上的单对态施加赝自旋升算符，便得到整个第一激发空间。记吸引强度为 $g$，单对色散的二次项系数为 $ga$，则能隙为 $4\\pi^2ga/L^2+O(gL^{-4})$。在 $L^2E/g$ 的固定能窗内，只要上端点避开极限谱，全部能级就对填充率一致地收敛到按玻色统计计数的 $4\\pi^2a|n|^2$ 之和。证明用离散梯度估计排除了电子对在碰撞区的集聚。对投影后两自旋密度之差的平方和，比较绕数不同的路径可知，任意电子扭角 $\\theta$ 的能量代价都有正的常数倍上下界，尺度为 $g\\nu(1-\\nu)\\operatorname{dist}(\\theta,\\pi\\mathbb Z)^2$，其中 $\\nu=k/L^2$。奇数边长的棋盘格上，直接投影的四费米相互作用在 $\\theta=\\pi$ 处的基态能量低于零磁通时的值。",
+      "sections": [
+        "能带投影与两种投影相互作用",
+        "赝自旋扇区与边界扭转的能量代价",
+        "单对色散与最低激发的动量",
+        "多体能隙与完整低能谱"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "在两种投影吸引 Hubbard 模型中，只要环面足够大，零磁通下任意非平凡偶粒子数的多体能隙都等于单对能隙。穿入有限磁通后，投影相互作用的方式会影响结论。在奇边长棋盘格环面上，直接投影四费米子项可使扭角 $\\pi$ 处的基态能量低于零扭角处。"
+    },
+    "supplements": [
+      "supplementary/Flat-band-superconductivity"
+    ],
+    "section_sources": [
+      "006.01",
+      "006.02",
+      "006.03",
+      "006.04"
     ]
   },
   {
-    "id": "004",
-    "path": "preprints/004-Entangled-pair-chains",
-    "group": "自旋链与纠缠",
-    "title": "直接产生最大纠缠对的开链",
-    "summary": "用一个最近邻投影把两格空态与最大纠缠对耦合，保留交换、端点和异色峰罚。多色链有指数多个零能态，整个零空间上方的能隙仍有逆多项式下界。将全空态投影到零空间，所得基态的半链熵按链长的平方根增长，而从零空间均匀抽取的纯态通常服从体积律。",
-    "papers": [
-      {
-        "file": "全谱隙证明.md",
-        "title": "完整零空间上方的能隙",
-        "abstract": "对每条配对弧选取颜色基，把哈密顿量分解为路径图上的算子。利用保持均匀分布的路径缩短规则，得到第一正能量的下界 $cN^{-15/2}$，上界为 $C/(N^3\\log N)$。"
-      },
-      {
-        "file": "零模与纠缠.md",
-        "title": "零能态的计数与纠缠分布",
-        "abstract": "消去平步和处于指定颜色态的相邻配对，按剩余序列分类，求出零能级的简并度。多色链的同一基态空间既含各切口熵都有界的态，也含半链熵随链长线性增长的态。"
-      }
+    "id": "04",
+    "group": "Quantum Hall ferromagnets",
+    "path": "preprints/04-Charge-and-neutral-spectra",
+    "sources": [
+      "007.01",
+      "007.02",
+      "007.03",
+      "007.04",
+      "007.05",
+      "007.06"
+    ],
+    "en": {
+      "title": "The charge gap and neutral excitation spectrum of the quantum Hall ferromagnet at filling one",
+      "abstract": "We study the Coulomb interaction projected onto the lowest Landau level of a sphere with $m$ flux quanta and zero Zeeman splitting. At filling one, we prove that the second difference of the ground-state energy with respect to electron number at fixed flux is $g[\\sqrt{\\pi/8}+\\sqrt{2/m}+O(m^{-3/4})]$, where $g=e^2/(\\epsilon\\ell_B)$. The second term is the electrostatic contribution of the uniform net charge. For an electron-number deviation $d$, removing the uniform energy $g d^2/\\sqrt{2m}$ and the affine reference leaves a minimum energy per unit charge tending to $g\\sqrt{\\pi/32}$ for every sequence $1\\le d=o(m)$. The lower bound uses integer constraints on cumulative orbital occupations and a positive resolvent representation of the Coulomb kernel. Charged spin textures give matching variational bounds. In the neutral sector we determine the spectrum with multiplicities in bounded windows of excitation energies scaled by $m/g$. At total spin deficit $r$, each limiting energy is a sum of $r$ nonconstant spherical harmonic mode energies. A compactness estimate excludes additional states concentrated near coincident spin flips. For all sufficiently large $m$, the first level above the ferromagnetic multiplet has orbital angular momentum one, multiplicity $3m$, and energy asymptotic to $g\\sqrt{\\pi/2}/m$.",
+      "sections": [
+        "The two gaps and a common density bound",
+        "A lower bound on the charge gap from cumulative occupations",
+        "A matching upper bound from radial spin textures",
+        "Energy per unit charge in the dilute limit",
+        "Dispersion and ordering of single spin waves",
+        "Completeness of the low-energy neutral spectrum"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "For the spherical Coulomb problem at filling one and zero Zeeman splitting, the charge gap has a positive limit. The first neutral excitation is a spin wave whose energy vanishes inversely with the flux. In bounded rescaled energy windows, sums of spin-wave energies account for the full limiting spectrum with multiplicities."
+    },
+    "zh": {
+      "title": "填充因子为一的量子霍尔铁磁体的电荷隙与中性激发谱",
+      "abstract": "研究球面最低朗道能级中的库仑相互作用。设磁通量子数为 $m$，塞曼劈裂为零，并记 $g=e^2/(\\epsilon\\ell_B)$。在填充因子为一处，固定磁通时基态能量对电子数的二阶差为 $g[\\sqrt{\\pi/8}+\\sqrt{2/m}+O(m^{-3/4})]$，其中第二项来自均匀净电荷的静电能。对任意电子数偏差 $1\\le d=o(m)$，扣除均匀静电能 $g d^2/\\sqrt{2m}$ 和关于电子数的仿射项后，每单位电荷的最低能量均趋于 $g\\sqrt{\\pi/32}$。下界利用累计轨道占据数的整数约束和库仑核的预解算子正分解，带电自旋纹理给出首项相同的变分上界。在中性扇区，将激发能乘以 $m/g$ 后，我们确定了每个固定有界能窗内的极限谱及其重数。总自旋比最大值少 $r$ 时，极限能量为 $r$ 个非常数球谐模式的能量之和。证明中的紧性估计排除了多个自旋翻转集中在同一点附近所产生的额外低能态。对充分大的 $m$，铁磁基态多重态上方的第一能级具有轨道角动量一，重数恰为 $3m$，激发能的首项为 $g\\sqrt{\\pi/2}/m$。",
+      "sections": [
+        "两种能隙与投影密度估计",
+        "累计轨道占据数与电荷隙下界",
+        "径向自旋纹理与电荷隙上界",
+        "稀释极限下的单位电荷能量",
+        "单自旋波的色散与能级次序",
+        "中性低能谱的完备性"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "球面上填充因子为一、塞曼劈裂为零时，库仑相互作用给出正的热力学极限电荷隙。最低中性激发是自旋波，能量与磁通量子数成反比。对能量作相应缩放后，在任意有界能窗内，自旋波能量之和给出完整的极限谱及其重数。"
+    },
+    "supplements": [
+      "supplementary/Quantum-Hall-ferromagnets"
+    ],
+    "section_sources": [
+      "007.01",
+      "007.02",
+      "007.03",
+      "007.04",
+      "007.05",
+      "007.06"
     ]
   },
   {
-    "id": "005",
-    "path": "preprints/005-Isospectral-spin-chains",
-    "group": "自旋链与纠缠",
-    "title": "全谱相同、基态纠缠不同的自旋链",
-    "summary": "构造两条最近邻自旋链，只改变局域投影中允许的一个颜色方向。对每个有限链长，两条链在逐色总荷的每个扇区内都有相同的能级与重数。固定形变参数 $t>1$ 时，一条链的唯一基态在任意切口的纠缠熵都有界，另一条链的唯一基态却有随链长线性增长的半链熵。",
-    "papers": [
-      {
-        "file": "等谱与纠缠.md",
-        "title": "逐键酉等价与基态的纠缠律",
-        "abstract": "在每条匹配弧上旋转颜色，构造同时变换所有局域投影的酉算子。以固定保真度用矩阵乘积态逼近两个基态时，所需的最小键维数在一条链上有界，在另一条链上随链长指数增长。"
-      }
+    "id": "05",
+    "group": "Quantum Hall ferromagnets",
+    "path": "preprints/05-Skyrmion-binding",
+    "sources": [
+      "007.07",
+      "007.08",
+      "007.09",
+      "007.10",
+      "007.11"
+    ],
+    "en": {
+      "title": "Spin textures and binding of like charges in a quantum Hall ferromagnet at filling one",
+      "abstract": "We study the quantum Hall ferromagnet at filling one with Coulomb repulsion projected onto the lowest Landau level in a layer of zero thickness. On a sphere with $m$ flux quanta, write $M=m+1$ and $g=e^2/(\\epsilon\\ell_B)$. For one added or removed electron at zero Zeeman splitting, all limits of macroscopic spin moments within $o(g/\\sqrt m)$ of the ground energy are mixtures of moments of rotated radial textures. At the electrostatic scale $g/\\sqrt m$, integer electron counts and local spin constraints yield a variational limit over rational or antirational maps at each fixed charge. Their Jacobians determine the conditional charge density. For one charge, the electrostatic cost is strictly convex in the magnetization. With splitting $2hg/(M\\sqrt{2m})$ and fixed $h$, two like charges favor separate spheres for $0\\le h\\le1$ and a common sphere for $h\\ge100$ as $m\\to\\infty$. A separate lower bound proves binding at fixed sufficiently small positive splitting. On the infinite plane in this regime, removing overall magnetic translations yields isolated ground levels for net charges $\\pm e,\\pm2e,\\pm3e$, with exponential localization in relative distances. In the direct sum over spin-flip numbers, the internal essential spectrum fills the half-line starting one splitting above the ground energy.",
+      "sections": [
+        "Radial rigidity for a single charge",
+        "Conformal textures and the magnetization curve",
+        "Fixed charge and binding at the electrostatic scale",
+        "Binding at fixed Zeeman splitting",
+        "Bound states and dissociation on the infinite plane"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "At fixed excess charge, rational maps describe spin textures at the electrostatic scale on a large sphere. A comparison of one- and two-charge energies gives distinct binding regimes. On the plane, sufficiently small positive Zeeman splitting gives isolated bound levels after removal of the common magnetic translation."
+    },
+    "zh": {
+      "title": "填充因子为一的量子霍尔铁磁体中的自旋纹理与同号电荷束缚",
+      "abstract": "我们研究填充因子为一的量子霍尔铁磁体，取零层厚，将库仑排斥投影到最低朗道能级。球面有 $m$ 个磁通量子，记 $M=m+1$，$g=e^2/(\\epsilon\\ell_B)$。在零塞曼劈裂下，增减一个电子后，若能量高出相应基态 $o(g/\\sqrt m)$，则宏观自旋各阶矩的极限只能来自径向纹理经整体旋转后的概率混合。在 $g/\\sqrt m$ 的静电能尺度上，利用电子计数的整数性和局域自旋约束，对每个固定净电荷数得到有理或反有理映射上的变分极限。映射的面积雅可比决定给定自旋场时的条件电荷密度。单电荷的静电能是磁化强度的严格凸函数。取塞曼劈裂为 $2hg/(M\\sqrt{2m})$，固定 $h$ 令 $m\\to\\infty$，当 $0\\le h\\le1$ 时，两个同号电荷分置两球更有利，当 $h\\ge100$ 时则同处一球更有利。另一个单电荷下界证明，固定充分小的正劈裂也会发生束缚。此时在无穷平面上分离整体磁平移，净电荷为 $\\pm e,\\pm2e,\\pm3e$ 的内部基态能级均为孤立本征值，基态在相对距离上指数局域。在所有翻转数扇区的直和中，内部本质谱从基态能量上方一次劈裂处起覆盖整条半直线。",
+      "sections": [
+        "单电荷径向纹理的刚性",
+        "共形纹理与磁化曲线",
+        "固定净电荷的变分极限与球面静电尺度上的束缚",
+        "固定塞曼劈裂下的束缚",
+        "无穷平面上的束缚态与解离阈值"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "净电荷固定时，大球面上静电能尺度的自旋纹理由有理映射描述。比较单电荷与双电荷的能量可区分同号电荷分离和束缚的参数区间。在平面上，正塞曼劈裂充分小时，分离出整体磁平移自由度后可得到孤立的束缚能级。"
+    },
+    "supplements": [
+      "supplementary/Quantum-Hall-ferromagnets"
+    ],
+    "section_sources": [
+      "007.07",
+      "007.08",
+      "007.09",
+      "007.10",
+      "007.11"
     ]
   },
   {
-    "id": "006",
-    "path": "preprints/006-Flat-band-superconductivity",
-    "group": "平带、磁性与超导",
-    "title": "二维平带超导体的多体能隙与磁通响应",
-    "summary": "在两个二维吸引 Hubbard 模型中，只保留下带投影后的自旋密度差平方项。对充分大的有限环面，两种自旋的电子数相等且下带非空、未满时，零磁通多体能隙精确等于一对电子的能隙。固定填充率后，基态能量与电子扭角到最近的 $\\pi$ 整数倍的距离平方同阶。",
-    "papers": [
-      {
-        "file": "投影与重叠图.md",
-        "title": "下带投影的局域性与轨道重叠",
-        "abstract": "证明两种模型的投影轨道可由重叠幅度有统一下界的短边连通。奇数边长的棋盘格模型穿入磁通后，直接投影的四费米项与密度差平方项之间会多出轨道势。"
-      },
-      {
-        "file": "全谱与有限磁通.md",
-        "title": "多体能隙与有限扭角下的基态能量",
-        "abstract": "比较沿不同路径绕环的轨道跃迁，证明边长 $L$ 的系统在零磁通下能隙为 $L^{-2}$ 阶。对全部电子扭角给出基态能量的上下界，确定零能点及能量对填充率的依赖。"
-      },
-      {
-        "file": "单对色散与常数.md",
-        "title": "单对色散与能隙的有限尺寸展开",
-        "abstract": "在棋盘格模型和几何参数 $\\xi=1$ 的可调平带模型中，对每个 $L\\ge3$，单对最低激发恰好来自四个最短的非零动量。由长波色散求出能隙的 $L^{-2}$ 和 $L^{-4}$ 项。"
-      },
-      {
-        "file": "单对等隙与多对低能谱.md",
-        "title": "从单对能隙到任意填充的低能谱",
-        "abstract": "排除电子对聚集形成更低能态的可能，证明环面充分大时各内部填充的多体隙及重数与单对相同。按 $L^2$ 放大后，多对低能谱连同重数趋于按玻色统计计数的二次色散之和。"
-      }
+    "id": "06",
+    "group": "Quantum Hall ferromagnets",
+    "path": "preprints/06-Weak-field-textures",
+    "sources": [
+      "007.12",
+      "007.13",
+      "007.16",
+      "007.17",
+      "007.18",
+      "007.14",
+      "007.15"
+    ],
+    "en": {
+      "title": "Charged spin textures in a quantum Hall ferromagnet at weak Zeeman splitting",
+      "abstract": "We study a quantum Hall ferromagnet near filling one in a layer of zero thickness with unscreened Coulomb repulsion projected onto the lowest Landau level. We measure energies in units of $g=e^2/(\\epsilon\\ell_B)$ and take the Zeeman splitting $\\tau g$ to zero on the plane and on spheres with $M\\tau^{2/3}\\to\\infty$, where $M$ is the orbital degeneracy per spin. For each fixed charge magnitude $k\\ge2$, a variational problem over rational maps gives the exact coefficient of the $\\tau^{1/3}$ correction to the spectral minimum. At charge two the unique minimizing shape is a double pole, with coefficient $2.868899484129\\ldots$. For a single charge the long spin tail changes the energy scale. On the plane the excess $e_1$ above $\\sqrt{\\pi/2}/4+\\tau/2$ in the filled-band vacuum satisfies $e_1^3/(C_1^3\\tau)=\\ell+2\\log\\ell-3.4415224628\\ldots+o(1)$, where $\\ell=\\log(1/\\tau)$ and $C_1=(3\\pi)^{4/3}/32$. Microscopic lower bounds determine the exchange cost of truncating the tail, the crossover on finite spheres, and the first two terms of the binding energy of two like charges. For charge-two states within $o(g\\tau^{1/3})$ of the minimum, smooth charge probes centered using the measured spin-down positions have a Gaussian limit with an annular mean and protocol-dependent covariance.",
+      "sections": [
+        "The leading energy at charge two and above",
+        "The unique minimizing shape at charge two",
+        "The single-charge tail and the binding energy of two like charges",
+        "Far-field exchange and the constant in the single-charge energy",
+        "The crossover at fixed longitudinal spin",
+        "Two-point correlations and the charge-two profile",
+        "Gaussian fluctuations of the measured net charge"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "At fixed charge magnitude at least two, minimizing an energy over rational maps gives the coefficient of the first weak-field correction. A double pole minimizes it at charge two. For a single charge the long spin tail introduces logarithms. The analysis also determines the fluctuations of the measured charge profile near the two-charge minimum."
+    },
+    "zh": {
+      "title": "量子霍尔铁磁体中带电自旋纹理的弱塞曼劈裂极限",
+      "abstract": "我们研究填充因子接近一、电子层厚度为零的量子霍尔铁磁体，将未屏蔽的库仑相互作用投影到最低朗道能级。以 $g=e^2/(\\epsilon\\ell_B)$ 为能量单位，令塞曼劈裂 $\\tau g$ 趋于零。体系取无穷平面，或取满足 $M\\tau^{2/3}\\to\\infty$ 的球面，其中 $M$ 为每个自旋分量的轨道简并度。对每个固定的净电荷绝对值 $k\\ge2$，有理映射的变分问题给出谱底中 $\\tau^{1/3}$ 阶修正的精确系数。双电荷的唯一最优形状为二重极点，相应系数为 $2.868899484129\\ldots$。单电荷的自旋长尾改变了能量尺度。在平面上以满带为真空，谱底扣除 $\\sqrt{\\pi/2}/4+\\tau/2$ 后的修正 $e_1$ 满足 $e_1^3/(C_1^3\\tau)=\\ell+2\\log\\ell-3.4415224628\\ldots+o(1)$，其中 $\\ell=\\log(1/\\tau)$，$C_1=(3\\pi)^{4/3}/32$。通过微观能量下界，我们确定了截短长尾的交换能代价、有限球面上的过渡规律以及两个同号电荷束缚能的前两项。对能量仅比最低值高 $o(g\\tau^{1/3})$ 的双电荷态，用测得的自旋向下电子位置确定中心后，光滑探针测得的净电荷服从高斯极限律。两种位置测量给出相同的环形均值轮廓，协方差则取决于测量方式。",
+      "sections": [
+        "双电荷及更高电荷的能量首项",
+        "双电荷的唯一最优形状",
+        "单电荷的长尾与同号双电荷的束缚能",
+        "远场交换能与单电荷能量的常数项",
+        "固定纵向自旋时的有限尺寸过渡",
+        "两点关联与双电荷的空间轮廓",
+        "位置测量中净电荷的高斯涨落"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "固定电荷绝对值且至少为二时，有理映射上的变分问题决定弱场首项修正的系数，双电荷的极小形状是二阶极点。单电荷的自旋长尾带来对数修正。对能量接近双电荷极小值的态，还可求出测量所得电荷轮廓的涨落。"
+    },
+    "supplements": [
+      "supplementary/Quantum-Hall-ferromagnets"
+    ],
+    "section_sources": [
+      "007.12",
+      "007.13",
+      "007.16",
+      "007.17",
+      "007.18",
+      "007.14",
+      "007.15"
     ]
   },
   {
-    "id": "007",
-    "path": "preprints/007-Quantum-Hall-ferromagnets",
-    "group": "平带、磁性与超导",
-    "title": "量子霍尔铁磁体的能隙与带电自旋纹理",
-    "summary": "在填充一的球面最低朗道能级中，取零厚度电子层和库仑排斥，记磁长处的库仑能为 $g$，磁通量子数为 $m$。零塞曼劈裂时，电荷隙趋于 $g\\sqrt{\\pi/8}$，中性隙按 $1/m$ 消失。固定充分小的正劈裂时，两个同号电荷可以束缚，弱劈裂极限下的最优纹理具有环形电荷分布。",
-    "papers": [
-      {
-        "file": "电荷隙与中性隙.md",
-        "title": "填充一处的电荷隙与中性隙",
-        "abstract": "在零塞曼劈裂下，同一球面上加、减一个电子的能量代价之和始终大于磁长处库仑能的一半。扣除整个铁磁基态多重态后，第一中性激发能却随磁通量子数的倒数趋于零。"
-      },
-      {
-        "file": "电荷隙的精确极限.md",
-        "title": "从轨道占据数求电荷隙的精确极限",
-        "abstract": "沿任意方向逐个加入空间轨道，相邻的累计电荷偏差不可能异号。利用这一整数约束对所有多体态给出能量下界，结合试探态上界，确定电荷隙与库仑能之比趋于 $\\sqrt{\\pi/8}$。"
-      },
-      {
-        "file": "带电试探态.md",
-        "title": "球面带电纹理的有限尺寸能量",
-        "abstract": "在同一磁通和半径下，为多一个电子和少一个电子的体系分别构造带电纹理。直接计算两个斯莱特行列式的库仑能，得到有限球面的电荷隙上界，并分离出均匀净电荷的静电贡献。"
-      },
-      {
-        "file": "稀释电荷的能量.md",
-        "title": "稀释极限下的单位电荷能量",
-        "abstract": "设磁通量子数为 $m$，净电荷数为 $d=o(m)$。扣除均匀静电能和线性化学势项后，每单位电荷的最低代价趋于磁长处库仑能的 $\\sqrt{\\pi/32}$ 倍，即使 $d$ 比 $\\sqrt m$ 增长得更快也成立。"
-      },
-      {
-        "file": "单自旋波.md",
-        "title": "单自旋波的精确色散",
-        "abstract": "将单次自旋翻转写成轨道矩阵，得到任意有限磁通下的全部单波能量，并证明能量随轨道角动量严格增加。除去整体自旋旋转后，最低单波的轨道角动量为一。"
-      },
-      {
-        "file": "中性低能谱.md",
-        "title": "多自旋波与完整中性低能谱",
-        "abstract": "把激发能乘以磁通量子数 $m$ 后，固定低能窗口内的谱按重数收敛到球谐模式的能量之和。由此排除更低的多翻转激发，证明充分大的球面上第一中性能级恰有 $3m$ 个态。"
-      },
-      {
-        "file": "单电荷的球面自旋纹理.md",
-        "title": "单电荷近基态的径向自旋纹理",
-        "abstract": "零劈裂时，若单电荷态高出基态的能量为 $o(g/\\sqrt m)$，宏观自旋场只能是径向纹理经正交变换后的概率混合，取向由电荷符号决定。将误差放宽到 $O(g/\\sqrt m)$，总自旋密度就可能非零。"
-      },
-      {
-        "file": "静电尺度的变分极限与磁化曲线.md",
-        "title": "单电荷的共形纹理与磁化曲线",
-        "abstract": "在球面静电能尺度上，单电荷的宏观自旋纹理由共形或反共形双射描述，局部面积的伸缩决定电荷密度。固定磁化强度下的最低静电能严格凸，由此确定相应弱场下的磁化曲线。"
-      },
-      {
-        "file": "多电荷的变分极限与双电荷束缚.md",
-        "title": "多电荷的有理映射与同号束缚",
-        "abstract": "净电荷数固定时，球面静电能尺度上的自旋纹理由相应次数的有理或反有理映射描述。若塞曼劈裂按 $m^{-3/2}$ 缩小，两个同号电荷在比例系数充分小时分开，在系数充分大时束缚。"
-      },
-      {
-        "file": "固定物理劈裂下的同号电荷束缚.md",
-        "title": "固定弱塞曼劈裂下的同号电荷束缚",
-        "abstract": "固定每次自旋翻转的能量代价，再令球面增大。只要这一代价为正且相对库仑能充分小，把两个同号电荷放在同一球面就比分置于两个相同球面更省能，节省的能量有严格正的下界。"
-      },
-      {
-        "file": "平面双电荷和三电荷的束缚本征态.md",
-        "title": "无穷平面上的带电束缚本征态",
-        "abstract": "固定充分小的正塞曼劈裂并分离整体磁平移后，净电荷绝对值为一、二、三个单位时，内部基态均为有限重的孤立本征态。相对距离具有指数尾，本质谱从基态上方一次劈裂处开始。"
-      },
-      {
-        "file": "多电荷的弱劈裂精确首项.md",
-        "title": "多电荷的弱劈裂能量与翻转数",
-        "abstract": "固定净电荷数 $k\\ge2$，无量纲劈裂 $\\tau$ 趋零且球面远大于纹理时，能量修正为 $\\tau^{1/3}$ 阶，最优翻转数为 $\\tau^{-2/3}$ 阶。两者的系数由同一个平面有理函数变分问题决定。"
-      },
-      {
-        "file": "双电荷的最优形状与精确系数.md",
-        "title": "双电荷的最优形状与能量系数",
-        "abstract": "在弱劈裂首项的变分问题中，两个极点重合时能量最低，任何非零的缩放后间距都会提高能量。这个唯一的最优形状具有环形电荷密度，并给出能量和翻转数的精确首项系数。"
-      },
-      {
-        "file": "双电荷基态的可观测轮廓.md",
-        "title": "从两点关联和位置测量识别双电荷纹理",
-        "abstract": "在弱劈裂的双电荷近基态中，即使平均电荷密度均匀，两点关联仍能显示内部形状。一次测量向下电子和向上空穴的位置，两类粒子的归一化分布依概率趋于以同一点为中心的共同径向轮廓。"
-      },
-      {
-        "file": "双电荷净电荷的高斯涨落.md",
-        "title": "双电荷纹理中净电荷的高斯涨落",
-        "abstract": "用同一次位置测量估计纹理中心后，弱劈裂下双电荷近基态的平滑净电荷读数趋于高斯场。测量全部电子与在电子空穴表象中分别测量两类载流子，所得环形均值相同，协方差不同。"
-      },
-      {
-        "file": "单电荷的对数修正与双电荷束缚能.md",
-        "title": "单电荷的对数修正与双电荷束缚能",
-        "abstract": "弱劈裂下，球面大小和自旋翻转代价共同限制单电荷纹理的长尾。对两种截断尺度的任意相对大小，求出能量修正三次方中的对数和双重对数项，进而确定同号双电荷束缚能的前两项。"
-      },
-      {
-        "file": "单电荷的远场交换能与常数项.md",
-        "title": "单电荷远场的交换能与弱劈裂展开",
-        "abstract": "截短单电荷自旋纹理的长尾会增加交换能，使无穷平面上能量修正三次方的归一化展开中，常数项增加 $3$，达到约 $-3.44152$。对有限球面，还给出球面大小和外场同时限制长尾时的过渡公式。"
-      },
-      {
-        "file": "规定翻转数时单电荷能量的常数项.md",
-        "title": "固定翻转数的单电荷能量与球面修正",
-        "abstract": "从填充一移去一个电子，规定翻转数趋于无穷而占轨道总数的比例趋于零。将试探态投影到指定翻转数，得到最低库仑能修正平方的渐近展开，确定纹理长尾延伸到整个球面时的常数项。"
-      }
+    "id": "07",
+    "group": "Quantum magnetism and superconductivity",
+    "path": "preprints/07-Nearly-flat-band-ferromagnetism",
+    "sources": [
+      "008.01",
+      "008.02",
+      "008.03"
+    ],
+    "en": {
+      "title": "Stability and spin waves in nearly flat-band Hubbard ferromagnets",
+      "abstract": "We study the repulsive Hubbard model at one electron per orbital of an isolated lowest flat band. We assume that the band projection has positive diagonal entries and that its nonzero matrix elements connect the infinite lattice. Under sufficiently weak spin-independent hopping perturbations with exponential decay, the ground space remains a single saturated ferromagnetic multiplet. The charge gap is of order $\\tau=\\min(t,U)$ and the neutral gap is of order $\\tau L^{-2}$, where $t$ is a lower bound on the unperturbed band gap and $U$ is the on-site repulsion. A quadratic form estimate bounds the intraband kinetic energy gain by deviations from single occupancy of the perturbed orbitals. On the decorated square lattice with weak finite-range hopping disorder, the first excitation has total spin one below saturation for all sufficiently large $L$. At fixed spin deficit $j$, each fixed ordered low-energy level, counted once per multiplet, differs from the corresponding sum of $j$ positive one-spin-flip energies by $O(L^{-4}\\log(2L))$. Each sum uses the exact one-spin-flip energies of the same finite sample and may contain repeated modes. Estimates on nearby spin flips make the error bound uniform in the disorder.",
+      "sections": [
+        "Ferromagnetic stability and the charge gap",
+        "The first excitation and the low-energy spin-wave spectrum",
+        "Finite-size error in the additive spin-wave spectrum"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "A connected lowest-band projector with positive diagonal protects saturated ferromagnetism against sufficiently small spin-independent hopping perturbations. On the decorated square lattice with weak disorder, sums of exact one-spin-flip energies of the same sample approximate the low levels at each fixed spin deficit."
+    },
+    "zh": {
+      "title": "近乎平带 Hubbard 铁磁体的稳定性与自旋波谱",
+      "abstract": "考虑排斥 Hubbard 模型，电子数等于孤立最低平带的单自旋轨道数。假设带投影的对角元均为正，非零矩阵元连通整个无限晶格。对充分弱、指数衰减且与自旋无关的跃迁扰动，基态空间仍恰为一个饱和铁磁多重态。设 $t$ 为未扰动带隙的正下界，$U$ 为在位排斥强度，$\\tau=\\min(t,U)$。电荷隙为 $\\tau$ 阶，中性激发隙为 $\\tau L^{-2}$ 阶。证明的关键是用扰动后轨道偏离单占据的程度给出带内动能收益的二次型上界。在具有弱有限程跃迁无序的装饰方格上，当 $L$ 充分大时，第一激发的总自旋比饱和值小一。固定总自旋亏损 $j$，每个多重态计一次，将低能级与 $j$ 个正的单自旋翻转能量之和分别排序。对任一固定序位，两者相差至多 $O(L^{-4}\\log(2L))$。每个和中的单翻转能量均取自同一有限样本的精确谱，允许模式重复。对彼此靠近的自旋翻转作估计，得到的误差界对所有允许的无序样本一致。",
+      "sections": [
+        "铁磁基态的稳定性与电荷隙",
+        "第一激发与低能自旋波谱",
+        "自旋波能量加和公式的有限尺寸误差"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "最低平带投影的对角元为正且满足连通条件时，饱和铁磁性在充分小的自旋无关跃迁扰动下保持稳定。对有弱无序的装饰正方格，固定自旋亏损后，同一样品的单自旋翻转能量之和给出低能级的渐近值。"
+    },
+    "supplements": [
+      "supplementary/Nearly-flat-band-ferromagnetism"
+    ],
+    "section_sources": [
+      "008.01",
+      "008.02",
+      "008.03"
     ]
   },
   {
-    "id": "008",
-    "path": "preprints/008-Nearly-flat-band-ferromagnetism",
-    "group": "平带、磁性与超导",
-    "title": "近乎平带 Hubbard 铁磁体的稳定性与自旋波",
-    "summary": "在装饰方格的排斥 Hubbard 模型中，每个原胞平均放一个电子，保留全部能带。充分弱且与自旋无关的短程扰动即使引入无序和能带混合，也保留饱和铁磁基态与正电荷隙。对充分大的有限系统，固定粒子数的最低激发能精确等于同一无序样本的单次自旋翻转能隙。",
-    "papers": [
-      {
-        "file": "全局稳定性与能隙.md",
-        "title": "饱和铁磁性的稳定性与电荷隙",
-        "abstract": "对轨道重叠图连通且每个格点均有非零投影的孤立最低平带，用单占据偏差控制扰动带来的动能收益。证明弱扰动下的铁磁基态有正电荷隙，固定粒子数的激发能隙为 $L^{-2}$ 阶。"
-      },
-      {
-        "file": "单翻转等隙与低能计数.md",
-        "title": "单次自旋翻转与多自旋波的低能谱",
-        "abstract": "证明最低激发的总自旋比饱和值小一，并确定全空间重数。固定总自旋亏损后，各低能级可按重数与同一无序样本的单翻转能量之和逐项配对。"
-      },
-      {
-        "file": "多波能量的定量误差.md",
-        "title": "多自旋波能量相加的有限尺寸误差",
-        "abstract": "估计自旋翻转彼此靠近及低能态与高能态混合的影响，将固定低能级的配对误差控制在 $O(L^{-4}\\log L)$ 内。这个界对无序样本一致，允许不同候选能量任意接近。"
-      }
+    "id": "08",
+    "group": "Quantum magnetism and superconductivity",
+    "path": "preprints/08-Lieb-lattice-superconductivity",
+    "sources": [
+      "009.01",
+      "009.02",
+      "009.03",
+      "009.04"
+    ],
+    "en": {
+      "title": "Superfluid stiffness, pair breaking, and flux periodicity on the dimerized Lieb lattice",
+      "abstract": "We study the attractive Hubbard model on the two-dimensional Lieb lattice at zero temperature, retaining all three bands. The intracell and intercell hoppings are $t$ and $rt$, with $0<r<1$ fixed and $U/t>0$ sufficiently small. At balanced filling $0<\\nu<1$ of the middle band, the stiffness for an electron twist equals $4\\nu(1-\\nu)$ times the zero-momentum Hessian of the exact one-magnon dispersion in the half-filled repulsive model. The Hessian has a positive definite leading term linear in $U$. A finite-volume gauge identity yields a positive static transverse response in every long-wavelength direction. With the interaction centered at half filling, adding or removing one electron costs $U/4+O_r(U^2/t)$ and breaking a pair at fixed particle number costs $U/2+O_r(U^2/t)$, uniformly in volume. For arbitrary twists we obtain two-sided quadratic bounds on the energy above the nearest half-flux minimum. At fixed interior filling the barrier remains of order $U$, while a flux shift of $hc/(2e)$ changes the energy by an amount tending uniformly to zero. The proof combines a single spectral flow for two spin sectors with an operator comparison on the full Fock space.",
+      "sections": [
+        "Superfluid stiffness and static transverse response",
+        "Proof of the two-body reduction",
+        "Single-electron and pair-breaking thresholds",
+        "Finite-flux barriers and asymptotic half-periodicity"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "In the weakly attractive three-band model, the Hessian of the exact magnon dispersion in the repulsive model determines the superfluid stiffness. The analysis gives a positive transverse response, a pair-breaking threshold and a flux period approaching $hc/(2e)$ at fixed interior filling."
+    },
+    "zh": {
+      "title": "二聚化 Lieb 格子上的超流刚度、拆对能隙与磁通周期",
+      "abstract": "我们研究二维二聚化 Lieb 格子上吸引 Hubbard 模型的零温性质，保留全部三条能带。胞内和跨胞跃迁振幅分别为 $t$ 和 $rt$，固定 $0<r<1$，取充分小的 $U/t>0$。在两自旋粒子数相等、中间平带填充分数为 $0<\\nu<1$ 时，以电子扭角定义的超流刚度等于半填充排斥模型中精确单自旋波色散在零动量处的 Hessian 乘以 $4\\nu(1-\\nu)$。该 Hessian 关于 $U$ 的线性首项正定。有限体积的规范恒等式表明，沿任一方向取长波极限，静态横向响应均为正。将相互作用在半填充处中心化后，加减单个电子和固定总粒子数拆开一对电子的最低代价分别为 $U/4+O_r(U^2/t)$ 和 $U/2+O_r(U^2/t)$，余项对体积一致。对任意扭角，能量相对最近半磁通极小点的增量满足双边二次界。固定内部填充分数时，能垒保持在 $U$ 量级，而磁通平移 $hc/(2e)$ 引起的能量差一致趋于零。证明用同一谱流处理两个自旋扇区，并在全 Fock 空间上比较能量算符。",
+      "sections": [
+        "超流刚度与静态横向响应",
+        "两体表示的证明",
+        "单电子激发与拆对的能量阈值",
+        "有限磁通下的能垒与渐近半周期"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "在弱吸引三带模型中，相应排斥模型的精确磁振子色散在零动量处的海森矩阵决定超流刚度。由此可研究正的横向响应和拆对阈值，并在固定内部填充下得到趋于 $hc/(2e)$ 的磁通周期。"
+    },
+    "supplements": [
+      "supplementary/Lieb-lattice-superconductivity"
+    ],
+    "section_sources": [
+      "009.01",
+      "009.02",
+      "009.03",
+      "009.04"
     ]
   },
   {
-    "id": "009",
-    "path": "preprints/009-Lieb-lattice-superconductivity",
-    "group": "平带、磁性与超导",
-    "title": "二聚化 Lieb 格子的超导响应与低能谱",
-    "summary": "二聚化 Lieb 格子的平带没有单粒子色散，弱吸引怎样使电子对承载电流？在保留全部三条能带的 Hubbard 模型中，固定充分弱的吸引作用和平带内部填充，零温超流刚度正定，静态横向响应为正。单电子激发有隙，最低中性激发能却与系统边长的平方成反比。",
-    "papers": [
-      {
-        "file": "超流刚度与静态横向响应.md",
-        "title": "零温超流刚度与静态横向响应",
-        "abstract": "对任意固定的平带内部填充分数 $\\nu$，零温超流刚度等于单自旋波色散在零动量处的曲率矩阵乘以 $4\\nu(1-\\nu)$。从非零波矢取长波极限，沿任意方向都得到正的静态横向响应。"
-      },
-      {
-        "file": "两体有效算符的严格构造.md",
-        "title": "计入带间跃迁的两体有效算符",
-        "abstract": "在任意跨胞键相位下，用谱流同时分离参考基态和单次自旋翻转的低能子空间。所得两体算符精确再现这组激发能，弱耦合展开的余项及其各固定阶场导数都有与体积无关的界。"
-      },
-      {
-        "file": "单电子隙与电荷隙.md",
-        "title": "拆对能隙与半填充电荷隙",
-        "abstract": "采用中心化相互作用时，平带内部平衡填充下加减一个电子和固定总数拆开一对电子的最低代价，首项分别为 $U/4$ 和 $U/2$。粒子空穴变换把同一估计转为半填充排斥模型的电荷隙。"
-      },
-      {
-        "file": "有限磁通与半周期.md",
-        "title": "有限磁通下的能垒与渐近半周期",
-        "abstract": "对任意电子扭角，基态能量相对最近谷底的增量与扭角偏差的平方同阶。固定内部填充分数时，相邻谷底间的能垒在大体积极限下保持为正，磁通响应渐近具有 $hc/(2e)$ 周期。"
-      },
-      {
-        "file": "中性隙与多波能级.md",
-        "title": "中性激发的四重简并与多波能级",
-        "abstract": "在充分大的有限环面上，所有内部填充的第一中性激发能精确相等且四重简并。超流刚度决定其 $L^{-2}$ 阶系数，各个非零动量的多重集给出同一尺度上全部低能级的渐近值和重数。"
-      },
-      {
-        "file": "光学隙内的集体模.md",
-        "title": "隙内光学谱线的偏振选择定则",
-        "abstract": "边轨道位于几何中点时，在拆对阈值以下给定的正频窗口内，沿 $(1,-1)$ 偏振恰有一条吸收线，沿 $(1,1)$ 偏振没有吸收。将边轨道向胞中心移动，途中恰有一个位置使谱线消失。"
-      },
-      {
-        "file": "单电子谱与单空穴基态.md",
-        "title": "单电子极点的色散与单空穴基态",
-        "abstract": "在每个动量下，加减电子的低能谱各有一个极点，峰位相同，带间虚跃迁产生 $U^2/t$ 阶的非零带宽。强二聚化时，这支色散有两个非退化极小点，最低值就是奇电子体系的激发阈值。"
-      },
-      {
-        "file": "单空穴的多体变分下界.md",
-        "title": "单空穴基态的全空间能量下界",
-        "abstract": "在强二聚化和弱排斥下，从半填充移去一个电子，单空穴色散在允许动量上的最低值给出精确的基态能量代价。附加自旋波不能降低这一阈值，所有基态的总自旋均为 $(M-1)/2$，其中 $M$ 为晶胞数。"
-      },
-      {
-        "file": "低温自由能与稀释极限.md",
-        "title": "低温自由能与平带边缘的稀释极限",
-        "abstract": "先取热力学极限再降温，固定内部填充时，每胞正则自由能相对基态能量的下降量正比于 $T^2$，系数由单自旋波刚度决定。填充随温度接近平带边缘时，一个统一的过渡函数给出首项。"
-      }
+    "id": "09",
+    "group": "Quantum magnetism and superconductivity",
+    "path": "preprints/09-Collective-modes-on-the-Lieb-lattice",
+    "sources": [
+      "009.05",
+      "009.06",
+      "009.09"
+    ],
+    "en": {
+      "title": "Neutral excitations, optical absorption and low-temperature free energy on the dimerized Lieb lattice",
+      "abstract": "We study the three-band attractive Hubbard model on the dimerized Lieb lattice at fixed hopping ratio $0<r<1$ and sufficiently small fixed coupling $U/t>0$. A particle–hole transformation relates the low-energy neutral spectrum to spin multiplets of a half-filled ferrimagnet. On every sufficiently large $L\\times L$ torus the first excitation at fixed electron number is fourfold degenerate and has exactly the same energy at all interior flat-band fillings. Its energy is $2\\pi^2 D_{11}/L^2+O(tL^{-4})$, where $D$ is the Hessian of the exact one-magnon dispersion at zero momentum. We determine all limiting values and multiplicities of the rescaled excitation energies $L^2\\Delta E$ below any fixed cutoff outside the limiting spectrum. A spin selection rule excludes the low-lying multimagnon multiplets from the zero-temperature optical response. At fixed interior filling and with edge orbitals at the bond midpoints, the thermodynamic conductivity in a specified positive-frequency window below the pair-breaking threshold has one line for polarization along $(1,-1)$ and none along $(1,1)$. Taking the thermodynamic limit before the low-temperature limit, we estimate the thermal trace by counting spin multiplets in boxes. At fixed interior filling the canonical free energy per cell decreases from its ground-state value by $\\pi T^2/(12\\sqrt{\\det D})+o(T^2)$. A uniform crossover formula covers both band edges.",
+      "sections": [
+        "The neutral spectrum on a finite torus",
+        "Optical selection rules and long-wavelength density response",
+        "Canonical free energy and the dilute limits"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "The first neutral excitation is fourfold degenerate on a large square torus. A spin selection rule excludes the lowest multimagnon states from optical absorption. The same low-energy spectrum determines the coefficient of the $T^2$ term in the canonical free energy after the thermodynamic limit."
+    },
+    "zh": {
+      "title": "二聚化 Lieb 格子上的中性激发、光学吸收与低温自由能",
+      "abstract": "我们研究二聚化 Lieb 格子上的三带吸引 Hubbard 模型，固定跃迁比 $0<r<1$ 和充分小的耦合强度 $U/t>0$。粒子空穴变换将低能中性谱与半填充亚铁磁体的自旋多重态联系起来。在每个充分大的 $L\\times L$ 环面上，固定电子数下的第一激发恰好四重简并，激发能在所有平带内部填充下精确相等，均为 $2\\pi^2 D_{11}/L^2+O(tL^{-4})$，其中 $D$ 是精确单自旋波色散在零动量处的 Hessian 矩阵。对于避开极限能级的任一固定上界，我们给出这一上界以内的缩放激发能 $L^2\\Delta E$ 的全部极限值和重数。由于自旋选择定则，低能谱中含两个或更多非零动量自旋波的态对零温光学响应没有贡献。固定内部填充且边轨道位于几何中点时，在拆对阈值以下指定的正频区间内，热力学极限下的光学电导沿 $(1,-1)$ 偏振恰有一条谱线，沿 $(1,1)$ 偏振没有吸收。先取热力学极限再降温，通过在方盒内按自旋多重态计数来估计热迹，我们证明固定内部填充时每胞正则自由能比基态能量低 $\\pi T^2/(12\\sqrt{\\det D})+o(T^2)$，并给出在平带两端均适用的一致过渡公式。",
+      "sections": [
+        "有限环面上的中性激发谱",
+        "光学选择定则与长波密度响应",
+        "正则自由能与平带两端的稀释极限"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "在大正方形环面上，第一中性激发四重简并。自旋选择定则使最低的一批多磁振子态不参与光学吸收。同一低能谱还决定了先取热力学极限后，正则自由能中 $T^2$ 项的系数。"
+    },
+    "supplements": [
+      "supplementary/Lieb-lattice-superconductivity"
+    ],
+    "section_sources": [
+      "009.05",
+      "009.06",
+      "009.09"
     ]
   },
   {
-    "id": "010",
-    "path": "preprints/010-Three-body-gaps",
-    "group": "分数量子霍尔效应",
-    "title": "闭曲面上费米三体模型的能隙",
-    "summary": "费米 Moore–Read 模型中，与全部零模正交的态能否有任意低的能量？在均匀场下，借助 Seidel 与 Tang 的平面证书，证明充分大的局部趋平闭曲面上正谱底至少为 $0.021973974496$。下界对所有粒子数和边界扭角同时成立。",
-    "papers": [
-      {
-        "file": "闭曲面上的费米三体正隙.md",
-        "title": "从平面证书到闭曲面的三体正隙",
-        "abstract": "比较曲面与平面的局部全纯投影核，分别控制三体接触和正交投影之和的正谱底。磁场缓变且有一致正上下界时，投影下界不变，接触下界乘以最小相对场强的五次方。"
-      }
+    "id": "10",
+    "group": "Quantum magnetism and superconductivity",
+    "path": "preprints/10-Single-electron-spectrum",
+    "sources": [
+      "009.07",
+      "009.08"
+    ],
+    "en": {
+      "title": "Single-electron poles and the one-hole ground state on the dimerized Lieb lattice",
+      "abstract": "A single-electron probe can miss the lowest excitation if the electron or hole binds a spin fluctuation. We determine when the pole minimum gives the exact excitation threshold in the three-band Hubbard model on the dimerized Lieb lattice. For any fixed ratio $0<r<1$ of intercell to intracell hopping and sufficiently weak on-site interaction $U$ relative to the intracell hopping $t$, the attractive model at interior flat-band filling has one low-energy pole per momentum and spin in each of the addition and removal spectra. The poles have the same energy, positive thermodynamic weights, and a bandwidth of order $U^2/t$ generated by virtual interband transitions. For sufficiently small fixed $r>0$, the dispersion has exactly two nondegenerate global minima. On every sufficiently large torus of $M=L^2$ cells, the minimum over allowed momenta equals the full odd-particle threshold. In the repulsive model one electron below half filling, every ground-state multiplet has spin $(M-1)/2$. We prove the comparison by extending the exact dispersion above its minimum to a positive sum of local squares and bounding the remaining interactions relative to the energy of spin and charge fluctuations.",
+      "sections": [
+        "Single-electron poles and their dispersion",
+        "A variational bound in the full one-hole sector"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "Virtual transitions between bands give the single-electron pole a bandwidth of order $U^2/t$ at weak coupling. For sufficiently strong dimerization its lowest energy is the threshold in the full odd-particle sector. In the repulsive model one hole below half filling, every ground multiplet then has spin $(L^2-1)/2$."
+    },
+    "zh": {
+      "title": "二聚化 Lieb 格子上的单电子极点与单空穴基态",
+      "abstract": "当电子或空穴与自旋涨落形成束缚态时，单电子探针可能看不到最低激发。我们研究二聚化 Lieb 格子上的三带 Hubbard 模型，确定单电子极点的最低能量在什么条件下给出整个奇电子空间的激发阈值。记胞内跃迁为 $t$，在位相互作用强度为 $U$。固定胞间与胞内跃迁之比 $0<r<1$，取 $U/t$ 充分小。在平带填充率介于 0 和 1 之间时，吸引模型的加、减电子谱对每个动量和自旋各有一个低能极点，峰位相同，谱重在热力学极限下保持为正。带间虚跃迁产生 $U^2/t$ 阶的带宽。若固定的 $r>0$ 充分小，色散恰有两个非退化全局极小点。在含 $M=L^2$ 个晶胞的充分大环面上，允许动量中的最低谱线能量等于整个奇电子空间的激发阈值。对排斥模型，从半填充移去一个电子后，每个基态多重态的总自旋都是 $(M-1)/2$。证明将精确色散高于最低值的部分延拓为局域算符的平方和，再用自旋和电荷涨落的能量控制剩余相互作用。",
+      "sections": [
+        "单电子极点及其色散",
+        "整个单空穴扇区的变分下界"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "弱耦合下，虚带间跃迁使单电子极点具有 $U^2/t$ 阶的带宽。二聚化充分强时，极点最低能量等于整个奇粒子数扇区的激发阈值。相应的排斥模型在半填充以下少一个电子时，所有基态多重态的总自旋都为 $(L^2-1)/2$。"
+    },
+    "supplements": [
+      "supplementary/Lieb-lattice-superconductivity"
+    ],
+    "section_sources": [
+      "009.07",
+      "009.08"
     ]
   },
   {
-    "id": "011",
-    "path": "preprints/011-Torus-zero-modes",
-    "group": "分数量子霍尔效应",
-    "title": "环面上的三体零模与准空穴输运",
-    "summary": "在任意平坦环面上，对任意边界扭角，从费米 Moore–Read 三体接触条件构造全部零模。半填充且至少有三个电子时，偶数电子有六个零模，奇数电子有两个。增加磁通后，按钉扎的准空穴数目计算简并度，并由零模丛的陈特征求出移动准空穴时的平均泵电荷。",
-    "papers": [
-      {
-        "file": "任意环面上零模的完备性.md",
-        "title": "环面上三体零模的构造与计数",
-        "abstract": "对互不相交的电子对依次取留数，再从留数重建波函数。由此求出无钉扎、部分钉扎和全部钉扎时的零模数，位置重合时按重数施加导数条件。"
-      },
-      {
-        "file": "准空穴与扭转的陈特征.md",
-        "title": "环面零模丛的陈特征与电荷泵",
-        "abstract": "计算准空穴位置与边界扭角共同变化时的陈特征。余磁通 $0<s<N$ 且全部 $2s$ 枚准空穴钉扎时，对零模等权、对相应扭角平均，单枚准空穴无碰撞地正绕一周绝热泵出 $+e/4$。"
-      }
+    "id": "11",
+    "group": "Fractional quantum Hall systems",
+    "path": "preprints/11-Gaps-and-compression",
+    "sources": [
+      "010.01",
+      "015.01",
+      "016.01"
+    ],
+    "en": {
+      "title": "The Moore–Read gap and compression energy in the lowest Landau level on closed surfaces",
+      "abstract": "We study contact interactions in the lowest Landau level on closed surfaces that become locally flat on the magnetic length scale as the magnetic field converges smoothly and uniformly to one. We transfer Seidel and Tang’s planar matrix inequalities for the fermionic Moore–Read Hamiltonian to these surfaces. In units where a compact planar triple has energy one, the positive spectrum is bounded below by $0.021973974496$ for both the contact form and the sum of three-body projections, uniformly in particle number and flat unitary twist. The estimate on the squared Hamiltonian retains the contribution of widely separated contacts. Let $N_*$ be the largest electron number admitting a zero mode. Local removal of electrons and a variational construction for adding them bound the ground energy at $N=N_*+m$ between $8\\times10^{-12}m$ and $(6+o(1))m$ for every allowed $m\\ge0$. For bosonic and fermionic Laughlin and Read–Rezayi contact models with bounded, uniformly positive one-particle weights, an independent argument gives a positive lower bound on the energy per flux quantum at any fixed excess filling above $k/(kM+2)$. It uses local orbital occupations and requires no spectral gap.",
+      "sections": [
+        "The positive spectrum of the Moore–Read interaction",
+        "Compression above the largest zero-mode sector",
+        "Bulk compression from local occupation bounds"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "We transfer the planar inequalities of Seidel and Tang to closed surfaces that become locally flat on the magnetic length scale. For the fermionic Moore–Read interaction they give a uniform spectral gap and two-sided linear bounds on the cost of excess particles. A separate compression estimate for other contact models uses only local occupations."
+    },
+    "zh": {
+      "title": "闭曲面最低朗道能级中的 Moore–Read 谱隙与压缩能",
+      "abstract": "我们研究闭曲面最低朗道能级中的接触相互作用，假设曲面在磁长尺度上局部趋平，磁场一致趋于一且各阶导数一致趋于零。将 Seidel 与 Tang 的平面有限矩阵不等式推广到这类曲面后，得到费米 Moore–Read 接触哈密顿量和三体正交投影之和的正谱下界 $0.021973974496$。这里以平面上最紧凑三电子态的能量为一，下界对粒子数和平坦酉扭转一致。哈密顿量的平方估计保留了相距很远的两次接触的贡献。记 $N_*$ 为允许零模的最大电子数。通过局部移除电子和变分加入电子，我们证明，对所有允许的 $m\\ge0$，电子数为 $N_*+m$ 时的基态能量介于 $8\\times10^{-12}m$ 与 $(6+o(1))m$ 之间。对玻色和费米 Laughlin、Read–Rezayi 接触模型，允许单粒子内积带有一致正下界和有限上界的权重。只要填充因子超过 $k/(kM+2)$ 的幅度不小于某个固定正数，每个磁通量子的能量就有严格正的下界。这一结论由局部轨道占据估计独立得到，无须假设谱隙。",
+      "sections": [
+        "Moore–Read 相互作用的正谱下界",
+        "超过最大零模粒子数后的压缩能",
+        "由局部占据限制得到体压缩能下界"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "将 Seidel 与 Tang 的平面不等式推广到磁长尺度上趋于平坦的闭曲面，可对费米 Moore–Read 相互作用给出一致谱隙，并对超过零模容量后的能量代价给出双边线性界。其他接触模型的体压缩能下界只用到局域轨道占据约束。"
+    },
+    "supplements": [
+      "supplementary/Three-body-gaps",
+      "supplementary/Three-body-compression",
+      "supplementary/Contact-interaction-compression"
+    ],
+    "section_sources": [
+      "010.01",
+      "015.01",
+      "016.01"
     ]
   },
   {
-    "id": "012",
-    "path": "preprints/012-Higher-genus-zero-modes",
-    "group": "分数量子霍尔效应",
-    "title": "高亏格曲面上的三体零模与拓扑简并",
-    "summary": "在亏格 $g\\ge2$ 的光滑闭曲面上，费米 Moore–Read 基态数如何随亏格与电子数的奇偶性变化？余磁通为 $s\\ge0$、电子数 $N\\ge2g+\\max(g,s)$ 时，求出固定全部 $2s$ 枚准空穴的简并度，以及各个把手上的平均霍尔电导。",
-    "papers": [
-      {
-        "file": "从三体核证明拓扑简并.md",
-        "title": "从电子配对条件推导高亏格基态数",
-        "abstract": "配对核单独不存在时，未配对电子占满特定轨道即可消去留数障碍。无准空穴且 $N\\ge3g$ 时，零模数恰为 $2^{2g-1}(2^g+(-1)^N)$，允许任意平坦扭转。"
-      },
-      {
-        "file": "准空穴位置与扭转的联合陈特征.md",
-        "title": "准空穴位置与边界扭转的联合陈特征",
-        "abstract": "计算零模丛的全部陈特征，包括准空穴相撞的贡献。在整个零空间取等权初态并对相应扭角平均，单枚准空穴沿任一把手的基本周期无碰撞地正绕一周，绝热泵出 $+e/4$。"
-      }
+    "id": "12",
+    "group": "Fractional quantum Hall systems",
+    "path": "preprints/12-Zero-modes-and-transport",
+    "sources": [
+      "011.01",
+      "011.02",
+      "012.01",
+      "012.02",
+      "014.01",
+      "014.02",
+      "014.03"
+    ],
+    "en": {
+      "title": "Microscopic zero modes and adiabatic transport in Moore–Read and Read–Rezayi models",
+      "abstract": "We give sufficient conditions for the full zero-energy space of a lowest-Landau-level contact Hamiltonian on a closed surface of positive genus to have the degeneracy predicted by quasihole fusion rules. For the fermionic Moore–Read model, pair residues give exact counts on any torus with no pinning, partial pinning or full pinning. At genus $g\\ge2$ and excess flux $s>0$, pinning all $2s$ quasiholes gives $2^{3g+s-1}$ states for $N\\ge2g+\\max(g,s)$, including coincidences with derivative constraints. For Read–Rezayi models with cluster size $k$, minimum pairwise vanishing order $M$ and distinct labeled sites, comparison at $N-kg$, $N$ and $N+kg$ proves completeness at critical flux under explicit size bounds. We compute the rational Chern character of the kernel over smooth families of curves. At fixed finite size, one positive winding of an elementary quasihole around a fundamental cycle without collisions pumps $+e/(kM+2)$ in the adiabatic limit. This value uses an equal mixture on the full kernel and an average over the probe twist. A genus-six family separates the central charge coefficient $c=9/5$ for the fermionic four-body model.",
+      "sections": [
+        "Pair residues and the full Moore–Read kernel on a torus",
+        "Boundary twists and quasihole transport on a torus",
+        "Pairing obstructions and degeneracy at higher genus",
+        "Transport on each handle and the contribution of collisions",
+        "Cluster restrictions and the Read–Rezayi fusion count",
+        "The zero-mode bundle over smooth families of curves",
+        "The central charge term on a family of genus-six curves"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "Microscopic constraints on colliding particles determine the dimension and characteristic classes of the zero-mode bundle under explicit size and pinning hypotheses. For an equal mixture on the kernel, averaging over the probe twist yields a quantized adiabatic charge pump at finite size."
+    },
+    "zh": {
+      "title": "Moore–Read 与 Read–Rezayi 模型的微观零模和绝热输运",
+      "abstract": "在正亏格闭曲面上，我们从最低朗道能级接触哈密顿量出发，给出全部零模的简并度符合准空穴融合规则的条件。对费米 Moore–Read 模型，逐对取电子重合处的留数可在任意环面上精确计数，涵盖无钉扎、部分钉扎与全部钉扎的情形。亏格 $g\\ge2$、余磁通 $s>0$ 且 $N\\ge2g+\\max(g,s)$ 时，固定全部 $2s$ 枚准空穴得到 $2^{3g+s-1}$ 个零模，位置重合时按重数施加导数条件。对每团含 $k$ 个粒子、粒子对零点阶数至少为 $M$、标记点互异的 Read–Rezayi 模型，我们比较粒子数为 $N-kg$、$N$、$N+kg$ 的三个体系，在明确的粒子数范围内证明临界磁通下的完备性，并求出光滑曲面族上零模丛的有理陈特征。在这一范围内，令一枚基本准空穴沿基本周期正向绕行一周且全程无碰撞。对给定的有限体系，初态取整个零模空间的等权混合态，再对探测扭角平均，所得绝热泵电荷为 $+e/(kM+2)$。在一个亏格六曲面族上，可单独确定费米四体模型的中心荷系数 $c=9/5$。",
+      "sections": [
+        "环面上的配对留数与 Moore–Read 全部零模",
+        "环面上的边界扭转与准空穴输运",
+        "高亏格曲面上的配对障碍与简并度",
+        "各个把手上的输运与位置重合的贡献",
+        "成团限制与 Read–Rezayi 融合计数",
+        "光滑曲面族上的零模丛",
+        "亏格六曲面族上的中心荷项"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "在明确的粒子数与钉扎条件下，粒子重合时的微观约束决定零模空间的维数和零模丛的示性类。取全零模空间上的等权混合态，再对探测扭角平均，有限系统中沿基本闭路的绝热输运给出量子化泵送电荷。"
+    },
+    "supplements": [
+      "supplementary/Torus-zero-modes",
+      "supplementary/Higher-genus-zero-modes",
+      "supplementary/Read-Rezayi-zero-modes"
+    ],
+    "section_sources": [
+      "011.01",
+      "011.02",
+      "012.01",
+      "012.02",
+      "014.01",
+      "014.02",
+      "014.03"
     ]
   },
   {
-    "id": "013",
-    "path": "preprints/013-Quasihole-Berry-holonomy",
-    "group": "分数量子霍尔效应",
-    "title": "移动一枚准空穴的局部贝里群",
-    "summary": "在有限平坦环面的费米 Moore–Read 模型中，取 $N\\ge3$ 个电子、$2N+1$ 个磁通量子，固定边界扭角和两枚准空穴中的一枚。另一枚只在避开它的任意小圆盘内运动，闭路贝里输运就能实现八维零空间中的全部酉变换。圆盘缩小时，最坏情形所需的路径长度按幂律增长。",
-    "papers": [
-      {
-        "file": "移动一枚准空穴的局部酉群.md",
-        "title": "小圆盘内的闭路如何实现整个酉群",
-        "abstract": "从零模丛的次数和不可分解性出发，证明盘内闭路的物理贝里输运恰好组成 $U(8)$。路径允许反复绕行，绝热极限在固定有限体系中逐条路径取。"
-      },
-      {
-        "file": "小圆盘内的路径长度律.md",
-        "title": "圆盘缩小时的最短闭路长度",
-        "abstract": "固定体系与盘心，设 $m$ 为曲率展开的系数生成整个酉李代数所需的最低阶数。半径 $\\rho$ 趋零时，在所有目标酉变换中，最短闭路长度的上确界按 $\\rho^{-(m+1)}$ 增长。"
-      }
+    "id": "13",
+    "group": "Fractional quantum Hall systems",
+    "path": "preprints/13-Local-Berry-holonomy",
+    "sources": [
+      "013.01",
+      "013.02"
+    ],
+    "en": {
+      "title": "Local Berry holonomy and path lengths for a moving Moore–Read quasihole on a torus",
+      "abstract": "We study Berry transport in the fermionic Moore–Read model on a finite flat torus with $N\\ge3$ electrons and $2N+1$ flux quanta. We fix the electronic boundary twists and one of two quasiholes. Loops of the other quasihole in any coordinate disk whose closure avoids the fixed quasihole realize exactly $U(8)$ on the full zero-mode space. The proof uses the physical inner product to extend local parallel splittings over the position torus, where the odd degree of the indecomposable zero-mode bundle constrains the holonomy group. For disks of radius $\\rho$ about a fixed point, the supremum over targets of the infimal loop length grows as $\\Theta(\\rho^{-(m+1)})$. Here $m$ is the least Taylor order through which the curvature coefficients in a radially parallel frame generate $\\mathfrak u(8)$ under real linear combinations and commutators. The bundle degree gives $1\\le m\\le4(4N+(-1)^N)-2$. Generically the length grows as $\\Theta(\\rho^{-3})$ for three electrons and $\\Theta(\\rho^{-2})$ for four. We allow repeated loops and take the adiabatic limit separately for each path.",
+      "sections": [
+        "Berry transport in the pinned zero-mode space",
+        "The length of a loop in a shrinking disk"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "On a finite torus with two Moore–Read quasiholes, moving one around loops in a disk that avoids the other generates the full unitary group $U(8)$ on the zero modes. The Taylor coefficients of the curvature determine the cost in path length as the disk shrinks. The adiabatic limit is taken for each path separately."
+    },
+    "zh": {
+      "title": "环面上移动一枚 Moore–Read 准空穴的局部 Berry 群与闭路长度",
+      "abstract": "在有限平坦环面上的费米 Moore–Read 模型中，取 $N\\ge3$ 个电子和 $2N+1$ 个磁通量子，固定电子边界扭角和两枚准空穴中的一枚。只要开坐标圆盘的闭包避开固定的准空穴，另一枚准空穴在盘内沿闭路运动所产生的 Berry 输运就恰好组成整个八维零模空间上的 $U(8)$。证明利用固定的物理内积把局部平行分解延拓到整个位置环面，再利用零模丛不可分解且次数为奇数这两个性质确定输运群。固定盘心，令半径 $\\rho$ 趋于零。对每个目标酉变换取实现它的闭路长度的下确界，再对所有目标取上确界，所得长度按 $\\Theta(\\rho^{-(m+1)})$ 增长。这里 $m$ 是径向平行标架下曲率的 Taylor 系数经实线性组合和取对易子生成 $\\mathfrak u(8)$ 所需的最低展开阶数。由零模丛的次数可得 $1\\le m\\le4(4N+(-1)^N)-2$。对一般参数，三电子与四电子体系的长度分别按 $\\Theta(\\rho^{-3})$ 和 $\\Theta(\\rho^{-2})$ 增长。闭路允许重复，绝热极限在固定有限体系中逐条路径取。",
+      "sections": [
+        "钉扎零模空间中的 Berry 输运",
+        "缩小圆盘内的闭路长度"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "在含两枚 Moore–Read 准空穴的有限环面上，让其中一枚在避开另一枚的小圆盘中沿闭路运动，零模空间上的输运生成整个酉群 $U(8)$。圆盘收缩时，所需闭路长度的增长由曲率的泰勒系数决定。每条路径分别取绝热极限。"
+    },
+    "supplements": [
+      "supplementary/Quasihole-Berry-holonomy"
+    ],
+    "section_sources": [
+      "013.01",
+      "013.02"
     ]
   },
   {
-    "id": "014",
-    "path": "preprints/014-Read-Rezayi-zero-modes",
-    "group": "分数量子霍尔效应",
-    "title": "Read–Rezayi 多体零模与曲面响应",
-    "summary": "在环面和高亏格曲面上，考察 Read–Rezayi 模型的多体接触条件何时给出融合规则预言的全部基态。在指定磁通和粒子数范围内，证明含互异准空穴标记的简并公式。让曲面形状、边界扭角和标记位置共同变化，还可由零模丛的陈特征求出平均输运。",
-    "papers": [
-      {
-        "file": "从多体接触核证明融合简并.md",
-        "title": "从多体接触条件证明融合简并公式",
-        "abstract": "比较粒子数分别为 $N-kg$、$N$ 和 $N+kg$ 的零空间，证明乘上质心波函数后能得到全部零模。给出融合计数成立和低磁通下排除零模的粒子数条件，无标记环面在临界磁通下覆盖全部尺寸。"
-      },
-      {
-        "file": "曲面族上的陈特征与电荷泵.md",
-        "title": "光滑曲面族上的陈特征与电荷泵",
-        "abstract": "求出完整零模丛的各阶有理陈特征。对零模等权、对探测扭角平均，单枚基本准空穴沿基本周期无碰撞地正绕一周，绝热泵出 $+e/(kM+2)$。"
-      },
-      {
-        "file": "分离中心荷的紧致曲面例子.md",
-        "title": "从三个第一陈数分离中心荷系数",
-        "abstract": "在紧致参数曲面上构造亏格六的曲线族，计算费米四体模型在三种磁通下的第一陈数。由此从磁场与曲率的平方项中分离出中心荷系数 $c=9/5$。"
-      }
+    "id": "14",
+    "group": "Fractional quantum Hall systems",
+    "path": "preprints/14-Haffnian-low-energy-states",
+    "sources": [
+      "017.01",
+      "017.02",
+      "017.03",
+      "018.01"
+    ],
+    "en": {
+      "title": "Low-energy states and thermal bounds for the Haffnian model and its many-body deformations",
+      "abstract": "We study the positive spectrum of the $N$-particle Haffnian parent Hamiltonian $H_R$ and its $2(t+1)$-body deformations $K_t$ at filling $1/R$ on flat tori. The boundary twists are arbitrary and the shortest period is bounded away from zero. At the Laughlin momentum, the $m$th strictly positive eigenvalue of $K_t$ is at most $C_m N^{-t}$ for fixed $m$ and $t\\ge1$. We obtain this bound by estimating the norm of a map that removes a pair from the pole expansion of a zero mode of $H_R$. When the shortest period diverges, normalized trial states orthogonal to the kernel at fixed residue cutoff have energy at least $c g_{\\rm L}^{t+1}N^{-t}$, where $g_{\\rm L}$ is the two-body Laughlin gap. For both Hamiltonians a quartic lower bound on the guiding-center structure factor gives an excitation energy at most $C|k|^2$ at small nonzero momentum. For $H=H_R$ or $K_t$, separate measurements of local shears yield $\\log\\operatorname{rank}\\mathbf1_{(0,E]}(H)\\ge c\\sqrt{NE}$ for $C/N\\le E\\le c_0N$. In the range $C_1/N\\le T\\le T_0$, the canonical free energy and entropy obey $F_N/N\\le-c_1T^2$ and $S_N/N\\ge c_1T$. These spectral upper bounds and thermal estimates require no assumption of a uniform Laughlin gap.",
+      "sections": [
+        "Positive levels at the Laughlin momentum",
+        "Energy comparison on the residue trial space",
+        "Structure factor and long-wavelength excitations",
+        "Local shears, positive-energy state counts and thermal bounds"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "For the Haffnian parent Hamiltonian and its deformations on flat tori, a structure-factor estimate gives a quadratic upper bound on excitation energies at small nonzero momentum. Counting orthogonal low-energy states gives a lower bound proportional to temperature for the entropy density over a specified range of sizes and temperatures."
+    },
+    "zh": {
+      "title": "Haffnian 模型及其多体变形的低能态与热力学界",
+      "abstract": "研究平坦环面上由 $N$ 个粒子组成、填充因子为 $1/R$ 的 Haffnian 体系。我们考察母哈密顿量 $H_R$ 及其 $2(t+1)$ 体变形 $K_t$ 的正能谱。允许任意扭转边界条件，最短周期有统一正下界。在 Laughlin 态所在的动量扇区，对固定的 $m$ 和 $t\\ge1$，$K_t$ 的第 $m$ 个严格正本征值至多为 $C_m N^{-t}$。证明的关键是估计从 $H_R$ 零模的极点展开中逐次去掉配对后，物理范数如何变化。当最短周期趋于无穷时，固定留数层数上限后，试探空间内与零模正交的归一化态的能量至少为 $c g_{\\rm L}^{t+1}N^{-t}$，其中 $g_{\\rm L}$ 为两体 Laughlin 能隙。对两个模型，导引中心结构因子的四次下界给出小非零动量处的激发能上界 $C|k|^2$。对 $H=H_R$ 或 $K_t$，利用可分别检测的局部剪切，我们在 $C/N\\le E\\le c_0N$ 内得到 $\\log\\operatorname{rank}\\mathbf1_{(0,E]}(H)\\ge c\\sqrt{NE}$。在 $C_1/N\\le T\\le T_0$ 内，正则自由能和熵满足 $F_N/N\\le-c_1T^2$ 和 $S_N/N\\ge c_1T$。上述能谱上界和热力学估计均无需假设 Laughlin 能隙有统一正下界。",
+      "sections": [
+        "Laughlin 动量扇区的正能级",
+        "留数试探空间上的能量比较",
+        "导引中心结构因子与长波激发",
+        "局部剪切、正能态计数与热力学界"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "对平坦环面上的 Haffnian 母哈密顿量及其变形，结构因子估计给出小而非零动量处的二次激发能上界。通过计算正交低能态数，在规定的尺寸和温度区间内可得到正比于温度的熵密度下界。"
+    },
+    "supplements": [
+      "supplementary/Haffnian-low-energy-spectrum",
+      "supplementary/Haffnian-thermodynamics"
+    ],
+    "section_sources": [
+      "017.01",
+      "017.02",
+      "017.03",
+      "018.01"
     ]
   },
   {
-    "id": "015",
-    "path": "preprints/015-Three-body-compression",
-    "group": "分数量子霍尔效应",
-    "title": "费米三体模型过填后的能量代价",
-    "summary": "费米 Moore–Read 模型超过最后一个零能粒子数后，最低能量怎样随超额电子数增长？在均匀场、充分大的局部趋平闭曲面上，从多加一个电子到满占据，最低总能量都有线性上下界。由此得到一段化学势区间，其间基态粒子数保持不变。",
-    "papers": [
-      {
-        "file": "费米三体模型过填后的能量.md",
-        "title": "从局部移除电子推导压缩能的线性界",
-        "abstract": "利用三体正隙估计中保留的远处接触能，构造每次只移除有界数目的电子的降能操作。对超额电子数 $k$，接触与投影模型均满足 $8\\times10^{-12}k\\le E_0\\le(6+o(1))k$。"
-      }
+    "id": "15",
+    "group": "Fractional quantum Hall systems",
+    "path": "preprints/15-Entanglement-area-laws",
+    "sources": [
+      "019.01",
+      "019.02",
+      "019.03"
+    ],
+    "en": {
+      "title": "A real-space entanglement area law for the densest zero modes of fractional quantum Hall models",
+      "abstract": "We prove two-sided perimeter bounds for the real-space von Neumann entropy of the densest zero modes of the Read–Rezayi and Haffnian contact Hamiltonians in the lowest Landau level. The first family includes the Laughlin and Moore–Read states. On the sphere the bounds are uniform in the latitude of any sufficiently long circular cut. On a flat torus they hold for every pure state in the full zero-mode space and every sufficiently large disk whose diameter does not exceed the shortest period. For Laughlin states on the sphere, the limsup of the entropy per unit perimeter is at most $1/\\sqrt{24}$ in magnetic-length units with natural logarithms. We bound the multiplicity and mean excess degree of local holomorphic wave functions and obtain the lower bound from entanglement between modes on opposite sides of the cut. Disk averaging extends the upper bound to dilations of fixed Lipschitz domains with piecewise $C^{1,\\alpha}$ boundary under uniform geometric bounds, allowing corners, holes and noncontractible boundary components. One regular arc gives the matching lower bound. No spectral gap or screening assumption is required.",
+      "sections": [
+        "Degree counting and spherical caps",
+        "Local rotations and magnetic translations on the torus",
+        "From disks to piecewise smooth boundaries"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "For pure densest zero modes of the Read–Rezayi and Haffnian models, the real-space von Neumann entropy is bounded above and below by multiples of the perimeter for the stated classes of cuts on spheres and tori. The proof uses local polynomial degree counting and entanglement across a regular arc. It requires no spectral gap or screening hypothesis."
+    },
+    "zh": {
+      "title": "分数量子霍尔模型中致密零模的实空间纠缠面积律",
+      "abstract": "我们研究最低朗道能级中 Read–Rezayi 和 Haffnian 接触哈密顿量的致密零模，证明实空间冯诺依曼熵的上下界均与切口周长成正比。第一类模型包括 Laughlin 和 Moore–Read 态。球面上，只要纬圈足够长，估计就对所有纬度一致成立。平坦环面上，估计适用于整个零模空间中的任意纯态，以及直径不超过最短周期的任意充分大的圆盘。对球面上的 Laughlin 态，以磁长为单位并取自然对数时，单位周长熵的上极限不超过 $1/\\sqrt{24}$。上界来自局部全纯波函数的分次计数及其超出最低允许次数的平均值，下界来自切口两侧模式之间的纠缠。在统一的几何界下，利用圆盘平均可将上界推广到具有分片 $C^{1,\\alpha}$ 边界的固定 Lipschitz 区域的放大序列，允许角点、孔洞和非收缩边界分支。取一段正则边界弧即可得到同阶下界。证明无需假设谱隙或屏蔽。",
+      "sections": [
+        "分次计数与球冠纠缠熵",
+        "环面圆盘的局部旋转与磁平移",
+        "从圆盘到分片光滑边界"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "对 Read–Rezayi 和 Haffnian 模型的致密纯零模，在球面和环面上所考察的切口范围内，实空间冯诺依曼熵的上下界均与周长成正比。证明依靠局部多项式次数计数和光滑弧段两侧的纠缠，无需谱隙或屏蔽假设。"
+    },
+    "supplements": [
+      "supplementary/Quantum-Hall-area-laws"
+    ],
+    "section_sources": [
+      "019.01",
+      "019.02",
+      "019.03"
     ]
   },
   {
-    "id": "016",
-    "path": "preprints/016-Contact-interaction-compression",
-    "group": "分数量子霍尔效应",
-    "title": "多体接触模型的临界填充与体压缩能",
-    "summary": "在均匀场下，对大环面及磁长尺度上局部趋平的闭曲面，考察 Laughlin 与 Read–Rezayi 模型的过填代价。填充率超过 $k/(kM+2)$ 一个固定正数时，每个磁通量子的最低能量都有严格正下界。结论适用于费米子、玻色子及有一致正上下界的单粒子权重。",
-    "papers": [
-      {
-        "file": "大环面与闭曲面上的多体压缩能.md",
-        "title": "从局部占据限制到多体压缩能下界",
-        "abstract": "由粒子重合时波函数的消失阶限制局部轨道的占据数，再对圆盘中心取平均。所得不等式同时控制总粒子数和局部密度，给出半径趋于无穷的球内零能态的平均填充上界。"
-      }
+    "id": "16",
+    "group": "Fractional quantum Hall systems",
+    "path": "preprints/16-Entropy-and-thermal-activation",
+    "sources": [
+      "020.01",
+      "020.02",
+      "021.01"
+    ],
+    "en": {
+      "title": "Residual entropy and thermal activation in fractional quantum Hall contact models",
+      "abstract": "At finite repulsion, states of strictly positive energy can contribute to the entropy of a partially filled Landau level even as the temperature tends to zero. We bound this contribution on closed surfaces that become locally planar as the magnetic flux $L$ grows. At the densest filling of the Read–Rezayi and Haffnian contact models, every mixed state of mean energy $o(L)$ has entropy $o(L)$. The proof counts locally allowed polynomial degrees in overlapping orbital subspaces and requires no spectral gap. For Laughlin interactions of pair exponent $m\\ge2$, sampling holomorphic functions in real-space disks yields the exclusion-statistics entropy at every fixed $0<\\nu<1/m$, both in subextensive energy windows starting at zero and for arbitrary cooling rates. For fermionic Laughlin $V_1$ on the sphere and Moore–Read on the sphere and large flat tori, we assume that zero modes exist and the filling stays bounded away from zero. Local energy reduction and sparse excitations then bound the logarithm of the ratio of the count in $(0,E]$ to the zero-mode degeneracy above and below by positive multiples of $E\\log(L/E)$ for $E_*\\le E\\le e_*L$. The excess entropy per flux quantum obeys two-sided exponential bounds in inverse temperature, uniformly in size.",
+      "sections": [
+        "Entropy bounds from local collision constraints",
+        "The Laughlin entropy curve at finite coupling",
+        "Positive-energy state counts and thermal activation"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "Local collision constraints bound the entropy carried by states of subextensive energy. At finite interaction strength these bounds give the Laughlin entropy curve below the densest filling. For the fermionic Laughlin $V_1$ and Moore–Read models in the stated geometries, counting positive-energy states gives two-sided activation bounds."
+    },
+    "zh": {
+      "title": "分数量子霍尔接触模型的零温残余熵与热激活",
+      "abstract": "在有限排斥强度下，温度趋零时，严格正能态仍可能对部分填充朗道能级的熵有贡献。我们考察随磁通量子数 $L$ 增大而局部趋于平面的闭曲面。在 Read–Rezayi 和 Haffnian 接触模型的致密填充处，平均能量为 $o(L)$ 的任意混态都有 $o(L)$ 的熵。证明对相互重叠的轨道子空间按局部允许的多项式次数计数，无需谱隙假设。对粒子对零点阶数为 $m\\ge2$ 的 Laughlin 模型，在实空间圆盘内取样全纯函数，得到每个固定填充 $0<\\nu<1/m$ 下的排斥统计熵。以零为下端点的任意次广延能窗和任意降温速率下的正则系综都给出同一极限。对球面费米 Laughlin $V_1$ 模型及球面、大平坦环面上的费米 Moore–Read 模型，若存在零模且填充率有正下界，局部降能估计与稀疏激发构造给出正能态数的双边界。在 $E_*\\le E\\le e_*L$ 内，$(0,E]$ 中的态数与零模数之比的对数与 $E\\log(L/E)$ 同阶。扣除零模熵后，每磁通量子的熵随逆温度指数衰减，上下界对体系尺寸一致。",
+      "sections": [
+        "局部碰撞约束与熵密度上界",
+        "有限强度下的 Laughlin 熵曲线",
+        "正能态计数与低温激活界"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "局域重合约束可以限制次广延能量范围内各态贡献的熵。在有限相互作用强度下，由此得到致密填充以下的 Laughlin 熵曲线。对指定几何下的费米 Laughlin $V_1$ 和 Moore–Read 模型，正能态计数给出双边热激活界。"
+    },
+    "supplements": [
+      "supplementary/Quantum-Hall-residual-entropy",
+      "supplementary/Quantum-Hall-activation"
+    ],
+    "section_sources": [
+      "020.01",
+      "020.02",
+      "021.01"
     ]
   },
   {
-    "id": "017",
-    "path": "preprints/017-Haffnian-low-energy-spectrum",
-    "group": "分数量子霍尔效应",
-    "title": "Haffnian 模型的原点低能谱与长波激发",
-    "summary": "在填充率为 $1/R$、最短周期有统一正下界的平坦环面上，Haffnian 的 $2(t+1)$ 体变形在基态所在的动量扇区中有一列趋零的正能级。按重数排列，每个固定序号的正能级至多为 $O(N^{-t})$。在小非零动量处，亲本和变形模型的最低能量均有二次上界。",
-    "papers": [
-      {
-        "file": "原点扇区的低能级.md",
-        "title": "多体变形在原点动量扇区的正能级",
-        "abstract": "从留数分层中构造与全部零模正交的试探空间。对任意固定的低能门槛，原点扇区内低于该门槛的正能态至少有 $cN^{t/(t+1)}$ 个，计入简并度。"
-      },
-      {
-        "file": "留数子空间的双边比较.md",
-        "title": "留数子空间中的能量上下界",
-        "abstract": "当环面最短周期趋于无穷且两体 Laughlin 参考隙有统一正下界时，在固定的有限留数层内剔除零模后，能量上下界均为 $N^{-t}$ 量级。下界仅适用于该试探空间。"
-      },
-      {
-        "file": "小动量二次上界.md",
-        "title": "小非零动量处的激发能二次上界",
-        "abstract": "直接证明有限环面上 Laughlin 态的导引中心结构因子满足 $S(k)\\ge c\\lvert k\\rvert^4$，由单模试探态得到激发能的二次上界。证明无需假设两体 Laughlin 模型有正隙。"
-      }
-    ]
-  },
-  {
-    "id": "018",
-    "path": "preprints/018-Haffnian-thermodynamics",
-    "group": "分数量子霍尔效应",
-    "title": "Haffnian 模型的低能态数与低温热力学",
-    "summary": "在填充率为 $1/R$、最短周期有统一正下界的平坦环面上，考察 Haffnian 亲本及其多体变形。扣除全部零模后，只要每粒子的能量上限固定为正，窗口内的态数就随粒子数指数增长。由此可得低温自由能的上界和熵的下界。",
-    "papers": [
-      {
-        "file": "低能态数与低温自由能.md",
-        "title": "由局部剪切估计正能态数和自由能",
-        "abstract": "用粒子对测量检测局部弱剪切。当 $C/N\\le E\\le c_0N$ 时，$(0,E]$ 内态数的对数至少为 $c\\sqrt{NE}$。相应低温区内有 $F_N/N\\le-c'T^2$ 和 $S_N/N\\ge c'T$。"
-      }
-    ]
-  },
-  {
-    "id": "019",
-    "path": "preprints/019-Quantum-Hall-area-laws",
-    "group": "分数量子霍尔效应",
-    "title": "分数量子霍尔基态的实空间纠缠面积律",
-    "summary": "对 Laughlin、Moore–Read、一般 Read–Rezayi 和 Haffnian 模型的致密零能态，球冠和环面圆盘的实空间纠缠熵都与边界长度同阶。结论还适用于按比例放大的一类分片光滑区域，允许角点、孔洞和环面上不可收缩的边界。证明无需假设谱隙。",
-    "papers": [
-      {
-        "file": "球冠纠缠的微观双边界.md",
-        "title": "球冠纠缠熵的上下界",
-        "abstract": "粒子碰撞时的零点限制了球冠内可用的多项式维数，跨越边界的局部纠缠则给出熵的下界。两界对球冠纬度一致，保留球极附近连续轨道时也有相应的上界。"
-      },
-      {
-        "file": "环面圆盘的面积律.md",
-        "title": "环面上任意纯基态的圆盘纠缠",
-        "abstract": "利用整个零空间共有的磁平移周期控制粒子密度。只要圆盘直径足够大且不超过环面最短周期，熵与周长同阶，结论允许不同动量零模的任意纯态叠加。"
-      },
-      {
-        "file": "一般切口的面积律.md",
-        "title": "带角点、孔洞和非收缩边界的切口",
-        "abstract": "通过圆盘平均与局部平移，证明固定的 Lipschitz 区域按比例放大时，若边界分片 $C^{1,\\alpha}$，则熵与周长同阶。满足嵌入条件的平面凸体另有与形状无关的周长上界。"
-      }
-    ]
-  },
-  {
-    "id": "020",
-    "path": "preprints/020-Quantum-Hall-residual-entropy",
-    "group": "分数量子霍尔效应",
-    "title": "有限排斥强度下的分数量子霍尔残余熵",
-    "summary": "在局部趋于平面的闭曲面上，考察能量密度趋零的混态。致密填充时，Read–Rezayi 系列和 Haffnian 模型的每磁通熵均趋于零，包括无隙情形。对低于致密填充的 Laughlin 模型，计入次广延能窗内的全部正能态后，零温熵密度仍由精确零模数决定。",
-    "papers": [
-      {
-        "file": "次广延能窗与零温熵密度.md",
-        "title": "致密填充下的低能态计数与熵密度",
-        "abstract": "用相互重叠的局部轨道窗口估计全系统的熵。在致密填充下，若磁通为 $L$，能量上限为 $o(L)$，则窗口内的态数至多次指数增长，无需假设每个尺寸都存在零模。"
-      },
-      {
-        "file": "有限硬核的完整零温熵曲线.md",
-        "title": "有限强度 Laughlin 模型的零温熵曲线",
-        "abstract": "对 $m\\ge2$ 和 $0<\\nu<1/m$，零模计数、次广延能窗计数与任意降温速率下的正则系综给出同一条熵密度曲线。达到熵上界的低能态不会出现大尺度密度分离。"
-      }
-    ]
-  },
-  {
-    "id": "021",
-    "path": "preprints/021-Quantum-Hall-activation",
-    "group": "分数量子霍尔效应",
-    "title": "费米 Laughlin 与 Moore–Read 模型的低温激活",
-    "summary": "对球面上的费米 Laughlin $V_1$ 模型及球面和大环面上的费米 Moore–Read 模型，在存在零模且填充率有正下界的固定粒子数扇区，估计正能态数与零模数之比。每磁通内能及扣除零模贡献后的每磁通熵在低温下都有指数型上下界，尚未确定唯一的激活能。",
-    "papers": [
-      {
-        "file": "严格正能态数与低温激活.md",
-        "title": "严格正能态的计数与低温激活界",
-        "abstract": "用局部降能估计求上界，构造稀疏激发求下界。当 $E_*\\le E\\le e_*L$ 时，$(0,E]$ 内态数与零模数之比的对数与 $E\\log(L/E)$ 同阶，其中 $L$ 为磁通。"
-      }
-    ]
-  },
-  {
-    "id": "022",
+    "id": "17",
+    "group": "Perturbative quantum chromodynamics",
     "path": "preprints/EEC-NNLO",
-    "group": "微扰量子色动力学",
-    "title": "电子正电子湮没的能量关联",
-    "summary": "在无质量矢量流 QCD 中，研究能量关联随夹角 $\\chi$ 的变化。令 $z=(1-\\cos\\chi)/2$。NNLO 的小角展开已算到 $z^1$，包含七种颜色结构。更高阶的逐幂对数上界在领先颜色下已推广到任意阶，完整颜色下仍有未决情形。",
-    "papers": [
-      {
-        "file": "source/eec_nnlo/report_v20.md",
-        "title": "NNLO 能量关联的端点分布与全角级数",
-        "abstract": "给出两端的奇异分布、小角首个幂修正的七色结果和开角区间的收敛级数。报告区分解析表示和实际求值，并保留 C 参数矩尚未解释的数值差额。",
-        "pdf": "report_v20.pdf"
-      },
-      {
-        "file": "source/eec_nnlo/derivations/v22rjoin.md",
-        "title": "小角展开第二个幂修正的七色系数",
-        "abstract": "在 Born 归一、$\\mu=Q$ 的约定下，合并实辐射和虚修正，给出 $z\\ln^j z$ 在 $j=0,1,2$ 时的全部 21 个系数。复算脚本同时检验极点与更高次对数的消去。",
-        "pdf": "v22rjoin.pdf"
-      },
-      {
-        "file": "source/eec_n3lo_logs/README.md",
-        "title": "从四阶到任意阶的小角对数",
-        "abstract": "对固定角幂研究微扰第 $k$ 阶的对数次数。领先颜色下的上界为 $k-1$，非单态最高味数项达到这一界。完整颜色的四、五阶满足该界，六阶降到五次仍有条件。",
-        "pdf": "post_nnlo.pdf"
-      }
+    "sources": [
+      "022.01",
+      "022.02",
+      "022.03"
+    ],
+    "en": {
+      "title": "Power corrections and logarithmic bounds for the small-angle energy–energy correlation in massless QCD",
+      "abstract": "We study the inclusive energy–energy correlation produced by an electromagnetic vector current in massless QCD. At next-to-next-to-leading order we determine the singular distributions at both angular endpoints and the first two power corrections to the collinear spectrum. With $z=(1-\\cos\\chi)/2$ and $L=\\log z$, the second correction comprises 21 coefficients of $zL^j$ for $j=0,1,2$ in seven color structures. For five flavors it contributes $z(486.8171069151-98.1049768801L+4.2607507440L^2)$ to the Born-normalized coefficient of $(\\alpha_s(Q)/(2\\pi))^3$. We retain the angular exponents of the regulated cuts separately and use their Mellin poles to bound the logarithmic degree at every fixed power of $z$. At order $k$ the bound $k-1$ holds at full color through fifth order and at arbitrary order for leading color and specified high powers of the flavor number. The highest nonsinglet flavor power saturates it. At sixth order the direct full-color bound is seven. Its reduction to five requires additional factorization, finiteness and continuation assumptions. Our numerical C-parameter moment lies about 200 below the published value, a discrepancy that remains unexplained.",
+      "sections": [
+        "The NNLO distribution and its angular limits",
+        "The second power correction in seven color structures",
+        "Logarithms at fixed angular power beyond NNLO"
+      ],
+      "file": "paper.md",
+      "pdf": "paper.pdf",
+      "tex": "paper.tex",
+      "synopsis": "At NNLO we extract the first two power corrections to the collinear energy–energy correlation, with 21 coefficients at the second power. At a fixed angular power, the logarithmic degree is at most $k-1$ at full color through order five and at leading color to all orders. At sixth order the direct full-color bound is seven."
+    },
+    "zh": {
+      "title": "无质量 QCD 中小角能量关联的幂修正与对数次数上界",
+      "abstract": "我们研究无质量 QCD 中电磁矢量流产生的包容能量关联，在次次领头阶求得两个角端点的奇异分布和共线谱的前两项幂修正。令 $z=(1-\\cos\\chi)/2$、$L=\\log z$，第二项幂修正包含七种颜色结构中 $zL^j$ 的全部 21 个系数，其中 $j=0,1,2$。取五种夸克味道，以 Born 截面归一化后，这一项对 $(\\alpha_s(Q)/(2\\pi))^3$ 系数的贡献为 $z(486.8171069151-98.1049768801L+4.2607507440L^2)$。我们在维数正规化下分别保留各切口的角指数，利用角 Mellin 极点限制每个固定角幂上的对数次数。在微扰第 $k$ 阶，$k-1$ 次上界在五阶及以下对所有颜色成立，在任意阶对领先颜色及若干高味数幂成立。非单态中的最高味数项达到此界。六阶全颜色的直接上界为七次，降到五次还需要有关因子化、有限性和解析延拓的附加假设。C 参数矩的数值积分比文献值低约 200，原因尚未查明。",
+      "sections": [
+        "NNLO 分布及其角极限",
+        "七种颜色结构的第二项幂修正",
+        "NNLO 以上各固定角幂的对数次数"
+      ],
+      "file": "paper.zh-CN.md",
+      "pdf": "paper.zh-CN.pdf",
+      "tex": "paper.zh-CN.tex",
+      "synopsis": "在 NNLO 提取共线能量关联的前两个幂修正，其中第二个含 21 个系数。固定角变量幂次后，至五阶的全色结果和任意阶的领先色结果都满足对数次数至多为 $k-1$ 的界。六阶全色的直接上界是七。"
+    },
+    "supplements": [],
+    "section_sources": [
+      "022.01",
+      "022.02",
+      "022.03"
     ]
   }
 ]

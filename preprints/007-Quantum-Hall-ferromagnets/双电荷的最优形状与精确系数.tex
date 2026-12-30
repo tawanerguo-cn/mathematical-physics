@@ -1,0 +1,281 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={双电荷的最优形状、能量和翻转数}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E6\%9C\%80\%E4\%BC\%98\%E5\%BD\%A2\%E7\%8A\%B6\%E4\%B8\%8E\%E7\%B2\%BE\%E7\%A1\%AE\%E7\%B3\%BB\%E6\%95\%B0.md}{双电荷的最优形状、能量和翻转数}}}{双电荷的最优形状、能量和翻转数}}
+\begin{abstract}
+在弱劈裂首项的变分问题中，两个极点重合时能量最低，任何非零的缩放后间距都会提高能量。这个唯一的最优形状具有环形电荷密度，并给出能量和翻转数的精确首项系数。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\addtolength{\abovedisplayskip}{-1.5pt}
+\addtolength{\belowdisplayskip}{-1.5pt}
+\addtolength{\belowdisplayshortskip}{-1pt}
+
+\textbf{在填充一的最低朗道能级库仑模型中，两个同号电荷形成的最优弱劈裂纹理是一个二重极点。} 其核区有环形电荷密度，中心电荷密度为零。在首项的长度单位下，两个分开的单极点给出的能量一律严格更高。
+
+\href{https://arxiv.org/pdf/cond-mat/9703159\#page=2}{Nazarov 与 Khaetskii}~\cite{ref1}对同一形状族数值求得重合最优。以下给出覆盖所有极点间距的解析证明。证明只用到十三个有限阶的有理数比较，其余阶数用单调性一并处理。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}形状定理}{1 形状定理}}
+
+对二次有理函数 $f$ 令
+\paperequation{}{q_f(z)=\frac{|f'(z)|^2}{\pi(1+|f(z)|^2)^2},\qquad
+ D(f)=\iint_{\mathbb C^2}\frac{q_f(z)q_f(w)}{|z-w|}\,d^2z\,d^2w,\qquad
+ I(f)=\frac1\pi\int_{\mathbb C}\frac{|f|^2}{1+|f|^2}\,d^2z .}
+
+$D$ 是库仑双积分，$I$ 计数翻转。要求 $I<\infty$，等价于无穷远至少为二重零点。设
+\paperequation{}{f_b(z)=\frac1{z^2+b},\qquad
+ D_b=D(f_b),\qquad I_b=I(f_b),\qquad b\ge0 .}
+
+平移、空间旋转、自旋相位与正的伸缩可把全部允许的 $f$ 化为这族。事实上分子为非零常数，分母是二次式，配方后用伸缩吸收分子的模、用旋转把分母的常数项化到非负实轴即可。$D^2 I$ 在这四种变换下不变。
+
+\textbf{定理。} 写 $p=b^2/(1+b^2)$，则
+\paperequation{1}{\boxed{\displaystyle
+ \frac{D_b^2 I_b}{D_0^2 I_0}
+    \ \ge\ (1+p/500)^2 .}}
+
+因此只有 $b=0$ 达到全局极小。若左端为 $1+\epsilon$，则 $p\le250\epsilon$。特别是极小列在固定尺度后，极点间距 $2\sqrt b$ 必须趋零。
+
+为证明 (1)，先用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8F\%8C\%E6\%9E\%81\%E7\%82\%B9\%E5\%BA\%93\%E4\%BB\%91\%E7\%A7\%AF\%E5\%88\%86\%E7\%9A\%84\%E6\%AD\%A3\%E7\%B3\%BB\%E6\%95\%B0\%E5\%B1\%95\%E5\%BC\%80.md}{双极点积分变换}给出的
+\paperequation{2}{I_b=\int_0^{\pi/2}\frac{d\theta}{\sqrt{1+b^2\sin^2\theta}}
+ \ge I_0(1+b^2/2)^{-1/2},\qquad I_0=\pi/2 .}
+
+这是对函数 $(1+x)^{-1/2}$ 的 Jensen 不等式。任务是证明库仑项的上升至少能抵消 (2) 中的下降。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}把所有形状放进同一组矩}{2 把所有形状放进同一组矩}}
+
+对 $n\ge0$，用上升阶乘 $(x)_n=x(x+1)\cdots(x+n-1)$，$(x)_0=1$，令
+\paperequation{}{c_n=\frac{(7/4)_n(9/4)_n}{(n!)^2},\qquad
+ M_n=2\int_0^1 (1-u^2)^n H(u)\,du .}
+
+关键表示为
+\paperequation{3}{\frac{D_b}{D_0}=(1-p)^{9/4}\sum_{n=0}^\infty c_n\,\frac{M_n}{M_0}p^n,
+ \qquad
+ M_0=\frac{16D_0}{15\pi}.}
+
+其中 $H$ 与 $b$ 无关。记
+\paperequation{}{\alpha=\mathrm B(5/4,5/4),\qquad \beta=\sqrt2\,\mathrm B(3/2,3/2).}
+
+对 $0\le u\le1$ 有
+\paperequation{4}{H(u)\ \ge\
+ \max\left\{\alpha\sqrt{2u},\
+       \sqrt{\alpha^2 u+\beta^2\sqrt{1-u^2}}\right\}.}
+
+说明公式的来源。令 $s=z^2+b$，$t=w^2+b$。对每个变量的两个平方根求和，记 $g(s)=1/[\pi(1+|s|^2)^2]$，可得
+\paperequation{}{D_b=2\sqrt2\iint g(s)g(t)
+ \frac{\sqrt{|s-b|+|t-b|+|s-t|}}{|s-t|}\,d^2s\,d^2t .}
+
+将 $s-b,t-b$ 同除以 $\sqrt{1+b^2}$，用一个参数 $a\in(0,1)$ 合并两个分母，再取加权平均坐标与相对坐标。此时 $b$ 只在总体系数和分母的一个线性项中出现。对整体方向平均消去奇次，剩余偶次项都是正的，径向积分为 Beta 积分，给出 (3)。
+
+在余下的相对角平均中，两点到第三点的距离可以写成 $|r e^{i\phi}-a|$ 与 $|r e^{i\phi}+1-a|$。其和至少为 1。又由圆周上的对数平均及
+$(x,y)\mapsto(1+e^x+e^y)^{1/2}$ 的凸性，含这两个距离的根号平均至少为 $\sqrt{1+2r}$。对 $a$ 作积分时用二维向量的三角不等式就得到 (4)。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8F\%8C\%E6\%9E\%81\%E7\%82\%B9\%E5\%BA\%93\%E4\%BB\%91\%E7\%A7\%AF\%E5\%88\%86\%E7\%9A\%84\%E6\%AD\%A3\%E7\%B3\%BB\%E6\%95\%B0\%E5\%B1\%95\%E5\%BC\%80.md}{详细推导}包括各测度的雅可比、各级数的求和次序和 $H$ 的积分式。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}全局下界}{3 全局下界}}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1\quad{}用三段直线夹住所需的矩}{3.1 用三段直线夹住所需的矩}}
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E9\%87\%8D\%E6\%9E\%81\%E7\%82\%B9\%E7\%9A\%84\%E7\%B2\%BE\%E7\%A1\%AE\%E5\%B8\%B8\%E6\%95\%B0.md}{重极点常数的计算}给出
+\paperequation{5}{\begin{gathered}
+ L=\frac{\Gamma(1/4)^2}{4\sqrt\pi},\qquad
+ D_0=\frac\pi2\left(L+\frac{3\pi}{8\sqrt2}\right),\qquad
+ \alpha=L/3,\quad\beta=\sqrt2\,\pi/8,\\
+ \alpha>0.618,\qquad \beta>0.555,\qquad M_0<1.434 .
+ \end{gathered}}
+
+以下有限小数均为精确有理数。令 $h$ 为顺次连接下列四点的折线，
+\paperequation{}{(0,0.555),\qquad(1/3,0.646),\qquad(5/8,0.690),\qquad(1,0.873).}
+
+则
+\paperequation{6}{H(u)\ge h(u)\ge0.555+0.21u .}
+
+事实上，(4) 右侧两个函数各自为凹函数。前三个节点用第二个函数，后两个节点用第一个函数，在 $5/8$ 两个都用。节点值的比较只需将 (5) 的有理下界代入并平方。各段用相应凹函数的弦即可。第二个不等式在节点上直接成立。
+
+记 $T_0=1$，$T_n=\int_0^1(1-u^2)^n\,du=2n T_{n-1}/(2n+1)$。由 (6) 有
+\paperequation{7}{\begin{aligned}
+ M_1&\ge2\int_0^1(1-u^2)h(u)\,du=\frac{23974567}{27648000},\\
+ M_n&\ge 1.110\,T_n+\frac{0.21}{n+1}\qquad(n\ge0).
+ \end{aligned}}
+
+第一个矩需要保留折线的三段，其余各阶只需一条直线。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2\quad{}逐阶比较}{3.2 逐阶比较}}
+
+令
+\paperequation{}{B(p)=(1-p)^{-5/2}(1-p/2)^{1/4}=\sum_{n\ge0} b_n p^n,\qquad
+ d_n=(5/2)_n/n! .}
+
+我们将证明
+\paperequation{8}{\boxed{\displaystyle c_n\,M_n/M_0>\frac{501}{500}\,b_n
+                     \qquad(n\ge1).}}
+
+常数项在两边去掉 $501/500$ 后都等于一。由 $B$ 的对数导数可得
+\paperequation{9}{b_{-1}=0,\quad b_0=1,\qquad
+ b_n=\frac{(12n+7)b_{n-1}-(4n+1)b_{n-2}}{8n}.}
+
+还有 $b_n/d_n$ 为正且递减。事实上写 $(1-p/2)^{1/4}=1-\sum_{j\ge1}v_jp^j$，则 $v_j>0$ 且 $\sum v_j=1-2^{-1/4}<1$。因
+\paperequation{}{\frac{b_n}{d_n}=1-\sum_{j=1}^n v_j\frac{d_{n-j}}{d_n},\qquad
+ \frac{d_{n-j}}{d_n}=\prod_{r=0}^{j-1}\frac{n-r}{n-r+3/2},}
+
+各个乘积都随 $n$ 增大且小于一，断言成立。
+
+下表给出 $10^6[c_n\underline M_n/(1.434\, b_n)-1]$ 向下取整的值。$\underline M_n$ 在 $n=1$ 用 (7) 第一行，在 $2\le n\le12$ 用第二行，在 $n=13$ 仅用 $1.110\,T_n$。除 (7)、(9) 外只需递推 $c_n/c_{n-1}=(4n+3)(4n+5)/(16n^2)$。
+
+\papertable{\begin{tabular}{@{}lrrrrrrr@{}}
+\textbf{$n$} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} \\
+\noalign{\vskip .25em}
+下界 & 2524 & 5552 & 22366 & 33127 & 40426 & 45589 & 49360 \\
+\end{tabular}}
+
+\papertable{\begin{tabular}{@{}lrrrrrr@{}}
+\textbf{$n$} & \textbf{8} & \textbf{9} & \textbf{10} & \textbf{11} & \textbf{12} & \textbf{13} \\
+\noalign{\vskip .25em}
+下界 & 52184 & 54340 & 56012 & 57326 & 58367 & 2509 \\
+\end{tabular}}
+
+每项均大于 $2000$。这些比较可以用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/checks/two_poles/verify.py}{有理数复算程序}逐项验证。对 $n\ge13$，有
+\paperequation{}{\frac{c_{n+1}T_{n+1}/d_{n+1}}{c_nT_n/d_n}
+ =\frac{(n+7/4)(n+9/4)}{(n+3/2)(n+5/2)}>1 .}
+
+结合 $b_n/d_n$ 递减，$c_n T_n/b_n$ 递增，故第 13 阶的比较已经涵盖其后所有项。(8) 得证。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.3\quad{}求和}{3.3 求和}}
+
+对 $0\le p<1$，由 (3)、(8)，
+\paperequation{}{\begin{aligned}
+ \frac{D_b}{D_0}
+ &\ge (1-p)^{9/4}\left[B(p)+\frac{B(p)-1}{500}\right]\\
+ &= (1+b^2/2)^{1/4}\left(1+\frac{1-B(p)^{-1}}{500}\right)
+ \ \ge\ (1+b^2/2)^{1/4}(1+p/500).
+ \end{aligned}}
+
+最后一步用 $B(p)\ge(1-p)^{-1}$。平方后乘以 (2) 即为 (1)。整个比较在 $p$ 的全区间成立，不需要在两个极点非常接近或相距很远时另作假设。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}给出微观模型的绝对系数}{4 给出微观模型的绝对系数}}
+
+取 $M=m+1$ 个最低朗道轨道和两个自旋分量，能量单位为 $g=e^2/(\epsilon\ell_B)$，Zeeman 项为 $-\tau g S^z$。$N=M\pm2$，$K=(M-2)/2-S^z$。以下使用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E7\%B2\%BE\%E7\%A1\%AE\%E9\%A6\%96\%E9\%A1\%B9.md}{多电荷定理}~\cite{ref2}式 (1) 的基准，$e_{m,2}$ 表示扣去仿射能量、$C_m/2$ 和最大磁化所对应的 Zeeman 项后的无量纲最低能量。
+
+记
+\paperequation{}{s_*=\left(\frac{D_0}{2\sqrt2\,\pi}\right)^{1/3},\qquad
+ \kappa_*=\frac{\pi s_*^2}2=\left(\frac{\pi D_0^2}{64}\right)^{1/3}.}
+
+在 (1) 已经确定的形状下，极小化 $D_0/(2\sqrt2\,s)+\pi s^2/2$ 得唯一尺度 $s_*$。所以当 $\tau\downarrow0$、$M\tau^{2/3}\to\infty$ 时，
+\paperequation{10}{\boxed{\begin{aligned}
+ e_{m,2}(\tau)&=(3\kappa_*+o(1))\tau^{1/3},
+ & 3\kappa_*&=2.868899484129\ldots,\\
+ \langle K\rangle&=(\kappa_*+o(1))\tau^{-2/3},
+ &\kappa_*&=0.956299828043\ldots .
+ \end{aligned}}}
+
+翻转数结论包括所有能量只高出最低值 $o(g\tau^{1/3})$ 的纯态和混态。规定 $K=j$，$j\to\infty$、$j/M\to0$ 时，
+\paperequation{}{\min\operatorname{spec}(\mathcal V_{m,2}|_{K=j})
+  =\frac{D_0\sqrt\pi/4+o(1)}{\sqrt j},\qquad
+ D_0\sqrt\pi/4=1.870342369491\ldots .}
+
+在\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%B9\%B3\%E9\%9D\%A2\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E5\%92\%8C\%E4\%B8\%89\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E6\%9D\%9F\%E7\%BC\%9A\%E6\%9C\%AC\%E5\%BE\%81\%E6\%80\%81.md}{无穷平面}~\cite{ref3}上用满带向上极化为真空，对净电荷为 $\pm2$ 的所有有限翻转数扇区取 Hilbert 直和。分离整体磁平移后，充分小的正劈裂下内部孤立基态的能量为
+\paperequation{}{g\,\mathcal E_{\pm2}(\tau)
+  =g\left[\tfrac12\sqrt{\pi/2}+\tau+
+                  (3\kappa_*+o(1))\tau^{1/3}\right].}
+
+以上各式均按整个双电荷计。无穷平面的翻转数也有 (10) 的系数。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1\quad{}纹理中的半径}{4.1 纹理中的半径}}
+
+取少电子一侧。由多电荷定理第 4.3 节，对满足近极小能量条件的态，局部自旋极限分布中几乎每个非常值样本都必须达到上述极小值。用 $\sqrt2\,\ell_B\tau^{-1/3}$ 作长度单位，平移中心到原点后，除自旋相位外只剩
+\paperequation{}{w(z)=X(s_*^2/\bar z^2),\qquad
+ X(\zeta)=\frac{(2\operatorname{Re}\zeta,2\operatorname{Im}\zeta,1-|\zeta|^2)}
+                  {1+|\zeta|^2}.}
+
+因而纵向分量和确定场下的缺电子密度分别如下。后者是多电荷定理第 3.3、4.4 节给出的平滑测量极限。
+\paperequation{}{w_3(z)=\frac{|z|^4-s_*^4}{|z|^4+s_*^4},\qquad
+ q_*(z)=\frac{4s_*^4|z|^2}{\pi(|z|^4+s_*^4)^2}.}
+
+纵向分量在物理半径
+$\sqrt2\,s_*\,\ell_B\tau^{-1/3}=1.103448575008\ldots\,\ell_B\tau^{-1/3}$
+处变号。电荷密度在这个半径的 $3^{-1/4}$ 倍处最大，积分为两个单位。$s_*=0.780255970079\ldots$ 是尺度参数，翻转数的系数还需积分，结果为 $\pi s_*^2/2$。两者不能混用。
+
+这里的轮廓描述宏观局部自旋样本和有确定中心的最低能量序列。对任意一个未经选取的基态，空间或自旋的对称性都可能使一阶期望看不见这样的图像。式 (1) 也没有断言在给定的有限劈裂下就已取到这个精确形状。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2\quad{}偏离重极点和最优尺度的代价}{4.2 偏离重极点和最优尺度的代价}}
+
+对一般 $f_b(z/s)$，令 $s_b=[D_b/(4\sqrt2\,I_b)]^{1/3}$，$r=s/s_b$。它的极限代价除以最优值等于
+\paperequation{}{\left(\frac{D_b^2 I_b}{D_0^2 I_0}\right)^{1/3}
+ \frac{2/r+r^2}{3}
+ \ \ge\ (1+p/500)^{2/3}\left(1+\frac{(r-1)^2(r+2)}{3r}\right).}
+
+该式同时控制形状和尺度。它是对极限泛函的定量界，没有给出有限磁通量下达到该极限的速率。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E6\%9C\%80\%E4\%BC\%98\%E5\%BD\%A2\%E7\%8A\%B6\%E9\%80\%89\%E9\%A2\%98.md}{选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E7\%B2\%BE\%E7\%A1\%AE\%E9\%A6\%96\%E9\%A1\%B9.md}{完整多电子极限}~\cite{ref2}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E9\%A6\%96\%E9\%A1\%B9\%E6\%9F\%A5\%E6\%96\%B0.md}{先例与常数辨析}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Yuli V. Nazarov, A. V. Khaetskii, \emph{Quantum Phase Transition in Skyrmion Lattices}, \href{https://arxiv.org/pdf/cond-mat/9703159\#page=2}{arXiv:cond-mat/9703159} (1997).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E7\%B2\%BE\%E7\%A1\%AE\%E9\%A6\%96\%E9\%A1\%B9.md}{\emph{多电荷的弱劈裂能量与翻转数}}, 数学物理手稿集，主文 007-12 (2026).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%B9\%B3\%E9\%9D\%A2\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E5\%92\%8C\%E4\%B8\%89\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E6\%9D\%9F\%E7\%BC\%9A\%E6\%9C\%AC\%E5\%BE\%81\%E6\%80\%81.md}{\emph{无穷平面上的带电束缚本征态}}, 数学物理手稿集，主文 007-11 (2026).
+\end{thebibliography}
+\end{document}

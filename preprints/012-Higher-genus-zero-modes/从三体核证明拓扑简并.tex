@@ -1,0 +1,198 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={从三体接触核证明任意亏格上的 Moore–Read 简并}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E4\%BB\%8E\%E4\%B8\%89\%E4\%BD\%93\%E6\%A0\%B8\%E8\%AF\%81\%E6\%98\%8E\%E6\%8B\%93\%E6\%89\%91\%E7\%AE\%80\%E5\%B9\%B6.md}{从三体接触核证明任意亏格上的 Moore–Read 简并}}}{从三体接触核证明任意亏格上的 Moore–Read 简并}}
+\begin{abstract}
+配对核单独不存在时，未配对电子占满特定轨道即可消去留数障碍。无准空穴且 $N\ge3g$ 时，零模数恰为 $2^{2g-1}(2^g+(-1)^N)$，允许任意平坦扭转。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+把一个把手加到曲面上，费米 Moore–Read 基态数如何改变？若同时给定若干个准空穴的位置，融合规则还给出另一套计数。\href{https://arxiv.org/pdf/0802.0675\#page=14}{Ardonne 等附录 D}~\cite{ref1}早已写出了预期的数目。本文从三电子接触的零空间直接证明这些数字，在有限粒子数达到一个显式范围后，对每条光滑曲线和每个指定位置都成立。
+
+难点是有些曲线上的配对核根本不能单独存在。这时留数定理会迫使未配对电子占满一组轨道。反过来，只要占满这些轨道，就能用同一组电子消去构造中临时引入的极点。这个限制恰好使简并数在特殊位置上也不跳变。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}定理}{1 定理}}
+
+设 $X$ 为连通光滑闭 Riemann 曲面，亏格 $g\ge2$。单电子空间为次数 $L$ 的全纯线丛 $\mathcal L$ 的截面空间，$N$ 个电子完全极化。定义余磁通
+\paperequation{}{s=L-2N-3(g-1).}
+
+$H_N$ 为\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{三电子接触二次型或三体投影之和}~\cite{ref2}。零模条件为每三个电子同时重合时三次 Vandermonde 项的系数消失。若 $s\ge0$，另给定任意次数 $2s$ 的有效除子 $D$，即计及重数的 $2s$ 个位置。额外正项要求每对电子相对一次项的系数沿配对中心的 $D$ 消失。重数 $m$ 表示前 $m$ 个泰勒系数均消失，见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E4\%BB\%BB\%E6\%84\%8F\%E7\%8E\%AF\%E9\%9D\%A2\%E4\%B8\%8A\%E9\%9B\%B6\%E6\%A8\%A1\%E7\%9A\%84\%E5\%AE\%8C\%E5\%A4\%87\%E6\%80\%A7.md}{钉扎项的二次型定义}~\cite{ref3}。$s\le0$ 时没有额外项。记全部零空间为 $\mathcal Z_N$。
+
+\textbf{定理 1。} 对任意上述曲线、磁线丛和位置，在 $s\ge0$ 时取 $N\ge2g+\max(g,s)$，在 $s<0$ 时取 $N\ge3g+1$。则
+\paperequation{1}{\boxed{\displaystyle
+ \dim\mathcal Z_N=
+ \begin{cases}
+ 0,&s<0,\\
+ 2^{2g-1}\big(2^g+(-1)^N\big),&s=0,\\
+ 2^{3g+s-1},&s>0 .
+ \end{cases}}}
+
+$N$ 的条件是充分条件。零模计数与度量无关，允许任意平坦扭转，无需在曲线模空间或位置空间中删去特殊点。
+
+例如 $g=2$ 且没有准空穴时，偶数电子有 40 态，奇数电子有 24 态。固定两枚准空穴后，两种奇偶性都有 64 态。环面 $g=1$ 有\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E4\%BB\%BB\%E6\%84\%8F\%E7\%8E\%AF\%E9\%9D\%A2\%E4\%B8\%8A\%E9\%9B\%B6\%E6\%A8\%A1\%E7\%9A\%84\%E5\%AE\%8C\%E5\%A4\%87\%E6\%80\%A7.md}{独立的全尺寸证明}~\cite{ref3}，还允许只钉扎部分位置。
+
+\textbf{谱隙推论。} 令 $L=2N+3(g-1)$。沿\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{闭曲面正隙}~\cite{ref2}的均匀场序列，在充分大的曲面上，若 $N\ge3g+1$，则 (1) 第二行的全部基态之上有正隙，且
+\paperequation{2}{\begin{aligned}
+ g(H_N)&\ge c_0,\qquad c_0=0.021973974496,\\
+ E_0(N+1,L)-2E_0(N,L)+E_0(N-1,L)&\ge c_0 .
+ \end{aligned}}
+
+第一行 $g(H_N)$ 表示最小正特征值。第二行是无钉扎哈密顿量在同一磁通的基态能量二阶差。因为加一人后 $s=-2$，没有零模。减一人后 $s=2$，任意给定四个位置都能找到零模，去掉钉扎项仍是零模。三体接触与投影两种版本都适用。这里没有把无钉扎的正隙直接用于有钉扎的激发谱。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}把电子波函数的对角线条件提出来}{2 把电子波函数的对角线条件提出来}}
+
+取基点 $o$，雅可比簇 $J=\operatorname{Pic}^0X$，Abel 映射 $a(z)=[z-o]$。取 $J$ 上代表曲线典范主极化的对称线丛 $\Theta$，置 $M=\Theta^2$，$\Sigma=\sum_i a(z_i)$。定义
+\paperequation{}{B=\mathcal L\otimes\mathcal O_X(-2(N-1)o)\otimes a^*M^{-1},
+ \qquad \deg B=g-1+s.}
+
+以 $\Delta_{ij}$ 记第 $i,j$ 人重合的对角线。用每条 $\mathcal O(\Delta_{ij})$ 的标准截面的平方除原电子波函数。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9B\%B2\%E7\%BA\%BF\%E7\%9A\%84\%E5\%AF\%B9\%E8\%A7\%92\%E7\%BA\%BF\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E5\%92\%8C\%E6\%98\%A0\%E5\%B0\%84.md}{对角线恒等式}，得到交替亚纯截面
+\paperequation{3}{F\quad\text{取值于}\quad \Sigma^*M\otimes B^{\boxtimes N}.}
+
+它只允许在各 $\Delta_{ij}$ 上有简单极点。反过来，乘回原因子即可得到交替全纯波函数。
+
+对一对电子取简单极点的系数，以下称为取留数。局部算式是把 $F$ 乘 $z_1-z_2$ 后限制到 $z_1=z_2=x$。这次会多出一个 $K_X^{-1}$ 因子，因为 $\mathcal O(\Delta)|_\Delta$ 是对角线的法丛。三电子条件与\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E4\%BB\%BB\%E6\%84\%8F\%E7\%8E\%AF\%E9\%9D\%A2\%E4\%B8\%8A\%E9\%9B\%B6\%E6\%A8\%A1\%E7\%9A\%84\%E5\%AE\%8C\%E5\%A4\%87\%E6\%80\%A7.md}{环面证明第 2 节}~\cite{ref3}一样，恰好要求所得截面对新配对位置全纯。在三个电子的局部坐标中，给 $F$ 乘三次 Vandermonde 后的对称函数在三人重合处为零，沿对角线求导可知其一次偏导也为零，故取一对留数后涉及第三人的二阶分母可去。接着沿 $D$ 提取零点。对不相交的电子对，这些操作可以交换顺序。每次先在其余点互异时证明，再用没有极点除子的亚纯截面必全纯消除高重合处的疑问。
+
+令 $2p+d=N$，按最多可取 $p$ 对非零留数来分层。对该层的态取满 $p$ 对留数，余下的 $d$ 个变量之间也不再有极点，因为再取一次的结果为零。令
+\paperequation{}{\begin{gathered}
+ \Sigma_{p,d}=2\sum_i a(x_i)+\sum_j a(y_j),\\
+ A=B^2 K_X^{-1}(-D),\qquad
+ \mathcal R_{p,d}=
+ H^0\!\left(X^{p+d},\Sigma_{p,d}^*M\otimes
+       A^{\boxtimes p}\boxtimes B^{\boxtimes d}\right)^{\mathrm{sym}_p,\mathrm{alt}_d}.
+ \end{gathered}}
+
+若 $s<0$ 则 $D=0$。取留数将该层模去前一层后单射到 $\mathcal R_{p,d}$。对调两个配对是偶置换，单电子仍交替，这给出了所标的对称性。
+
+\textbf{哪些层会出现。} 实际有 $d\le\max(g,s)$。设 $d>g$，把配对位置取为一般位置。对 $\mathcal R_{p,d}$ 的截面平方，因单电子间的交替性可除掉它们每一对的二阶对角线因子。用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9B\%B2\%E7\%BA\%BF\%E7\%9A\%84\%E5\%AF\%B9\%E8\%A7\%92\%E7\%BA\%BF\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E5\%92\%8C\%E6\%98\%A0\%E5\%B0\%84.md}{对角线恒等式与负次数引理}，得到一个对称全纯截面，除了沿 $v=\sum_j a(y_j)$ 拉回的线丛外，每个变量只带
+\paperequation{}{B^2(-2(d-1)o)\otimes a^* M^{-1},\qquad
+ \deg=2(s-d).}
+
+若 $d>s$，其在每条 Abel 纤维上的限制是负次数的射影空间线丛，因 $d\ge g+1$ 纤维正维，故截面只能为零。
+
+若 $s<0$，在 $N\ge3g+1$ 时有 $p\ge g+1$，而 $A$ 次数为负，对配对变量用同一估计即得 $\mathcal R_{p,d}=0$。这证明了第一种情形。若 $s\ge0$，在 $N\ge 2g+\max(g,s)$ 时有 $p\ge g$。
+
+以下 $s\ge0$，$A$ 为平坦线丛。选取所有平方根
+\paperequation{}{C^2=K_X(D),\qquad \alpha=B C^{-1},\qquad \alpha^2=A .}
+
+一共有 $2^{2g}$ 个根。用 $P_\alpha$ 表示 $J$ 上沿 $a$ 拉回为 $\alpha$ 的平坦线丛。因 $p\ge g$，可使用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9B\%B2\%E7\%BA\%BF\%E7\%9A\%84\%E5\%AF\%B9\%E8\%A7\%92\%E7\%BA\%BF\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E5\%92\%8C\%E6\%98\%A0\%E5\%B0\%84.md}{配对位置的倍乘覆盖分解}分开各个根。若 $p\ge g+1$，在取最后一对留数之前也能作此分解。具体地，选取 $\sigma\in H^0(C^2 K_X^{-1})$，$\operatorname{div}\sigma=D$。乘回每对沿 $D$ 的零点因子后，$\mathcal R_{p,d}$ 的 $C$ 分量由下列截面张成，
+\paperequation{4}{f(\Sigma_{p,d})\ \prod_{i=1}^p\sigma(x_i)\ \eta(y_1,\ldots,y_d),\qquad
+ f\in H^0(J,M\otimes P_\alpha),\quad
+ \eta\in\bigwedge^d H^0(X,C).}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}哪些最高阶留数来自真正的零模}{3 哪些最高阶留数来自真正的零模}}
+
+定义 $\mathcal P_n(C,D)$ 为 $C^{\boxtimes n}$ 上的交替亚纯截面空间，极点至多为电子对角线上的一阶极点。要求每对留数只在配对位置上带因子 $\sigma$，其系数属于 $\mathcal P_{n-2}(C,D)$。约定 $\mathcal P_0=\mathbb C,\mathcal P_1=H^0(C)$。此定义不依赖于 $\sigma$ 的常数倍。取 $\sigma$ 的原因是配对位置上 $C^2K_X^{-1}(-D)$ 平凡，全纯函数只能为常数。这里没有共同质心因子。
+
+\textbf{分解定理。} 在定理 1 的非负余磁通范围内，除掉对角线平方因子后有自然乘法同构
+\paperequation{5}{\boxed{\displaystyle
+ \mathcal Z_N\ \simeq\
+ \bigoplus_{C^2\simeq K_X(D)}
+ H^0(J,M\otimes P_{B C^{-1}})\otimes\mathcal P_N(C,D).}}
+
+映射方向从右到左，取 $f(\Sigma)F_C$ 后恢复电子波函数。线丛乘法由 $\Sigma^*P_\alpha\simeq\alpha^{\boxtimes N}$ 给出。基点的标架选定后，映射也适用于参数族。
+
+\textbf{证明。} 固定 $C$，写
+\paperequation{}{V=H^0(X,C),\qquad U=\sigma H^0(X,K_X C^{-1})\subset V,\qquad
+ j=\dim U.}
+
+$\dim V=s+j$，$j\le\max(0,g-s)$，后者由 $\deg(K_X C^{-1})=g-1-s$ 得到。
+
+对 $p\ge g+1$，先从微观态取 $p-1$ 对留数。按第 2 节同一分解，允许最后 $d+2$ 个人之间有简单极点。最后一次取留数保留根分量与质心函数。选一组质心基，在每个分量上，(4) 的 $\eta$ 必须是某个 $d+2$ 电子的 $C$ 截面取一对留数后余下的系数。具体地，最后一对的配对变量在取留数后变成全纯变量，沿 $D$ 提出零点即为常数。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9B\%B2\%E7\%BA\%BF\%E7\%9A\%84\%E5\%AF\%B9\%E8\%A7\%92\%E7\%BA\%BF\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E5\%92\%8C\%E6\%98\%A0\%E5\%B0\%84.md}{倍乘覆盖的特征投影}与取留数、缩小极点除子交换，故这种比较可以逐根、逐个质心基系数进行。
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8F\%97\%E9\%98\%BB\%E7\%95\%99\%E6\%95\%B0\%E5\%92\%8C\%E6\%9C\%AA\%E9\%85\%8D\%E5\%AF\%B9\%E7\%94\%B5\%E5\%AD\%90.md}{单根引理}证明了必要且充分的限制，
+\paperequation{6}{\eta\in(\bigwedge^j U)\wedge\bigwedge^{d-j}V,\qquad
+ \dim=\binom{s}{d-j}.}
+
+其必要性来自在一个电子变量上乘任意 $\beta\in H^0(K_X C^{-1})$ 后的留数定理，各个搭档的留数之和为零，正是 $(\sigma\beta)\wedge\eta=0$。为证充分性，可在额外 $j$ 个位置暂时允许极点，使两电子配对核的留数方程可解。再用同一个留数定理，解出全部辅助极点的系数都在 $U$ 中。把 $p$ 个这样的核与 $\eta$ 一起交替化，(6) 消去所有辅助极点，留下的正是 $\mathcal P_N(C,D)$ 中指定首项的原像。这里允许 $j>1$，也允许 $D$ 含重数。若 $p=g$，由粒子数条件和第 2 节的上界，必有 $d=\max(g,s)\ge s+j$。于是 $\eta$ 或为零或已在最高外幂中，自动满足 (6) 的必要条件，充分性仍由单根引理给出。
+
+因此右边在每一层都能取到左边全部可能的最高阶留数，减去一个具有相同最高阶留数的像后，配对数严格降低。逐层重复即证满射。反过来，右边任一非零分量的最高阶留数一定有 $d\le s+j\le\max(g,s)$。于是 $p\ge g$，(4) 的直和分解保证各根、各质心基的这些最高项不会相消。取所有分量中最大的配对数便证单射。$\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}计数与特殊位置}{4 计数与特殊位置}}
+
+单根部分在任意 $n>s+j$ 时没有全纯的 $n$ 人交替张量。因此把 (6) 按 $d$ 求和可得
+\paperequation{7}{\dim\mathcal P_n(C,D)=
+ \sum_{\substack{0\le k\le s\\ k\equiv n-j\ (2)}}\binom{s}{k}
+ =
+ \begin{cases}
+ \mathbf1_{n\equiv j\ (2)},&s=0,\\
+ 2^{s-1},&s>0.
+ \end{cases}}
+
+当 $s=0$，$C$ 是自旋结构，$j=h^0(C)$。按\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{自旋结构奇偶计数}，偶、奇根数分别为 $2^{g-1}(2^g+1)$ 与 $2^{g-1}(2^g-1)$。乘每个质心空间的 $2^g$ 维即得 (1) 第二行。若 $s>0$，则 $2^{2g}$ 份均有相同维数，得到 (1) 第三行。$\square$
+
+一个容易漏掉的情形是 $s>0$ 且 $h^0(K_X C^{-1})$ 在某处增加。式 (6) 说明未配对的轨道数下限也在那里增加，同一分量的贡献可以从一个配对层移到另一层。式 (7) 的总和不变。后文计算\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E5\%87\%86\%E7\%A9\%BA\%E7\%A9\%B4\%E4\%BD\%8D\%E7\%BD\%AE\%E4\%B8\%8E\%E6\%89\%AD\%E8\%BD\%AC\%E7\%9A\%84\%E8\%81\%94\%E5\%90\%88\%E9\%99\%88\%E7\%89\%B9\%E5\%BE\%81.md}{联合陈特征}~\cite{ref4}时，将直接使用这些恒维空间，不将有跳跃的单独留数层当成向量丛。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E9\%80\%89\%E9\%A2\%98.md}{选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{文献核对}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{曲面正隙}~\cite{ref2}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Eddy Ardonne, Emil J. Bergholtz, Janik Kailasvuori, Emma Wikberg, \emph{Degeneracy of non-abelian quantum Hall states on the torus: domain walls and conformal field theory}, \href{https://arxiv.org/pdf/0802.0675\#page=14}{arXiv:0802.0675} (2008).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{\emph{从平面证书到闭曲面的三体正隙}}, 数学物理手稿集，主文 010-01 (2026).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E4\%BB\%BB\%E6\%84\%8F\%E7\%8E\%AF\%E9\%9D\%A2\%E4\%B8\%8A\%E9\%9B\%B6\%E6\%A8\%A1\%E7\%9A\%84\%E5\%AE\%8C\%E5\%A4\%87\%E6\%80\%A7.md}{\emph{环面上三体零模的构造与计数}}, 数学物理手稿集，主文 011-01 (2026).
+
+\bibitem{ref4}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/012-Higher-genus-zero-modes/\%E5\%87\%86\%E7\%A9\%BA\%E7\%A9\%B4\%E4\%BD\%8D\%E7\%BD\%AE\%E4\%B8\%8E\%E6\%89\%AD\%E8\%BD\%AC\%E7\%9A\%84\%E8\%81\%94\%E5\%90\%88\%E9\%99\%88\%E7\%89\%B9\%E5\%BE\%81.md}{\emph{准空穴位置与边界扭转的联合陈特征}}, 数学物理手稿集，主文 012-02 (2026).
+\end{thebibliography}
+\end{document}

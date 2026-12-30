@@ -1,40 +1,34 @@
-# 准空穴在小圆盘里能让基态怎样变化
+# Local Berry holonomy of a moving quasihole
 
-[数学物理](../../README.md) › [专题 013](../../CONTENTS.md#family-013) · 分数量子霍尔效应 · 2 篇主文
+[Mathematical Physics](../../README.md) · [Family 013](../../CONTENTS.md#family-013) · [中文](README.zh-CN.md)
 
-1. [小圆盘内的闭路如何实现整个酉群](移动一枚准空穴的局部酉群.md)
-2. [圆盘缩小时的最短闭路长度](小圆盘内的路径长度律.md)
+On a finite flat torus, take $`N\geq 3`$ electrons and $`2N+1`$ flux quanta in the fermionic Moore–Read model. Fix the boundary twists and one of the two quasiholes. Loops of the other quasihole in any disk avoiding the fixed quasihole generate the full unitary group of the eight-dimensional zero-mode space. The worst-case path length grows as a power of the inverse disk radius.
 
----
+## Manuscripts
 
-[模型与主定理](移动一枚准空穴的局部酉群.md)　·　[选题记录](选题.md)　·　[文献核对](文献核对.md)
+- 013.01  **[Moving a single quasihole generates the full local Berry holonomy group U(8)](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](移动一枚准空穴的局部酉群.pdf)
 
-任一平坦环面，$N\ge3$ 个完全极化的电子，磁通 $2N+1$。在费米 Moore–Read 三体母哈密顿量上加两个电子对钉扎项。把一枚准空穴固定，另一枚只在一个避开它的小圆盘里运动。**对任意固定边界扭角，所有回到起点的闭路在八维零空间内得到的物理 Berry 输运恰好组成整个 $U(8)$。** 圆盘可以任意小，实际达到的是群本身。
+  On a finite flat torus with two pinned quasiholes, we prove that moving one quasihole around loops in any coordinate disk whose closure avoids the other realizes exactly $`U(8)`$ on the ground-state space. The argument uses the degree and holomorphic indecomposability of the zero-mode bundle and the fixed physical inner product. Loops may be arbitrarily long and repeated, and the adiabatic limit is taken separately for each path at fixed system size. With more pinned quasiholes, we establish local noncommutativity even modulo overall phase.
 
-实现一个给定操作，可能需要在盘内绕很多圈。这里固定体系大小，沿每一条选定路径取绝热极限。这个结论没有给出受拓扑保护的通用量子门，也没有给出热力学极限下的交换统计。
+- 013.02  **[Path lengths for arbitrary unitary transformations in a shrinking disk](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](小圆盘内的路径长度律.pdf)
 
-## 解析证明
+  For a fixed finite system with two pinned quasiholes, we determine the worst-case length required to realize a unitary transformation by moving one quasihole around a loop in a shrinking disk. Let $`m`$ be the least order through which the curvature coefficients in a radially parallel frame generate $`\mathfrak u(8)`$. As the radius $`\rho`$ tends to zero, the supremum over targets of the infimal loop length grows as $`\Theta(\rho^{-(m+1)})`$. We bound $`m`$ explicitly in terms of the degree of the zero-mode bundle.
 
-| 问题 | 结果 |
-|---|---|
-| 为什么没有约化为较小的分块 | [准空穴位置丛](复核/单个位置的零模丛与斜率.md)稳定，次数为 $-4N-(-1)^N$。 |
-| 小盘里的不变子空间怎么约束整个环面 | [在固定多体内积下极化](复核/固定内积与局部平行输运.md)，对全部张量幂延拓平行分解。 |
-| 为什么连不可约真子群也能排除 | [行列式的绕数](复核/不可约群的行列式绕数.md)迫使半单部分含有八阶标量。 |
-| 圆盘半径 $\rho$ 缩小时要走多远 | [最坏闭路长度](小圆盘内的路径长度律.md)为 $\Theta(\rho^{-m-1})$。$m$ 为生成李代数所需的最低曲率阶数，$1\le m\le4|\deg\mathcal Z|-2$。 |
-| 再多固定一些准空穴 | [主文第 5 节](移动一枚准空穴的局部酉群.md)证明仍有模去整体相位后不对易的可缩闭路。 |
+## Supporting material
 
-## 两类计算各自说明什么
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-- [三电子与四电子的区间证书](checks/jets/README.md)逐项包住无穷级数的尾项，核验 64 个李代数元素的复线性无关性。一般参数下，三电子所需最坏路径长度按 $\rho^{-3}$ 增长，四电子按 $\rho^{-2}$ 增长。小尺寸证书没有用于任意 $N$ 的全群证明。
-- [两条相切圆周的输运](checks/sample/README.md)给出一组直接的数值比较。三电子时在同一初态上调换次序，轨道 0 的占据概率分别约为 $27.79\%$ 和 $33.07\%$。数据包括沿路概率、基点标架、输运矩阵和网格收敛记录。
+[Supplementary derivations](复核/) · [Computational checks and data](checks/)
 
-## 引用
+## Compilation and citation
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026013,
-  title = {移动一枚准空穴的局部贝里群},
+  title = {Local Berry holonomy of a moving quasihole},
   year = {2026},
   howpublished = {Mathematical Physics, 013},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/013-Quasihole-Berry-holonomy}

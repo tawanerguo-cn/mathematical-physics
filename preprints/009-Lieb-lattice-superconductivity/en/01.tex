@@ -1,0 +1,336 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Zero-temperature superfluid stiffness and static transverse response of the attractive Hubbard model on the dimerized Lieb lattice}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/01.md}{Zero-temperature superfluid stiffness and static transverse response of the attractive Hubbard model on the dimerized Lieb lattice}}}{Zero-temperature superfluid stiffness and static transverse response of the attractive Hubbard model on the dimerized Lieb lattice}}
+\begin{abstract}
+We study the attractive Hubbard model on the dimerized Lieb lattice at zero temperature, retaining all three bands. For fixed hopping ratio $0<r<1$, sufficiently weak attraction, and fixed flat-band filling $0<\nu<1$, the superfluid stiffness in the electron-twist convention equals $4\nu(1-\nu)$ times the Hessian of the exact one-magnon dispersion at zero momentum. We prove that the leading weak-coupling coefficient is positive definite and bound the remainder in the thermodynamic limit. A finite-volume gauge identity yields a strictly positive static transverse response along every direction as the nonzero wave vector tends to zero, even when the volume tends to infinity simultaneously.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1 Theorem}{1 Theorem}}
+
+Consider an $L\times L$ square torus with $L\ge2$ and $M=L^2$ unit cells. Each cell contains one central site $c$ and two edge sites $x,y$. The zero-field one-particle hopping matrix is
+\paperequation{}{h(k)=t\begin{pmatrix}
+ 0&1+r e^{ik_1}&1+r e^{ik_2}\\
+ 1+r e^{-ik_1}&0&0\\
+ 1+r e^{-ik_2}&0&0
+ \end{pmatrix},\qquad t>0,\quad 0<r<1 .}
+
+Multiply the intercell hopping term $c^\dagger_{z,c,\sigma}c_{z+e_i,i,\sigma}$ by the phase $e^{iA_i(z)}$ and the reverse hopping term by its complex conjugate, with $i=1,2$ corresponding to $x,y$. The phases are the same for both spins. We study the attractive Hubbard model with all three bands retained,
+\paperequation{1}{H_-(A)=\sum_\sigma\mathrm d\Gamma_\sigma(h(A))
+      -U\sum_a(n_{a\uparrow}-1/2)(n_{a\downarrow}-1/2),\qquad U>0 .}
+
+Here $a$ runs over all physical sites. Fix $N_\uparrow=N_\downarrow=M+\ell$ with $0\le\ell\le M$. Let $E_{\ell,L}(A)$ be the ground-state energy in this sector. We take $\ell/M\to\nu\in(0,1)$, where $\nu=1/2$ corresponds to one electron per site on average.
+
+\textbf{Response conventions.} For electron twist angles $\theta$ in the two directions, set $A_i(z)=\theta_i/L$. We use units in which the magnitude of the electron charge, $\hbar$, and the side length of a unit cell are all 1. Let $F_{i,q}(z)=e_i e^{iq\cdot z}$ for $q\in(2\pi/L)\mathbb Z^2$ and define the static kernel
+\paperequation{2}{\mathsf K_{\ell,L}(q)_{ij}=
+ \frac1M \,\mathrm d^2 E_{\ell,L}(0)[F_{i,-q},F_{j,q}] .}
+
+Here we extend the Hessian for real fields by complex bilinearity, equivalently computing the responses to sine and cosine fields separately. The current response is $-\mathsf K A$. In two dimensions, $\mathsf K_{\ell,L}(0)$ is exactly the Hessian of $E_{\ell,L}(\theta/L)$ with respect to $\theta$. We take all derivatives first at finite volume with both particle numbers fixed. If the variable is the pair twist $2\theta$, the curvature must be divided by 4.
+
+\textbf{Theorem.} For each fixed $0<r<1$, there exists $u_*(r)>0$ such that the following statements hold for every fixed $0<U/t<u_*(r)$.
+
+\begin{enumerate}[start=1]
+\item The pair density matrix has an eigenvalue of the order of the volume. The curvature with respect to a uniform electron twist has a positive definite thermodynamic limit
+\paperequation{3}{\boxed{\quad
+ \mathsf D_{\rm e}(\nu,U)=\lim_{L\to\infty}\mathsf K_{\ell,L}(0)
+          =4\nu(1-\nu)\,\mathsf D_{\rm mag}(U) .
+ \quad}}
+
+Here $\mathsf D_{\rm mag}(U)$ is the Hessian at zero momentum of the exact one-magnon dispersion defined below. It has units of energy and includes contributions from transitions to other bands.
+\item Let $P$ be the projection onto the middle flat band of the infinite lattice at zero field. For edge-site indices $\alpha,\beta\in\{x,y\}$, set
+\paperequation{}{C_{\alpha\beta}(q)
+  =\sum_{z\in\mathbb Z^2}|P_{0\alpha,z\beta}|^2e^{iq\cdot z},
+ \qquad
+ \mathsf D_0=\nabla^2_q\big[\tfrac12-\lambda_{\max}(C(q))\big]_{q=0}.}
+
+Then
+\paperequation{4}{\boxed{\qquad \mathsf D_{\rm mag}(U)=U\mathsf D_0+O_r(U^2/t),
+                \qquad \mathsf D_0>0 .\qquad}}
+
+The weak-coupling remainder applies to the coefficient after the thermodynamic limit has been taken. We may fix $U>0$ before sending $L\to\infty$.
+\item For sufficiently small $q\ne0$, the limit $\mathsf K(q)=\lim_{L\to\infty}\mathsf K_{\ell,L}(q_L)$ exists along sequences of allowed wave vectors $q_L\to q$. For any unit direction $n$,
+\paperequation{5}{\boxed{\quad
+ \lim_{\substack{q\to0,\ q\ne0\\ q/|q|\to n}}\mathsf K(q)
+  =\mathsf D_{\rm e}
+  -\frac{(\mathsf D_{\rm e}n)(\mathsf D_{\rm e}n)^{\mathsf T}}
+         {n^{\mathsf T}\mathsf D_{\rm e}n}.
+ \quad}}
+
+Taking the limit directly along nonzero torus wave vectors with $q_L\to0$ and $q_L/|q_L|\to n$ gives the same matrix. For any unit vector $v$ perpendicular to $n$, the quadratic form of (5) equals $\det(\mathsf D_{\rm e})/(n^{\mathsf T}\mathsf D_{\rm e} n)>0$. At finite wave vector the response to the discrete pure gauge field $g_i(q)=1-e^{iq_i}$ vanishes exactly. The null direction in (5) is $n$.
+\end{enumerate}
+
+Equation (5) gives the static long-wavelength transverse response of the electron system, i.e., the Meissner kernel in linear response. The curvature under a uniform twist of the torus alone cannot distinguish certain ideal conductors from superconductors. Equation (5) supplies the test at nonzero wave vector. We introduce no dynamical electromagnetic field and draw no conclusions about transitions at nonzero temperature.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Previous results and key steps of the proof}{Previous results and key steps of the proof}}
+
+\href{https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.71.4238}{Shen and Qiu}~\cite{ref1} and \href{https://arxiv.org/pdf/2509.19780\#page=1}{Goto, Koma, and Yoshida}~\cite{ref2} have studied long-range pairing order. \href{https://arxiv.org/pdf/1603.03237\#page=3}{Julku et al.}~\cite{ref3} investigated the superfluid weight on this lattice. \href{https://arxiv.org/abs/2608.27446}{Herzog-Arbeitman, Khalaf, and Han}~\cite{ref4} and \href{https://arxiv.org/abs/2608.26245}{Wu, Li, and Yao}~\cite{ref5} discussed exact stiffness relations in special flat-band models. The factor $4\nu(1-\nu)$ in the electron-twist convention has been \href{https://arxiv.org/pdf/2608.27446v1\#page=5}{derived for a projected model}~\cite{ref4}, and the form of the transverse tensor in (5) also appears in \href{https://arxiv.org/pdf/1909.10530v1\#page=5}{a mean-field treatment of phase fluctuations}~\cite{ref6}. Our concern here is the second derivative of the exact energy of (1). Although a one-particle gap separates the remote bands, the norm of the many-body interaction grows with the volume. First-order degenerate perturbation theory at fixed size cannot justify taking the limit at a common $U>0$.
+
+We first use spin algebra to express the curvature at arbitrary filling in terms of the curvatures in two adjacent weight spaces. We then isolate the ground state and a low-energy band simultaneously in these two spaces. This step is an exact unitary transformation. We use the first-order projection only at the end to prove positivity of a finite coefficient. A gauge identity then connects the uniform field to nonzero wave vectors.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2 How the filling enters the response}{2 How the filling enters the response}}
+
+Assign opposite sublattice signs $\tau_a$ to the central and edge sites. Apply the particle–hole transformation $c_{a\downarrow}\mapsto \tau_a c_{a\downarrow}^\dagger$ to spin-down electrons alone. Equation (1) becomes
+\paperequation{}{H_+(A)=\mathrm d\Gamma_\uparrow(h(A))+\mathrm d\Gamma_\downarrow(h(-A))
+       +U\sum_a(n_{a\uparrow}-1/2)(n_{a\downarrow}-1/2).}
+
+Since each bond joins different sublattices, the minus sign from anticommutation cancels the sublattice sign, and the spin-down hopping amplitudes are complex conjugated. The particle number becomes $3M$ and the spin weight becomes $m=\ell-S$, where $S=M/2$. Denote the ground-state energy in this weight space by $E_m^+(A)$. Then $E_{\ell,L}(A)=E_m^+(A)$.
+
+At zero field the ground space is a single multiplet of total spin $S$. For even $L$ this follows directly from \href{https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.62.1201}{Lieb's Theorem 2}~\cite{ref7}. The real hopping graph is connected, the two sublattices have sizes $M,2M$, and the repulsion is positive. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%87\%AA\%E6\%97\%8B\%E6\%97\%8B\%E8\%BD\%AC\%E4\%B8\%8E\%E5\%93\%8D\%E5\%BA\%94.md}{Spin rotations and response} details the transformation and the uniqueness argument. We give a proof valid for either parity of the number of sites, using Theorem 1 for the attractive model in the same paper by Lieb. For any allowed $m$, the inverse transformation gives a spin-balanced attractive model with an even number of electrons. In the same real configuration basis for both spins, its ground state can be represented by a strictly positive definite coefficient matrix. Fix a real orthonormal basis of the flat band. Fill the negative-energy band with both spins, occupy the same $\ell$-element subset of the flat-band basis with both spins, and sum with equal weights over all such subsets. The coefficient matrix of this trial vector is a nonzero positive semidefinite projection, so its overlap with the ground state is nonzero.
+
+After the particle–hole transformation the trial vector has total spin $S$, since the negative-energy band is doubly occupied and the flat-band spins are in a fully symmetric state. Specifically, $\eta^+=\sum_a\tau_a c_{a\uparrow}^\dagger c_{a\downarrow}^\dagger$ becomes the total spin-raising operator under the transformation. Multiplication by the sublattice sign maps the negative-energy band to the positive-energy band and is constant on the flat band supported on the edge sites. Thus $\eta^-$ annihilates the state with the negative-energy band doubly filled. When $(\eta^+)^\ell$ acts on this state, the Pauli principle eliminates the creation terms involving the negative-energy band. What remains is precisely a nonzero multiple of the equal-weight sum of flat-band pair configurations. Uniqueness of the ground state at each fixed weight and conservation of total spin imply that the exact ground state also has total spin $S$.
+
+Set $b_a=c_{a\downarrow}c_{a\uparrow}$. The total spin-raising operator corresponds to $\sum_a \tau_a b_a^\dagger$ in the attractive model. Hence
+\paperequation{}{\sum_{a,b}\tau_a\tau_b\langle b_a^\dagger b_b\rangle
+  =S(S+1)-m(m-1)=\ell(M-\ell+1).}
+
+The largest eigenvalue of the pair density matrix is at least $\ell(M-\ell+1)/(3M)$. This is the previously studied long-range order assertion of the theorem.
+
+\textbf{Exact second-derivative identity.} Fix any real field direction and let $c_m$ be the second derivative of $E_m^+$ at zero field in that direction. Then
+\paperequation{6}{\boxed{\quad c_m=c_S+\frac{S^2-m^2}{2S-1}(c_{S-1}-c_S).\quad}}
+
+To see why the identity remains valid even for a small many-body gap, let $\Pi$ project onto the entire zero-field ground space and take $R=(1-\Pi)(H_+(0)-E_0)^{-1}(1-\Pi)$ on its orthogonal complement, where $E_0$ is the common ground-state energy. Denote the first and second derivatives of the Hamiltonian in the chosen direction by $J_z,T$. The difference $J_z$ between the spin-up and spin-down currents is a component of a vector operator under spin rotations, and $T$ is a spin scalar. Since $J_z$ preserves $S^z$, the second-order perturbation formula at fixed weight is exactly
+\paperequation{}{c_m=\langle S,m|T-2J_z R J_z|S,m\rangle .}
+
+The operator $R$ commutes with all spin rotations. The product of two identical vector components contains only the symmetric parts of ranks 0 and 2. On a single irreducible spin-$S$ representation, the zero components of these two parts are spanned by $I$ and $3(S^z)^2-S(S+1)I$, respectively. Thus $c_m$ is affine in $m^2$. Evaluating at $S,S-1$ gives (6). Polarization extends the identity to every pair of directions in (2). We compute only finite-size derivatives here and impose no size-independent operator norm bound on $R$.
+
+Define
+\paperequation{}{\mathsf I_L(q)_{ij}=\frac1M\,\mathrm d^2 E_S^+(0)[F_{i,-q},F_{j,q}],\quad
+ \mathsf B_L(q)_{ij}=\mathrm d^2(E_{S-1}^+-E_S^+)(0)[F_{i,-q},F_{j,q}].}
+
+The second quantity has no volume normalization. By (6),
+\paperequation{7}{\mathsf K_{\ell,L}(q)=\mathsf I_L(q)+
+     \frac{\ell(M-\ell)}{M(M-1)}\,\mathsf B_L(q).}
+
+It therefore suffices to control the response per unit area at the highest weight $S$ and the change in total response upon lowering this weight by one.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3 Exact reduction in the full three-band space}{3 Exact reduction in the full three-band space}}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/02.md}{rigorous construction of the effective two-body operator}~\cite{ref8} gives the following results. We write $u=U/t$ throughout and use dimensionless energies for the auxiliary operator $T_L$. For $u$ sufficiently small, with a threshold independent of the system size,
+\paperequation{8}{E_{S-1}^+(A)-E_S^+(A)=t\min\operatorname{spec} T_L(A,u),\qquad
+ T_L(A,u)=uT_L^{(1)}(A)+u^2 R_L(A,u).}
+
+The operator $T_L$ acts on two cell coordinates $(x,y)$. The label $x$ denotes a spin-up hole in the flat band, and $y$ a spin-down particle in the flat band. These coordinates merely parametrize the low-energy subspace. The exact eigenstates also include arbitrary virtual excitations in the dispersive bands on either side.
+
+The proof of (8) temporarily introduces opposite chemical potentials for the two spins. In the free limit, the highest-weight state is a gapped band insulator. A single quasi-adiabatic spectral flow simultaneously isolates the low-energy subspaces at the two adjacent weights. After subtraction of the reference vacuum energy, the transformed interaction is bounded in the quadratic form sense by $Cu N_{\rm ex}$, where $N_{\rm ex}$ counts excitations relative to this vacuum. If the auxiliary gap were to decrease to a preassigned positive value for the first time during the gapped continuation, an energy comparison would give a strictly larger lower bound, ruling out such a crossing. Upon restoring the original Hamiltonian, we subtract exactly the difference between the artificial constant shifts in the two spaces.
+
+We use four properties of the construction.
+
+\begin{itemize}
+\item The energy $E_S^+(A)$ is a sum of contributions from individual cells that admit local limits. The kernels of $T_L^{(1)}, R_L$ decay faster than any power of the total displacement of the two coordinates. The same properties hold for field derivatives of any fixed order along directions bounded in the supremum norm. When bounded representatives of the fields and uniformly bounded differentiation directions converge on every fixed finite region, the kernels at fixed positions and the individual cell contributions converge. The bounds are uniform in $L$.
+\item The construction is covariant under cell translations, and $T_L(-A,u)=\overline{T_L(A,u)}$. Adding a pure gauge field $\partial_i\chi(z)=\chi(z)-\chi(z+e_i)$ conjugates $T_L$ by the unitary multiplication operator $e^{-i(\chi(x)+\chi(y))}$. Both energies in the difference remain unchanged.
+\item At zero field, the vacuum $\Omega$ before the spectral flow has the negative-energy and zero-energy bands filled for spin up and the negative-energy band filled for spin down. The operator $T_L^{(1)}$ is exactly the compression of the interaction coefficient to the one-hole, one-particle space, less its vacuum expectation.
+\item All these properties use only gaps to other excitation bands. They require no uniform positive gap between the two lowest levels of $T_L$ itself.
+\end{itemize}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4 Total-momentum decomposition and the thermodynamic limit}{4 Total-momentum decomposition and the thermodynamic limit}}
+
+Set
+\paperequation{}{(\mathcal I_p v)(x,y)=M^{-1/2}e^{ip\cdot x}v(y-x) .}
+
+At zero field, $T_L$ commutes with simultaneous translations and decomposes by momentum $p$ into matrices $T_L(p)$ on the relative-coordinate space. Here and below we suppress the fixed parameter $u$ and write $T_L(A;p)$ when displaying both the uniform field and the momentum. The Fourier directional derivative $\mathcal V_j(q)=\mathrm d T_L(0,u)[F_{j,q}]$ at zero field maps momentum $p$ to $p+q$. A second derivative in two directions shifts the momentum by the sum of their wave vectors. Let $B$ denote any such matrix, including the zeroth derivative, with momentum transfer $q$. Translation covariance gives
+\paperequation{9}{\left(\mathcal I_{p+q}^\dagger B\mathcal I_p\right)_{\alpha,\beta}
+     =\sum_s e^{ip\cdot s}\,B_{(0,\alpha),(s,s+\beta)} .}
+
+Here $\alpha,\beta$ are relative coordinates. Even with a factor $|s|^n$ in the sum of absolute values on the right, the bound decays rapidly in $\alpha-\beta$, since the total distance traveled by the two coordinates is $|s|+|s+\beta-\alpha|$, measured using shortest distances on the torus.
+
+Embed the finite relative-coordinate space into $\ell^2(\mathbb Z^2)$ using centered representatives. Along sequences of allowed $p_L,q_L$ tending to $p,q$, (9) converges on finitely supported vectors. Uniform row and column sum bounds extend this to strong convergence. The adjoints converge strongly as well. Infinite sums give the limiting operators and their derivatives with respect to a fixed bounded uniform field. Differentiation to any fixed order in $p$ simply inserts powers of $s$ into the infinite sum. Thus the limiting zero-field matrix $T(p)$ is smooth in $p$ in operator norm. The limiting matrix corresponding to $R_L$ also has uniform bounds on momentum derivatives. For matrices involving nonuniform field derivatives, we need only strong continuity in $q$. This follows from the tail bound in (9) and local convergence at fixed positions, including the case $q_L\to0$.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1 The simple eigenvalue of the first-order term}{4.1 The simple eigenvalue of the first-order term}}
+
+Denote the zero-field flat-band projection on the finite torus by $P_L$. By sublattice symmetry the local weight of the negative-energy band at site $a$ is $(1-p_a)/2$, where $p_a=(P_L)_{aa}$. The flat band has no support on the central sites, and $p_a=1/2$ at every edge site. The latter follows from translation symmetry, interchange of the axes, and $\operatorname{Tr}P_L=M$. Let $f_a$ denote the flat-band projection of an edge-site basis vector, expressed in the real, translation-covariant, exponentially localized orthonormal flat-band basis of Section 3, and set $F_a=|f_a\rangle\langle f_a|$. In the two copies of the flat-band coordinates for the spin-up hole and the spin-down particle,
+\paperequation{10}{T_L^{(1)}(0)=\tfrac12 I-\sum_{a\ \mathrm{edge\ site}} F_a\otimes F_a .}
+
+Indeed, the two centered spin densities in this subspace are $p_a/2-F_a$ and $-p_a/2+F_a$, each acting on its own factor. Compressing the two spin densities separately and then multiplying gives exactly the compression of their product. Subtract the vacuum term $-p_a^2/4$ and use $\sum_aF_a=I$ to obtain (10). The zero-field matrices are real, so transposition for the hole introduces no extra phase.
+
+The positive operator subtracted in (10) is the product of the matrix with columns $f_a\otimes f_a$ and its adjoint. Only two columns remain at each total momentum $p$, and their $2\times2$ Gram matrix gives the nonzero spectrum. Its $\alpha,\beta$ entry is exactly $\sum_{z\in V_L}|(P_L)_{0\alpha,z\beta}|^2 e^{ip\cdot z}$, where $\alpha,\beta$ again denote the two types of edge sites. The finite-lattice projection is the periodization of the infinite-lattice kernel, so the Gram matrix tends to $C(p)$. More explicitly, with fiber columns $W_{p,L}(\eta,\alpha)=\sum_z e^{ip\cdot z} f_{z\alpha}(0) f_{z\alpha}(\eta)$, the positive operator on the fiber is $W_{p,L}W_{p,L}^\dagger$ and the Gram matrix is $W_{p,L}^\dagger W_{p,L}$. Exponential localization of $f_a$ gives strong convergence of these two columns as $p_L\to p$ after embedding by centered coordinates. Thus the nonscalar part of (10) converges in operator norm along every sequence tending to a fixed momentum.
+
+The largest eigenvalue $1/2$ of $C(0)$ is simple. The row sums equal $1/2$, and the off-diagonal entry is positive because the off-diagonal Bloch matrix element of the projection is not identically zero. Write $\epsilon_1(p)=1/2-\lambda_{\max} C(p)$. This function is smooth and even near the origin. To see the positivity of the quadratic form, observe that for a unit vector $w\in\mathbb C^2$,
+\paperequation{}{w^\dagger(\tfrac12 I-C(p))w
+   =\tfrac12\sum_{\alpha,\beta,z}|P_{0\alpha,z\beta}|^2
+                     |w_\alpha-e^{ip\cdot z}w_\beta|^2 .}
+
+The two diagonal entries $P_{\alpha\alpha}(k)$ are $Y/(X+Y)$ and $X/(X+Y)$, respectively, where $X=1+r^2+2r\cos k_1$ and $Y=1+r^2+2r\cos k_2$. With the other coordinate fixed, each entry is a strictly monotone function of the cosine of the chosen coordinate. Thus the first Fourier coefficients along both axes are nonzero, by the sign of the covariance of a strictly monotone function with its argument. Retaining only unit displacements between sites of the same type gives $\epsilon_1(p)\ge c_r\sum_i\sin^2(p_i/2)$. Hence $\mathsf D_0>0$.
+
+An \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%A6\%96\%E9\%98\%B6\%E8\%89\%B2\%E6\%95\%A3\%E4\%B8\%8E\%E5\%87\%A0\%E4\%BD\%95\%E7\%B3\%BB\%E6\%95\%B0.md}{independent calculation of the coefficient} also gives a closed form. Set $\kappa=2r/(1+r^2)$ and let $K_{\rm ell},E_{\rm ell}$ be the complete elliptic integrals of the first and second kinds, respectively, with modulus $\kappa$. The eigenvalues of $\mathsf D_0$ along $e_\pm=(1,\pm1)/\sqrt2$ are
+\paperequation{}{D_+=\frac{K_{\rm ell}-E_{\rm ell}}{4\pi},\qquad
+ D_-=\frac{K_{\rm ell}}{4\pi}
+       \left(1-\frac{(1-\kappa^2)K_{\rm ell}}{E_{\rm ell}}\right).}
+
+They satisfy $D_->D_+>0$. Dimerization preserves symmetry under interchange of the two axes and allows a nonzero $xy$ component.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2 The exact one-magnon dispersion}{4.2 The exact one-magnon dispersion}}
+
+Fix a small neighborhood of the origin. Let $T(p)=u T^{(1)}(p)+u^2 R(p)$ be the limiting dimensionless operator defined by (9). In this neighborhood the lowest eigenvalue of $T^{(1)}(p)$ is $\epsilon_1(p)$, separated from the rest of the spectrum by a uniform positive gap. The same holds on the finite lattice. For sufficiently small $u$, (8) shows that $T(p)/u$ and its finite-lattice counterparts each have a unique lowest branch, still separated by a gap with a uniform positive lower bound. Write $\epsilon(p)$ for the lowest eigenvalue of $T(p)$ and $\epsilon_L(p)$ for its finite-lattice counterpart.
+
+We explain why strong convergence suffices. Extend each finite-lattice operator $T_L(p)/u$ by $I/2$ on the orthogonal complement of the embedded space. There is a fixed gap between the isolated first-order eigenvalue and the rest of the spectrum, and $uR_L$ is uniformly small. Thus a common contour in the complex plane separates this eigenvalue from the rest of the spectrum. Along this contour the resolvents are uniformly bounded in norm and converge strongly by the resolvent identity. The corresponding spectral projections also converge strongly. Both the limiting and finite-lattice projections have rank one, so we can choose phases such that the normalized eigenvectors converge in norm. The energies converge as well. On the orthogonal complement, the reduced resolvents with this branch removed also converge strongly at real parameters separated by a uniform positive distance from the remaining spectra of the limiting fiber and all sufficiently large finite lattices. This holds in particular at zero. One may first replace the energy of this branch by a fixed distant constant and then take the inverse.
+
+At zero field, $\epsilon_L(0)=0$. To verify the momentum assignment, recall that the highest-weight state corresponds to the vacuum under the change to the band basis and the spectral flow. Physical translations act on the quasiparticle space by cell translations times the translation phase of the reference Slater determinant. This overall phase is common to all states. The operator $S^-$ preserves physical momentum. Thus the ground state obtained by lowering once lies precisely in the $p=0$ fiber in coordinates relative to the vacuum. Uniqueness at zero energy follows from Section 2, so $\epsilon_L(q)>0$ for all nonzero allowed wave vectors in the neighborhood.
+
+On the infinite-volume fiber at momentum $p$, the smooth operator $R(p)$ has uniformly bounded derivatives through second order. Differentiating the isolated spectral projection of $T(p)/u$ using the same contour and applying the resolvent identity gives
+\paperequation{}{\|\epsilon/u-\epsilon_1\|_{C^2}\le C_r u .}
+
+For example, one may apply the spectral projection to the lowest first-order eigenvector at $p=0$ and normalize. In a sufficiently small neighborhood, the denominator stays uniformly away from zero. The real structure gives $\epsilon(-p)=\epsilon(p)$, and we also have $\epsilon(0)=0$. Thus the Hessian of the exact one-magnon dispersion
+\paperequation{11}{\mathsf D_{\rm mag}(U):=t\nabla^2\epsilon(0)
+       =U\mathsf D_0+O_r(U^2/t)}
+
+\noindent is strictly positive definite, and $\epsilon(p)\ge c_r u |p|^2$ throughout the neighborhood. This proves (4). We may choose the radius of the small-momentum neighborhood and then the threshold $u_*$ to be positive numbers depending only on $r$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5 Uniform twists}{5 Uniform twists}}
+
+First consider $\mathsf I_L$ in (7). By the locality established in Section 3, the local contributions to $E_S^+$ from all cells are identical after taking the second derivative in a pair of field directions with wave vectors $-q,q$, since the two phases introduced by translation cancel. Thus $\mathsf I_L(q_L)$ converges to a continuous function $\mathsf I(q)$ for every $q_L\to q$. For a uniform field $A$, the third derivatives of $E_S^+(A)/M$ are uniformly bounded. A lattice gauge transformation on the torus also makes this function periodic with period $2\pi/L$ in each direction. Each second derivative has zero average over a period along one of the corresponding coordinate axes. The third-derivative bound therefore gives an absolute value of $O(1/L)$. Hence
+\paperequation{12}{\mathsf I(0)=0,\qquad \mathsf I_L(q_L)\longrightarrow0
+                    \quad\text{whenever }q_L\to0 .}
+
+Next consider the uniform-field derivatives of $E_{S-1}^+-E_S^+$. At each fixed finite size, the zero-field ground state has a simple minimum energy at $p=0$, and a uniform field preserves $p$. We therefore need only differentiate this one eigenvalue of $T_L(A;0)$. The inverse required for this calculation involves only the other branches of the same fiber. Even if the field interval over which the ground state remains in this fiber shrinks to zero as $L$ increases, the fiber still determines the Hessian at zero.
+
+On the infinite lattice a constant field is the gradient $\partial\chi$ of $\chi(z)=-A\cdot z$. To make the argument precise, first choose centered representatives on the finite torus and use this $\chi$. The resulting pure gauge differs from the constant field only at the distant seams. Reduce the bond phases at the seams modulo $2\pi$ to $(-\pi,\pi]$. Since the construction depends only on the exponentials of these phases, the kernels are unchanged and the fields are uniformly bounded. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/02.md}{equation (11) of the construction}~\cite{ref8} and the local limit of the kernels at fixed positions,
+\paperequation{}{T_\infty(A)_{(x',y'),(x,y)}
+  =e^{i A\cdot(x'+y'-x-y)}
+                 T_\infty(0)_{(x',y'),(x,y)} .}
+
+This argument avoids differentiating the rapidly varying gauge function at the seams. After taking the kernel limit, the decomposition in (9) gives
+\paperequation{13}{T(A;p)=e^{iA\cdot\alpha} T(0;p-2A)e^{-iA\cdot\alpha} ,}
+
+\noindent where the two phase factors act by multiplication in the relative coordinate $\alpha$. Hence the eigenvalue of this branch in the infinite-volume $p=0$ fiber is $\epsilon(-2A)$.
+
+By the directional derivative bounds of Section 3, the finite-lattice zero-field operators and their first two uniform-field derivatives each converge strongly under (9). The limits of the derivatives are indeed the derivatives of the infinite matrix. For example, use difference quotients with a uniform third-order remainder for matrix elements between finitely supported vectors and then extend by the uniform row and column sum bounds. Convergence of the eigenvectors and the same-fiber reduced resolvents from Section 4.2 gives termwise convergence in the second-order perturbation formula. Thus
+\paperequation{14}{\lim_L\mathsf B_L(0)=4t\nabla^2\epsilon(0)=4\mathsf D_{\rm mag}(U).}
+
+Substitution into (7) yields (3). The factor of 4 comes from the momentum shifts of the two endpoints, which have the same sign.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6 Nonzero wave vectors and transverse response}{6 Nonzero wave vectors and transverse response}}
+
+The derivation below covers both the thermodynamic limit followed by $q\to0$ and the simultaneous limit in which $q_L$ tends to zero along any sequence of small nonzero wave vectors as $L\to\infty$. See \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%A8\%AA\%E5\%90\%91\%E5\%93\%8D\%E5\%BA\%94\%E4\%B8\%8E\%E8\%A7\%84\%E8\%8C\%83\%E6\%81\%92\%E7\%AD\%89\%E5\%BC\%8F.md}{Transverse response and gauge identities} for the detailed matrix calculation.
+
+For each sufficiently small nonzero allowed wave vector $q$, let $v_0$ be the real normalized zero-energy eigenvector of $T_L$ at zero field. Let $v_q$ be the normalized lowest eigenvector of the $q$ fiber, regarded as a vector in the full space, and choose $v_{-q}=\bar v_q$. We use $\mathcal V_j(q)$ as defined just before (9). Define a column vector $w(q)$ by
+\paperequation{}{b_j(q)=\langle v_q,\mathcal V_j(q)v_0\rangle,\qquad
+ w_j(q)=\overline{b_j(q)} .}
+
+Apply the second-order perturbation formula to the right side of (8). The only possible intermediate momenta are $q,-q$. Set aside the contributions from the lowest branch at these two momenta. Write $\mathsf R_L(q)$ for the sum of the explicit second derivative and the resolvent terms from \textbf{all other branches} at these momenta, restoring the energy unit $t$. At $q=0$, omit the ground state directly and define $\mathsf R_L(0)=\mathsf B_L(0)$.
+
+By Section 4.2 the remaining spectrum has a uniform dimensionless lower bound $c_r u$. For every $q_L\to q$, equation (9) and strong convergence of the reduced resolvents imply that $\mathsf R_L(q_L)$ converges to a function $\mathsf R(q)$ continuous at the origin, with
+\paperequation{15}{\mathsf R(0)=4\mathsf D_{\rm mag}(U)>0 .}
+
+In particular, $\mathsf R_L(q)$ is positive definite for sufficiently small $q$ and sufficiently large $L$. Here $U>0$ is fixed, and the neighborhood of wave vectors may depend on $U$.
+
+The real structure gives $\mathcal V_j(-q)=-\overline{\mathcal V_j(q)}$, while Hermiticity gives $\mathcal V_j(-q)=\mathcal V_j(q)^\dagger$. Thus $b_j(-q)=-\overline{b_j(q)}$. The two contributions of the lowest branch at $q$ and $-q$ combine into \textbf{a single matrix of rank at most one}, giving
+\paperequation{16}{\mathsf B_L(q)=
+ \mathsf R_L(q)-\frac{2t}{\epsilon_L(q)}\,w(q)w(q)^\dagger .}
+
+For example, the two numerators in the $ij$ entry are $\bar b_i(q)b_j(q)$ and $\bar b_j(-q)b_i(-q)$, which are equal. The denominator can be very small, but the next step eliminates it exactly.
+
+Set $g_i(q)=1-e^{iq_i}$. Adding a pure gauge to a real bond field leaves either energy unchanged. The mixed second derivative therefore vanishes whenever either direction is a pure gauge. Complex polarization gives
+\paperequation{}{\mathsf B_L(q)g(q)=0 .}
+
+Let $D=\mathsf R_L(q)-\mathsf B_L(q)$. By (16), $D$ is positive semidefinite and has rank at most one. The gauge identity gives $Dg=\mathsf R_L g$ and $g^\dagger Dg=g^\dagger\mathsf R_L g>0$. The rank-one matrix identity $D=(Dg)(Dg)^\dagger/(g^\dagger Dg)$ now yields
+\paperequation{17}{\boxed{\quad
+ \mathsf B_L(q)=\mathsf R_L(q)-
+ \frac{\mathsf R_L(q)g(q)g(q)^\dagger\mathsf R_L(q)}
+        {g(q)^\dagger\mathsf R_L(q)g(q)} .
+ \quad}}
+
+This finite-volume identity avoids dividing one small quantity by an asymptotic approximation to a small gap.
+
+For a fixed small nonzero wave vector, first take the limit using (17), (12), and (7). Then let $q\to0$ with $g(q)/|q|\to-i n$. Equation (15) gives (5). The same proof applies to every sequence of nonzero $q_L\to0$ with direction tending to $n$, since both (12) and (15) allow such sequences. The determinant identity for two-dimensional positive definite matrices gives the transverse coefficient stated after (5). This proves the theorem.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7 Interpretation of the results}{7 Interpretation of the results}}
+
+\begin{itemize}
+\item The results apply to every fixed $0<r<1$. The upper bound on $U/t$ may depend on $r$, and the proof gives no practical numerical threshold. The cells decouple at $r=0$ and the one-particle bands touch at $r=1$. The proof covers neither endpoint.
+\item Equation (2) uses the complex Fourier convention for the static energy Hessian. For a real transverse cosine field of unit peak amplitude with $q\ne -q$, the second derivative per unit area is half the quadratic form of the corresponding complex Fourier kernel, since the spatial average of $\cos^2$ is $1/2$. Placing the phases on the intercell bonds fixes a unit-cell gauge. We use the same uniform twists, particle–hole transformation, and nonzero-wave-vector field profiles throughout.
+\item Fixing the particle numbers of both spins is part of the theorem. At half filling, allowing the candidate ground state to be reselected across sectors of different total particle number as the field changes would alter the variational problem. We make no claim that this problem has the same second derivative.
+\item The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/checks/full/README.md}{small-torus calculations with all bands retained} check the particle–hole transformation, the curvature interpolation, and the first-order expansion. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/checks/geometry/README.md}{geometric coefficient checks} compute finite-size coefficients independently from the real-space projection and in momentum space. These calculations play no role in taking the thermodynamic limit or establishing the uniform remainder in (8).
+\end{itemize}
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E9\%80\%89\%E9\%A2\%98.md}{Research question}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/02.md}{Proof retaining the higher bands}~\cite{ref8}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%A6\%96\%E9\%98\%B6\%E8\%89\%B2\%E6\%95\%A3\%E4\%B8\%8E\%E5\%87\%A0\%E4\%BD\%95\%E7\%B3\%BB\%E6\%95\%B0.md}{Weak-coupling coefficient}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{Previous results}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Shun-Qing Shen, Zhao-Ming Qiu, \emph{Exact demonstration of off-diagonal long-range order in the ground state of a Hubbard model}, \href{https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.71.4238}{doi:10.1103/PhysRevLett.71.4238} (1993).
+
+\bibitem{ref2}
+Yukimi Goto, Tohru Koma, Hironobu Yoshida, \emph{Superconductivity and Low Energy Excitations in an Attractive Hubbard Model}, \href{https://arxiv.org/pdf/2509.19780\#page=1}{arXiv:2509.19780} (2025).
+
+\bibitem{ref3}
+Aleksi Julku, Sebastiano Peotta, Tuomas Vanhala, Dong-Hee Kim, Päivi Törmä, \emph{Geometric origin of superfluidity in the Lieb lattice flat band}, \href{https://arxiv.org/pdf/1603.03237\#page=3}{arXiv:1603.03237} (2016).
+
+\bibitem{ref4}
+Jonah Herzog-Arbeitman, Eslam Khalaf, Zhaoyu Han, \emph{Exact Stiffness and Dynamical Responses from Fock-Space Fragmentation}, \href{https://arxiv.org/abs/2608.27446}{arXiv:2608.27446} (2026).
+
+\bibitem{ref5}
+Zhengzhi Wu, Ming-rui Li, Hong Yao, \emph{Exact pair density wave in topological moire flat bands and universal superfluid stiffness}, \href{https://arxiv.org/abs/2608.26245}{arXiv:2608.26245} (2026).
+
+\bibitem{ref6}
+Rufus Boyack, Pedro L. S. Lopes, \emph{Electromagnetic response of superconductors in the presence of multiple collective modes}, \href{https://arxiv.org/pdf/1909.10530v1\#page=5}{arXiv:1909.10530v1} (2019).
+
+\bibitem{ref7}
+Elliott H. Lieb, \emph{Two theorems on the Hubbard model}, \href{https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.62.1201}{doi:10.1103/PhysRevLett.62.1201} (1989).
+
+\bibitem{ref8}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/02.md}{\emph{A two-body effective operator that retains the higher bands}}, Mathematical Physics, manuscript 009-02 (2026).
+\end{thebibliography}
+\end{document}

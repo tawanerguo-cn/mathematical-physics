@@ -1,0 +1,242 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Linear energy growth above the maximal zero-mode filling in a fermionic three-body model}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/015-Three-body-compression/en/01.md}{Linear energy growth above the maximal zero-mode filling in a fermionic three-body model}}}{Linear energy growth above the maximal zero-mode filling in a fermionic three-body model}}
+\begin{abstract}
+For a fermionic three-body model on closed surfaces becoming locally flat on the magnetic length scale, we bound the energy cost of adding electrons above the maximal zero-energy particle number. As the magnetic field tends to one, the contact and projector models both satisfy $8\times10^{-12}k\le E_0\le(6+o(1))k$ uniformly in the excess particle number $k$ and the flat unitary twist. We retain the distant contact energy in the spectral gap estimate to construct an energy-lowering operation that removes only a bounded number of electrons at a time.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+What is the minimum energy cost of compressing an electron system beyond its ground-state filling near one half? A gap above zero alone guarantees only a constant lower bound on the total cost, regardless of the number of excess electrons. We prove that \textbf{starting with the first excess electron, the minimum total energy lies between two straight lines of strictly positive slope independent of the area.} The excess particles need not constitute a fixed fraction of the system.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Theorem}{1. Theorem}}
+
+We use the notation, geometric assumptions, and energy units of \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/en/01.md}{Section 1 of the three-body model on closed surfaces}~\cite{ref1}. Let $X$ be a connected closed surface of genus $g$, and let $L$ be the number of magnetic flux quanta. The single-electron lowest Landau level is $U=H^0(X,\mathcal L)$, with $D=\dim U$. The operator $H$ penalizes the cubic term of the holomorphic three-electron wave function at triple coincidence. The operator $\Pi$ sums, over all triples, the projections onto the corresponding penalized subspaces. We allow arbitrary flat unitary twists. Write
+\paperequation{}{E_B(N)=\min\operatorname{spec}(B|_{\wedge^N U}),\quad
+ N_*=\max\{N:E_H(N)=0\},\quad k=(N-N_*)_+ .}
+
+\textbf{Theorem 1.} Suppose that the magnetic field satisfies $b\to1$ and the surface becomes locally flat on the scale of the magnetic length. There is an absolute constant $\alpha>0$ such that, sufficiently far along any such sequence, the following bounds hold simultaneously for all twists and $0\le N\le D$,
+\paperequation{1}{\boxed{\alpha k\le E_B(N)\le(6+o(1))k,\qquad B=H,\Pi .}}
+
+The error in the upper bound tends to zero uniformly, and the coefficient $6$ is optimal for a bound valid up to full occupancy. Set $M=\lfloor (L-3(g-1))/2\rfloor$. Then
+\paperequation{2}{N_*=\begin{cases}
+ M-1,&g=0,\quad L\equiv3\pmod4,\\
+ M,&\text{otherwise}.
+ \end{cases}}
+
+For a slowly varying positive magnetic field bounded uniformly above and away from zero, with physical derivatives of every positive order tending to zero, both bounds for $\Pi$ remain unchanged. For $H$, multiply the lower bound by $\min_X(b)^5$ and the upper bound by $\int_X b^6d\mu/\int_X b\,d\mu$. Here $d\mu$ is the physical area element divided by $\pi$.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/015-Three-body-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%80\%E5\%A4\%A7\%E9\%9B\%B6\%E8\%83\%BD\%E7\%B2\%92\%E5\%AD\%90\%E6\%95\%B0\%E4\%B8\%8E\%E9\%80\%90\%E4\%BA\%BA\%E4\%B8\%8A\%E7\%95\%8C.md}{analysis of the maximal zero-energy particle number and the upper bound per excess particle} proves (2) and all the upper bounds. The proof of the lower bound uses only the definition of $N_*$. Equation (1) asserts no such lower bound on each successive energy difference and gives no exact slope in the limit of a vanishing excess fraction.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Corollary. A particle-number plateau}{Corollary. A particle-number plateau}}
+
+Suppose $b\to1$, and let $\eta$ be the chemical potential. If $0<\eta<\alpha$, the ground space of $B-\eta\mathcal N$ on the full fermionic Fock space with variable particle number is exactly the $N_*$-particle zero-mode space. The spectral gap above it is at least
+\paperequation{}{\min\{\eta,\ \alpha-\eta,\ c_0\},\qquad c_0=0.021973974496.}
+
+The three terms follow from the cases $N<N_*$, $N>N_*$, and $N=N_*$, respectively, using the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/en/01.md}{three-body spectral gap}~\cite{ref1} in the last case. For example, on a torus with even flux, the particle number is fixed at $L/2$ throughout the interval.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. Retaining the energy far from a contact}{2. Retaining the energy far from a contact}}
+
+We first treat the contact model with $b\to1$. Let $P$ be the orthogonal projection $L^2(X,\mathcal L)\to U$, set $d\nu=3d\mu$, and let $c(u)$ be the adjoint of left exterior multiplication by $u$. Let $u_j(z)$, $0\le j\le2$, be the representing vectors of the normalized holomorphic Taylor coefficient functionals. Write
+\paperequation{}{A_z=c(u_2(z))c(u_1(z))c(u_0(z)),\qquad
+ H=\int_X A_z^* A_z\,d\nu(z),\qquad
+ H_{\rm out}(x,R)=\int_{d(x,z)\ge R} A_z^*A_z\,d\nu(z).}
+
+Here $d$ is the surface distance. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{Lemmas 1–4 on local holomorphic kernels}, there are absolute constants $C,\beta>0$ such that
+\paperequation{3}{\|u_j(z)\|\le C,\qquad |u_j(z)(y)|_{\mathcal L}\le C e^{-\beta d(z,y)} .}
+
+Below, $C$ may change from line to line. For every fixed $\sigma>0$, the bound $\sup_z\int e^{-\sigma d(z,y)}d\mu(y)\le C_\sigma$ holds eventually. For any fixed $S\ge1$, sufficiently far along the sequence we also have $\mu(B(x,r))\le 2r^2$ for $r\le 4S$. These volume bounds are established in the same reference.
+
+Combining the \href{https://doi.org/10.5281/zenodo.25621111}{planar certificate of Seidel and Tang}~\cite{ref2} with the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/en/01.md}{estimate for the squared Hamiltonian on a surface}~\cite{ref1} and the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/015-Three-body-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BB\%8E\%E5\%8F\%8C\%E6\%A0\%87\%E8\%AE\%B0\%E5\%88\%B0\%E7\%9C\%9F\%E5\%AE\%9E\%E8\%B7\%9D\%E7\%A6\%BB.md}{conversion from two marked points to intrinsic distance} gives the following conclusion. Given $\epsilon>0$, we can fix $R\ge1$ such that
+\paperequation{4}{H^2\succeq(c_0-\epsilon)H+
+ \int_X A_x^* H_{\rm out}(x,R) A_x\,d\nu(x).}
+
+To turn (4) into an energy-lowering operation, it is essential to retain the coefficient one in front of the integral. An upper bound of only $(1+\epsilon)H^2-cH$ after particle removal would fail to ensure a decrease at high energies.
+
+\href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{Section 7 of OpenAI’s two-body proof on the sphere}~\cite{ref3} already proposed removing particles at a contact and then partially emptying nearby orbitals. We apply a two-dimensional logarithmic cutoff in position space and project back to the holomorphic space. This achieves the coefficient required in (4) on surfaces without rotational symmetry.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. A logarithmic cutoff}{3. A logarithmic cutoff}}
+
+\textbf{Lemma 2.} Fix $R\ge1$ and $\epsilon>0$. There is an integer $K$ independent of the size of the surface such that, sufficiently far along the sequence, each $x$ admits a completely positive trace-preserving map $\Phi_x$ that sends an $n$-particle state to a state supported in particle-number sectors from $\max(0,n-K)$ through $n$ and satisfies
+\paperequation{5}{\Phi_x^*(H)\preceq H_{\rm out}(x,R)+\epsilon I .}
+
+These maps are measurable in $x$.
+
+\textbf{Proof.} Fix $S\ge eR$ and let $\ell=\log(S/R)$. Write $r=d(x,z)$ and set
+\paperequation{}{h(z)=
+ \begin{cases}1,&r\le R,\\
+ \log(S/r)/\ell,&R<r<S,\\
+ 0,&r\ge S ,
+ \end{cases}
+ \qquad f=1-h^2,\qquad T=P f P\big|_U .}
+
+Then $0\preceq T\preceq I$. Map $u\in U$ isometrically to $(Tu,\sqrt{I-T^2}\,u)$ in $U\oplus U$. Take the exterior power in each particle-number sector and trace out the second copy to obtain a channel $\Phi_T$. Here we identify the Fock space of the direct sum with the tensor product of the two Fock spaces, placing the first copy first. Intertwining an annihilation operator on the first copy with the isometric embedding replaces its vector by $Tu$. Thus for
+\paperequation{}{A'_z=c(Tu_2(z))c(Tu_1(z))c(Tu_0(z))}
+
+\noindent we have the exact identity $\Phi_T^*(A_z^* A_z)=(A'_z)^*A'_z$. One can also obtain this identity by contracting decomposable exterior products term by term and then taking squared norms.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1. Projection error}{3.1. Projection error}}
+
+Write $D_z(y)=d(z,y)$ and define
+\paperequation{}{a(z)^2=\int_X e^{-\beta D_z(y)}|h(y)-h(z)|^2\,d\mu(y),\qquad
+ b_4(z)^2=\int_X e^{-\beta D_z(y)}|h(y)-h(z)|^4\,d\mu(y).}
+
+Combining (3) and $\|P\|\le1$ with the identity $h(y)^2-h(z)^2=2h(z)(h(y)-h(z))+(h(y)-h(z))^2$ gives
+\paperequation{}{\|(T-f(z))u_j(z)\|\le C(h(z)a(z)+b_4(z)).}
+
+Replacing the three factors one at a time and using $\|c(u)\|\le\|u\|$ gives
+\paperequation{}{A'_z=f(z)^3 A_z+E_z,\qquad
+ \|E_z\|\le C(h(z)a(z)+b_4(z)).}
+
+For $r\ge R$, we have $1-f^6\ge h^2$. Expand $\|A'_z\xi\|^2$ and absorb the cross term involving $h a$ into $h^2\|A_z\xi\|^2+C a^2\|\xi\|^2$. For the cross term involving $b_4$, use $\|A_z\|\le C$ directly. Also, $b_4$ is uniformly bounded. For $r<R$, we have $f=0$, leaving only the squared error. Together the two cases give
+\paperequation{6}{(A'_z)^* A'_z\preceq
+ \mathbf1_{\{r\ge R\}} A_z^*A_z+C(a(z)^2+b_4(z))I .}
+
+Using the operator norm directly for the $h a$ term as well would introduce the absolute value of a first derivative into the integral, precluding the estimate below.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2. Integrating the error}{3.2. Integrating the error}}
+
+Let $s=d(x,y)$ and $D'=D_z(y)$. Clamping the argument of the logarithm to the interval $[R,S]$ and using $|s-r|\le D'$ gives
+\paperequation{}{|h(y)-h(z)|\le\frac{D'}{\ell\max(R,\min(r,s))}
+ \le\frac{2D'(1+D')}{\ell(R+r)} .}
+
+The last step uses $R\ge1$. The exponential kernel has uniformly bounded moments of every fixed order, so
+\paperequation{}{a(z)^2+b_4(z)\le \frac{C}{\ell^2(R+r)^2}.}
+
+When $r>2S$, a nonzero difference also requires $D'\ge r/2$, so we may multiply the right-hand side by an additional factor $C e^{-\beta r/8}$. Divide the region $r\le2S$ into the inner disk $r\le R$ and successive annuli with doubling radii. By the volume bound given above, the integral over each region is at most $C/\ell^2$, and there are at most $C(1+\ell)$ regions. Use the exponential integral bound on the exterior. Thus
+\paperequation{7}{\int_X(a^2+b_4)d\nu\le C/\ell .}
+
+First fix $S$ so that the integrated error in (6) is at most $\epsilon/2$, then take the surface sufficiently large. From this point on, $S$ is independent of the surface.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.3. Bounding the number of particles removed in each operation}{3.3. Bounding the number of particles removed in each operation}}
+
+We already have $\operatorname{Tr}(I-T^2)\le 2\operatorname{Tr}(P h^2 P)\le C S^2$, which controls the mean loss. To bound the loss in each individual operation as well, set
+\paperequation{}{B_x=I-T,\qquad T_\delta=I-B_x\mathbf1_{[\delta,1]}(B_x),\qquad 0<\delta<1 .}
+
+Then $0\preceq T_\delta-T\preceq\delta I$, and the difference operator is $B_x$ times its spectral projection onto the small eigenvalues. Hence
+\paperequation{}{\|(T_\delta-T)u_j(z)\|
+ \le\min\{C\delta,\|B_x u_j(z)\|\}
+ \le\min\{C\delta,C e^{-\beta (r-S)_+/2}\}.}
+
+The second estimate uses $B_x=P h^2 P$, the support of $h$, and (3). Replacing the three factors as before bounds $\|\Phi_{T_\delta}^*(H)-\Phi_T^*(H)\|$ by an absolute constant times the integral of the right-hand side against $d\nu$. First choose a fixed large ball so that the exponential tail outside it is sufficiently small. Then choose $\delta$ small enough to control the interior, giving the required bound $\epsilon/2$.
+
+The point evaluation kernel is uniformly bounded on the diagonal, so
+\paperequation{}{\operatorname{rank}(I-T_\delta)\le\delta^{-1}\operatorname{Tr}B_x
+ =\delta^{-1}\int_X h^2(z)\|u_0(z)\|^2d\mu(z)
+ \le C S^2/\delta .}
+
+Take $K$ to be the ceiling of the right-hand side. Only these modes can be occupied in the second copy, so Fermi statistics bound the loss in each operation. The map $\Phi_x=\Phi_{T_\delta}$ is measurable because $B_x$ depends continuously on the center, the spectral cutoff is a Borel function, and constructing the channel requires no choice of eigenbasis. This proves the lemma. $\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. From energy reduction to a linear lower bound}{4. From energy reduction to a linear lower bound}}
+
+Take $\epsilon=c_0/4$, then fix $R$ in (4) and $K$ in Lemma 2, in that order. Define a completely positive map on the full Fock space by
+\paperequation{}{\mathscr J(\rho)=\int_X\Phi_x(A_x\rho A_x^*)\,d\nu(x).}
+
+Equations (4) and (5) give
+\paperequation{8}{\mathscr J^*(I)=H,\qquad
+ \mathscr J^*(H)\preceq H^2-\lambda H,\qquad \lambda=c_0/2 .}
+
+Each operation removes at least three and at most $K+3$ particles.
+
+Set $\alpha_H=\lambda/(K+3)$. We prove $E_H(N)\ge\alpha_H(N-N_*)_+$ by induction on $N$. For $N\le N_*$ the claim follows from positivity. For $N>N_*$, take a normalized $N$-particle ground state $\psi$ with energy $E>0$. Then
+\paperequation{}{\rho'=\mathscr J(|\psi\rangle\langle\psi|)/E,\qquad
+ \operatorname{Tr}\rho'=1,\qquad
+ \operatorname{Tr}(\rho'H)\le E-\lambda .}
+
+On the other hand, $\rho'$ is supported only in sectors with fewer particles. Applying the induction hypothesis in each sector gives
+\paperequation{}{E-\lambda\ge\operatorname{Tr}(\rho'H)
+ \ge\alpha_H\operatorname{Tr}(\rho'(\mathcal N-N_*)_+)
+ \ge\alpha_H(N-3-K-N_*).}
+
+This completes the induction. Since $H\preceq(1+o(1))\Pi$, we may take $\alpha=\alpha_H/2$ for both models. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/en/01.md}{isometry for slowly varying fields}~\cite{ref1} preserves $\Pi$ and the zero-mode space, while comparison of the contact forms yields the factor $\min_X(b)^5$. This proves Theorem 1. $\square$
+
+The logarithmic cutoff proves the existence of a lower bound, but $K$ may be extremely large. A separate \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/015-Three-body-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%88\%86\%E9\%83\%A8\%E7\%A7\%AF\%E5\%88\%86\%E7\%9A\%84\%E6\%98\%BE\%E5\%BC\%8F\%E4\%B8\%8B\%E7\%95\%8C.md}{proof by integration by parts using the contact density} gives $\alpha=8\times10^{-12}$ for both models without quantifying how large the surface must be. The spectral gap constant $c_0$ cannot be used directly as the cost per excess particle.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Evolution toward the zero-mode space}{5. Evolution toward the zero-mode space}}
+
+The same construction gives a dynamics for $H$ when $b\to1$. On each surface sufficiently far along the sequence, solve
+\paperequation{}{\dot\rho_t=\mathscr J(\rho_t)-\tfrac12\{H,\rho_t\}.}
+
+By (8), this is a trace-preserving Lindblad evolution. For any initial state, write $h(t)=\operatorname{Tr}(\rho_t H)$. Equation (8) and the bounds on the loss in each operation give
+\paperequation{}{h(t)\le e^{-\lambda t}h(0),\qquad
+ 3h(t)\le-\frac{d}{dt}\operatorname{Tr}(\rho_t\mathcal N)\le (K+3)h(t).}
+
+For the second inequality, first compute in each particle-number sector. Covariance of the channel under the phase rotations generated by particle number then ensures that coherences between distinct sectors make no contribution. The total mean loss is at most $h(0)/\alpha_H$.
+
+Let $P_0$ project onto the full zero-mode space. Then $\operatorname{Tr}((I-P_0)\rho_t)\le h(t)/c_0$, and the derivative of $P_0\rho_t P_0$ is $P_0\mathscr J(\rho_t)P_0\succeq0$. The trace of this derivative is integrable in time. Positivity and Cauchy–Schwarz bound the trace norm of each off-diagonal block by $\sqrt{h(t)/c_0}$. Thus $\rho_t$ converges in trace norm to a zero-energy state. This evolution allows the particle number to decrease and does not establish that a prescribed topological state can be prepared while maintaining half filling.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/015-Three-body-compression/\%E9\%80\%89\%E9\%A2\%98.md}{Motivation}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/015-Three-body-compression/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{Previous work and its scope}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/en/01.md}{The three-body gap theorem used here}~\cite{ref1}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/en/01.md}{\emph{A positive spectral gap for a fermionic three-body Hamiltonian on closed surfaces}}, Mathematical Physics, manuscript 010-01 (2026).
+
+\bibitem{ref2}
+Alexander Seidel, Xiang Tang, \emph{The fermionic Moore–Read spectral gap}, \href{https://doi.org/10.5281/zenodo.25621111}{doi:10.5281/zenodo.25621111} (2026).
+
+\bibitem{ref3}
+OpenAI, \href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{\emph{Uniform Stability of the Spherical Laughlin Gap}} (2026).
+\end{thebibliography}
+\end{document}

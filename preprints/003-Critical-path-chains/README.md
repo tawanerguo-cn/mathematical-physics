@@ -1,49 +1,34 @@
-# 临界 Fredkin 和 Motzkin 自旋链
+# Low-energy states of critical Fredkin and Motzkin chains
 
-[数学物理](../../README.md) › [专题 003](../../CONTENTS.md#family-003) · 自旋链与纠缠 · 2 篇主文
+[Mathematical Physics](../../README.md) · [Family 003](../../CONTENTS.md#family-003) · [中文](README.zh-CN.md)
 
-1. [开链能隙的三次幂上界与低能态计数](三次幂上界.md)
-2. [周期链上两个未配对步的动量与能量](周期链的两个未配对步.md)
+Near criticality, local moves rarely change the distribution of long arcs. Trial states built from arc lengths and averaged over several scales yield an upper bound $`C/(N^3\log N)`$ on the gaps of both open chains. The bound holds uniformly for $`|\log t|=O(N^{-3/2})`$ and extends to hard boundary constraints. The exact dynamical exponent remains open.
 
----
+## Manuscripts
 
-**结果。** 在 $t=1$，固定颜色数 $s\ge1$，对单位端点罚的开链以及硬边界压缩，第一正能量满足
-$$
- \boxed{\Delta_N\le \frac{C_s}{N^3\log N}.}
-$$
-$N$ 为总格点数，Fredkin 取偶数。这个结论还对 $|\log t|\le B N^{-3/2}$ 一致成立，常数可依赖固定的 $B,s$。[Movassagh 与 Shor，补充材料第四节第 6 条](https://arxiv.org/pdf/1408.1657v3#page=42) 提出的带边界 Motzkin 链三次幂上界由此得到，并多出一个对数因子。若用 $N^{-z+o(1)}$ 表示能隙，只能推出 $z\ge3$，尚未确定精确动力学指数。
+- 003.01  **[An inverse-cubic upper bound on the spectral gap of critical Fredkin and Motzkin chains](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](三次幂上界.pdf)
 
-## 为什么用弧长
+  We prove an upper bound of order $`N^{-3}`$ on the first positive energy of open Fredkin and Motzkin chains with any fixed number of colors, uniformly for $`|\log t|\le A_0N^{-3/2}`$ with fixed $`A_0`$. The trial states use ratios of sums of squared arc spans on balanced blocks. For two or more colors, the bound also holds at zero magnetization in each color. Counting sectors of unmatched steps gives at least $`\exp(c\sqrt N)`$ positive eigenvalues at or below $`C N^{-5/2}`$, counted with multiplicity.
 
-只追踪一个未配对自旋的位置时，它每次跨过一个平步或一对括号都会动。变分试探函数如果直接随位置改变，就会为大量无关紧要的局域变化付出能量。在这里，我们分别记录每一段平衡路径中长弧的分布。用其中一段所占比例区分低能态，短距离的搬动对这个比例影响很小。
+- 003.02  **[Low-energy states with two distinguishable unmatched steps on a periodic chain](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](周期链的两个未配对步.pdf)
 
-第一份证明用弧长的平方和。第二份证明用不同长度的内弧来估计外弧的跨度。长度区间彼此分离，所以一条局域边最多改变其中一个估计值。将约 $\log N$ 个试探函数平均，态的范数有统一下界，能量再减少一个 $\log N$ 因子。
+  We construct low-energy states on critical periodic Fredkin and Motzkin chains in the sector with two more down-steps than up-steps. Site parity distinguishes the two unmatched steps in the Fredkin chain, while distinct colors distinguish them in the multicolor Motzkin chain. An antisymmetric trial function of the two intervening balanced blocks yields a positive-energy eigenstate with energy at most $`C/(N^3\log N)`$ at momentum $`\pi`$ for Fredkin and zero for Motzkin.
 
-## 结论分开的原因
+## Supporting material
 
-| 空间 | 已得上界 |
-|---|---|
-| 单色或多色带边界链全空间 | $C_s/(N^3\log N)$ |
-| $s\ge2$，逐色零磁化，乃至只留正确配色的平衡词 | $C_s/(N^3\log N)$ |
-| 无色形状的平衡空间，含单色 Dyck 或 Motzkin 路径 | $C_s/(N^{5/2}\log N)$ |
-| $r$ 个同向未配对步，每个给定颜色序列，$1\le r\le R\sqrt N$ | $C_{s,R}r/(N^3\log N)$，Fredkin 需 $r$ 为偶数 |
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-最后一行保证多色链有至少 $\exp(c_s\sqrt N)$ 个正能级按重数计低于 $C_s/(N^{5/2}\log N)$。周期链另有[两个可区分的未配对步的推论](周期链的两个未配对步.md)。这个推论不涉及周期零磁化扇区最小非零动量的精确能隙。
+[Supplementary derivations](复核/) · [Computational checks and data](checks/)
 
-## 证明和复算入口
+## Compilation and citation
 
-1. [选题](选题.md) 与[三次幂上界](三次幂上界.md)给出不依赖后续增强的完整论证，同时证明长度分布和小形变的估计。
-2. [对数改进](复核/进一步幂次.md)给出更强的结果。前五节可独立阅读。增长的未配对步数情形另用前一份证明的长度引理。
-3. [独立矩估计](复核/矩估计.md)给出单段弧统计量的尾界。[逐项枚举和全彩矩阵](checks/local_moves/README.md)核验第一份试探态，包括重合的三格投影。有限计算不承担渐近证明。
-4. [原文与查新](查新.md)区分开链、周期链、不同磁化与试探空间，并说明弧长二次函数已有先例。2026 年 12 月 29 日所查公开资料中未见相同的带边界三次幂或对数加强证明。现有核查为内部推导和交叉审查。
-
-## 引用
-
-引用具体结论时，请注明篇名和所用版本的提交号。
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026003,
-  title = {临界 Fredkin 与 Motzkin 链的低能态},
+  title = {Low-energy states of critical Fredkin and Motzkin chains},
   year = {2026},
   howpublished = {Mathematical Physics, 003},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/003-Critical-path-chains}

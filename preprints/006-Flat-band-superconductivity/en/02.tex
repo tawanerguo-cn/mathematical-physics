@@ -1,0 +1,366 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={The many-body gap and ground-state energy at finite twist in projected attractive Hubbard models}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/02.md}{The many-body gap and ground-state energy at finite twist in projected attractive Hubbard models}}}{The many-body gap and ground-state energy at finite twist in projected attractive Hubbard models}}
+\begin{abstract}
+For two projected attractive Hubbard models on a square torus, we prove uniqueness of the zero-flux ground state and a many-body gap of order $gL^{-2}$ at each nontrivial even particle number. Comparing hopping operators along paths with different winding numbers gives two-sided bounds on the ground-state energy of the sum of squared density differences. At every electronic twist $\theta$, this energy is comparable to $g\nu(1-\nu)\operatorname{dist}(\theta,\pi\mathbb Z)^2$, uniformly in filling and system size above the model-dependent threshold. We identify the limitation of this result for the directly projected four-fermion interaction at odd side length.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Physical results}{1. Physical results}}
+
+Consider \href{https://arxiv.org/pdf/2506.18969\#page=10}{models I and II of Gao, Han, and Khalaf, Appendix B, Eqs. (B1)–(B3)}~\cite{ref1}. The first is the lower-band projection of a topological flat-band model on the checkerboard lattice. The second has a flat band with tunable quantum geometry, for which we initially take $\xi=1$. In both models we retain only the lower band, set its single-particle energy to a constant, and subtract that constant. On an $L\times L$ torus, the lower band has dimension $M=L^2$ for each spin. Impose an electronic twist $\theta$ in the first direction, so that electrons of either spin acquire the phase $e^{i\theta}$ upon winding once around the torus. Let
+\paperequation{1}{H(\theta)=\frac{g}{2}\sum_x
+   \bigl(\bar n_{x\uparrow}(\theta)-\bar n_{x\downarrow}(\theta)\bigr)^2,
+ \qquad g=|U|>0.}
+
+We form the number operator $\bar n$ by first projecting the single-particle orbital. The index $x$ specifies the unit cell and the orbital within it. The electronic twist is $\theta$, and the pair twist is $2\theta$.
+
+\textbf{Theorem 1.} For all sufficiently large $L$ and any $1\le k\le M-1$, take $k$ particles of each spin and write $\nu=k/M$. At zero flux there is a unique zero-energy ground state, and the gap in the full space at these particle numbers satisfies
+\paperequation{2}{\boxed{c\,g L^{-2}\le\Delta_k(0)\le C\,g L^{-2}.}}
+
+Here $\Delta_k(0)$ denotes the minimum energy on the orthogonal complement of the zero mode. At the same particle numbers, the many-body ground-state energy $E_k(\theta)$ satisfies, for \textbf{every} $\theta\in\mathbb R$,
+\paperequation{3}{\boxed{c\,g\,\nu(1-\nu)\,d(\theta)^2
+ \le E_k(\theta)\le C\,g\,\nu(1-\nu)\,d(\theta)^2,\qquad
+ d(\theta)=\operatorname{dist}(\theta,\pi\mathbb Z).}}
+
+The constants depend only on the model and are independent of the twist, particle numbers, system size, and $g$. Equations (2) and (3) also hold when only the total particle number $2k$ is fixed and the spin populations may vary.
+
+Equation (2) rules out a many-body gap of smaller asymptotic order than the energy of a single collective mode. It leaves open the exact coefficient of the lowest excitation energy and the subspace in which it occurs. By (3), the zero-energy points of (1) occur exactly at integer multiples of half an electronic flux quantum. This makes no claim of $\pi$-periodicity for the entire finite-size spectrum. At fixed filling strictly between zero and one, a fixed angular displacement from these points costs a nonvanishing energy as the area grows, even after full reoptimization of the many-body state at finite twist.
+
+Exact results for the second derivative at zero twist are available from \href{https://arxiv.org/abs/2608.27446}{Herzog-Arbeitman, Khalaf, and Han}~\cite{ref2} and \href{https://arxiv.org/abs/2608.26245}{Wu, Li, and Yao}~\cite{ref3}. We treat the full Hilbert space and finite twist angles. The proof neither expands the many-body ground state at small angles nor assumes that a paired trial state is a ground state at every angle.
+
+\textbf{System sizes and two limitations.} The conclusions hold for all $L\ge2$ in model I and, in model II at $\xi=1$, for all $L\ge3$. See \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%BB\%95\%E7\%8E\%AF\%E6\%AF\%94\%E8\%BE\%83.md}{Section 6 of the winding-path comparison} for the proof at the remaining finite sizes. Connectivity of each finite graph there also guarantees uniqueness of the zero mode at zero twist, and the finitely many positive gaps can be absorbed into the constants in (2). For any other fixed $\xi\ne0$ in model II, we obtain the result for sufficiently large systems. The size threshold cannot simply be omitted. In model II at $L=2$, the only allowed zero-field values of $k_x$ are $0,\pi$, so $\cos(k_x+\theta/2)=\cos(k_x-\theta/2)$, making the paired state a zero mode for every $\theta$. The other limitation concerns the definition of the Hamiltonian. In model I at odd $L$ and nonzero twist, the difference between (1) and the directly projected attractive four-fermion term need not be a constant. See Section 9.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. A matrix representation of the density difference between spins}{2. A matrix representation of the density difference between spins}}
+
+The proof uses matrix elements of the band projector and requires no globally smooth choice of Bloch eigenvectors, which topology may preclude. Let $P(k)$ denote the zero-field spin-up lower-band projector and set
+\paperequation{}{p(n)=\int_{\mathbb T^2} e^{i k\cdot n}P(k)\frac{d^2k}{(2\pi)^2}.}
+
+Write $x=(r,\alpha),y=(s,\beta)$, where $r,s$ are unit-cell coordinates in the standard fundamental domain. Concentrate the twist at the seam of the torus, so that the momentum in the first direction is $(2\pi j+\theta)/L$. Discrete Fourier summation gives
+\paperequation{4}{(P_\theta)_{xy}=\sum_{n\in\mathbb Z^2}e^{-in_1\theta}
+                 p_{\alpha\beta}(r-s+Ln).}
+
+At the same electronic twist, the spin-down single-particle projector is $\overline{P_{-\theta}}$. This follows because time reversal takes $k$ to $-k$ at zero field. The signs $\pm\theta$ on the two sides thus represent electronic flux in the same direction for both spins.
+
+Let $\mathcal K_\pm=\operatorname{ran}P_{\pm\theta}$, $f_x^\pm=P_{\pm\theta}|x\rangle$, $p_x^\pm=\|f_x^\pm\|^2$, and $u_x^\pm=f_x^\pm/\sqrt{p_x^\pm}$. The orbitals are generally nonorthogonal but satisfy
+\paperequation{5}{\sum_x |f_x^\pm\rangle\langle f_x^\pm|=I_{\mathcal K_\pm},
+ \qquad \langle f_x^\pm,f_y^\pm\rangle=(P_{\pm\theta})_{xy}.}
+
+On $\bigwedge^k\mathcal K_+\otimes\bigwedge^k\overline{\mathcal K_-}$, write $\mathrm d\Gamma(A)=\sum_{ij} A_{ij}a_i^\dagger a_j$ and define
+\paperequation{}{R(A,B)=\mathrm d\Gamma_\uparrow(A)-\mathrm d\Gamma_\downarrow(B^{\mathsf T}).}
+
+The transpose takes operators on $\mathcal K_-$ to operators on the conjugate space. In particular, $(|v\rangle\langle w|)^{\mathsf T}=|\bar w\rangle\langle\bar v|$. Since transposition reverses the order of multiplication,
+\paperequation{6}{[R(A,B),R(C,D)]=R([A,C],[B,D]),\qquad
+ \|R(A,B)\|\le\|A\|_1+\|B\|_1.}
+
+The last bound uses the trace norm. In a singular value decomposition, the second quantization of each normalized rank-one term is a product of a creation and an annihilation operator and has norm at most 1. \textbf{The bound does not grow with particle number.} The comparisons below rely on this fact.
+
+Fix any unit vector $\psi$ and write $F_x^\pm=|f_x^\pm\rangle\langle f_x^\pm|$ and
+\paperequation{7}{b_x=\|R(F_x^+,F_x^-)\psi\|,\qquad
+ \mathcal D=\sum_x b_x^2=2\langle\psi,H(\theta)\psi\rangle/g .}
+
+Our aim is to use these local quantities to control hopping between any two orbitals.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Single-particle assumptions and phases along paths}{3. Single-particle assumptions and phases along paths}}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/01.md}{analysis of the projectors and overlap graphs}~\cite{ref4} verifies the following two assumptions explicitly.
+
+\begin{enumerate}[start=1]
+\item On the infinite lattice, $\|p(n)\|\le C e^{-\mu|n|}$, and each orbital has diagonal entry $p_{\alpha\alpha}(0)>0$. Thus $p_x^\pm$ have a uniform positive lower bound.
+\item On the infinite lattice, connect two orbitals by an edge whenever $p_{\alpha\beta}(r-s)\ne0$. One can select finitely many translation classes of edges that yield a connected graph. It is then possible to switch orbital types within one cell and to translate by one unit in either coordinate direction in a bounded number of steps. The magnitudes of the normalized overlaps along all selected edges have a uniform positive lower bound, which persists at every twist for large $L$.
+\end{enumerate}
+
+We now explain how to remove local phases along a path on the torus using the sites it actually visits. Starting at $x$, lift each successive point on the path to the infinite lattice. Write the lift of point $i$ as $\tilde r_i=r_i+L\ell_i$, with $\ell_x=0$. The same physical point may have different lifts at different visits. Along the path use the two families of unit vectors
+\paperequation{8}{v_i^+=u_i^+,\qquad v_i^-=e^{2i\theta\ell_{i,1}}u_i^- .}
+
+These phase choices leave all individual orbital projectors unchanged.
+
+Suppose a pair of lifted points satisfies
+\paperequation{9}{\min_{n\in\mathbb Z^2\setminus\{0\}}
+   |\tilde r_i-\tilde r_j+Ln| \ \ge\ \delta L,
+ \qquad |\tilde r_i-\tilde r_j|\le 3L,}
+
+\noindent for fixed $\delta>0$. In (4), the phases of the two terms with $n=\ell_i-\ell_j$ agree exactly after (8). The exponential tail and the inequality $|\sin(m\theta)|\le |m|\,|\sin\theta|$ control the difference of the remaining terms. The same estimate holds for the difference of the diagonal normalization factors. More explicitly, replacing the summation variable in (4) by $\ell_i-\ell_j+n$ bounds the unnormalized difference by
+\paperequation{}{2|\sin\theta|\sum_{n\ne0}|n_1|\,
+    |p_{\alpha_i\alpha_j}(\tilde r_i-\tilde r_j+Ln)|.}
+
+Hence
+\paperequation{10}{|\langle v_i^+,v_j^+\rangle-\langle v_i^-,v_j^-\rangle|
+       +|p_i^+-p_i^-|\le C e^{-cL}|\sin\theta|=:\varepsilon_L .}
+
+Retaining the factor $|\sin\theta|$ is essential. An exponentially small error independent of the angle would not yield a lower bound down to arbitrarily small angular distances from $\theta=0,\pi$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Moving one endpoint of a hopping operator along a path}{4. Moving one endpoint of a hopping operator along a path}}
+
+Write $E_{ij}^\pm=|v_i^\pm\rangle\langle v_j^\pm|$ and $B_{ij}=R(E_{ij}^+,E_{ij}^-)$. Let $\gamma$ be a path using only the finitely many edge types selected in Section 3. Require (9) for each pair of adjacent points and for each pair consisting of the starting point $x$ and any point visited. We will prove
+\paperequation{11}{\boxed{\|B_{xy}\psi\|\le C\sum_{i\in\gamma}(b_i+\varepsilon_L).}}
+
+The path determines the phase at the endpoint $y$. The sum counts each visit separately.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1. Adjacent endpoints}{4.1. Adjacent endpoints}}
+
+Equations (7) and (10) give $\|B_{ii}\psi\|\le C(b_i+\varepsilon_L)$. Consider a selected edge $ij$. For either family of vectors, suppress the superscript $\pm$ and put $P_i=E_{ii}$ and $z=\langle v_i,v_j\rangle$. Direct multiplication gives
+\paperequation{12}{\begin{aligned}
+ [P_i,P_j]&=z E_{ij}-\bar z E_{ji},\\
+ [P_i,[P_i,P_j]]&=zE_{ij}+\bar zE_{ji}-2|z|^2P_i .
+ \end{aligned}}
+
+By (6), the commutators for the two families combine under the matrix representation to give exactly the corresponding commutators of $B_{ii}, B_{jj}$. Since $\|B_{ii}\|\le2$, both the single and the double commutator applied to $\psi$ have norm at most $C(b_i+b_j+\varepsilon_L)$. The two values of $z$ differ by only $O(\varepsilon_L)$. By the trace norm bound in (6), replacing both by $z_+$ introduces an error of the same order. Taking the sum and difference of the two identities and using $|z_+|\ge c$ gives
+\paperequation{13}{\|B_{ij}\psi\|+\|B_{ji}\psi\|
+     \le C(b_i+b_j+\varepsilon_L).}
+
+Consequently, consider two matrices formed from the four operators $E_{ab}^\pm$ with $a,b\in\{i,j\}$ in their respective families, using bounded coefficients. If corresponding coefficients differ by $O(\varepsilon_L)$, the associated operator $R$ applied to $\psi$ satisfies the same bound.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2. A single step does not amplify previous errors}{4.2. A single step does not amplify previous errors}}
+
+For an edge $ij$, set $\alpha_\pm=\overline{z_\pm}/|z_\pm|$ and
+\paperequation{}{w_\pm=\frac{v_i^\pm+\alpha_\pm v_j^\pm}{\sqrt{2+2|z_\pm|}},
+ \qquad S_\pm=I-2|w_\pm\rangle\langle w_\pm|.}
+
+These are unitary reflections satisfying $S_\pm v_i^\pm=-\alpha_\pm v_j^\pm$. Define
+\paperequation{}{\mathcal U=\exp\bigl(i\pi R([w_+],[w_-])\bigr),\qquad
+ [w]=|w\rangle\langle w|.}
+
+Since $|z_\pm|\ge c$, the corresponding coefficients in the expansions of $[w_\pm]$ in the four rank-one operators above differ by $O(\varepsilon_L)$. The spectral theorem and (13) give
+\paperequation{}{\|(\mathcal U^{\pm1}-I)\psi\|
+   \le\pi\|R([w_+],[w_-])\psi\|
+   \le C(b_i+b_j+\varepsilon_L).}
+
+By (6), or directly by second quantization,
+\paperequation{}{\mathcal U B_{xi}\mathcal U^\dagger
+   =R(S_+E_{xi}^+S_+,S_-E_{xi}^-S_-).}
+
+The first matrix on the right is $-\bar\alpha_+ E_{xj}^++2\bar\alpha_+\langle w_+,v_x^+\rangle|w_+\rangle\langle v_j^+|$, and the second has the same decomposition. The second summand involves only the endpoints $i,j$. Since (10) also applies to the pairs formed by $x$ with $i,j$, the corresponding expansion coefficients of these summands on the two sides differ by $O(\varepsilon_L)$. We can therefore use (13) to subtract the second summand and then use $|\alpha_+-\alpha_-|\le C\varepsilon_L$ to obtain
+\paperequation{}{\begin{aligned}
+ \|B_{xj}\psi\|&\le\|\mathcal U B_{xi}\mathcal U^\dagger\psi\|
+                  +C(b_i+b_j+\varepsilon_L)\\
+ &\le \|B_{xi}\psi\|+C'(b_i+b_j+\varepsilon_L).
+ \end{aligned}}
+
+The last line uses only unitarity and $\|B_{xi}\|\le2$. The coefficient of the previous error is exactly 1. Iterating from $i=x$ gives (11). Repeated use of commutator norm bounds alone could introduce an extra constant factor at each step, precluding (2) and (3) after $O(L)$ steps.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Summing over all paths}{5. Summing over all paths}}
+
+For each ordered pair $x,y$, first choose a representative $d=(d_1,d_2)$ of the displacement with $|d_i|\le L/2$, breaking ties consistently to the same side. Follow a vertical segment and then a horizontal one, with displacements $d_2,d_1$, respectively. Implement each unit translation and the orbital changes at the endpoints using the fixed short paths from Section 3. The resulting path stays within a neighborhood of constant width around the two segments, has length at most $CL$, and remains at distance at least $L/2-O(1)$ from every nontrivial periodic image of the starting point. It therefore satisfies (9).
+
+Now set
+\paperequation{}{\mathcal F=\{(x,y): |d_2|\ge L/32\}.}
+
+For each of these pairs, choose a second path by changing only the horizontal displacement to $d_1+L$. The entire horizontal segment stays at vertical distance at least $L/32-O(1)$ from all periodic images of the starting point. Thus the second path also satisfies (9), and we may take $\delta=1/64$ uniformly. The paths reach the same physical point, with the first coordinates of their lifted endpoints differing by $L$.
+
+Let $B_{xy}^{(j)}$ denote the endpoint operator defined along path $j$, where $j=0,1$. Let $\mathcal F_0$ consist of all ordered pairs and put $\mathcal F_1=\mathcal F$. Squaring (11) and summing gives
+\paperequation{14}{\sum_{(x,y)\in\mathcal F_j}\|B_{xy}^{(j)}\psi\|^2
+ \le C M L^2 \mathcal D + C M^2 L^2\varepsilon_L^2 .}
+
+Indeed, Cauchy–Schwarz first supplies a path-length factor $CL$. For fixed endpoint orbital types and displacement, the paths from all starting cells are translates of one another. Thus the total number of visits to any physical point is at most the number of points on a single path of that type, bounded by $CL$ even when visits are repeated. There are $M$ displacements and a fixed number of orbital types, so the coefficient of each $b_i^2$ is at most $CML^2$. The constant error is counted over at most $CM^2$ pairs. This proves (14).
+
+So far we have assumed no symmetry of $\psi$ and selected no low-energy subspace. We next use all pairs at zero twist and the two paths at finite twist.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. A lower bound on the full space at zero field}{6. A lower bound on the full space at zero field}}
+
+Now $\mathcal K_+=\mathcal K_-=\mathcal K$, the two families of projected orbitals coincide, and $\varepsilon_L=0$. Choose any orthonormal basis of $\mathcal K$. Let $a_i,c_i$ be the annihilation operators for this spin-up basis and the conjugate spin-down basis, respectively. Set
+\paperequation{}{T_{ij}=a_i^\dagger a_j-c_j^\dagger c_i,\qquad
+ \mathcal C=\sum_{i,j=1}^M T_{ij}^\dagger T_{ij}.}
+
+By (5), the operators $|f_x\rangle\langle f_y|$ form a Parseval frame for the matrix space. Replacing the unit vectors on the left of (14) by the corresponding vectors $f$ can only decrease the left-hand side. Expanding in the orthonormal basis and using (5) twice gives
+\paperequation{15}{\langle\psi,\mathcal C\psi\rangle=
+ \sum_{x,y}\|R(|f_x\rangle\langle f_y|,|f_x\rangle\langle f_y|)\psi\|^2
+ \le CML^2\mathcal D.}
+
+\textbf{Evaluating the sum of squares.} Let $\eta^+=\sum_i a_i^\dagger c_i^\dagger$, $\eta^-=(\eta^+)^\dagger$, and $\eta^z=(N_\uparrow+N_\downarrow-M)/2$. These three operators satisfy the spin commutation relations. Direct expansion using the anticommutation relations gives
+\paperequation{16}{\mathcal C=N_\uparrow(M+1-N_\uparrow)+N_\downarrow(M+1-N_\downarrow)
+                     -2\eta^+\eta^- .}
+
+For example, the same-spin sum of squares is $\sum_{ij}a_j^\dagger a_i a_i^\dagger a_j=N_\uparrow(M+1-N_\uparrow)$. Each cross term summed over the indices gives $\eta^+\eta^-$. In the $(k,k)$ sector, $\eta^z=k-M/2$. Writing the total pseudospin quantum number as $j=M/2-r$ and substituting into $\eta^+\eta^-=j(j+1)-\eta^z(\eta^z-1)$ gives
+\paperequation{17}{\mathcal C=2r(M+1-r),\qquad 0\le r\le\min(k,M-k).}
+
+The maximal pseudospin representation occurs only once because its lowest-weight space is spanned by the unique vacuum. Hence $r=0$ gives just one direction in the specified sector,
+\paperequation{}{|\Omega_k\rangle=\frac{(\eta^+)^k|0\rangle}{k!\sqrt{\binom{M}{k}}}.}
+
+By (16), or by $[T_{ij},\eta^+]=0$, every $T_{ij}$ annihilates this state, so (1) annihilates it as well. On the orthogonal complement, $\mathcal C\ge2M$. Combining this with (7) and (15) proves uniqueness and the lower bound in (2).
+
+More strongly, (15) gives the operator inequality $H(0)\ge c g\mathcal C/(ML^2)$. An excitation that lowers the pseudospin by $r$ therefore costs at least $c g r/L^2$. Since $T_{ij}$ commutes with all three pseudospin operators, this decomposition is invariant under time evolution. We have made no prior restriction of the low-energy states to $r=1$.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.1. A matching upper bound}{6.1. A matching upper bound}}
+
+We use the fact that the reduced state of $\Omega_k$ on the spin-up space is exactly $\binom{M}{k}^{-1}I$. Expanding the one- and two-site occupation probabilities for a uniformly random $k$-element subset gives, in any orthonormal basis,
+\paperequation{18}{\|\mathrm d\Gamma_\uparrow(A)\Omega_k\|^2
+   =\frac{k(M-k)}{M(M-1)}\operatorname{tr}(A^\dagger A)
+     +\frac{k(k-1)}{M(M-1)}|\operatorname{tr}A|^2 .}
+
+For off-diagonal matrix elements, only a hop back in the reverse direction gives a nonzero trace. Its coefficient is the probability that one specified mode is occupied and the other empty. The diagonal contribution follows from the probability that two specified modes are both occupied. The derivation also holds for non-Hermitian $A$.
+
+On the physical orbitals take $D_{xx}=\exp(2\pi i r_1/L)$, and within the band take $A=P_0 D P_0|_{\mathcal K}$. Translation symmetry gives $\operatorname{tr}A=0$. Exponential decay in (4) yields
+\paperequation{}{\|[D,P_0]\|_{\rm HS}^2
+ =\sum_{x,y}|D_{xx}-D_{yy}|^2 |(P_0)_{xy}|^2
+ \le C M/L^2 .}
+
+Here we used a Lipschitz bound in the distance around the circle. Thus $\|A\|_{\rm HS}^2=M-\|(I-P_0)DP_0\|_{\rm HS}^2\ge M/2$. Moreover, putting $F_x=|f_x\rangle\langle f_x|$, we have
+\paperequation{}{\sum_x\|[F_x,A]\|_{\rm HS}^2\le C M/L^2 .}
+
+Indeed, $(A-D_{xx})f_x=P_0[D,P_0]|x\rangle$, and the analogous identity holds for $A^\dagger$. It therefore suffices to expand $[F_x,A]$ into two rank-one terms.
+
+Now $\psi_A=\mathrm d\Gamma_\uparrow(A)\Omega_k$ is nonzero and orthogonal to the ground state, and $R(F_x,F_x)\psi_A=\mathrm d\Gamma_\uparrow([F_x,A])\Omega_k$. Applying (18) cancels all filling factors exactly between the numerator and denominator, giving
+\paperequation{}{\frac{\langle\psi_A,H(0)\psi_A\rangle}{\|\psi_A\|^2}
+ =\frac{g}{2}\,\frac{\sum_x\|[F_x,A]\|_{\rm HS}^2}{\|A\|_{\rm HS}^2}
+ \le C g/L^2 .}
+
+This proves (2) in the balanced sector.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7. A two-path lower bound over the full flux range}{7. A two-path lower bound over the full flux range}}
+
+For $(x,y)\in\mathcal F$, both phases in (8) at the starting point are 1. The first family of vectors is identical along the two paths at common physical points. The two endpoint vectors in the second family differ by exactly the phase $e^{2i\theta}$. Subtracting the two operators $B_{xy}^{(j)}$ cancels the hopping term from the first family exactly and leaves a coefficient of magnitude $2|\sin\theta|$ on the hopping term from the second. Replacing the unit vectors at the two endpoints by the corresponding vectors $f^-$ and using (14) gives
+\paperequation{19}{\sin^2\theta\sum_{(x,y)\in\mathcal F}
+   \|\mathrm d\Gamma_\downarrow(|\bar f_y^-\rangle
+               \langle\bar f_x^-|)\psi\|^2
+ \le CML^2\mathcal D+CM^2L^2 e^{-cL}\sin^2\theta .}
+
+This holds for every state. In particular, any state that lowers its energy at finite twist by rearranging many pairs must still satisfy (19).
+
+\textbf{A lower bound on the hopping weight between distant points.} Set $v_x=\bar f_x^-$ and $A_{yx}=c^\dagger(v_y)c(v_x)$. Summing over all pairs and using (5) and the single-spin calculation in (16) gives
+\paperequation{}{\sum_{x,y}\|A_{yx}\psi\|^2=k(M-k+1).}
+
+If $k\le M/2$, the right-hand side is at least $Mk/2$. For fixed $x$, the number of pairs outside $\mathcal F$ as $y$ varies is at most $2L(2L/32+1)\le M/4$ for sufficiently large $L$. Each corresponding term is at most $\|c(v_x)\psi\|^2$. Since $\sum_x\|c(v_x)\psi\|^2=k$, the selected pairs retain a sum of at least $Mk/4$.
+
+If $k>M/2$, use the anticommutation relation
+\paperequation{}{c^\dagger(v_y)c(v_x)=\langle v_x,v_y\rangle I-c(v_x)c^\dagger(v_y).}
+
+The second term on the right describes the same type of hopping for $M-k$ holes, with indices reversed and the conjugate frame. A direct calculation also gives $\sum_x\|c(v_x)c^\dagger(v_y)\psi\|^2=(k+1)\|c^\dagger(v_y)\psi\|^2$, which sums over $y$ to $(k+1)(M-k)$. The set $\mathcal F$ is symmetric under exchange of the two points. By the preceding paragraph, the sum of squared norms of the retained hole terms is at least $M(M-k)/4$. On $\mathcal F$, (4) bounds the first term by $C e^{-cL}$, and its total sum of squared norms is at most $CM^2e^{-cL}$. Using $\|a-b\|^2\ge\|b\|^2/2-\|a\|^2$, we obtain in both cases
+\paperequation{20}{\sum_{\mathcal F}\|A_{yx}\psi\|^2
+ \ge c M\min(k,M-k).}
+
+Insert (20) into (19). Since $\min(k,M-k)\ge1$ at every allowed filling, the exponentially small remainder can be absorbed uniformly, even at angles arbitrarily close to $\pi\mathbb Z$. Together with (7), this gives
+\paperequation{}{\langle\psi,H(\theta)\psi\rangle
+ \ge c g\,\frac{\min(k,M-k)}{L^2}\sin^2\theta .}
+
+The desired lower bound follows from $M=L^2$, $\min(k,M-k)/M\asymp\nu(1-\nu)$, and $|\sin\theta|\asymp d(\theta)$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{8. An upper bound over the full period}{8. An upper bound over the full period}}
+
+Write $\theta=\pi n+\delta$ with $|\delta|=d(\theta)\le\pi/2$. Apply the site-dependent phase transformations $e^{\mp i\delta r_1/L}$ to the two single-particle spaces, respectively. This changes only the single-particle bases and an irrelevant overall phase of each $f_x^\pm$, leaving the many-body energy levels unchanged. Both projectors decompose into blocks on the same momentum grid $(2\pi j+\pi n e_1)/L$, with corresponding blocks $P(p\pm\delta e_1/L)$. The transformed orthogonal projectors $P',P''$ therefore satisfy
+\paperequation{}{\|P'-P''\|\le C|\delta|/L .}
+
+We can map $\operatorname{ran}P''$ onto $\operatorname{ran}P'$ by a unitary $W$ satisfying $\|W-I\|\le C|\delta|/L$. Indeed, set $K=P'P''+(I-P')(I-P'')$. Then $K-I=(P'-P'')(2P''-I)$ and $K^\dagger K=I-(P'-P'')^2$. For large $L$, the operator $K$ is invertible and its modulus commutes with $P''$. Taking $W=K(K^\dagger K)^{-1/2}$ gives the stated norm bound and mapping property.
+
+In this gauge, use $W$ to identify the two spaces. Write
+\paperequation{}{A_x=P'|x\rangle\langle x|P'-W P''|x\rangle\langle x|P'' W^\dagger .}
+
+This is a matrix of rank at most two on the common band space. The preceding estimates and (10) imply
+\paperequation{}{\|A_x\|_{\rm HS}\le C|\delta|/L,\qquad
+ |\operatorname{tr} A_x|=|p_x^+-p_x^-|\le C e^{-cL}|\sin\theta|.}
+
+Take $\Omega_k$ as a trial state in the two identified spaces. Since $R(B,B)\Omega_k=0$, applying each density difference to the trial state gives $\mathrm d\Gamma_\uparrow(A_x)\Omega_k$. Substituting into (18) yields
+\paperequation{}{E_k(\theta)\le C g\left[
+   \nu(1-\nu)\frac{M\delta^2}{L^2}+M e^{-cL}\sin^2\theta\right].}
+
+Using $M=L^2$ and $\nu(1-\nu)\ge (M-1)/M^2$ to absorb the second term gives the upper bound in (3). In particular, at $\delta=0$ the trial state is an exact zero mode. The proof requires no globally smooth single-band gauge on the infinite lattice.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{9. Spin imbalance, the four-fermion term, and implications for superconductivity}{9. Spin imbalance, the four-fermion term, and implications for superconductivity}}
+
+\textbf{Fixing only the total particle number.} In the two models considered here, the diagonal entries of the band projector are invariant under momentum inversion, so $p_x^+=p_x^-=p_x$. The possible eigenvalues of the local density difference $D_x$ are $0,\pm p_x$. Hence $D_x^2=p_x|D_x|\ge p_{\min}|D_x|$, and by (5),
+\paperequation{21}{H(\theta)\ \ge\ \frac{g p_{\min}}2 |N_\uparrow-N_\downarrow|}
+
+\noindent in each sector of fixed particle numbers. For each $D_x$ separately, apply $|D_x|\ge\pm D_x$ with the same choice of sign and then sum. The density differences need not commute. For large $L$, $p_{\min}\ge c>0$. Thus at fixed total particle number $2k$, every imbalanced sector has energy at least $c g$. The scale in (3) is at most a constant times $g$, so decreasing the constant in the lower bound extends it to all sectors. The balanced sector still supplies the upper bound. The same argument applies to (2). This proves Theorem 1. \ensuremath{\blacksquare}
+
+At zero field, $p_x=1/2$, and (21) also gives the exact minimum energy $g|N_\uparrow-N_\downarrow|/4$ in each sector. Start with just the excess particles of one spin, leaving the other spin empty. Equality then follows from $\bar n_x^2=p_x\bar n_x$. Since $H(0)$ commutes with $\eta^+$, we can add pairs by repeated application of the latter until the desired particle numbers are reached. The initial state can be a Slater determinant occupying specified orbitals of an orthonormal basis. As long as each final spin population is at most $M$, there are enough empty orbitals for the resulting state to be nonzero. Thus the lowest spin-imbalanced excitation and the neutral collective excitation in (2) have different energy scales.
+
+\textbf{The directly projected attractive interaction.} Let $H_4(\theta)=-g\sum_x\bar n_{x\uparrow}\bar n_{x\downarrow}$. Expanding (1) gives
+\paperequation{}{H(\theta)=H_4(\theta)+\frac g2\sum_x p_x
+                    (\bar n_{x\uparrow}+\bar n_{x\downarrow}).}
+
+When $p_x\equiv1/2$, the last term in the sector of total particle number $2k$ equals $gk/2$. This includes zero field in both models, all angles in model II, and all angles in model I at even $L$. Hence (2) applies to both directly projected models, and in the latter two cases (3) applies to $E_4(\theta)-E_4(0)$.
+
+In model I at odd $L$, write $p_A=1/2+\delta_L(\theta),\ p_B=1/2-\delta_L(\theta)$. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/01.md}{single-particle analysis}~\cite{ref4} shows that $|\delta_L|\le C e^{-cL}$ and $\delta_L(\pi)\ne0$. Thus $|E_4(\theta)-E_4(0)-E_k(\theta)|\le gk|\delta_L(\theta)|$. This exponentially small error cannot simply be absorbed into (3). At $\theta=\pi$, the two projectors align exactly, and the paired zero mode has mean local occupation $\nu p_x$ per spin. The variational principle then gives
+\paperequation{}{E_4(\pi)-E_4(0)\le -2g k\,\delta_L(\pi)^2<0.}
+
+This provides a counterexample to applying (3) unchanged to the directly projected four-fermion model at arbitrary odd side length.
+
+\textbf{Long-range pair order and zero-temperature stiffness.} At zero flux let $\bar a_x^\dagger,\bar c_x^\dagger$ denote the creation operators for the two spins in the projected physical orbitals. By (5), $\sum_x\bar a_x^\dagger\bar c_x^\dagger=\eta^+$. Hence the expectation of the pair correlation matrix $\langle\bar a_x^\dagger\bar c_x^\dagger\bar c_y\bar a_y\rangle$ in the normalized constant vector is
+\paperequation{}{\frac{\langle\eta^+\eta^-\rangle}{2M}=\frac{k(M-k+1)}{2M}.}
+
+At fixed filling strictly between zero and one, this grows with the area. This is the off-diagonal long-range order of the known paired state. On a finite torus the zero-field ground state is unique, the projectors depend analytically on the angle, and the single-particle spaces can be identified analytically near zero. Therefore $E_k''(0)$ exists. Equation (3) gives $E_k''(0)\asymp g\nu(1-\nu)$. Taking derivatives with respect to the pair twist divides the result by a further factor of 4. We consider the static energy cost of a twist at zero temperature and fixed particle number. This result alone neither determines a finite-temperature critical point nor establishes the same behavior in models with arbitrary residual dispersion and interband scattering.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/checks/README.md}{small-torus checks} implement twists in both the same and opposite directions. When the two physical electron spins are twisted in opposite directions, the two bands remain complex conjugates and the paired state is a zero mode at every angle. This comparison explains why the twist convention directly affects the answer.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E9\%80\%89\%E9\%A2\%98.md}{Problem statement}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/01.md}{Single-particle checks for the two models}~\cite{ref4}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{Relation to known stiffness formulas}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Qiang Gao, Zhaoyu Han, Eslam Khalaf, \emph{Bootstrapping Flat-band Superconductors: Rigorous Lower Bounds on Superfluid Stiffness}, \href{https://arxiv.org/pdf/2506.18969\#page=10}{arXiv:2506.18969} (2025).
+
+\bibitem{ref2}
+Jonah Herzog-Arbeitman, Eslam Khalaf, Zhaoyu Han, \emph{Exact Stiffness and Dynamical Responses from Fock-Space Fragmentation}, \href{https://arxiv.org/abs/2608.27446}{arXiv:2608.27446} (2026).
+
+\bibitem{ref3}
+Zhengzhi Wu, Ming-rui Li, Hong Yao, \emph{Exact pair density wave in topological moire flat bands and universal superfluid stiffness}, \href{https://arxiv.org/abs/2608.26245}{arXiv:2608.26245} (2026).
+
+\bibitem{ref4}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/01.md}{\emph{Locality, overlap graphs, and boundary twists for two lower-band projectors}}, Mathematical Physics, manuscript 006-01 (2026).
+\end{thebibliography}
+\end{document}

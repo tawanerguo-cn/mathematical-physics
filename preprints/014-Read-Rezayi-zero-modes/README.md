@@ -1,48 +1,39 @@
-# Read–Rezayi 多体接触模型
+# Read–Rezayi zero modes and geometric response
 
-[数学物理](../../README.md) › [专题 014](../../CONTENTS.md#family-014) · 分数量子霍尔效应 · 3 篇主文
+[Mathematical Physics](../../README.md) · [Family 014](../../CONTENTS.md#family-014) · [中文](README.zh-CN.md)
 
-1. [从多体接触条件证明融合简并公式](从多体接触核证明融合简并.md)
-2. [光滑曲面族上的陈特征与电荷泵](曲面族上的陈特征与电荷泵.md)
-3. [从三个第一陈数分离中心荷系数](分离中心荷的紧致曲面例子.md)
+For the stated flux and particle-number ranges on tori and higher-genus surfaces, the many-body contact conditions give the ground-state degeneracies predicted by the fusion rules, including distinct marked quasiholes. The Chern character of the zero-mode bundle determines the mean transport as the complex structure, boundary twists and marked points vary.
 
----
+## Manuscripts
 
-[主定理和证明](从多体接触核证明融合简并.md)　·　[选题](选题.md)　·　[与已有工作的关系](文献核对.md)
+- 014.01  **[Derivation of the full Read–Rezayi degeneracy from the contact Hamiltonian](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](从多体接触核证明融合简并.pdf)
 
-**费米四体模型的一个例子。** 完全极化的电子在最低朗道能级运动，只惩罚四电子相遇时允许的最低反对称阶。$N$ 取三的倍数，磁通 $5N/3+3(g-1)$。任意平坦环面上恰有 10 个基态。亏格二的任意光滑曲面上，$N\ge15$ 时恰有 125 个基态。允许任意平坦扭转。
+  We derive the fusion-rule degeneracy of the full kernel of the Read–Rezayi contact Hamiltonian on compact Riemann surfaces of positive genus with prescribed quasihole labels. By comparing the zero-mode spaces at particle numbers $`N-kg`$, $`N`$, and $`N+kg`$, we prove that multiplication by center-of-mass wave functions generates all zero modes on a finite cover. We give explicit sufficient particle-number bounds for the degeneracy formula at critical flux and for the absence of zero modes below it. On the unmarked torus, the critical-flux formula holds at every admissible system size.
 
-一般结果适用于 $k+1$ 体接触与每对 $M$ 阶零点，包含填充 $k/(kM+2)$ 的费米和玻色系列。在指定互异位置施加准空穴约束，低于相应磁通时排除零模，恰取相应磁通时给出整个零空间的构造和精确维数。粒子数的充分条件分别见主文 (2)、(4)。无标记环面在相应磁通上覆盖全部尺寸。
+- 014.02  **[The Chern character of microscopic Read–Rezayi ground states over smooth families of curves](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](曲面族上的陈特征与电荷泵.pdf)
 
-[Ardonne 等附录 D](https://arxiv.org/pdf/0802.0675#page=14)已有基本准空穴的简并预言，[Bertram 与 Thaddeus 的数学工作](https://arxiv.org/pdf/hep-th/9402091#page=11)是无额外粒子对幂次时的重要先例。这里从微观核证明带质心线丛的乘法穷尽全部波函数。正谱底与实际的编织矩阵是另两个问题。
+  We compute the full rational Chern character of the bundle of microscopic Read–Rezayi zero modes over smooth families of curves with varying magnetic line bundles and distinct marked points. The normalized Chern character is the exponential of a degree-two class that separates the magnetic, curvature, and quasihole contributions. On a fixed surface the mixed twist and position term gives an adiabatic pumped charge of $`+e/(kM+2)`$ for one positive, collision-free circuit of an elementary quasihole along a fundamental cycle, averaged uniformly over the full kernel and over the probe twist.
 
-## 从哪里核对
+- 014.03  **[Isolating the central charge $`c=9/5`$ on a compact parameter surface](en/03.pdf)**<br>
+  [PDF](en/03.pdf) · [TeX](en/03.tex) · [Markdown](en/03.md) · [中文 PDF](分离中心荷的紧致曲面例子.pdf)
 
-| 关键环节 | 证明或复算 |
-|---|---|
-| 重合次数怎样限制能填多少粒子 | [碰撞阶数与成团限制的单射性](复核/碰撞阶数与成团限制的单射性.md) |
-| 去掉每对的零点后，质心和相对部分带哪一个线丛 | [成团限制与雅可比覆盖](复核/成团限制与雅可比覆盖.md) |
-| 为什么带标记时出现秩二丛的指定对称幂 | [从碰撞多项式到带标记截面](复核/从碰撞多项式到带标记截面.md) |
-| 奇偶性、非零性与融合数来自哪里 | [抛物截面与融合维数](复核/抛物截面与融合维数.md) |
-| 为什么乘上质心函数后没有漏态 | [主文第 5 至 7 节](从多体接触核证明融合简并.md)比较 $N-kg,N,N+kg$ 三个空间。 |
-| 能不能删掉粒子数条件 | [四电子、四个基本针的严格反例](checks/small/README.md)在所有复模、所有互异针位与边界扭角下都是 26 态，融合公式直接外推会给 35 态。 |
-| 轨道直接计算 | [65 组小体系](checks/torus/README.md)中有六类参数与外推结果不同。[原始数据](checks/torus/ranks.csv)保留了全部样本和残差。 |
+  We construct a smooth family of genus-six curves over a compact parameter surface using the Atiyah–Kodaira construction. For the fermionic four-body Read–Rezayi model without quasiholes, we compute the first Chern numbers of the full zero-mode bundles at fluxes 100, 110, and 120. Their dependence on flux separates the central charge coefficient $`c=9/5`$ from the square involving the magnetic field and curvature. The three numbers follow from the same Chern character formula and test the distinguishability of its terms in cohomology.
 
-## 磁通、位置和曲面形状同时变化
+## Supporting material
 
-[曲面族上的陈特征与电荷泵](曲面族上的陈特征与电荷泵.md)在主定理 (2) 的范围内，计算光滑曲面族上完整微观核的所有阶陈特征。等权初态、绝热极限和探测扭角平均下，每个把手的霍尔电导为 $k e^2/[(kM+2)h]$，一枚基本准空穴正绕一周泵出 $+e/(kM+2)$。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-- [曲面族中的行列式与共形块](复核/曲面族中的行列式与共形块.md)核对整个可变曲面族上的行列式归一化。
-- [相对质心丛的扭转与取不变量](复核/相对质心丛的扭转与取不变量.md)证明非平凡平移对每阶陈特征的贡献均为零。
-- [一个紧致曲面族](分离中心荷的紧致曲面例子.md)在费米四体模型中将曲面项的系数 $c=9/5$ 与其他系数分开。[几何响应的先例与边界](复核/几何响应的先例与边界.md)解释这个结论与物理曲率和输运测量的关系。
+[Supplementary derivations](复核/) · [Computational checks and data](checks/)
 
-## 引用
+## Compilation and citation
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026014,
-  title = {Read–Rezayi 多体零模与曲面响应},
+  title = {Read–Rezayi zero modes and geometric response},
   year = {2026},
   howpublished = {Mathematical Physics, 014},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/014-Read-Rezayi-zero-modes}

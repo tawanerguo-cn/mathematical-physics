@@ -1,40 +1,39 @@
-# Haffnian 模型的原点低能谱和小动量激发
+# Low-lying levels and long-wavelength excitations of the Haffnian model
 
-[数学物理](../../README.md) › [专题 017](../../CONTENTS.md#family-017) · 分数量子霍尔效应 · 3 篇主文
+[Mathematical Physics](../../README.md) · [Family 017](../../CONTENTS.md#family-017) · [中文](README.zh-CN.md)
 
-1. [多体变形在原点动量扇区的正能级](原点扇区的低能级.md)
-2. [留数子空间中的能量上下界](留数子空间的双边比较.md)
-3. [小非零动量处的激发能二次上界](小动量二次上界.md)
+At filling $`1/R`$ on flat tori with the shortest period bounded away from zero, the $`2(t+1)`$-body deformations have positive levels approaching zero in the ground-state momentum sector. Each fixed positive level, counted with multiplicity, is $`O(N^{-t})`$. At small nonzero momentum, the parent and deformed models both admit a quadratic upper bound on the excitation energy.
 
----
+## Manuscripts
 
-[Myunglae Jo 的原文与补充](https://doi.org/10.5281/zenodo.25756578)给出了 Haffnian 亲本 $H_R$ 和一族多体变形 $K_t$ 在小非零动量的闭隙证明，以及变形后有限的基态简并。下面是接着这项工作得到的两组估计。均在任意扭角的平坦环面上，要求最短周期有一个固定的正下界，可保持有限，$R\ge2$ 固定，磁通 $L=RN$。允许玻色子与费米子。
+- 017.01  **[Positive energy levels approaching zero in the zero-momentum sector of many-body deformations of the Haffnian model](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](原点扇区的低能级.pdf)
 
-**与基态动量相同的正能级。** 去掉 $K_t$ 的全部 $R(t+1)$ 个零模后，对每个固定的 $m$，原点扇区中第 $m$ 个正能级满足
-$$
- 0<\lambda_m\le C_m N^{-t}.
-$$
-例如四体变形的上界是 $C_m/N$，六体变形是 $C_m/N^2$。在固定的低能门槛以下，该扇区至少有常数倍 $N^{t/(t+1)}$ 个正能态。该结果没有定位全局最低激发。[选题](选题.md) · [证明](原点扇区的低能级.md)
+  For many-body deformations of the Haffnian model on a flat torus, we construct trial spaces in the Laughlin momentum sector that are orthogonal to all zero modes. Bounds on the residue-lowering map give an upper bound of order $`N^{-t}`$ for every positive eigenvalue of fixed index under a $`2(t+1)`$-body deformation. Below any fixed positive low-energy threshold, the number of positive-energy states in this sector is at least $`cN^{t/(t+1)}`$, counting multiplicity. The shortest period need only be bounded away from zero.
 
-**小非零动量。** [另一条证明](小动量二次上界.md)对 $H_R$ 和 $K_t$ 都给出 $0<E(k)\le C|k|^2$，不假设 Laughlin 两体正隙。核心是有限环面上的导引中心结构因子下界 $S(k)\ge c|k|^4$。这使固定形状时的中性隙至多为 $O(N^{-1})$，固定有限周长时至多为 $O(N^{-2})$。[选题](选题-小动量.md) · [文献和原始数据核验](文献核对.md)
+- 017.02  **[Sharpness of the energy exponent on the first levels of the residue filtration](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](留数子空间的双边比较.pdf)
 
-## 原点证明的五个环节
+  We compare the energy of a many-body deformation of the Haffnian model on a residue trial space with the gap of the two-body Laughlin parent Hamiltonian. If the shortest torus period tends to infinity and the reference gap stays uniformly positive, the energy of every normalized trial state orthogonal to the zero modes is of order $`N^{-t}`$ for any fixed finite cutoff in the residue filtration. The lower bound applies only to this trial space.
 
-| 需要解决的问题 | 证明与核验 |
-|---|---|
-| 已有的零模分类，哪些低阶成团项会看到留数 | [留数层与碰撞系数](复核/留数层和碰撞系数.md) |
-| 正规排序后怎样控制所有有限层，代价至多与层数成正比 | [有限留数层的粒子对估计](复核/有限留数层的粒子对估计.md) |
-| 为什么第 $R$ 阶粒子对在固定有限周长时仍有广延权重 | [圆柱极限和全纯增长](复核/有限周长下的粒子对代价.md)，短周期变大时用[体压缩能](../016-Contact-interaction-compression/README.md) |
-| 不同层不正交，为什么仍能对任意线性组合控制能量 | [留数降阶的范数](复核/留数降阶的范数.md) |
-| 有相应两体参考隙时，上界对试探子空间而言能否再改进 | [限制二次型的双边比较](留数子空间的双边比较.md)，下界只针对该子空间 |
+- 017.03  **[A quadratic upper bound at small momentum without a Laughlin gap assumption](en/03.pdf)**<br>
+  [PDF](en/03.pdf) · [TeX](en/03.tex) · [Markdown](en/03.md) · [中文 PDF](小动量二次上界.pdf)
 
-## 引用
+  For Laughlin states on finite tori, we prove the lower bound $`S(k)\ge c|k|^4`$ on the guiding-center structure factor at small nonzero reciprocal lattice momenta. The estimate is uniform in particle number and torus shape when the shortest period is bounded away from zero. Applied to the single-mode trial state, it gives a quadratic upper bound on the excitation energy of the Haffnian model and its many-body deformations without a positive gap assumption for the two-body Laughlin Hamiltonian.
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+## Supporting material
+
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
+
+[Supplementary derivations](复核/)
+
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026017,
-  title = {Haffnian 模型的原点低能谱与长波激发},
+  title = {Low-lying levels and long-wavelength excitations of the Haffnian model},
   year = {2026},
   howpublished = {Mathematical Physics, 017},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/017-Haffnian-low-energy-spectrum}

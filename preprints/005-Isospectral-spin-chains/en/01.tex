@@ -1,0 +1,288 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Do the spectral data of a family of local projectors determine the ground-state entanglement law?}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/005-Isospectral-spin-chains/en/01.md}{Do the spectral data of a family of local projectors determine the ground-state entanglement law?}}}{Do the spectral data of a family of local projectors determine the ground-state entanglement law?}}
+\begin{abstract}
+We construct nearest-neighbor spin chains with identical spectra and multiplicities under arbitrary common reweightings of the bonds. A unitary that rotates the colors on each matched arc simultaneously conjugates all local projectors. At fixed deformation parameter $t>1$, the ground-state entanglement ranges continuously from an area law to a volume law. At fixed global fidelity, the minimum bond dimension of a matrix product approximation stays bounded for one chain and grows exponentially with length for the other. We also determine the asymptotic cost for intermediate color states.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+The ground state of one chain has bounded entanglement entropy across every cut. In the other chain, the half-chain entanglement entropy is $N(\log s)/2+O(1)$. We construct two such nearest-neighbor spin chains with identical energy levels and multiplicities at every finite length $N$. They remain isospectral even if we assign an arbitrary real coefficient to each bond and use the same coefficients in both chains.
+
+The two chains in (1) have the same single-site Hilbert space and boundary penalties. Both are translation invariant in the bulk and have a unique ground state. Only the claim of isospectrality extends to arbitrary real reweightings. Each local energy term is an orthogonal projector. We change just one allowed direction on each bond, keeping the grouping of sites fixed. Even arbitrary site permutations and independent changes of basis at each site cannot transform one ground state into the other for large chains.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. The model}{1. The model}}
+
+Each site has basis $0,u^1,\ldots,u^s,d^1,\ldots,d^s$, where $s\ge2$. We call $u,d,0$ up, down, and flat steps, respectively. We write $[v]=|v\rangle\langle v|$, allowing $v$ to be unnormalized. Let $P_u,P_d$ be the single-site projectors onto the two types of nonflat steps and set $P_{ud}=P_u\otimes P_d$. In $\operatorname{ran} P_{ud}$, choose any unit vector $e$. For $t>0$, define
+\paperequation{1}{\begin{aligned}
+ h(e,t)={}&\frac{1}{1+t^2}\sum_{a=1}^s
+  \bigl([u^a0-t0u^a]+[0d^a-td^a0]\bigr)\\
+ &+[00]+P_{ud}-\frac{[00+t e]}{1+t^2},\\
+ H_N(e,t)={}&P_{d,1}+\sum_{i=1}^{N-1}h_{i,i+1}(e,t)+P_{u,N}.
+\end{aligned}}
+
+The first line is a sum of mutually orthogonal rank-one projectors. On a subspace orthogonal to their ranges, the second line subtracts a rank-one projector from the identity and equals
+\paperequation{2}{\frac{[e-t00]}{1+t^2}+P_{ud}-[e].}
+
+Thus $h(e,t)^2=h(e,t)$. If the coefficients of $e$ are real and nonnegative, all off-diagonal entries of (1) in the specified product basis are nonpositive.
+
+Our two main choices are
+\paperequation{}{e_{\rm p}=|u^1d^1\rangle,\qquad
+ e_{\rm m}=s^{-1/2}\sum_{a=1}^s|u^a d^a\rangle .}
+
+More generally, we can take $e_c=\sum_a c_a|u^a d^a\rangle$ with $\sum_a |c_a|^2=1$. The parameter $t$ controls how strongly the path favors higher elevations, and $e$ controls the entanglement carried by each arc crossing a cut. We next show why the latter parameter has no effect on any energy level.
+
+Equation (1) uses the \href{https://arxiv.org/pdf/1606.07795\#page=6}{area deformation of Zhang, Ahmadain, and Klich}~\cite{ref1}. Their original paper assigns a separate pairing term to each color. In (2) the amplitude of a single normalized color state relative to that of $00$ is fixed at $t$, and all other color directions incur a penalty. Section 7 describes the relation between the two models.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. A single unitary acts on every bond}{2. A single unitary acts on every bond}}
+
+\textbf{Theorem 1.} The color space of $ud$ has dimension $s^2$. For any unitary $V$ on this space and each chain length, there is a single unitary $U_N(V)$ independent of the parameters $e,t$ such that
+\paperequation{3}{U_N(V)\,h_{i,i+1}(e,t)\,U_N(V)^\dagger
+      =h_{i,i+1}(Ve,t) \qquad (1\le i<N).}
+
+It commutes with $P_u,P_d,[0]$ at every site and hence preserves the boundary penalties. If $V$ acts by a rotation on $\operatorname{span}\{|u^a d^a\rangle\}_a$ and by the identity on its orthogonal complement, then $U_N(V)$ also commutes with the total charge of each color,
+\paperequation{}{Q_a=\sum_{i=1}^N\bigl([u^a]_i-[d^a]_i\bigr)}
+
+In particular, any two choices of $e_c$ have identical spectra in every joint sector of the total charges.
+
+\textbf{Proof.} Decompose the Hilbert space into an orthogonal direct sum indexed by the step sequences $w$ obtained by forgetting the colors. We call these sequences shapes. For each shape, match steps from left to right using a stack. Push each up step onto the stack. Match each down step to the most recent unmatched up step, leaving the down step unmatched if the stack is empty. Ignore flat steps. The shape need not be balanced, and the path may drop below zero. We call each matched pair an arc.
+
+On the color space of a given shape, $U_N(V)$ applies $V$ once to the two endpoints of each arc and acts as the identity on unmatched steps. Arcs may be nested, but their endpoints are disjoint, so the product of these operations is unitary. Take the direct sum over all shapes. Commutation with the single-site shape projectors follows immediately. For the special choice of $V$ in the theorem, each color pair that participates in the mixing contributes zero to every $Q_a$, so the total charges are also conserved.
+
+Exchanging $0$ with an adjacent nonflat step preserves the order of the nonflat steps. The matching simply moves with the steps. Thus the map in the exchange term that transports colors between the two shapes intertwines the corresponding product unitaries. The diagonal part depends only on the shape. The entire exchange projector is therefore invariant.
+
+For the pairing term, if sites $i,i+1$ carry the steps $ud$, the two steps must be matched to each other. Replacing them by $00$ leaves all other arcs and unmatched letters unchanged. Thus on the direct sum over local shapes $00$ and $ud$ with the exterior shape fixed, the global unitary is exactly
+\paperequation{}{U_{\rm outside}\otimes(1_{00}\oplus V).}
+
+Exterior arcs may enclose this bond, but the exterior action is the same for both shapes. Hence $[00+t e]$ maps to $[00+tVe]$, proving (3). \ensuremath{\blacksquare}
+
+\textbf{Dynamical consequences.} Let $D$ be any diagonal operator that depends only on the shape. We may allow time-dependent bond coefficients, independent values of $t_i$ on different bonds, and additional shape potentials. Provided we make the same choices for both chains, the same unitary implements (3) at every time. It therefore intertwines the two time evolutions as well. For corresponding ground states or thermal states, or for evolution from the all-empty state, the two chains give identical correlation functions of any number of operators $D$ in any time ordering, identical joint probabilities for successive shape measurements, and identical responses of corresponding local energies. To see this, conjugate each time-evolution segment and each measurement operator separately and use cyclicity of the trace or invariance of the inner product. This result does not cover site-by-site measurements that resolve colors.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. The unique ground state and the full Schmidt spectrum at every cut}{3. The unique ground state and the full Schmidt spectrum at every cut}}
+
+Let $\mathcal M_N$ be the set of shapes that start at 0, stay nonnegative, and return to 0. Write $h_j(w)$ for the height after step $j$ and set $A(w)=\sum_{j=1}^N h_j(w)$. Let $|w;e\rangle$ be the unit vector of shape $w$ with color state $e$ on every arc. For each $e,t$, the unique normalized ground state, up to an overall phase, is
+\paperequation{4}{|\Omega_N(e,t)\rangle=
+ \frac{\sum_{w\in\mathcal M_N}t^{A(w)}|w;e\rangle}
+      {\sqrt{\sum_{w\in\mathcal M_N}t^{2A(w)}}}.}
+
+Each exchange or pair creation connects two shapes whose areas differ by one unit. Thus every bond annihilates (4), and neither boundary incurs a penalty. To prove uniqueness, Theorem 1 allows us to take $e=e_{\rm p}$. The ordinary peak $u^1d^1$ can then be converted to $00$ and back. Every other adjacent peak incurs a penalty, and the amplitude ratios along all exchange and conversion edges are nonzero. If a matched pair has colors other than $(1,1)$, choose an innermost such pair. Successively convert all ordinary arcs inside it to flat steps and move the flat steps out to bring its endpoints together. The corresponding coefficient of the original shape must therefore vanish. If all arcs are ordinary, they can all be removed. Any remaining unmatched letter can then be moved to a boundary where it incurs a penalty. All other words reduce to the all-empty word, so one coefficient determines all their amplitudes. This also proves that the model is frustration free.
+
+Cut the chain after site $k$ and write
+\paperequation{}{p_h=\Pr\{h_k=h\},\qquad
+ \Pr(w)=\frac{t^{2A(w)}}{\sum_{v\in\mathcal M_N}t^{2A(v)}}.}
+
+Let $\lambda_a$ be the squares of the nonzero Schmidt coefficients of $e$. The nonzero eigenvalues of the reduced density matrix on the left, counted with multiplicity, are precisely
+\paperequation{5}{\left\{p_h\,\lambda_{a_1}\cdots\lambda_{a_h}:
+  0\le h\le\min(k,N-k),\quad a_i\in\operatorname{supp}\lambda\right\}.}
+
+Indeed, at fixed height $h$, exactly $h$ arcs cross the cut, and each remaining arc lies entirely on one side. The area is additive, so the two sides can be summed over independently. Take a Schmidt decomposition on each crossing arc. On each side, read off the unmatched letters and the color basis labels at their endpoints in stack order. Distinct values of $h$ or distinct label strings give orthogonal vectors on each side. This proves (5) and, with natural logarithms, gives
+\paperequation{6}{S_k(\Omega_N(e,t))=H(p)+\mathbb E[h_k]\,S(e),\qquad
+ S(e)=-\sum_a\lambda_a\log\lambda_a .}
+
+Here $p$ depends only on $k,N,t$ and is independent of $e$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Isospectral chains with area and volume laws}{4. Isospectral chains with area and volume laws}}
+
+\textbf{Theorem 2.} Fix $t>1$ and put $b_k=\min(k,N-k)$. Uniformly over all lengths and cuts,
+\paperequation{7}{\boxed{S_k(\Omega_N(e,t))=b_k S(e)+O_{s,t}(1).}}
+
+For $e_{\rm p}$, the entropy is uniformly bounded across every cut. For $e_{\rm m}$, the half-chain entropy is $\lfloor N/2\rfloor\log s+O_t(1+\log s)$. Even if we restrict the same-color coefficients $c_a$ to be nonnegative, we can vary $S(e_c)$ continuously over $[0,\log s]$. By Theorem 1, every energy level stays fixed throughout this variation.
+
+\textbf{Proof.} Write $m=\lfloor N/2\rfloor$ and set $q=t^{-2}<1$. Take the highest path $u^m0^{N-2m}d^m$ as the reference. Define the height deficit $R_j=b_j-h_j$ and the area deficit $D=\sum_j R_j$. For step values $\sigma_i\in\{1,0,-1\}$, summing from the left and right ends separately gives
+\paperequation{8}{D=\sum_{i=1}^{m}(m+1-i)(1-\sigma_i)
+   +\sum_{i=m+1}^{N}(i-m-1)(1+\sigma_i).}
+
+The denominator in the normalized shape weight $q^D/\sum q^D$ is at least 1. Dropping the constraints on the shape yields
+\paperequation{9}{\mathbb E q^{-D/2}
+ \le 3\prod_{j=1}^\infty(1+q^{j/2}+q^j)^2=:C_t<\infty .}
+
+On the left, the deficit in each height increment is at most 2. Thus, given $R_m=r$, even assigning all the deficits to positions of least weight gives $D\ge r^2/4$. On the left half, $R_j$ is nondecreasing in $j$, and on the right half it is nondecreasing from right to left. At odd lengths, $R_{m+1}\le R_m+1$. It follows that
+\paperequation{10}{\Pr\{\max_j R_j\ge r+1\}\le C_t q^{r^2/8}.}
+
+Hence $\mathbb E R_k=O_t(1)$ and $H(p)=H(R_k)=O_t(1)$. The latter estimate also follows directly by comparison with a geometric distribution. Substitution into (6) proves the theorem. \ensuremath{\blacksquare}
+
+\textbf{Entropies of other orders.} For each fixed $\alpha>0$ (including $\infty$), the same conclusion holds with both entropies in (7) replaced by the corresponding Rényi entropies. For $\alpha\ne1,\infty$, dividing $\operatorname{tr}\rho^\alpha$ by $(\sum_a\lambda_a^\alpha)^{b_k}$ gives $\sum_r\Pr(R_k=r)^\alpha(\sum_a\lambda_a^\alpha)^{-r}$. Equation (10) bounds this sum uniformly from above. A bounded value of $r$ with probability uniformly bounded away from zero gives a lower bound. For $\alpha=\infty$, take the largest eigenvalue directly. Order zero is exceptional. Even for a product color state, $b_k+1$ heights have positive probability, so the order-zero entropy is $\log(b_k+1)$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Ruling out site permutations and estimating the cost of representing the ground state}{5. Ruling out site permutations and estimating the cost of representing the ground state}}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{No permutation of sites accounts for the difference}{No permutation of sites accounts for the difference}}
+
+Let $S_i^{(1)}$ be the entropy of the single-site reduced state and $\sigma_i$ the random step value. Since every shape in (4) ends at height zero, tracing out the other sites removes all coherence between different step values. For a given step value, tracing over the shapes at the other sites also retains only terms with identical shapes. The single-site color states at the two endpoints of an arc are the two reduced states of $e$. Thus
+\paperequation{}{S_i^{(1)}=H(\sigma_i)+\Pr(\sigma_i\ne0)S(e).}
+
+At a site a distance $d$ from the center, a single deviation of the step value from the highest path implies $D\ge d-O(1)$ by (8). By (9), the probability of such a deviation decays exponentially in $d$. Hence $\sum_i H(\sigma_i)=O_t(1)$, and the expected total number of flat steps is also $O_t(1)$. It follows that
+\paperequation{11}{\sum_{i=1}^N S_i^{(1)}=N S(e)+O_{s,t}(1).}
+
+This sum is invariant under arbitrary single-site unitaries and site permutations. At any $N\ge2$, the difference between the sums for two members of the family is $(\sum_i\Pr(\sigma_i\ne0))(S(e)-S(f))$, whose first factor is strictly positive. The two operations therefore cannot transform one state into another with a different value of $S(e)$. Allowing a global transpose as well does not change this conclusion. For the two endpoint models under consideration, the single-site ranks alone rule out equivalence for every $N\ge2$. For the product color state the rank is 2 at the ends and 3 in the interior. For the maximally entangled color state it is $s+1$ at the ends and $2s+1$ in the interior. Indeed, each allowed step value at each site occurs with positive probability, and the reduced color ranks of nonflat steps are 1 and $s$, respectively. In particular, the distinction does not arise from redefining the half-chain by reordering the sites of a single chain.
+
+Likewise, any unitary circuit of nearest-neighbor two-site gates that maps the $e_{\rm p}$ ground state to the $e_{\rm m}$ ground state must have depth $\Omega_s(N)$. At most one gate per layer crosses the central cut, and one gate changes the entanglement entropy by at most $2\log(2s+1)$. To obtain the latter bound, remove the site immediately to the left of the cut. The reduced state on the remaining left block is unchanged, so the bound follows from subadditivity and the triangle inequality for entropy.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Matrix product states at fixed global fidelity}{Matrix product states at fixed global fidelity}}
+
+Let $B_\epsilon$ be the smallest possible maximum bond dimension of an open-boundary matrix product state with squared overlap at least $1-\epsilon$ with the ground state. For $0<\epsilon<1$,
+\paperequation{12}{\begin{aligned}
+ B_\epsilon(e_{\rm p})&\le C_t\bigl(1+\sqrt{\log(1/\epsilon)}\bigr),\\
+ c_{s,t}(1-\epsilon)s^m\le B_\epsilon(e_{\rm m})
+ &\le (s^{m+1}-1)/(s-1).
+\end{aligned}}
+
+For the first line, truncate to $R_m\le L$ and renormalize. By (10), it suffices to take $L=O_t(1+\sqrt{\log(1/\epsilon)})$. At most $L+2$ heights remain at any cut. Given the height at the cut, the central truncation condition constrains only the side containing the center, so the decomposition in (5) still has just one term per height. Successive Schmidt decompositions give the desired matrix product state. A single truncation thus controls the error over the entire chain.
+
+The upper bound in the second line follows directly from the exact rank in (5). The largest eigenvalue at the central cut satisfies
+\paperequation{}{\max_r \Pr(R_m=r)\,s^{-m+r}\le C_{s,t}s^{-m},}
+
+\noindent because the Gaussian tail bound (10) dominates $s^r$. The squared overlap of a state of Schmidt rank at most $B$ with the target is bounded above by the sum of the largest $B$ eigenvalues, giving the lower bound.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Optimal bond dimension for intermediate color states}{6. Optimal bond dimension for intermediate color states}}
+
+For nonuniform Schmidt weights we can sharpen (12). Draw $A$ according to $\Pr(A=a)=\lambda_a$. The self-information of a single pair, $Y=-\log\lambda_A$, has mean $S=S(e)$ and variance $V_e$. Let $\Phi$ denote the standard normal distribution function. Fix $0<\epsilon<1$ and $t>1$. If $V_e>0$, then
+\paperequation{13}{\boxed{\log B_\epsilon(e)
+  =mS+\sqrt{m V_e}\,\Phi^{-1}(1-\epsilon)-\tfrac12\log m+O_{e,t,\epsilon}(1).}}
+
+If $V_e=0$, the nonzero weights are uniform on their support. In this case $\log B_\epsilon=mS+O_{e,t,\epsilon}(1)$. For a support of size 1, use the first line of (12). Otherwise, replace $s$ by the support size in the proof of the second line.
+
+At a single cut, compressing the string of independent colors is a classical fixed-length coding problem. The third-order term is known in this setting. See the \href{https://arxiv.org/pdf/1902.03366\#page=3}{earlier results cited in Theorem 1 of Chen, Effros, and Kostina}~\cite{ref2} and the \href{https://arxiv.org/abs/1403.2543}{second-order asymptotic analysis of Datta and Leditzky}~\cite{ref3}. Here we must also show that after truncation at the central cut, the ranks at all other cuts simultaneously satisfy the bound to the precision of (13).
+
+\textbf{Proof.} Sample a Schmidt label at the central cut with probabilities given by the eigenvalues in (5). First draw $r=R_m$, then draw $h=m-r$ independent colors. Write $T_h=\sum_{j=1}^h Y_j$, $z=\Phi^{-1}(1-\epsilon)$, and $x_0=mS+\sqrt{mV_e}\,z$. For any fixed $a\ge0$,
+\paperequation{14}{\Pr\{r\le m/2,\ T_{m-r}+ar\le x\}
+   =\Phi\!\left(\frac{x-mS}{\sqrt{mV_e}}\right)+O_{a,e,t}(m^{-1/2})}
+
+\noindent uniformly in real $x$. Indeed, for $r\le m/2$ we can apply the \href{https://www.math.uci.edu/~rvershyn/papers/berry-esseen.pdf}{Berry–Esseen theorem}~\cite{ref4} because the finite color support ensures a finite third absolute central moment. Replacing the mean and standard deviation of the resulting normal distribution by $mS,\sqrt{mV_e}$ changes its distribution function by at most $C(r/\sqrt m+r/m)$ uniformly. This follows from boundedness of the normal density and of $|x|\Phi'(x)$. Average using (10). The remaining tail is negligible.
+
+Take $a=0$. There are fixed constants $C_-,c>0$ such that $\Pr(T_{m-r}\le x_0-C_-)\le1-\epsilon-c/\sqrt m$. Indeed, since $\Phi'(z)>0$, a sufficiently large constant shift dominates the error in (14). Each remaining Schmidt weight is at most $e^{-x_0+C_-}$. Hence attaining the required squared overlap takes at least $c\,e^{x_0-C_-}/\sqrt m$ directions.
+
+For the upper bound, fix $a>\log s$ and retain only terms in the central Schmidt decomposition satisfying
+\paperequation{}{r\le m/2,\qquad T_{m-r}\le x_0+C_+-ar .}
+
+By (14), for a sufficiently large fixed $C_+$, the retained squared coefficients sum to at least $1-\epsilon$. For every $h\ge m/2$, the number of color strings of length $h$ with self-information at most $x$ is bounded by $Ce^x/\sqrt m$. To see this, partition $(-\infty,x]$ into unit intervals. By Berry–Esseen, the probability of the $j$th interval $(x-j-1,x-j]$ is at most $C/\sqrt m$, and each string in it has probability at least $e^{-x+j}$. Summing over $j\ge0$ gives the bound.
+
+Now consider an arbitrary cut $k$. Given $R_m=r$, its height can take only the nonnegative values in $b_k-r-1,\ldots,b_k$. Order the colors of crossing arcs from outermost to innermost. The arcs crossing both $k$ and the central cut form a prefix of the central string. Any other arc crossing $k$ must close with a down step in the left half if $k<m$, or open with an up step in the right half if $k>m$. There are at most $r+1$ such arcs, since the numbers of down steps in the left half and up steps in the right half are at most $r/2,(r+1)/2$, respectively. Thus for a given central string, the number of label strings at cut $k$ is at most $(r+2)^2s^{r+1}$, including the choices of height and number of extra arcs.
+
+Once the label string at cut $k$ is fixed, the side containing the center alone determines whether a term survives the central truncation. The internal shapes and colors on the other side remain unrestricted and can still be combined into one vector. The rank at the cut is therefore at most the number of label strings counted above. Summing over all possible central strings gives
+\paperequation{}{\operatorname{rank}\rho_k
+ \le\frac{C e^{x_0+C_+}}{\sqrt m}\sum_{r\ge0}(r+2)^2s^{r+1}e^{-ar}
+ \le C'\frac{e^{x_0}}{\sqrt m}.}
+
+The same truncated state satisfies these bounds at all cuts simultaneously. Successive Schmidt decompositions, together with the lower bound, give (13). \ensuremath{\blacksquare}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7. Spectral gaps and related spin chains}{7. Spectral gaps and related spin chains}}
+
+\textbf{Two entanglement laws can share the same small gap.} Fix $t>1$. The lowest positive energy of (1) is the same for all $e$. For sufficiently large $N$, it equals exactly the lowest positive energy of the single-color deformed Motzkin chain of the same length. Specifically,
+\paperequation{15}{\Delta_N=\bigl(K_N^{(1)}+o(1)\bigr)t^{-N^2/4-N-1/2},
+ \qquad \operatorname{mult}(\Delta_N)=2s,}
+
+\noindent where $K_N^{(1)}$ is the positive constant of period four in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/en/01.md}{Eq. (5) of the spectral gap theorem for the deformed Motzkin chain}~\cite{ref5} at color parameter 1. The comparison with the single-color chain serves only to determine the common gap. Its local dimension differs from that in (1).
+
+To verify (15), choose an orthonormal basis on each matched arc with $e$ as its first vector. The term coupling the ordinary peak in state $e$ to $00$ is exactly the single-color projector. The other peaks, which we call marked, have energy 1. Exchanges preserve the matching and transport the colors unchanged. Thus the block with no marks or unmatched steps is the balanced single-color block. The unmarked blocks with exactly one unmatched step are copies of the single-color one-step block, with $s$ copies for each orientation. Among the remaining blocks, suppose first that a mark is present. Choose an innermost marked arc. Freeze the segment from the start of the chain through its left endpoint and the segment beyond the ordinary path immediately following its right endpoint. Fix the full color label of the marked arc. The path inside the arc, the ordinary path immediately to its right, and the marked right endpoint together yield a shorter operator with one unmatched down step and a penalty of 1 when the path on the left is empty. In the absence of marks, take the first unmatched down step and the two ordinary paths flanking it, or use the reflected construction. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/en/01.md}{Section 7 of the same proof}~\cite{ref5}, all these blocks of length at most $N-1$ have lower bound $c_t t^{-(N-1)^2/4-(N-1)-1/2}$, without requiring the counting parameter to equal the number of colors. The positive spectrum of the balanced block satisfies the same bound. The one-step blocks give (15).
+
+\textbf{The critical point.} At $t=1$, (1) is the version of \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/004-Entangled-pair-chains/en/01.md}{Theorem 1 for entangled-pair chains}~\cite{ref6} with a penalty on the orthogonal complement, so $cN^{-15/2}\le\Delta_N\le C/(N^3\log N)$. By (6) and the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/004-Entangled-pair-chains/en/02.md}{asymptotics of the cut height in the uncolored model}~\cite{ref7},
+\paperequation{}{S_m=\frac{2\sqrt N}{\sqrt{3\pi}}S(e)+\tfrac12\log N+O_s(1).}
+
+Thus at criticality the isospectral family also separates logarithmic from square-root growth.
+
+\textbf{The original colored model.} Write $P_{\rm diag}=\sum_a[u^a d^a]$. Replace the second line of (1) by
+\paperequation{16}{\frac{[e_c-\sqrt s\,t\,00]+P_{\rm diag}-[e_c]}{1+t^2}
+       +P_{ud}-P_{\rm diag}}
+
+With $c_a=1/\sqrt s$, this gives exactly the \href{https://arxiv.org/pdf/1606.07795\#page=6}{original colored deformed chain of Zhang et al.}~\cite{ref1}. Rotations within the same-color subspace still preserve the spectrum bond by bond. In this version the shape amplitude is $s^{p(w)/2}t^{A(w)}$, where $p(w)$ is the number of matched pairs. Relative to the highest path, the extra probability factor is $s^{p(w)-m}\le1$, so the proofs of (9)–(13) remain valid. The common gap is given by (15) with $K_N^{(1)}$ replaced by the corresponding $K_N^{(s)}$. The original colored bond terms are generally not projectors. We chose (1) to obtain the same separation within a nearest-neighbor projector model.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{8. Relation to previous results}{8. Relation to previous results}}
+
+There are many precedents for using nonlocal unitary equivalence as a construction tool. \href{https://arxiv.org/pdf/1605.03842\#page=15}{Salberger and Korepin}~\cite{ref8} organized a joint color basis by the matching arcs of the Fredkin chain in §3.1. \href{https://arxiv.org/pdf/1702.06142}{Cotler, Penington, and Ranard}~\cite{ref9} discussed the recoverability of general local structures and exceptions to it. The \href{https://arxiv.org/pdf/2210.03038\#page=9}{two-dimensional model of Zhang and Klich}~\cite{ref10} already features nonuniform color states and an entanglement decomposition similar to (6). Our results rely on (3) holding \textbf{on the entire Hilbert space for every bond}. It allows nearest-neighbor projector chains with a fixed grouping of sites, identical boundaries and charge sectors, and identical shape dynamics to exhibit distinct ground-state entanglement laws and different costs of approximation on the full chain. See the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/005-Isospectral-spin-chains/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{literature review} for detailed comparisons with related dualities, folding constructions, and computational history states.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/005-Isospectral-spin-chains/checks/README.md}{bond-by-bond numerical checks} use the original tensor product basis and include complex color unitaries and charge sectors resolved by color. The finite-matrix checks and the proof for all lengths above are independent.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Zhao Zhang, Amr Ahmadain, Israel Klich, \emph{Quantum phase transition from bounded to extensive entanglement entropy in a frustration-free spin chain}, \href{https://arxiv.org/pdf/1606.07795\#page=6}{arXiv:1606.07795} (2016).
+
+\bibitem{ref2}
+Shuqing Chen, Michelle Effros, Victoria Kostina, \emph{Lossless Source Coding in the Point-to-Point, Multiple Access, and Random Access Scenarios}, \href{https://arxiv.org/pdf/1902.03366\#page=3}{arXiv:1902.03366} (2019).
+
+\bibitem{ref3}
+Nilanjana Datta, Felix Leditzky, \emph{Second-order asymptotics for source coding, dense coding and pure-state entanglement conversions}, \href{https://arxiv.org/abs/1403.2543}{arXiv:1403.2543} (2014).
+
+\bibitem{ref4}
+Roman Vershynin, \emph{A friendly proof of the Berry-Esseen theorem}, \href{https://www.math.uci.edu/~rvershyn/papers/berry-esseen.pdf}{arXiv:2602.06234v1} (2026).
+
+\bibitem{ref5}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/en/01.md}{\emph{Sharp spectral gap asymptotics for the deformed Motzkin chain in the high-area phase}}, Mathematical Physics, manuscript 002-01 (2026).
+
+\bibitem{ref6}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/004-Entangled-pair-chains/en/01.md}{\emph{The spectral gap above the full kernel of a chain that creates entangled pairs with a single projector}}, Mathematical Physics, manuscript 004-01 (2026).
+
+\bibitem{ref7}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/004-Entangled-pair-chains/en/02.md}{\emph{Which ground states of an entangled-pair chain exhibit square-root entanglement scaling?}}, Mathematical Physics, manuscript 004-02 (2026).
+
+\bibitem{ref8}
+Olof Salberger, Vladimir Korepin, \emph{Fredkin Spin Chain}, \href{https://arxiv.org/pdf/1605.03842\#page=15}{arXiv:1605.03842} (2016).
+
+\bibitem{ref9}
+Jordan S. Cotler, Geoffrey R. Penington, Daniel H. Ranard, \emph{Locality from the Spectrum}, \href{https://arxiv.org/pdf/1702.06142}{arXiv:1702.06142} (2017).
+
+\bibitem{ref10}
+Zhao Zhang, Israel Klich, \emph{Coupled Fredkin and Motzkin chains from quantum six- and nineteen-vertex models}, \href{https://arxiv.org/pdf/2210.03038\#page=9}{arXiv:2210.03038} (2022).
+\end{thebibliography}
+\end{document}

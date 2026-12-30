@@ -1,0 +1,352 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={单对色散、第一动量星与谱隙常数}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%8D\%95\%E5\%AF\%B9\%E8\%89\%B2\%E6\%95\%A3\%E4\%B8\%8E\%E5\%B8\%B8\%E6\%95\%B0.md}{单对色散、第一动量星与谱隙常数}}}{单对色散、第一动量星与谱隙常数}}
+\begin{abstract}
+在棋盘格模型和几何参数 $\xi=1$ 的可调平带模型中，对每个 $L\ge3$，单对最低激发恰好来自四个最短的非零动量。由长波色散求出能隙的 $L^{-2}$ 和 $L^{-4}$ 项。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+取 \href{https://arxiv.org/pdf/2506.18969v4\#page=10}{Gao、Han、Khalaf 附录 B 的式 (B1)–(B3)}~\cite{ref1}，去掉下带内的单粒子色散，令 $g=|U|$。在零扭角的 $L\times L$ 环面上，每个自旋的下带维数为 $M=L^2$。本页先取两自旋各一个电子，记该空间的谱隙为 $\Delta_1(0)$。动量 $q_j$ 是\textbf{整个电子对}沿第 $j$ 个原胞基矢平移一格的相位，$q\in\Gamma_L=(2\pi/L)(\mathbb Z/L\mathbb Z)^2$。两个原胞坐标均按附录 B 取值。若改用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%8A\%95\%E5\%BD\%B1\%E4\%B8\%8E\%E9\%87\%8D\%E5\%8F\%A0\%E5\%9B\%BE.md}{另一组棋盘格坐标}~\cite{ref2}，$q_1=p_x-p_y,\ q_2=p_x+p_y$，则 $|q|^2=2|p|^2$，允许的动量格也要同时变换。
+
+\textbf{结论。} 模型 I 与模型 II（$\xi=1$）在每个 $L\ge3$ 上，单对第一正能级恰有四重，分别来自
+\paperequation{}{q=\pm(2\pi/L)e_1,\quad \pm(2\pi/L)e_2 .}
+
+记最低支的能量除以 $g$ 为 $\varepsilon_L(q)$。其无限体积极限在原点附近为
+\paperequation{1}{\varepsilon(q)=a|q|^2+b(q_1^4+q_2^4)+c q_1^2q_2^2+O(|q|^6).}
+
+有限网格在允许动量上只引入指数小的误差。因此
+\paperequation{2}{\boxed{\displaystyle
+ \frac{\Delta_1(0)}g
+ =\varepsilon_L(2\pi e_1/L)
+ =\frac{4\pi^2 a}{L^2}+\frac{16\pi^4 b}{L^4}+O(L^{-6}).}}
+
+\papertable{\begin{tabular}{@{}lrrrrr@{}}
+\textbf{模型} & \textbf{$a$} & \textbf{$b$} & \textbf{$c$} & \textbf{$4\pi^2 a$} & \textbf{$16\pi^4 b$} \\
+\noalign{\vskip .25em}
+I & $0.0429025156443$ & $-0.0030391694380$ & $-0.0033837746794$ & $1.6937234288841$ & $-4.7366837192066$ \\
+II，$\xi=1$ & $1/16$ & $-7/768$ & $-1/64$ & $\pi^2/4$ & $-7\pi^4/48$ \\
+\end{tabular}}
+
+模型 I 的 $a=\mathbf K(1/9)/(12\pi)$，$\mathbf K$ 用椭圆积分的参数约定，三个系数的精确级数见第 4 节。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{赝自旋对称性}~\cite{ref3}，单对的每个正能态都在 $1\le k<M$ 的各平衡扇区中产生同能量的态。这里的重数与最低性只在单对空间内证明。更高赝自旋亏损的态是否会降低多体隙，需要另行比较。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}从单对矩阵到两个轨道的傅里叶符号}{1 从单对矩阵到两个轨道的傅里叶符号}}
+
+令 $P$ 为上自旋下带投影，$\mathcal K=\operatorname{ran}P$，$x=(R,\alpha)$，$f_x=P|x\rangle$，$F_x=|f_x\rangle\langle f_x|$。把 $v\otimes\bar w$ 写成 $|v\rangle\langle w|$，在 $\operatorname{End}\mathcal K$ 上取内积 $(A|B)=\operatorname{tr}(A^\dagger B)$。两个模型均满足 $P_{xx}=1/2$ 和 $\sum_x F_x=I$。因而
+\paperequation{}{\frac{H(0)}g A=\frac12\sum_x[F_x,[F_x,A]]
+ =\frac12 A-\sum_x F_x(F_x|A).}
+
+记 $Vv=\sum_x v_x F_x$。则 $H(0)/g=I/2-VV^\dagger$，而 $G=V^\dagger V$ 的矩阵元为 $|P_{xy}|^2$，行和为 $1/2$。在格点振幅 $v_{R,\alpha}=e^{iq\cdot R}v_\alpha$ 上，$G$ 的符号为
+\paperequation{3}{\begin{aligned}
+ h_{\alpha\beta,L}(q)
+ &=\sum_d e^{iq\cdot d}|P_{(0,\alpha),(d,\beta)}|^2\\
+ &=\big\langle P_{\alpha\beta}(p+q)P_{\beta\alpha}(p)\big\rangle_L,\qquad
+ \langle f\rangle_L=M^{-1}\sum_{p\in\Gamma_L} f(p).
+ \end{aligned}}
+
+第二行用 $P_{(0,\alpha),(d,\beta)}=\langle e^{-ip\cdot d}P_{\alpha\beta}(p)\rangle_L$。这正是 \href{https://arxiv.org/pdf/2209.00007\#page=3}{Herzog-Arbeitman 等人的式 (12)–(14)}~\cite{ref4} 中的配对矩阵。由于 $P_{BB}(p)=1-P_{AA}(p)$ 且两者平均相同，两个对角元相等。写成
+\paperequation{4}{h_L(q)=\begin{pmatrix}u_L(q)&\overline{z_L(q)}\\z_L(q)&u_L(q)\end{pmatrix},
+ \quad \lambda_{\pm,L}=u_L\pm|z_L|,\qquad
+ \varepsilon_L=\tfrac12-\lambda_{+,L},\quad
+ \varepsilon_L^{\rm hi}=\tfrac12-\lambda_{-,L}.}
+
+每个总动量块维数为 $M$，谱包含这两个数和 $M-2$ 个 $1/2$，均以 $g$ 为单位。若某个 $\lambda$ 为零，相应能量也并入 $1/2$。这是 $V$ 在该动量块中只有两列的直接结果。$q=0$ 处 $\lambda_+=1/2$，零态为 $I/\sqrt M$。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}最低支的波函数与轨道相位}{2 最低支的波函数与轨道相位}}
+
+两模型分别取
+\paperequation{}{\omega_A=0,\qquad
+ \omega_B=\omega=
+ \begin{cases}
+ (1/2,1/2)&\text{模型 I},\\
+ (0,0)&\text{模型 II}.
+ \end{cases}}
+
+令 $U(p)=\operatorname{diag}(1,e^{ip\cdot\omega})$，将投影写成
+\paperequation{}{\widetilde P(p)=U(p)^\dagger P(p)U(p)
+ =\tfrac12(I-\boldsymbol n(p)\cdot\boldsymbol\sigma).}
+
+写 $p=(x,y)$，$c_x=\cos(x/2),\ s_x=\sin(x/2)$，$c_y,s_y$ 同理。代入\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%8A\%95\%E5\%BD\%B1\%E4\%B8\%8E\%E9\%87\%8D\%E5\%8F\%A0\%E5\%9B\%BE.md}{投影式 (1)–(2)}~\cite{ref2} 得
+\paperequation{5}{\begin{aligned}
+ \boldsymbol B&=\sqrt2(-2c_xc_y,\,2s_xs_y,\,\cos x-\cos y),\\
+ D^2&=|\boldsymbol B|^2=6+\cos 2x+\cos 2y,\qquad
+ \boldsymbol n_{\rm I}=\boldsymbol B/D,\\
+ \boldsymbol n_{\rm II}&=(-\sin\alpha,-\cos\alpha,0),\qquad
+ \alpha=\xi(\cos x+\cos y).
+ \end{aligned}}
+
+模型 I 的前两个分量对任一坐标平移 $2\pi$ 变号。以下所有含 $p+q$ 的式子都用同一个实数提升，先作加法再代入 (5)。整个内积 $\boldsymbol n(p+q)\cdot\boldsymbol n(p)$ 关于 $p$ 仍然周期。
+
+记 $r_L(q)=e^{-iq\cdot\omega}z_L(q)$，则 $r_L$ 是实数。事实上 $\widetilde P_{BA}(-p)=\widetilde P_{BA}(p)$，在 (3) 的去相位乘积中作 $p\mapsto-p-q$ 就得到复共轭。只要 $r_L(q)\ge0$，顶本征向量可取 $(1,e^{iq\cdot\omega})/\sqrt2$，从而
+\paperequation{6}{\boxed{\displaystyle
+ \varepsilon_L(q)=\frac12-\frac12
+ \big\langle\operatorname{tr}\widetilde P(p+q)\widetilde P(p)\big\rangle_L
+ =\frac18\big\langle|\boldsymbol n(p+q)-\boldsymbol n(p)|^2\big\rangle_L .}}
+
+在 $r_L(q)<0$ 时，右端给出另一支。第 3 节将证明，在 $|q_j|\le\pi$ 的代表域内，模型 I 与 $\xi=1$ 的模型 II 对 $L\ge3$ 均可全程用 (6)。对任意固定 $\xi\ne0$，原点附近仍然可用。
+
+\textbf{供构造低能态使用的归一化。} 令 $\mathcal D(q)_{xx}=e^{iq\cdot(R_x+\omega_{\alpha_x})}$。在 $r_L(q)\ge0$ 且 $\lambda_{+,L}>0$ 时，最低支有单位本征矩阵
+\paperequation{7}{A_L(q)=\frac{P\mathcal D(q)P|_{\mathcal K}}{\sqrt{2M\lambda_{+,L}(q)}} .}
+
+这是将轨道本征向量送入 $V$ 再归一化。不同动量的 $A_L(q)$ 彼此正交，$A_L(0)=I/\sqrt M$。对 $q=2\pi n/L$，记 $Q_n=P\operatorname{diag}(e^{iq\cdot R_x})P|_{\mathcal K}$。一致地在原点附近，
+\paperequation{}{\|A_L(q)\|_{\rm op}\le C M^{-1/2},\qquad
+ \|\sqrt M A_L(q)-Q_n\|_{\rm op}\le C|q|,\qquad
+ \|A_L(q)-Q_n/\sqrt M\|_{\rm HS}\le C|q|.}
+
+这只用到两组相位差至多 $C|q|$ 和 (6) 给出的 $2\lambda_{+,L}=1-O(|q|^2)$。模型 I 中，$Q_n/\sqrt M$ 在 Hilbert–Schmidt 范数下逼近 $A_L(q)$，但若直接用它的 Rayleigh 商计算二次色散系数，就会漏掉两轨道之间的一阶相对相位。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}为什么第一星恰有四个态}{3 为什么第一星恰有四个态}}
+
+取 $t=2\pi/L$，$s=\sin(\pi/L)$，$S_q=\sin^2(q_1/2)+\sin^2(q_2/2)$。对 $L\ge3$，除原点和第一星外，$S_q\ge2s^2$。若两个坐标都非零，这是直接的。若只有一坐标非零且至少有两个网格步，则 $L\ge4$，且 $\sin^2(2\pi/L)=4s^2\cos^2(\pi/L)\ge2s^2$。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{模型 I}{模型 I}}
+
+先确定 (6) 的适用范围。用半角积化和差，令 $Y_j=\cos(p_j+q_j/2)$，有
+\paperequation{8}{r_L(q)=\left\langle
+ \frac{\cos(q_1/2)\cos(q_2/2)+Y_1Y_2}{D(p)D(p+q)}
+ \right\rangle_L .}
+
+偶数 $L$ 时第二项在 $p_1\mapsto p_1+\pi$ 下变号，故平均为零。奇数 $L$ 时，把 $1/[D(p)D(p+q)]$ 的两个因子分别按 $(\cos2p_1+\cos2p_2)/6$ 及其平移量展开。总次数 $j$ 的项绝对值至多 $3^{-j}/6$，因为两个 $(1-z)^{-1/2}$ 的系数卷积恒为 1。乘 $Y_1Y_2$ 后，两个频率都是奇数，绝对值之和至多 $2j+2$。在网格上平均非零要求两频率均为 $L$ 的倍数，故 $j\ge L-1$。第二项总贡献的绝对值至多 $3^{1-L}/4$。第一项至少为 $\sin^2(\pi/(2L))/8$，严格更大。对 $L=3$ 比较 $1/32$ 与 $1/36$ 即可，对 $L\ge5$ 用 $\sin(\pi/(2L))\ge1/L$ 和 $3^{L-1}>2L^2$。这证明 $r_L\ge0$，且在第一星严格为正。式 (5)–(6) 在坐标交换和单坐标反射下不变，所以四处能量严格相等。
+
+\textbf{排除其他动量。} 设 $K_{\alpha\beta}(d)=P_{(0,\alpha),(d,\beta)}$。在 $I/2-G$ 中，每条无向边贡献权重 $|K_{\alpha\beta}(d)|^2$ 乘端点振幅差的模平方。先保留同轨道的正方格近邻边，及从 $B$ 指向 $A$、位移在 $\{0,1\}^2$ 中的四类边。两类的单边权重分别记为 $\kappa_A,\kappa_B$。
+
+由对称性及 $D\le\sqrt8$，
+\paperequation{}{\sqrt{\kappa_A}
+ =|K_{AA}(e_1)|=\frac1{2\sqrt2}
+ \left\langle\frac{(\cos x-\cos y)^2}{D}\right\rangle_L
+ \ge\frac18.}
+
+这里用到 $L\ge3$ 时 $\langle(\cos x-\cos y)^2\rangle_L=1$。令 $I_0,I_1,I_2$ 分别为 $1,\cos x,\cos x\cos y$ 除以 $D$ 后的网格平均。将周期投影 $P_{BA}$ 的四个单项式代入可得
+\paperequation{}{\kappa_B=(I_0+I_2)^2/4+I_1^2>1/24 .}
+
+四个位移给出相同的模，因两个相位 $e^{\pm i\pi/4}$ 正交。严格 Jensen 不等式给出 $I_0>1/\sqrt6$，因 $D^2$ 非常数且平均为 6。又 $D^2=4+2\cos^2x+2\cos^2y$，对 $1/D$ 用拉普拉斯积分后，$I_2$ 的被积函数是正权乘 $\langle\cos x\,e^{-2u\cos^2x}\rangle_{x,L}^2$，故 $I_2\ge0$。
+
+保留的同轨道边在每个动量块给出 $4\kappa_A S_q I$。四类异轨道边给出对角元 $4\kappa_B$，非对角元的模为 $4\kappa_B\cos(q_1/2)\cos(q_2/2)$。由算术几何平均不等式，$1-\cos(q_1/2)\cos(q_2/2)\ge S_q/2$。故
+\paperequation{9}{\varepsilon_L(q)\ge(4\kappa_A+2\kappa_B)S_q>\tfrac7{48}S_q
+ \quad(q\ne0),\qquad
+ \varepsilon_L^{\rm hi}(q)\ge4\kappa_B .}
+
+在 $q=0$，高支更有 $\varepsilon_L^{\rm hi}(0)\ge8\kappa_B>1/3$。
+
+再对第一星作上界。由 $D\ge2$ 及
+$|\boldsymbol B'-\boldsymbol B|^2=(D'-D)^2+D'D|\boldsymbol n'-\boldsymbol n|^2$，其中撇号表示动量平移 $te_1$，得到
+\paperequation{}{\begin{aligned}
+ \varepsilon_L(te_1)
+ &\le\frac1{32}\big\langle|\boldsymbol B'-\boldsymbol B|^2\big\rangle_L\\
+ &=\frac{16\sin^2(t/4)+4\sin^2(t/2)}{32}
+ =\frac{1+\sec^2(t/4)}8\,s^2\le\frac7{24}s^2 .
+ \end{aligned}}
+
+第二行用 (5) 分别对 $y$ 和 $x$ 平均。该上界小于 $1/3$，也严格小于 (9) 对所有其余非零动量的下界。第一星的每个最低本征值都是单重，故总重数为四。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{模型 II}{模型 II}}
+
+式 (3) 在两个坐标上分离。对任意 $\xi$，
+\paperequation{10}{\begin{aligned}
+ F_L(v)&=\frac1L\sum_{j=0}^{L-1}
+ \cos\!\left(2\xi\sin(v/2)\sin(2\pi j/L+v/2)\right),\\
+ u_L&=\tfrac14,\quad z_L=\tfrac14 F_L(q_1)F_L(q_2),\qquad
+ \varepsilon_L(q)=\tfrac14(1-|F_L(q_1)F_L(q_2)|).
+ \end{aligned}}
+
+指数和的虚部因 $p\mapsto-p-v$ 消失。取 $\xi=1$ 和 $L\ge3$，正弦在该网格上的均方为 $1/2$。用 $|w|\le2$ 时
+$\tfrac12\sin^2(1)w^2\le1-\cos w\le w^2/2$，得到
+\paperequation{}{\sin^2(1)\sin^2(v/2)\le 1-F_L(v)\le\sin^2(v/2).}
+
+上界在 $v\ne0$ 时严格，故 $0<F_L(v)<1$。若 $v$ 距原点至少两个网格步，则 $1-F_L(v)\ge2\sin^2(1)s^2>s^2$。若两坐标都非零，乘积严格小于任一因子。故最大非平凡乘积只在第一星取得，且高支至少为 $1/4$。这就证明 (2) 中的精确取值和四重性。
+
+\textbf{最小尺寸。} $L=2$ 时模型 I 在 $q=0,(\pi,0),\allowbreak(0,\pi),\allowbreak(\pi,\pi)$ 的两个分支依次为 $(0,1/4),\allowbreak(1/4,1/4),\allowbreak(1/4,1/4),\allowbreak(3/8,3/8)$，所以隙为 $g/4$，重数五。模型 II 在 $\xi=1$ 时由 $F_2(\pi)=\cos2$ 得到隙 $g(1-|\cos2|)/4$，重数二。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}由动量积分算出二次项和四次项}{4 由动量积分算出二次项和四次项}}
+
+以 $\langle\cdot\rangle$ 表示 $[0,2\pi]^2$ 上除以 $(2\pi)^2$ 的积分。在 (3) 中将网格平均替换为积分，所得两个本征值的误差均为 $O(e^{-\mu L})$，对所有允许的 $q$ 一致。事实上\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%8A\%95\%E5\%BD\%B1\%E4\%B8\%8E\%E9\%87\%8D\%E5\%8F\%A0\%E5\%9B\%BE.md}{投影的解析性}~\cite{ref2}给出固定复带中的统一界，实平移 $q$ 不改变该界。网格平均只多保留两个频率都是 $L$ 的倍数的傅里叶系数。对指数尾求和，再用厄米矩阵本征值的扰动界即可。
+
+在原点附近对 (6) 作 Taylor 展开。分部积分时两因子的边界符号相同，边界项抵消。利用反射与坐标交换对称性，得到
+\paperequation{11}{\begin{aligned}
+ \varepsilon(q)&=\tfrac18\langle|(q\cdot\nabla)\boldsymbol n|^2\rangle
+ -\tfrac1{96}\langle|(q\cdot\nabla)^2\boldsymbol n|^2\rangle+O(|q|^6),\\
+ a&=\tfrac18\langle|\boldsymbol n_x|^2\rangle,\qquad
+ b=-\tfrac1{96}\langle|\boldsymbol n_{xx}|^2\rangle,\qquad
+ c=-\tfrac1{16}\langle|\boldsymbol n_{xy}|^2\rangle .
+ \end{aligned}}
+
+下标指偏导。混合项用到了 $\langle\boldsymbol n_{xx}\cdot\boldsymbol n_{yy}\rangle=\langle|\boldsymbol n_{xy}|^2\rangle$。
+
+\textbf{模型 I 的积分化简。} 令 $X=\cos 2x,\ Y=\cos 2y,\ S=6+X+Y$，并记 $J=\langle S^{-1}\rangle,\ Q=\langle S^{-2}\rangle$。有
+\paperequation{12}{\boxed{\displaystyle
+ a=\frac J4,\qquad b=-\frac{39Q/2-7J/4}{96},\qquad
+ c=-\frac{29Q/2-9J/4}{16}.}}
+
+先由 (5) 算得
+\paperequation{}{|\boldsymbol n_x|^2
+ =\frac{2-X-\cos x\cos y}{S}-\frac{1-X^2}{S^2}.}
+
+含 $\cos x\cos y$ 的项在 $x\mapsto x+\pi$ 下平均为零。用
+\paperequation{13}{\langle(1-X^2)\partial_X f(X,Y)\rangle=\langle X f(X,Y)\rangle}
+
+处理末项，得到 $\langle|\boldsymbol n_x|^2\rangle=2J$。式 (13) 就是对 $\partial_x[\sin(2x)f(X,Y)]$ 积分。
+
+为便于核验四次项，置 $U=1-X^2,\ V=1-Y^2$。对 $\boldsymbol n=S^{-1/2}\boldsymbol B$ 求两次导数，略去在 $x$ 或 $y$ 平移 $\pi$ 后变号的项，得到
+\paperequation{}{\begin{aligned}
+ \langle|\boldsymbol n_{xx}|^2\rangle
+ &=\left\langle\frac{5/4+X}{S}+\frac{4X^2-16X}{S^2}
+       +\frac{(2X-20)U}{S^3}-\frac{3U^2}{S^4}\right\rangle,\\
+ \langle|\boldsymbol n_{xy}|^2\rangle
+ &=\left\langle\frac1{4S}+\frac{(2-Y)U+(2-X)V}{S^3}
+       -\frac{3UV}{S^4}\right\rangle .
+ \end{aligned}}
+
+第一行可先用 $f=S^{-1/2}$，将平方展开后含 $\partial_x|\boldsymbol B_x|^2$ 的项分部积分，得到
+$\langle f^2|\boldsymbol B_{xx}|^2+(2f_x^2-4ff_{xx})|\boldsymbol B_x|^2+f_{xx}D_{xx}\rangle$。再反复用 (13)，上面两行分别化为
+\paperequation{}{\left\langle\frac{5/4+X}{S}+\frac{5/2-6X-X^2}{S^2}\right\rangle,\qquad
+ \left\langle\frac1{4S}+\frac{-2X+XY/2}{S^2}\right\rangle .}
+
+代入 $\langle X/S^2\rangle=(J-6Q)/2$，$\langle X^2/S^2\rangle=Q+\langle X/S\rangle$ 和 $\langle XY/S^2\rangle=17Q-3J$ 即得 (12)。最后一个恒等式来自 $(X+Y)^2=(S-6)^2$。
+
+两个积分均可用正项级数复算。由 $(X+Y)^{2j}$ 的常数项为 $\binom{2j}{j}^2/4^j$，奇数次平均为零，有
+\paperequation{}{w_j=\frac{\binom{2j}{j}^2}{144^j},\qquad
+ J=\frac16\sum_{j\ge0}w_j=\frac{\mathbf K(1/9)}{3\pi},\qquad
+ Q=\frac1{36}\sum_{j\ge0}(2j+1)w_j .}
+
+这里 $\mathbf K(m)=\int_0^{\pi/2}(1-m\sin^2 u)^{-1/2}\,du$。逐项展开就给出上式，且 $w_{j+1}/w_j<1/9$。
+
+\textbf{模型 II 的完整极限色散。} 令 $J_0(z)=\langle\cos(z\sin x)\rangle_x$ 为零阶贝塞尔函数。由 (10)，
+\paperequation{}{\begin{aligned}
+ \varepsilon(q)&=\tfrac14\left(1-
+ \left|J_0(2\xi\sin(q_1/2))J_0(2\xi\sin(q_2/2))\right|\right),\\
+ a&=\xi^2/16,\qquad b=-\xi^2/192-\xi^4/256,\qquad c=-\xi^4/64.
+ \end{aligned}}
+
+对固定 $\xi\ne0$，$|J_0(z)|<1$ 对任意实 $z\ne0$ 成立，因为单位复数 $e^{iz\sin x}$ 的相位非常数。故极限色散只在原点为零。在原点小邻域内可将 $\varepsilon(q)$ 夹在 $(1\pm1/4)a|q|^2$ 之间，邻域外有统一正下界。第二星起 $|q|^2\ge2t^2$，故计入指数小网格误差后，(2) 与四重性对每个固定 $\xi\ne0$ 和充分大的 $L$ 仍成立。
+
+\textbf{整个单对低能窗口。} 两模型都满足 $\varepsilon_L(q)\ge c_0|q|^2$ 及 $\varepsilon_L^{\rm hi}(q)\ge c_0$，其中 $|q_j|\le\pi$，$c_0>0$ 与充分大的 $L$ 无关。前者对模型 I 来自 (9)，对模型 II 来自刚才的邻域划分。故 $L^2 E/g$ 有界的单对能级只能来自 $q=2\pi n/L$ 中有界的整数向量 $n$，每个这样的 $n$ 贡献一个态。由 (1)，
+\paperequation{}{L^2\varepsilon_L(2\pi n/L)
+ =4\pi^2a |n|^2+\frac{16\pi^4}{L^2}
+ \big[b(n_1^4+n_2^4)+c n_1^2n_2^2\big]+O_n(L^{-4}).}
+
+因此在极限谱中，$4\pi^2 a\,m$ 的重数是 $n_1^2+n_2^2=m$ 的有序带符号整数解数。取任意不在极限谱上的固定上端点，以下所有能级连同重数都由这一列给出。有限尺寸的四次项可以拆分同一 $m$ 下不同对称轨道的能量。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}量子度规、逆质量和刚度各差什么因子}{5 量子度规、逆质量和刚度各差什么因子}}
+
+以每自旋一条下带计算，最小量子度规的布里渊区平均为
+\paperequation{}{\mathcal G_{ij}^{\min}
+ =\tfrac12\left\langle\operatorname{tr}
+    (\partial_i\widetilde P)(\partial_j\widetilde P)\right\rangle
+ =\tfrac14\langle\partial_i\boldsymbol n\cdot\partial_j\boldsymbol n\rangle
+ =2a\delta_{ij}.}
+
+这里已取到最小值。若将 $\omega$ 再改为 $\omega+d$，$BA$ 元多出 $e^{-ip\cdot d}$。度规的线性修正因 $\widetilde P_{BA}(p)$ 为偶函数而积分为零，剩下的增量是 $\langle|\widetilde P_{BA}|^2\rangle d_i d_j$，为半正定矩阵。嵌入只把配对矩阵作酉共轭，其本征值不变。模型 I 若直接用周期嵌入下的度规代替最小值，就会高估坐标轴上的曲率。
+
+按 \href{https://arxiv.org/pdf/2209.00007\#page=40}{Herzog-Arbeitman 等人的式 (E18)–(E23)}~\cite{ref4}，配对能量的二次系数为 $g\mathcal G^{\min}/N_L$，这里有效轨道数 $N_L=2$。逆质量取配对总动量的二阶导数，故
+\paperequation{}{(m_{\rm pair}^{-1})_{ij}=2ga\,\delta_{ij}=g\mathcal G^{\min}_{ij}.}
+
+模型 I 的 $(m_{\rm pair}^{-1})_{11}/g=0.0858050312886\ldots$，与 \href{https://arxiv.org/pdf/2506.18969v4\#page=4}{Gao 等图 2 后的数值}~\cite{ref1} 一致。模型 II 每方向为 $\xi^2/8$，两个方向的迹为 $\xi^2/4$。
+
+\textbf{电子扭角的核对。} 记 $E_k(\theta)$ 为两自旋各 $k$ 粒子的平方形式基态能量，$C_{k,L}=E_k''(0)$，对电子绕行一周的总扭角求导。对单对有精确有限尺寸式
+\paperequation{14}{C_{1,L}=\frac g{L^2}\langle|\boldsymbol n_x|^2\rangle_L .}
+
+为验证 (14)，令 $A=\theta/L$，$\delta=Ae_1$。原点基态简单，故固定 $L$ 时在原点附近仍取总动量零块。把 (3) 中两个投影改为 $P(p+\delta),P(p-\delta)$。去掉 $2\delta\cdot\omega$ 的相位后，非对角元由 $p\mapsto-p$ 可知为实，且在零附近为正。两个对角元之差为 $O_L(A^2)$，因为轨道权重是 $A$ 的偶函数且零场时相等。该差只在 $O_L(A^4)$ 改变顶本征值。
+
+还须计入\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%8A\%95\%E5\%BD\%B1\%E4\%B8\%8E\%E9\%87\%8D\%E5\%8F\%A0\%E5\%9B\%BE.md}{平方形式的一体项}~\cite{ref2}。它偏离 $gI/2$ 的部分为 $O_L(A^2)$。二次项在零场单对基态上的期望为零，因为两个轨道的权重之和恒为 1，且基态在两轨道上平均占据相同。故到二阶可用
+$g\langle|\boldsymbol n(p+\delta)-\boldsymbol n(p-\delta)|^2\rangle_L/8$ 计算基态能量，立即得到 (14)。这个论证也包括奇数 $L$ 的模型 I。
+
+最后采用 \href{https://arxiv.org/pdf/2610.24877\#page=16}{Wang、Braunstein、Wang 的有限尺寸式 (S3)}~\cite{ref5}。这里满带时两自旋局域权重相等，故 $C_{M,L}=0$。在基态唯一的各平衡扇区，取 $\nu=k/M$，得到
+\paperequation{}{C_{k,L}=g\frac{M}{M-1}\nu(1-\nu)\langle|\boldsymbol n_x|^2\rangle_L
+ \ \longrightarrow\ 8ga\nu(1-\nu)
+ =4\nu(1-\nu)(m_{\rm pair}^{-1})_{11}.}
+
+极限按填充趋向固定值理解。\href{https://arxiv.org/pdf/2608.27446\#page=5}{Herzog-Arbeitman、Khalaf、Han 式 (5)、(27)、(54)}~\cite{ref6} 以 $\lim C_{k,L}/4$ 定义刚度，\href{https://arxiv.org/pdf/2608.26245v2\#page=26}{Wu、Li、Yao 式 (S112)–(S114)}~\cite{ref7} 采用 $\lim C_{k,L}$。因配对扭角是电子扭角的两倍，两套量子几何嵌套（QGN）刚度公式相容。它们给出无穷小扭转的响应，没有比较多对激发与单对第一星的能量。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6\quad{}复算}{6 复算}}
+
+从仓库根目录运行 {\small\ttfamily python -B preprints/\allowbreak{}006-Flat-band-superconductivity/\allowbreak{}checks/\allowbreak{}dispersion/\allowbreak{}verify.\allowbreak{}py}，只依赖 NumPy。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/checks/dispersion/verify.py}{脚本}从周期投影做两次离散傅里叶变换，扫描每种模型的 17 个尺寸，逐一计数最低正能级。在 $2\le L\le8$ 的每个动量及更大尺寸的四个代表点上，再用 (3) 的直接动量和及适用时的 (6) 交叉检查。它还在 $4\pi$ 周期上独立用傅里叶导数复算 (11)，并在 $L=2,3,4,5$ 用零总动量的完整单对块差分检查 (14)。
+
+本次两种算法的能量及矩阵元最大绝对差小于 $4\times10^{-15}$，三个色散系数最大差小于 $10^{-17}$，对 $A$ 求导的曲率最大差小于 $3\times10^{-10}$，均取 $g=1$。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/checks/dispersion/gaps.csv}{结果表}的 {\small\ttfamily L4\_\allowbreak{}after\_\allowbreak{}leading} 为 $L^4[\Delta_1(0)/g-4\pi^2a/L^2]$，可与 {\small\ttfamily quartic} 列的 $16\pi^4b$ 比较。全尺寸的重数和渐近式由上面的不等式与展开保证。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E4\%BD\%8E\%E8\%83\%BD\%E8\%B0\%B1\%E9\%80\%89\%E9\%A2\%98.md}{低能谱选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%8A\%95\%E5\%BD\%B1\%E4\%B8\%8E\%E9\%87\%8D\%E5\%8F\%A0\%E5\%9B\%BE.md}{两个下带投影}~\cite{ref2}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/checks/dispersion/gaps.csv}{数值复核}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Qiang Gao, Zhaoyu Han, Eslam Khalaf, \emph{Bootstrapping Flat-band Superconductors: Rigorous Lower Bounds on Superfluid Stiffness}, \href{https://arxiv.org/pdf/2506.18969v4\#page=10}{arXiv:2506.18969v4} (2025).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%8A\%95\%E5\%BD\%B1\%E4\%B8\%8E\%E9\%87\%8D\%E5\%8F\%A0\%E5\%9B\%BE.md}{\emph{下带投影的局域性与轨道重叠}}, 数学物理手稿集，主文 006-01 (2026).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{\emph{多体能隙与有限扭角下的基态能量}}, 数学物理手稿集，主文 006-02 (2026).
+
+\bibitem{ref4}
+Jonah Herzog-Arbeitman, Aaron Chew, Kukka-Emilia Huhtinen, Päivi Törmä, B. Andrei Bernevig, \emph{Many-Body Superconductivity in Topological Flat Bands}, \href{https://arxiv.org/pdf/2209.00007\#page=3}{arXiv:2209.00007} (2022).
+
+\bibitem{ref5}
+Zhi-Wei Wang, Samuel L. Braunstein, Yanchao Wang, \emph{Vortexability and superfluid stiffness trade off in flat Chern bands}, \href{https://arxiv.org/pdf/2610.24877\#page=16}{arXiv:2610.24877} (2026).
+
+\bibitem{ref6}
+Jonah Herzog-Arbeitman, Eslam Khalaf, Zhaoyu Han, \emph{Exact Stiffness and Dynamical Responses from Fock-Space Fragmentation}, \href{https://arxiv.org/pdf/2608.27446\#page=5}{arXiv:2608.27446} (2026).
+
+\bibitem{ref7}
+Zhengzhi Wu, Ming-rui Li, Hong Yao, \emph{Exact pair density wave in topological moire flat bands and universal superfluid stiffness}, \href{https://arxiv.org/pdf/2608.26245v2\#page=26}{arXiv:2608.26245v2} (2026).
+\end{thebibliography}
+\end{document}

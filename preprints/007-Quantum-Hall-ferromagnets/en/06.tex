@@ -1,0 +1,316 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={The complete low-energy spectrum of neutral excitations in the Coulomb ferromagnet on the sphere}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/06.md}{The complete low-energy spectrum of neutral excitations in the Coulomb ferromagnet on the sphere}}}{The complete low-energy spectrum of neutral excitations in the Coulomb ferromagnet on the sphere}}
+\begin{abstract}
+We determine the complete low-energy neutral spectrum of the Coulomb quantum Hall ferromagnet at filling one on the sphere. After multiplication by the number $m$ of flux quanta, the excitation energies in units of the Coulomb scale converge with multiplicities in every fixed bounded window to sums of spherical harmonic mode energies. A compactness argument controls configurations in which several spin flips approach one another. It excludes lower multispin excitations and gives an exact multiplicity of $3m$ for the first excited neutral level on every sufficiently large sphere.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+We work with the $\nu=1$ model of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{main paper}~\cite{ref1}, with $M=m+1$ and $E_{\rm F}=E_m(M)$. Write $\mathcal K=(H_m(M)-E_{\rm F})/g$, where $g=e^2/(\epsilon\ell_B)$. We retain the angular distance $\rho$ on the unit sphere, the probability measure $d\sigma$, and the measure $d\mu=M d\sigma$. We denote the electron spin by $S$ and the orbital angular momentum by $l$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Result and proof strategy}{1. Result and proof strategy}}
+
+Assign to each spherical harmonic label $\alpha=(l,q)$ the energy
+\paperequation{}{\omega_\alpha=\sqrt{\frac{\pi}{2}}\frac{l(l+1)}2,\qquad
+ l=0,1,\ldots,\quad -l\le q\le l .}
+
+\textbf{Theorem.} Fix $r\ge0$ and consider the sector of total spin $S=M/2-r$ at any one of its allowed spin projections. In every fixed bounded low-energy window, the spectrum of $m\mathcal K$ converges, with multiplicities, to
+\paperequation{1}{\left\{\ \sum_{i=1}^r \omega_{\alpha_i}:
+                  \ l_i\ge1,\quad -l_i\le q_i\le l_i\ \right\}.}
+
+We count unordered multisets, allowing repetitions. If the endpoints avoid the limiting levels, the numbers of levels in the window eventually agree exactly, and the errors in matching the levels in increasing order tend to zero. In the full spin space, each direction in (1) carries $M-2r+1$ spin projections. For a given upper energy cutoff, only finitely many values of $r$ contribute, and this finite set is independent of $m$.
+
+In particular, the lowest cluster for $r=1$ has three orbital directions and limiting energy $\sqrt{\pi/2}$. The lowest cluster for $r=2$ has six directions and limiting energy $2\sqrt{\pi/2}$. The result allows interactions among spin waves on a finite sphere and small splittings between channels of different total angular momentum.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/05.md}{single-spin-wave analysis}~\cite{ref2} gives the exact energies for $r=1$. We first fix the number $k$ of flipped spins, leaving the total spin unrestricted, and prove the analogue of (1) with $l_i=0$ allowed. We then use spin raising and lowering to subtract the counts for adjacent values of $k$, eliminating the scalar mode. Finally, we use \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{Eq. (14) of the main paper}~\cite{ref1} to exclude large $r$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. From one spin flip to several}{2. From one spin flip to several}}
+
+We represent states with $k$ electrons and $k$ holes by Hilbert–Schmidt matrices on $\bigwedge^k\mathcal K_m$. Write $\|\cdot\|_2$ for the norm induced by their inner product and $\|\cdot\|$ for the operator norm of a one-particle operator. Set
+\paperequation{}{T(B)A=[\mathrm d\Gamma(B),A],\qquad
+ v(x,y)=\frac{\sqrt{2/m}}{|x-y|}.}
+
+On this space the operator
+\paperequation{2}{\mathscr H_k A=\frac12\int\!\!\int
+       v(x,y) T(P_x)T(P_y)A\,d\mu(x)d\mu(y)}
+
+\noindent is precisely $\mathcal K$. Equation (3) and inequality (8) of the main paper give
+\paperequation{3}{\int P_x\,d\mu(x)=I,\qquad
+ |\langle u_x,u_y\rangle|\le e^{-m\rho(x,y)^2/8},\qquad
+ \mathcal D(A):=\int\|[N_x,A]\|_2^2 d\mu(x)
+       \le4\langle A,\mathscr H_k A\rangle ,}
+
+\noindent where $N_x=\mathrm d\Gamma(P_x)$ is the occupation projection on the exterior power. The second estimate uses $\cos(\rho/2)^m\le\exp(-m\rho^2/8)$.
+
+Choose a real orthonormal basis $Y_\alpha$ of spherical harmonics in $L^2(d\sigma)$, with $Y_{00}=1$. At each fixed $l$ we may choose any real orthonormal basis, as $q$ serves only as a label. Define
+\paperequation{}{B_\alpha=\int Y_\alpha(x)P_x\,d\mu(x),\qquad
+ b_l=\frac{M(m!)^2}{(m-l)!(m+l+1)!},\qquad
+ C_\alpha=\frac{B_\alpha}{\sqrt{M b_l}}\quad (l\le m).}
+
+Rotational covariance places $B_\alpha$ in the unique angular momentum $l$ component of the orbital matrix space. Since $\operatorname{tr}(P_xP_y)=((1+x\cdot y)/2)^m$, we have $\langle B_\alpha,B_\beta\rangle_{\rm HS}=M b_l\delta_{\alpha\beta}$. Here $b_l=M\int_0^1 t^m P_l^{\rm Leg}(2t-1)\,dt$, and the formula for this integral follows by integrating by parts $l$ times using Rodrigues' formula. For a fixed label, $b_l=1+O_l(1/m)$. Thus the $C_\alpha$ form an orthonormal basis of eigenmatrices in the one-flip sector, with
+\paperequation{4}{\mathscr H_1 C_\alpha=\epsilon_{l,m}C_\alpha,\qquad
+ m\epsilon_{l,m}\longrightarrow\omega_\alpha,\qquad
+ \|C_\alpha\|\le C'_\alpha M^{-1/2}.}
+
+The energy limit is given in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/05.md}{Eq. (2) of the single-spin-wave analysis}~\cite{ref2}. The norm bound follows from (3) and $\|Y_\alpha\|_\infty<\infty$.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Cross terms from the long-range kernel}{Cross terms from the long-range kernel}}
+
+For fixed $\alpha$, consider the operator mapping scalar functions to matrices on the one-particle orbital space given by
+\paperequation{}{U_\alpha f=\int f(x)[P_x,C_\alpha]\,d\mu(x).}
+
+Its operator norm from $L^2(d\mu)$ to the Hilbert–Schmidt space satisfies
+\paperequation{5}{\|U_\alpha\|\le C_\alpha'/\sqrt{M m}.}
+
+Indeed, let $z_x=(B_\alpha-Y_\alpha(x)I)u_x$. The frame identity in (3) gives
+\paperequation{}{\|z_x\|^2\le\int |Y_\alpha(y)-Y_\alpha(x)|^2
+          |\langle u_y,u_x\rangle|^2 d\mu(y)\le C_\alpha'/m .}
+
+The last step uses the Lipschitz continuity of the spherical harmonic and a Gaussian integral. The commutator $[P_x,B_\alpha]$ equals $|u_x\rangle\langle z_x|-|z_x\rangle\langle u_x|$. After integration, the first term is the product of the frame synthesis operator, of norm 1, and the operator with kernel $f(x)\langle z_x|$. Its Hilbert–Schmidt norm is at most $\sup_x\|z_x\|\cdot\|f\|_2$. The same estimate holds for the second term. Dividing by $\sqrt{M b_l}$ proves (5).
+
+As a function of $x$, the matrix $[P_x,C_\alpha]$ contains only spherical harmonics of degrees $0$ through $m$. Thus in the cross terms we may replace $v$ by its spherical harmonic truncation $V_{\le m}$ through degree $m$. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{Eq. (6) of the main paper}~\cite{ref1}, the squared Hilbert–Schmidt norm of this kernel with respect to $d\mu$ is
+\paperequation{}{\sum_{l=0}^m(2l+1)\left(\frac{M\sqrt{2/m}}{2l+1}\right)^2
+        =O(m\log(m+1)).}
+
+In two dimensions the untruncated kernel $1/|x-y|$ fails to be square integrable near the diagonal, so this norm cannot be applied directly to the original kernel. By (5) and the operator norm bound for tensor products,
+\paperequation{6}{\left\|\int\!\!\int v(x,y)
+       [P_x,C_\alpha]\otimes[P_y,C_\beta]\,d\mu(x)d\mu(y)\right\|_2
+  \le C_{\alpha,\beta}\frac{\sqrt{\log(m+1)}}{m^{3/2}} .}
+
+More precisely, the left-hand side is the norm of $(U_\alpha\otimes U_\beta)V_{\le m}$.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Approximate eigenstates indexed by multisets of labels}{Approximate eigenstates indexed by multisets of labels}}
+
+Let $\Pi_-$ be the orthogonal projection onto the antisymmetric subspace of the tensor product. For an unordered multiset $\boldsymbol\alpha$ of $k$ labels, define
+\paperequation{}{W_{\boldsymbol\alpha}
+ =\left.\Pi_-\left(\bigotimes_{i=1}^k C_{\alpha_i}\right)\Pi_-
+                    \right|_{\wedge^k\mathcal K_m}.}
+
+The signs of a simultaneous permutation on the two sides cancel, so no ordering of the labels is needed. If the multiplicities of the labels are $n_\gamma$, then for two fixed multisets we have
+\paperequation{7}{\langle W_{\boldsymbol\alpha},W_{\boldsymbol\beta}\rangle_{\rm HS}
+ =\mathbf1_{\{\boldsymbol\alpha=\boldsymbol\beta\}}
+        \frac{\prod_\gamma n_\gamma!}{(k!)^2}+O(M^{-1}).}
+
+To see this, expand the two antisymmetrizers. When the product of the two permutations is the identity, the contribution is a product of inner products of one-particle orbital matrices. It is nonzero only when the labels match. For any other pair of permutations, the cycle decomposition of their product gives a product of traces. A cycle of length $a$ yields the trace of a product of $2a$ one-particle orbital matrices, bounded in absolute value by $C M^{1-a}$ by (4). At least one cycle has length greater than 1, so the remainder is $O(M^{-1})$.
+
+Expand the two commutators in (2). When both act on the same factor, they give the exact single-spin-wave energy. When they act on distinct factors, we apply (6). Compression to the antisymmetric subspace does not increase the Hilbert–Schmidt norm. We obtain
+\paperequation{8}{\left\|\left(m\mathscr H_k-\sum_i m\epsilon_{l_i,m}\right)
+                           W_{\boldsymbol\alpha}\right\|_2
+      \le C_{\boldsymbol\alpha}\sqrt{\frac{\log(m+1)}m}=o(1).}
+
+Thus each multiset contributes at least one direction. Estimate (8) alone does not rule out additional levels at lower energies.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Short-distance differences on the sphere}{3. Short-distance differences on the sphere}}
+
+We must rule out two types of states that the construction might miss. The first consists of states whose labels diverge. The second consists of states with several spin flips concentrated at the same point. For the method in discrete flat bands, see \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/04.md}{Sections 5–6 of the analysis of the low-energy spectrum of several pairs}~\cite{ref3}. Here the coherent states form a continuous family, and nearby orbitals can be arbitrarily close to parallel. We therefore need separate estimates for nearly coincident points.
+
+Set $h=m^{-1/2}$. For a function $f$ on the sphere, write
+\paperequation{}{\mathcal G(f)=\int\!\!\int_{\rho(y,z)\le h}
+           |f(y)-f(z)|^2\,d\mu(z)d\mu(y).}
+
+The following estimates also hold for functions of additional variables, upon integrating those variables against the same measure.
+
+For $h\le b\le1$, we have
+\paperequation{9}{\int d\mu(y)\ \fint_{\rho(y,z)\le b}|f(y)-f(z)|^2 d\mu(z)
+        \le C (b/h)^2\mathcal G(f).}
+
+Here $\fint$ denotes the integral divided by the measure of the cap. To prove (9), take $n=\lceil b/h\rceil$. For angular separation $\theta\le b$, divide the great-circle arc joining the two points into $n$ equal segments and rotate both endpoints together. By Cauchy–Schwarz, the rotational average of the squared difference is bounded by $n^2$ times the average squared difference at separation $\theta/n$. Integrate in $\theta$ with density $\sin\theta/(1-\cos b)$ and change variables to $\phi=\theta/n$. On $0\le\phi\le b/n$, the new density is at most $C\sin\phi/(1-\cos h)$ because $b/n\in[h/2,h]$. The $\mu$-measure of a cap of radius $h$ is comparable to 1, which proves (9).
+
+Let $S_b$ denote averaging over caps of radius $b$. By Jensen's inequality, $\|f-S_b f\|_2^2$ is bounded by the right-hand side of (9). For fixed $b>0$, the kernel of $S_b$ is bounded and square integrable, so the operator is compact on $L^2(d\sigma)$. Multiplication by the square root of the ratio of the measures identifies $L^2(d\mu)$ isometrically with $L^2(d\sigma)$ and leaves the averaging operator unchanged. Thus for fixed $k$, finite spherical harmonic truncations also approximate $S_b^{\otimes k}$ in operator norm with an error independent of $m$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Vanishing mass in the collision region}{4. Vanishing mass in the collision region}}
+
+Fix $k,B$ and take $\|A\|_2=1$ with $m\langle A,\mathscr H_k A\rangle\le B$. Then $\mathcal D(A)\le4B/m$. Write $a(u)$ for the fermionic annihilation operator acting on the output side of a matrix.
+
+Fix $0<\eta<1/8$. For $\rho(x,y)\ge\eta h$, define
+\paperequation{}{v_{y|x}=\frac{u_y-\langle u_x,u_y\rangle u_x}
+             {\sqrt{1-|\langle u_x,u_y\rangle|^2}},\qquad
+ G(x,y)=\|a(v_{y|x})a(u_x)A\|_2.}
+
+By (3), the denominator is at least $\sqrt{1-e^{-\eta^2/4}}$. On the inner cap $\rho(x,y)<\eta h$, define $G(x,y)$ to be its average over the annulus $\eta h\le\rho(x,y')\le2\eta h$. This avoids orthogonalizing two coincident orbitals. Since the ratio of the areas of the inner cap and the annulus is bounded, $a(u_x)^2=0$ and (3) give
+\paperequation{10}{\int\!\!\int G(x,y)^2\,d\mu(x)d\mu(y)\le C_{k,\eta}.}
+
+In fact, before orthogonalization, the integral of the squared norm after two annihilations is exactly $k(k-1)$.
+
+\textbf{Key estimate.} Taking differences in the second variable gives
+\paperequation{11}{\int \mathcal G(G(x,\cdot))\,d\mu(x)\le C_{k,\eta}\mathcal D(A).}
+
+First consider $y,z$ both outside the inner cap, with $\rho(y,z)\le 2h$. Choose a phase $\alpha$ so that $\langle v_{y|x},\alpha v_{z|x}\rangle$ is real and nonnegative, and let $w$ be the normalization of $v_{y|x}+\alpha v_{z|x}$. The reflection $I-2|w\rangle\langle w|$ fixes $u_x$ and takes $v_{y|x}$ to $-\alpha v_{z|x}$. Set $U=\exp(i\pi\mathrm d\Gamma(|w\rangle\langle w|))$. Moving the unitary past the annihilation operators and integrating along the one-parameter unitary group gives
+\paperequation{12}{\begin{aligned}
+ |G(x,y)-G(x,z)|
+ &\le\|a(u_x)(UAU^\dagger-A)\|_2\\
+ &\le\pi\|a(u_x)T(|w\rangle\langle w|)A\|_2 .
+ \end{aligned}}
+
+In the second step, $w\perp u_x$ allows us to move $a(u_x)$ past the unitary on the left in the integrand. Specifically, $a(u_x)U_k(t)=U_{k-1}(t)a(u_x)$, where $U_j(t)=\exp(it\,\mathrm d\Gamma_j(|w\rangle\langle w|))$.
+
+As in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{Eqs. (11)–(13) of the main paper}~\cite{ref1}, write $E_{yz}=|u_y\rangle\langle u_z|$ and $b_x=\|[N_x,A]\|_2$. By (3),
+\paperequation{}{w=c_yu_y+c_zu_z+c_xu_x,\quad
+ |c_y|+|c_z|\le C_\eta,\quad |c_x|\le C_\eta e^{-c m\rho(x,y)^2}.}
+
+We square (12) and integrate, treating two groups of terms separately.
+
+\begin{itemize}
+\item For the four terms without $u_x$, retain the left factor $a(u_x)$ until integration. For fixed $y,z$ and $i,j\in\{y,z\}$,
+\paperequation{}{\int\|a(u_x)T(E_{ij})A\|_2^2 d\mu(x)=k\,\|T(E_{ij})A\|_2^2 .}
+
+Here we have dropped the restriction on $x$ in the integration region to obtain an upper bound. For $\rho(y,z)\le2h$, the short-distance commutator bound in the main paper bounds the right-hand side by $C k(b_y^2+b_z^2)$. Each cap of radius $2h$ has bounded $\mu$-measure, so the total contribution is $O_{k,\eta}(\mathcal D(A))$.
+\item For the terms containing $u_x$, each coefficient has at least one exponentially decaying factor. We may first drop the annihilation operator, whose norm is at most 1. For $E_{xy},E_{yx}$, integrate first in $z$ and then use (13) of the main paper to integrate in $x,y$. For $E_{xz},E_{zx}$, interchange $y,z$ and use $\rho(y,z)\le2h$ to adjust the constant in the exponent. For $E_{xx}$, integrate the Gaussian and the indicator of the small cap directly. The total is again at most $C_{k,\eta}\mathcal D(A)$.
+\end{itemize}
+
+If one endpoint lies inside the inner cap and the other outside, apply Jensen's inequality to the annular average defining the extension to the inner cap. The replaced endpoint moves by at most $3\eta h$, so the new points are at most $2h$ apart. The only extra factor in the integral is the ratio of the areas of the inner cap and the annulus. If both points lie in the inner cap, the difference vanishes. This proves (11).
+
+Take $0<\delta<b<1/2$ and $m$ sufficiently large. Comparing $G(x,y)$ with its average over points within distance $b$ of $y$, we obtain from (9)–(11)
+\paperequation{}{\iint_{\rho(x,y)\le\delta} G(x,y)^2 d\mu(x)d\mu(y)
+ \le C_{k,\eta,B}\left(b^2+\delta^2/b^2\right).}
+
+Indeed, (9) bounds the squared difference term by $C b^2m\mathcal D(A)$. For the square of the average, apply Jensen's inequality and interchange the order of integration. With $x$ and the averaging point $z$ fixed, the admissible points $y$ lie in a cap of radius $\delta$. Dividing by the area of a cap of radius $b$ gives the factor $\delta^2/b^2$.
+
+When $\rho(x,y)\ge\eta h$, the original norm $\|a(u_y)a(u_x)A\|_2$ is at most $G(x,y)$. On the inner cap, $\|a(u_y)\|\le1$ and the bound on the measure of the cap directly bound the integral of the original squared norm by $C k\eta^2$. Taking $b=\sqrt\delta$ and sending first $\delta\downarrow0$ and then $\eta\downarrow0$ gives
+\paperequation{13}{\lim_{\delta\downarrow0}\limsup_{m\to\infty}
+ \iint_{\rho(x,y)\le\delta}
+       \|a(u_y)a(u_x)A\|_2^2\,d\mu(x)d\mu(y)=0.}
+
+The estimate is uniform over all unit states subject to the given energy bound. Since $\mathcal D(A^\dagger)=\mathcal D(A)$, it holds for adjoint matrices as well.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Frame reconstruction and compactness}{5. Frame reconstruction and compactness}}
+
+For an ordered tuple $\mathbf x=(x_1,\ldots,x_k)$, write $w_{\mathbf x}=u_{x_1}\wedge\cdots\wedge u_{x_k}$, with the convention that a wedge of orthonormal vectors has norm one. We use the product measure $d\mu^k$ below. By (3),
+\paperequation{}{\int |w_{\mathbf x}\rangle\langle w_{\mathbf x}|\,d\mu^k=k!I.}
+
+Fixing the first point and integrating over the remaining variables gives $(k-1)!N_{x_1}$. Fixing the first two points gives
+\paperequation{}{\int \|A w_{\mathbf x}\|^2\prod_{i=3}^k d\mu(x_i)
+  =(k-2)!\,\|a(u_{x_2})a(u_{x_1})A^\dagger\|_2^2 .}
+
+Thus by (13), in the limits taken there, configurations with any two points at distance at most $\delta$ make a vanishing contribution to $\int\|Aw_{\mathbf x}\|^2$. For $k=1$ there are no collisions and we omit this step.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{A scalar function away from collisions}{A scalar function away from collisions}}
+
+Fix $\delta>0$. On configurations with all pairwise distances greater than $\delta$, the one-particle Gram matrix converges uniformly to the identity. Write
+\paperequation{}{a(\mathbf x)=\langle w_{\mathbf x},A w_{\mathbf x}\rangle/\|w_{\mathbf x}\|^2,\qquad
+ e(\mathbf x)=Aw_{\mathbf x}-a(\mathbf x)w_{\mathbf x}.}
+
+The scalar $a$ is independent of the phase choices for the individual spinors. The same decomposition for $A^\dagger$ gives the scalar $\bar a$ and a remainder denoted by $e'$. On this region of separated configurations,
+\paperequation{14}{\int\bigl(\|e(\mathbf x)\|^2+\|e'(\mathbf x)\|^2\bigr)d\mu^k
+       \le C_k\mathcal D(A).}
+
+Indeed, the kernel of $\sum_i (I-N_{x_i})$ is the span of $w_{\mathbf x}$, and the operator is bounded below by $1/2$ on its orthogonal complement. To see this, the one-particle matrix $\sum_i P_{x_i}$ has $k$ positive eigenvalues with sum $k$, the smallest being at least $1/2$. In the $k$-particle space, omitting any one of them decreases the sum by at least $1/2$. Moreover, $(I-N_{x_i})Aw_{\mathbf x}=[A,N_{x_i}]w_{\mathbf x}$. Keeping $x_i$ fixed, integrating over the remaining variables, and using $(k-1)!N_{x_i}\le(k-1)!I$ proves (14).
+
+For two such configurations that differ only by moving one point a distance at most $h$, we have $|\langle w_{\mathbf y},w_{\mathbf x}\rangle|\ge c_k>0$. The leading term of the overlap determinant is the overlap of the orbitals before and after the move. The remaining terms are exponentially small. Expanding $\langle w_{\mathbf y},Aw_{\mathbf x}\rangle$ from the two sides gives
+\paperequation{}{|a(\mathbf x)-a(\mathbf y)|
+ \le C_k(\|e(\mathbf x)\|+\|e'(\mathbf y)\|).}
+
+Let $\chi$ be zero when the minimum pairwise distance is at most $2\delta$, equal to 1 when it is at least $3\delta$, and linear in between. For $k=1$ take it identically equal to 1. Set $f=\chi a$, extending by zero wherever the product is undefined. By (13), (14), and the Lipschitz bound on $\chi$,
+\paperequation{15}{\begin{aligned}
+ &\|f\|_2^2\le C_k,\qquad
+ \sum_{i=1}^k\mathcal G_i(f)\le C_{k,\delta,B}/m,\\
+ &\lim_{\delta\downarrow0}\limsup_{m\to\infty}
+      \int\|A w_{\mathbf x}-f(\mathbf x)w_{\mathbf x}\|^2d\mu^k=0 .
+ \end{aligned}}
+
+Here $\mathcal G_i$ denotes the short-distance difference form of Section 3 in coordinate $i$, integrated over all remaining coordinates. We used the bounded $\mu$-measure of a cap of radius $h$ and the fact that the extra squared difference due to the cutoff is bounded by $C h^2/\delta^2$ times the squared modulus of the original scalar.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Reconstruction}{Reconstruction}}
+
+Define
+\paperequation{}{\mathcal R(f)=\frac1{k!}\int f(\mathbf x)
+                  |w_{\mathbf x}\rangle\langle w_{\mathbf x}|\,d\mu^k .}
+
+The frame identity gives $\|\mathcal R(f)\|_2\le \|f\|_2/\sqrt{k!}$ and
+\paperequation{}{\|A-\mathcal R(f)\|_2^2\le
+ \frac1{k!}\int\|A w_{\mathbf x}-f(\mathbf x)w_{\mathbf x}\|^2d\mu^k.}
+
+For any prescribed accuracy, first use (15) to choose $\delta$ small. By (9) and (15), the $L^2$ distance between $f$ and $S_b^{\otimes k}f$ is at most $C_{k,\delta,B} b$, so we may next choose $b$ small. Once $b$ is fixed, compactness of the cap averaging operator allows approximation by finitely many products of spherical harmonics, with a cutoff independent of $m$. For each such product,
+\paperequation{}{\mathcal R\left(M^{-k/2}\prod_iY_{\alpha_i}(x_i)\right)
+       =\left(\prod_i\sqrt{b_{l_i}}\right)W_{\boldsymbol\alpha}.}
+
+This follows from $w_{\mathbf x}=\sqrt{k!}\Pi_-\bigotimes_i u_{x_i}$. Thus for every $\varepsilon>0$ there exists a cutoff $J$ independent of $m$ such that
+\paperequation{16}{\operatorname{dist}_2\bigl(A,\operatorname{span}
+   \{W_{\boldsymbol\alpha}: l_i\le J\ \forall i\}\bigr)<\varepsilon .}
+
+For all sufficiently large $m$, this holds simultaneously for all unit matrix states satisfying $m\langle A,\mathscr H_k A\rangle\le B$. Here a unit state simply means a matrix of Hilbert–Schmidt norm 1.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Comparing multiplicities and recovering all spin sectors}{6. Comparing multiplicities and recovering all spin sectors}}
+
+The sector with no flipped spins consists solely of the filled-band state. For the other sectors, take any bounded interval $I$ whose endpoints avoid all finite sums of the energies $\omega_\alpha$. For a window containing zero, we may choose a negative left endpoint. Fix $k$ and initially allow $l=0$. Only finitely many multisets of $k$ labels have target energies in $I$. By (7) and (8), projecting the corresponding $W_{\boldsymbol\alpha}$ onto the actual spectral subspace of $m\mathscr H_k$ for $I$ changes each matrix by $o(1)$ in norm and hence gives the desired lower bound on the dimension.
+
+If the actual spectral subspace had strictly larger dimension for infinitely many sizes, we could choose in it a unit state $A_m$ orthogonal to all the matrices with target energies in $I$. Apply (16) to $A_m$ with $\varepsilon=1/2$. The target energies of the finitely many remaining multisets retained in (16) lie at strictly positive distance from $I$. By (8), their projections onto the actual spectral subspace for $I$ tend to zero. Thus the inner products of $A_m$ with all retained directions tend to zero. Their Gram matrix is uniformly invertible by (7), contradicting (16). The count in each window is therefore eventually correct. Shrinking the windows to arbitrarily small neighborhoods of the target energies gives convergence of the ordered levels.
+
+For $k\le M/2$, fixing the number $k$ of flipped spins fixes a spin projection. For each total spin $M/2-r$ with $0\le r\le k$, only one weight of each copy of the representation occurs at this projection. By spin rotation symmetry, subtracting the spectrum for $k-1$ from that for $k$, level by level with multiplicities, leaves precisely the sector of total spin $M/2-k$ at the chosen projection. In the corresponding subtraction of limiting multiset counts, adjoining a zero label to each multiset of length $k-1$ gives a bijection onto the multisets of length $k$ containing at least one zero label. Only multisets with all labels nonzero remain, proving (1). If an endpoint happens to be a limiting level of another total spin sector, enlarge and shrink the interval slightly so that the new endpoints avoid all finite sums. The limiting spectrum for fixed $r$ is locally finite, so both adjustments can preserve the count in this spin sector. This determines the count in the original interval as well.
+
+Finally, (14) of the main paper restricts $r$ to a finite set depending only on the window. Decreasing the constant in that bound to at most $\sqrt{\pi/2}$ also excludes every larger $r$ from the limiting spectrum in the window. Upon restoring all spin projections, exact spin symmetry gives each direction multiplicity $M-2r+1$. For sufficiently large $m$, the first positive energy can only come from $r=1,l=1$. This proves both the finite-size identity and the multiplicity in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{Theorem 2 of the main paper}~\cite{ref1}. This completes the proof.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{\emph{A charge gap and a vanishing neutral gap in the spherical quantum Hall ferromagnet at filling one}}, Mathematical Physics, manuscript 007-01 (2026).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/05.md}{\emph{Single spin waves in the spherical Coulomb ferromagnet}}, Mathematical Physics, manuscript 007-05 (2026).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/04.md}{\emph{How the single-pair dispersion determines the first excitation at every filling}}, Mathematical Physics, manuscript 006-04 (2026).
+\end{thebibliography}
+\end{document}

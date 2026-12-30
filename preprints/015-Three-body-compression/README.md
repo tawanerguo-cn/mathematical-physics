@@ -1,37 +1,29 @@
-# 费米 Moore–Read 模型的压缩能
+# Compression energy of the fermionic three-body model
 
-[数学物理](../../README.md) › [专题 015](../../CONTENTS.md#family-015) · 分数量子霍尔效应 · 1 篇主文
+[Mathematical Physics](../../README.md) · [Family 015](../../CONTENTS.md#family-015) · [中文](README.zh-CN.md)
 
-1. [从局部移除电子推导压缩能的线性界](费米三体模型过填后的能量.md)
+On sufficiently large, locally flat closed surfaces in a uniform field, the minimum energy of the fermionic Moore–Read model is bounded above and below by positive constants times the number of electrons above the last zero mode. The bounds cover every excess from one electron to full occupancy. They imply a chemical-potential interval on which the ground-state particle number is constant.
 
----
+## Manuscripts
 
-[主定理与简短证明](费米三体模型过填后的能量.md)　·　[选题](选题.md)　·　[已有结论及区别](文献核对.md)
+- 015.01  **[Linear energy growth above the maximal zero-mode filling in a fermionic three-body model](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](费米三体模型过填后的能量.pdf)
 
-在均匀场球面、两个周期都变大的环面和一般局部趋平闭曲面上，记 $N_*$ 为最后一个有零模的电子数，$k=(N-N_*)_+$。对三电子接触和投影之和，在充分大时，
-$$
- 8\times10^{-12}\, k\ \le E_0(N)\le(6+o(1))\,k.
-$$
-从只多一人到满占据，允许任意扭转。左边的数是保守的显式下界，未量化开始适用的尺寸。右边的 $6$ 由满占据固定。还有一个非零宽度的化学势区间，整个区间内基态粒子数为 $N_*$，且上方有一致正隙。缓变正磁场的因子见主文。
+  For a fermionic three-body model on closed surfaces becoming locally flat on the magnetic length scale, we bound the energy cost of adding electrons above the maximal zero-energy particle number. As the magnetic field tends to one, the contact and projector models both satisfy $`8\times10^{-12}k\le E_0\le(6+o(1))k`$ uniformly in the excess particle number $`k`$ and the flat unitary twist. We retain the distant contact energy in the spectral gap estimate to construct an energy-lowering operation that removes only a bounded number of electrons at a time.
 
-[Liang 与 Yao 的问题 2](https://arxiv.org/pdf/2612.12659#page=40)询问稀疏过填的代价。这里解决费米三体均匀场情形，包括按磁平移不变态的平均填充定义的无限平面变分问题。证明从[曲面正隙定理](../010-Three-body-gaps/闭曲面上的费米三体正隙.md)保留的六体远项出发，采用 [OpenAI 球面两体工作](https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex)的局部粒子损失思路。
+## Supporting material
 
-| 要核对的结论 | 推导 |
-|---|---|
-| 球面的奇偶修正、正亏格上的最大零能粒子数、有限尺寸的逐人上界 | [零模数阈值和上界](复核/最大零能粒子数与逐人上界.md) |
-| 六体远项为什么足以按实际距离截断，并保持系数一 | [从双标记到真实距离](复核/从双标记到真实距离.md) |
-| 怎样让移除后保留的能量降低，而且每次最多移除固定人数 | [主文第 3、4 节](费米三体模型过填后的能量.md) |
-| 怎样给出一个具体斜率 | [全纯性与分部积分](复核/分部积分的显式下界.md) |
-| 无限平面变分能量在半满处右导数存在，且落在 $[8\times10^{-12},9/2]$ | [方环面与平面间的双向构造](复核/从方环面到无限平面.md) |
-| 对任意有限周长有界区域，超出半满的电子数受区内接触能与周长控制 | [拼接两个量子态](复核/任意区域内的电子数.md) |
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-## 引用
+[Supplementary derivations](复核/)
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026015,
-  title = {费米三体模型过填后的能量代价},
+  title = {Compression energy of the fermionic three-body model},
   year = {2026},
   howpublished = {Mathematical Physics, 015},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/015-Three-body-compression}

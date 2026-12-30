@@ -1,46 +1,34 @@
-# 高亏格上的三体零模、简并和输运
+# Three-body zero modes and topological degeneracy at higher genus
 
-[数学物理](../../README.md) › [专题 012](../../CONTENTS.md#family-012) · 分数量子霍尔效应 · 2 篇主文
+[Mathematical Physics](../../README.md) · [Family 012](../../CONTENTS.md#family-012) · [中文](README.zh-CN.md)
 
-1. [从电子配对条件推导高亏格基态数](从三体核证明拓扑简并.md)
-2. [准空穴位置与边界扭转的联合陈特征](准空穴位置与扭转的联合陈特征.md)
+On smooth closed surfaces of genus $`g\geq 2`$, the degeneracy of the fermionic Moore–Read ground space depends on the genus and the parity of the electron number. For excess flux $`s\geq 0`$ and $`N\geq 2g+\max(g,s)`$ electrons, the papers give the degeneracy with all $`2s`$ quasiholes fixed and determine the mean Hall conductance for each handle.
 
----
+## Manuscripts
 
-[选题](选题.md)　·　[文献核对](文献核对.md)　·　[环面对应结果](../011-Torus-zero-modes/README.md)
+- 012.01  **[Moore–Read degeneracy at arbitrary genus from the kernel of the three-body contact interaction](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](从三体核证明拓扑简并.pdf)
 
-固定亏格 $g\ge2$ 的任意光滑闭曲面。在次数为 $L=2N+3(g-1)+s$ 的磁线丛上取 $N$ 名同自旋电子，施加费米 Moore–Read 三体接触。下列结论允许特殊自旋结构与任意平坦边界扭转。
+  We derive the fermionic Moore–Read ground-state degeneracy directly from the three-electron contact condition on smooth closed Riemann surfaces of genus $`g\ge2`$. If a pairing kernel cannot exist on its own, the residue theorem forces unpaired electrons to fill precisely the orbitals needed to cancel the auxiliary poles. With no quasiholes and $`N\ge3g`$, the degeneracy is $`2^{2g-1}(2^g+(-1)^N)`$ for arbitrary flat twists. For positive excess flux $`s`$ and $`N\ge2g+\max(g,s)`$, fixing all $`2s`$ quasihole positions gives $`2^{3g+s-1}`$ states, including at coincident positions.
 
-| 物理问题 | 微观结论与证明 |
-|---|---|
-| 没有准空穴时有多少个基态 | $s=0$、$N\ge3g$ 时，恰有 $2^{2g-1}(2^g+(-1)^N)$ 个。[从三体核证明拓扑简并](从三体核证明拓扑简并.md) |
-| 中性激发与加减电子 | 均匀场、大尺寸且 $N\ge3g+1$ 时，全部基态外的正谱底及加减电子基态能量二阶差均至少为 $0.021973974496$。[正谱证明](../010-Three-body-gaps/README.md) |
-| $2s$ 枚准空穴全部固定时 | $s>0$、$N\ge2g+\max(g,s)$ 时，精确维数为 $2^{3g+s-1}$，位置相撞按重数施加导数条件。[完备性证明](从三体核证明拓扑简并.md) |
-| 扭转和移动位置 | 联合陈特征给出每个把手上的平均霍尔电导 $e^2/(2h)$，以及单枚准空穴绕一周的平均电荷泵 $+e/4$。[联合陈特征](准空穴位置与扭转的联合陈特征.md) · [绝热输运](复核/任意把手的扭转与输运.md) |
+- 012.02  **[The joint Chern character for quasihole positions and boundary twists](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](准空穴位置与扭转的联合陈特征.pdf)
 
-以上泵电荷取给定有限体系、整个零空间的等权初态、无碰撞闭路、对相应电子边界角的平均和绝热极限。霍尔电导还规定了如何包含最低朗道能级本身的曲率。这里既没有假设钉扎后对体系大小一致的能隙，也没有把泵电荷认作一个固定小区域中的静态电荷。
+  We compute the full Chern character of the fermionic Moore–Read zero-mode bundle as quasihole positions and boundary twists vary on a fixed curve of genus $`g\ge2`$. The formula includes collisions and identifies the first term sensitive to electron-number parity. For the equal-weight mixture on the full zero-mode space, averaging over the corresponding boundary twist gives an adiabatically pumped charge of $`+e/4`$ when one quasihole winds once positively around a fundamental cycle of any handle without collisions. At every positive excess flux, the extension across collisions obstructs projective flatness.
 
-## 完整证明链
+## Supporting material
 
-| 要点 | 文稿 |
-|---|---|
-| 曲线上的电子对因子、配对位置的和映射以及平方根分解 | [曲线的对角线与雅可比和映射](复核/曲线的对角线与雅可比和映射.md) |
-| 单个配对核不存在时，哪些未配对电子可以消去障碍 | [受阻留数和未配对电子](复核/受阻留数和未配对电子.md) |
-| 截面数跳变时总陈特征如何计算，奇偶项为何从第 $s$ 阶才出现 | [中性部分的陈特征](复核/中性部分的陈特征.md) |
-| 直接从相撞位置的余核重新算出所有阶数 | [全阶碰撞递推](复核/全阶碰撞递推.md) |
-| 如何把所有两两配对的和写成两个类的多项式 | [完美配对类的闭式](复核/完美配对类的闭式.md) · [有理上同调复算](复核/check_matching.py) |
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-配对类的复算程序分别对 $1\le g,s\le3$ 的九组数据，按分次交换符号逐项比较直接配对、闭式多项式和顶次数积分。运行只需 Python 标准库。
+[Supplementary derivations](复核/)
 
-[Ardonne 等附录 D](https://arxiv.org/pdf/0802.0675#page=14)早已由融合规则得到对应的简并数，[Witten 第 18 页](https://arxiv.org/pdf/1501.02499#page=18)也已计算特殊平方根的截面商空间维数。本题直接从微观接触核给出必要和充分条件，连同位置的重数延拓及全部边界扭转计算。检索所及的工作及未能核对的原件见[文献核对](文献核对.md)。
+## Compilation and citation
 
-## 引用
-
-引用具体结论时，请注明篇名和所用版本的提交号。
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026012,
-  title = {高亏格曲面上的三体零模与拓扑简并},
+  title = {Three-body zero modes and topological degeneracy at higher genus},
   year = {2026},
   howpublished = {Mathematical Physics, 012},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/012-Higher-genus-zero-modes}

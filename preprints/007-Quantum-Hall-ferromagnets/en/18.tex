@@ -1,0 +1,221 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={The constant term in the energy of a single charge at a fixed number of spin flips}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/18.md}{The constant term in the energy of a single charge at a fixed number of spin flips}}}{The constant term in the energy of a single charge at a fixed number of spin flips}}
+\begin{abstract}
+We remove one electron from a quantum Hall ferromagnet at filling factor one and prescribe a number of spin flips that diverges while remaining a vanishing fraction of the orbital count. We determine the constant term in the normalized square of the minimum Coulomb energy correction as the spin texture spreads over the sphere. An auxiliary Zeeman splitting gives the lower bound. For the upper bound, we control fluctuations in a Slater determinant and use total-spin lowering to reach the prescribed sector. The crossover correction approaches the planar value continuously from below.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+Remove one electron from a Coulomb ferromagnet at filling factor one and require exactly $j$ electrons to have spin down. As $j$ increases, the tail of the singly charged texture gradually spreads over the entire sphere. We determine how this crossover affects the minimum Coulomb energy. For the lower bound we introduce an auxiliary Zeeman splitting. For the upper bound we must replace a trial state with a fluctuating number of spin flips by a state with exactly $j$ spin flips while preserving the constant term in the energy expansion.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Crossover between the sphere and the plane}{1. Crossover between the sphere and the plane}}
+
+As in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/16.md}{Eq. (1) of the original model}~\cite{ref1}, each spin component has $M=m+1$ orbitals, and the number of electrons is $N=M-1$. The Coulomb operator $\mathcal V_{m,1}$ is expressed in units of $g=e^2/(\epsilon\ell_B)$ after subtracting the affine reference energy and $C_m/4$. It retains the electrostatic energy of the uniformly distributed net charge. Write
+\paperequation{}{K=N_\downarrow=N/2-S^z,\qquad
+ v_{m,j}=\min\operatorname{spec}(\mathcal V_{m,1}|_{K=j}).}
+
+We fix the longitudinal spin component $S^z$ and allow the total spin $S$ to vary. Set
+\paperequation{}{\begin{gathered}
+ U_1=\frac{3\pi^2}{64\sqrt2},\qquad
+ \lambda_*=(U_1/2)^{1/3},\qquad
+ \beta=\frac12\sqrt{\pi/2},\\
+ H=\log\min\{M/j,\sqrt j\},\qquad
+ u=\frac{\lambda_*^3 M\sqrt H}{j^{3/2}} .
+ \end{gathered}}
+
+\textbf{Theorem.} For every sequence of integers satisfying $j\to\infty$ and $j/M\to0$,
+\paperequation{1}{\boxed{\displaystyle
+ \frac{j\,v_{m,j}^2}{U_1^2}
+   =\log\!\left(\frac Mj H\right)+G(u/\beta)+o(1).}}
+
+In terms of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%BF\%9C\%E5\%9C\%BA\%E4\%B8\%80\%E7\%BB\%B4\%E5\%8F\%98\%E5\%88\%86\%E9\%97\%AE\%E9\%A2\%98\%E7\%9A\%84\%E8\%A7\%A3.md}{far-field variational minimum} $h$, we have $G(u/\beta)=h(u)-\log\max\{1,u\}$. Separating $G(0)$ from the series in Eq. (8) of that analysis gives
+\paperequation{2}{G(\mu)=-1-\sum_{n=1}^\infty
+ \frac{(2n+1)\mu}{n(n+1)[n(n+1)+\mu]} .}
+
+Thus, starting at the spherical limit, the far-field correction decreases smoothly from $-1$ as $u$ increases. The kink at $u=1$ that arises when comparing the two cutoff scales disappears in (2).
+
+For a direct comparison with the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/16.md}{earlier Eq. (6)}~\cite{ref1}, set $D=\log\min\{(M/j)H,\sqrt{jH}\}$. Since $(M/j)H/\sqrt{jH}=u/\lambda_*^3$, Eq. (1) is equivalent to
+\paperequation{3}{\frac{j\,v_{m,j}^2}{U_1^2}
+   =D+h(u)+\log\frac{\min\{u,1\}}{\min\{u,\lambda_*^3\}}+o(1).}
+
+The function added to $D$ has a bounded continuous extension to $[0,\infty]$. Using $h(0)=-1$ and $h(\infty)=\log\beta-2\gamma_{\rm E}$ at the respective endpoints gives
+\paperequation{4}{\boxed{\displaystyle
+ \frac{j\,v_{m,j}^2}{U_1^2}=
+ \begin{cases}
+ \log(M/j)+\log\log(M/j)-1+o(1), & u\to0,\\[2pt]
+ \tfrac12\log j+\tfrac12\log\log j+c_{\rm pl}+o(1), & u\to\infty ,
+ \end{cases}}}
+
+\noindent where
+\paperequation{}{c_{\rm pl}=\log\frac{\beta}{\sqrt2\,\lambda_*^3}-2\gamma_{\rm E}
+           =-0.1578289541\ldots .}
+
+Indeed, if $u\to0$, then eventually $M/j<\sqrt j$. Whenever $u$ is bounded away from zero, we have $M/j\ge c\sqrt{j/H}$ and hence $H=\tfrac12\log j+O(\log H)$. The term $-\tfrac12\log2$ in the planar constant comes precisely from $\tfrac12\log H$.
+
+For a sphere of a given size, the crossover occurs when the number of spin flips is of order
+\paperequation{}{j_\times(M)=\lambda_*^2 M^{2/3}\left(\frac{\log M}{3}\right)^{1/3}}
+
+If $j/j_\times(M)\to r\in(0,\infty)$, then $H\sim(\log M)/3$ and $u\to r^{-3/2}$. At fixed $M$, both candidate branches of $H/j^3$ are strictly decreasing for $j\ge2$ and $j<M$. Comparison with arbitrary fixed multiples of $j_\times$ therefore shows that $j/j_\times\to0$ corresponds to the planar limit and $j/j_\times\to\infty$ to the spherical limit.
+
+In the crossover regime one must add $\Delta(r^{-3/2})$ to the planar expansion in (4), where
+\paperequation{}{\Delta(u)=G(u/\beta)+\log u-h(\infty).}
+
+By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%BF\%9C\%E5\%9C\%BA\%E4\%B8\%80\%E7\%BB\%B4\%E5\%8F\%98\%E5\%88\%86\%E9\%97\%AE\%E9\%A2\%98\%E7\%9A\%84\%E8\%A7\%A3.md}{Eqs. (4) and (7) of the one-dimensional problem}, for $0<u<\infty$ the parameter $\mu=u/\beta$ satisfies $0<-\mu G'(\mu)<1$. Hence $d\Delta/d\log u=1+\mu G'(\mu)>0$. Since $\Delta(\infty)=0$, the constant term throughout the crossover lies below the planar value and approaches it continuously as the sphere grows.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. A lower bound from an auxiliary splitting}{2. A lower bound from an auxiliary splitting}}
+
+Take $\tau=\lambda_*^3\sqrt H/j^{3/2}$, so $M\tau=u$. Then $\tau\downarrow0$ and $M\tau^{2/3}=\lambda_*^2(M/j)H^{1/3}\to\infty$, allowing us to apply the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/17.md}{formula for the constant term in the energy of a single charge}~\cite{ref2}. Write
+\paperequation{}{\begin{gathered}
+ L=\log\min\{M\tau^{2/3},\tau^{-1/3}\},\qquad
+ A=(\tau L)^{-2/3},\qquad
+ \Omega=\min\{M/A,\sqrt A\,L\},\\
+ Q=\log\Omega-2\log\lambda_* .
+ \end{gathered}}
+
+From $\tau^{-1/3}=\lambda_*^{-1}\sqrt j\,H^{-1/6}$ we obtain $L=H+O(\log H)$. Using $\tau A^{3/2}L=1$ gives
+\paperequation{5}{\frac jA=\lambda_*^2 H^{1/3}L^{2/3},\qquad
+ \Omega=\frac{M/A}{\max\{1,u\}},\qquad
+ Q=\log\!\left(\frac Mj H\right)-\log\max\{1,u\}
+      +\frac23\log\frac LH .}
+
+The last term tends to zero, so the target expression in (1) is $Q+h(u)+o(1)$. We also have $Q=L+\tfrac23\log L-2\log\lambda_*=H+O(\log H)$.
+
+Let $e=\min\operatorname{spec}(\mathcal V_{m,1}+\tau K)$. By the theorem at fixed splitting,
+\paperequation{}{W=\frac{e^3}{27\lambda_*^6\tau}=Q+h(u)+o(1)=H+O(\log H).}
+
+In the subspace $K=j$, the auxiliary splitting simply raises all energies by $\tau j$. Hence
+\paperequation{}{\frac{v_{m,j}}{U_1\sqrt{H/j}}
+ \ \ge\ \frac{e-\tau j}{U_1\sqrt{H/j}}
+ =\frac32(W/H)^{1/3}-\frac12
+ =1+\frac{W-H}{2H}+O\!\left(\frac{(\log H)^2}{H^2}\right).}
+
+The right-hand side is eventually positive. Squaring and multiplying by $H$ leaves a remainder of $O((\log H)^2/H)=o(1)$, giving
+\paperequation{6}{\frac{j\,v_{m,j}^2}{U_1^2}\ge Q+h(u)+o(1).}
+
+This argument uses just one variational inequality. It requires no assumption that some splitting makes $K=j$ a ground-state sector.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Controlling spin-flip fluctuations to preserve the constant term}{3. Controlling spin-flip fluctuations to preserve the constant term}}
+
+Take any subsequence along which $u\to u_0\in[0,\infty]$. First suppose $u_0>0$ and set $a_0=\min\{1,1/u_0\}$ and $d_0=\max\{1,1/u_0\}$. Choose a smooth, nonincreasing, compactly supported function $0\le f\le1$ that equals one near zero. Write
+\paperequation{}{X=\beta d_0\int_0^\infty |f'(y)|^2dy,\qquad
+ Z=\int_0^\infty
+ \left(\frac{f(y)^2}{(1+a_0 y)^2}-\mathbf1_{y<1}\right)\frac{dy}{y}.}
+
+By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%BF\%9C\%E5\%9C\%BA\%E4\%B8\%80\%E7\%BB\%B4\%E5\%8F\%98\%E5\%88\%86\%E9\%97\%AE\%E9\%A2\%98\%E7\%9A\%84\%E8\%A7\%A3.md}{approximation result for the one-dimensional variational problem}, we can make $X+Z$ arbitrarily close to $h(u_0)$. If $u_0=0$, use the untruncated profile $f=1$ and take $X=0$ and $Z=-1$. This again gives $X+Z=h(0)$.
+
+For this fixed $f$, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%8C\%89\%E8\%BF\%9C\%E5\%9C\%BA\%E6\%9C\%80\%E4\%BC\%98\%E8\%A1\%B0\%E5\%87\%8F\%E6\%88\%AA\%E5\%B0\%BE\%E7\%9A\%84\%E5\%BE\%AE\%E8\%A7\%82\%E4\%B8\%8A\%E7\%95\%8C.md}{microscopic upper bound for a Slater determinant on the sphere} gives, uniformly for $\lambda$ in any compact subinterval of the positive real axis,
+\paperequation{7}{\begin{aligned}
+ \sqrt A\,\langle\mathcal V_{m,1}\rangle
+   &\le U_1/\lambda+\lambda^2 X/L+o(L^{-1}),\\
+ \langle K\rangle/A
+   &=\lambda^2\big[Q-2\log(\lambda/\lambda_*)+Z\big]+o(1),
+ \qquad \operatorname{Var}K\le\langle K\rangle .
+ \end{aligned}}
+
+Given any $\eta>0$, choose
+\paperequation{}{\lambda^2=\frac{j/A}{Q+Z+\eta}.}
+
+By (5), $\lambda\to\lambda_*$, so the mean in (7) satisfies
+\paperequation{}{(j-\langle K\rangle)/A=\lambda_*^2\eta+o(1).}
+
+Before taking the limit, the mean falls short of $j$ by approximately $\lambda_*^2\eta A$ spin flips. This deficit is much larger than the standard deviation. By Chebyshev’s inequality,
+\paperequation{8}{\mathbb P(K>j)\le C_\eta\,j/A^2=O_\eta(L^2/j)=o(L^{-1}),}
+
+\noindent where $j\ge e^{2H}$. Sending $\eta$ to zero at the end removes the effect of the deficit.
+
+To apply (8) to the bottom of the spectrum at fixed $K$, we use the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8D\%95\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E4\%B8\%A4\%E4\%B8\%AA\%E6\%88\%AA\%E6\%96\%AD\%E5\%B0\%BA\%E5\%BA\%A6\%E4\%B8\%8E\%E7\%B3\%BB\%E6\%95\%B0\%E4\%B8\%8A\%E7\%95\%8C.md}{total-spin lowering argument}. For $i\le j\le N/2$, choose an eigenvector of the total spin squared in the lowest-energy eigenspace of the sector $K=i$. Its spin satisfies $S\ge N/2-i$, so applying the total-spin lowering operator $j-i$ times gives a nonzero vector with the same Coulomb energy. Hence $v_{m,i}\ge v_{m,j}$. Since $\mathcal V_{m,1}\ge0$ and the Coulomb operator commutes with $K$,
+\paperequation{}{v_{m,j}\,\mathbb P(K\le j)\le \langle\mathcal V_{m,1}\rangle .}
+
+The upper bound on the energy in (7) therefore still holds for $\sqrt A\,v_{m,j}$, since dividing by $\mathbb P(K\le j)$ increases the bound by only $o(L^{-1})$. Squaring gives
+\paperequation{9}{\begin{aligned}
+ \frac{j\,v_{m,j}^2}{U_1^2}
+  &\le \frac{j}{A\lambda^2}
+       +\frac{2\lambda}{U_1}\frac{j}{AL} X+o(1)\\
+  &=Q+Z+\eta+X+o(1).
+ \end{aligned}}
+
+In the second line we used $j/(AL)\to\lambda_*^2$ and $2\lambda_*^3=U_1$. This explains why the same far-field functional appears at fixed splitting and at a fixed number of spin flips. The small adjustment of the core scale contributes $Z$, and the cross term between the exchange energy and the electrostatic energy of the core contributes exactly $X$.
+
+First take the upper limit at fixed $f,\eta$, then take the infimum over $f$ and let $\eta\downarrow0$. This gives $\limsup(jv_{m,j}^2/U_1^2-Q)\le h(u_0)$. Every sequence has a subsequence along which $u$ converges in $[0,\infty]$. By continuity of $h$ and (6), we have $jv_{m,j}^2/U_1^2-Q-h(u)\to0$ along every such subsequence. Thus (1) holds for the full sequence.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. A fixed number of spin flips on the infinite plane}{4. A fixed number of spin flips on the infinite plane}}
+
+In the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/11.md}{planar electron–hole model}~\cite{ref3}, $j$ spin flips and one net hole correspond to $j$ spin-down electrons and $j+1$ spin-up holes. Let $V_{j,j+1}$ be the sum of the signed projected Coulomb pair potentials between these particles, and set $C_\infty=\sqrt{\pi/2}$. Then
+\paperequation{10}{\boxed{\displaystyle
+ \frac j{U_1^2}
+ \left[\frac{(2j+1)C_\infty}2+\inf\sigma(V_{j,j+1})-\frac{C_\infty}4\right]^2
+ =\frac12\log j+\frac12\log\log j+c_{\rm pl}+o(1).}}
+
+Indeed, by Eqs. (9)–(10) of that work, for each fixed $j$ the energy $v_{m,j}$ converges to the quantity in square brackets. For each $j$, choose a sphere large enough that $M>j^2$ and the normalized squared energies differ by less than $1/j$. Then $u\to\infty$, and (4) gives (10). The rate of convergence of the sector minima need not be uniform in $j$.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/16.md}{Spherical model and energy reference}~\cite{ref1}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/17.md}{Constant term at fixed splitting}~\cite{ref2}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%BF\%9C\%E5\%9C\%BA\%E4\%B8\%80\%E7\%BB\%B4\%E5\%8F\%98\%E5\%88\%86\%E9\%97\%AE\%E9\%A2\%98\%E7\%9A\%84\%E8\%A7\%A3.md}{One-dimensional far-field variational problem}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/16.md}{\emph{Logarithmic corrections for a single charge and the binding energy of two like charges}}, Mathematical Physics, manuscript 007-16 (2026).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/17.md}{\emph{Far-field exchange energy and the constant term in the weak-field expansion for a single charge}}, Mathematical Physics, manuscript 007-17 (2026).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/11.md}{\emph{Bound states of doubly and triply charged complexes on the infinite plane}}, Mathematical Physics, manuscript 007-11 (2026).
+\end{thebibliography}
+\end{document}

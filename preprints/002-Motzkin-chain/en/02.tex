@@ -1,0 +1,217 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={First excited states and entanglement in the zero-magnetization sector of the Motzkin chain}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/en/02.md}{First excited states and entanglement in the zero-magnetization sector of the Motzkin chain}}}{First excited states and entanglement in the zero-magnetization sector of the Motzkin chain}}
+\begin{abstract}
+We determine the first excitation in the sector of the deformed Motzkin chain where the magnetization vanishes separately for every color. For fixed $s\ge2$ and $t>1$ with unit boundary penalties, this level has multiplicity exactly $s-1$ for sufficiently long chains. An exponentially accurate representation in terms of the endpoint colors and the interior ground state yields the constant term in the half-chain entropy. For two colors, the entropy difference from the ground state tends to zero. We also bound the energy variance under local Hermitian deformations.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{Logarić et al., Fig. 2 and Section II.3}~\cite{ref1} studied the first excited state in the subspace where the magnetization vanishes separately for each color. They observed volume-law entanglement in the high-area phase and noted that analytical results for the excited-state entropy were then unavailable. We derive asymptotic formulas for the gap, the excited states, and the entropy in this sector. Finally, we examine the local Hermitian deformation in Eq. (20) of the same paper.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Results}{1. Results}}
+
+We use the $N$-site Hamiltonian $H_0$ of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/en/01.md}{proof of the full spectral gap}~\cite{ref2} with unit boundary penalties and fixed $s\ge2,\ t>1$. Set $q=t^{-2}$ and $\rho_l=q^{l^2/8+l/2+1/4}$. The coefficient $K_l$ is given by Eq. (5) of the proof of the full spectral gap. Denote the standard normalized ground state by $\Omega_N$ and set
+\paperequation{}{Q_a=\sum_i\bigl([u^a]_i-[d^a]_i\bigr),\qquad
+\mathcal H_{\rm neu}=\bigcap_a\ker Q_a .}
+
+The Hamiltonian $H_0$ preserves this subspace. Write $\delta_N$ for its smallest positive eigenvalue there. All entropies below use natural logarithms.
+
+\textbf{Theorem.} For all sufficiently large $N$, the multiplicity of $\delta_N$ is exactly $s-1$, and
+\paperequation{1}{\delta_N=(2K_{N-1}+o(1))\rho_{N-1}.}
+
+With $N$ denoting the total number of sites, (1) gives $\delta_N/(8Ns\,t^{-N^2/3})\to\infty$, which is incompatible with the bound as quoted in \href{https://arxiv.org/html/2610.32037v1\#S2.E19}{Logarić et al., Eq. (19)}~\cite{ref1}. The cited result of \href{https://arxiv.org/pdf/1611.03147\#page=13}{Levine and Movassagh, Theorem 1}~\cite{ref3} uses the half-chain length $n$, so for $N=2n$ its upper bound is $4Ns\,t^{-N^2/12}$. See the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{comparison with the cited result} for details. Each normalized first excited state is represented by a unit vector $\alpha\in\mathbb C^s$ satisfying $\sum_a\alpha_a=0$. With an appropriate choice of global phase,
+\paperequation{2}{\left\|\psi_{N,\alpha}-\sum_{a=1}^s\alpha_a
+ |u^a\rangle_1\,|\Omega_{N-2}\rangle_{2,\ldots,N-1}\,|d^a\rangle_N\right\|
+ \le C_{s,t}\,e^{-c_t N}.}
+
+Let $S$ be the von Neumann entropy of the first half of the chain and $\mathsf H$ the Shannon entropy. Then
+\paperequation{3}{S(\psi_{N,\alpha})=S(\Omega_N)-\log s+\mathsf H((|\alpha_a|^2)_a)+o(1)
+ =\lfloor N/2\rfloor\log s+O_{s,t}(1).}
+
+Section 5 gives a convergent expression for the constant term. In particular, \textbf{for $s=2$ the first excited state in this sector is unique, and the difference between its half-chain entropy and that of the ground state tends to zero}. Its color coefficients at the two ends are $(1,-1)/\sqrt2$. The first excitation on the full Hilbert space has one unmatched step and lies outside this sector.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. Subspaces that can contribute at this energy scale}{2. Subspaces that can contribute at this energy scale}}
+
+Use the decomposition in Section 2 of the proof of the full spectral gap. After we delete the flat steps and all unmarked pairs that can be converted into flat steps, the directions, labels, and order of the remaining letters are fixed. There are two kinds of single marks. A different-color state $|ab\rangle$ has charge $\mathbf e_a-\mathbf e_b$, and an orthogonal same-color direction $\sum_a\alpha_a|aa\rangle$ has zero charge. When the marked pair forms a peak, the latter direction has penalty coefficient $\beta_*=1/(1+t^2)$. Let $D$ count the fixed letters.
+
+\begin{itemize}
+\item In the block with $D=0$, every energy apart from the unique zero mode is at least $\exp[-O_{s,t}(N)]$ by Eq. (11) of the proof of the full spectral gap. A block with $D=1$ has one nonzero color charge.
+\item For $D\ge3$, the block decomposition in Section 7 of that proof gives an energy of at least $c_{s,t}\rho_{N-2}$ in every block.
+\item For $D=2$ with two unmatched steps, neutrality requires the directions $d,u$ in that order and the same color for both. Write the word as $A d B u C$. If $C$ is empty, the last site incurs a unit penalty. For nonempty $C$, fix $uC$ and retain the left segment $A d B$ and the penalty at the first site. The segment has length at most $N-2$, so the lower bound is again $c_{s,t}\rho_{N-2}$. We may discard the positive semidefinite projectors between groups.
+\end{itemize}
+
+Only one class remains. It has a single marked pair with no enclosing arc, and its mark lies in the orthogonal complement of the equal-amplitude vector in the same-color subspace. The matrix is identical for every basis direction. The shapes are
+\paperequation{4}{L\,\underline u\,A\,\underline d\,R,\qquad
+|L|=i,\quad |A|=k,\quad |R|=j,\qquad i+k+j=m=N-2 .}
+
+Each of the three ordinary words may be empty. In this block the marked pair cannot turn into flat steps and incurs a penalty only at $k=0$. Below we measure all lengths in sites.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. A contribution from each endpoint}{3. A contribution from each endpoint}}
+
+Suppose a unit vector in this block has energy $O(\rho_{N-1})$. Fix $L\underline u$ and retain all projectors in $A\underline d R$ together with the penalty for the mark. For $i>0$ this gives the problem with one unmatched step on a chain of length at most $N-2$. Consequently,
+\paperequation{5}{\Pr(i>0)+\Pr(j>0)\le C_{s,t}\,\rho_{N-1}/\rho_{N-2}.}
+
+Reflection gives the second term. The right-hand side is exponentially small.
+
+In the block decompositions below, we discard the entire quadratic form of each projector connecting different groups, including its diagonal contribution. The block with $i=0$ then coincides with the problem with one unmatched step, length $N-1$, and left boundary penalty $\beta_*$. The block with $j=0$ is its reflection. The two blocks share edges only within the layer $i=j=0$. Halving the conductances in this layer in each block ensures that the sum of the two quadratic forms is at most the original form. After halving, the lowest energy of the problem with one unmatched step is still $(K_{N-1}+o(1))\rho_{N-1}$. Indeed, estimates (11), (12), and (14) in the proof of the full spectral gap lose at most a constant factor. The final lower bound in (15) sums only over edges in the central window and avoids the layer with halved conductances entirely. The upper bound follows directly by monotonicity of the energy. By (5), the sum of the squared norms in the two blocks is $2-o(1)$, giving the lower bound in (1).
+
+For the matching upper bound, take the trial function $\phi$ for one unmatched step from Eq. (17) of the proof of the full spectral gap, with total length $N-1$ and initially fixed $K,J$. Let a star denote reversal followed by interchange of $u,d$. Set $b=\lceil m/4\rceil$ and take
+\paperequation{6}{g=\mathbf1_{\{k\ge b\}}\,
+     \phi(LA\,d\,R)\,\phi(R^*A^*\,d\,L^*).}
+
+The first factor deletes the left endpoint of the marked arc. The second deletes the right endpoint and reflects the word. Both factors equal 1 when $i=j=0$. Using $w_l$ from Eq. (3) of the proof of the full spectral gap, normalize the weights of the shapes in (4) as
+\paperequation{7}{w=q^{(k/2+1)(i+j)+ij/2} w_i(L) w_k(A) w_j(R)
+   =q^i w_{\rm one}(LA\,d\,R),}
+
+Here $w_{\rm one}$ is the weight in Eq. (7) of the proof of the full spectral gap. The first equality follows because the interior is one unit higher than the exterior, and the second uses $A(LA)=A(L)+A(A)$. Thus the squared norm is at least $Z_m\to P_{[m]}$. The penalty for a marked peak vanishes on this trial state.
+
+On edges at the cutoff, $k=m/4+O(1)$. If the function is nonzero at one endpoint, then $i,j\le m/2+O_K(1)$ and $i+j=3m/4+O(1)$. Thus $ij\ge m^2/8-O_K(m)$, and the explicit exponent in (7) is at least $5m^2/32-O_K(m)$. By Eq. (3) of the proof of the full spectral gap, the sum of the shape weights is uniformly bounded, and both the number of length triples and the number of edges per word grow at most polynomially. The total energy of the cutoff edges is $o(\rho_{N-1})$.
+
+In the retained region, a change in the first factor requires $j=m/2+O_K(1)$ and a change in the second requires $i=m/2+O_K(1)$. Since $k\ge b$, the two cannot occur together. Both factors lie in $[0,1]$, so we can bound the energy separately by the contribution of whichever factor changes.
+
+Consider the first factor. When a flat step crosses the left endpoint of the marked arc, deleting that endpoint leaves the word unchanged by the move. All other edges project to actual two-site edges in $LA\,d\,R$. By (7), their conductances are those of the image edges multiplied by $q^i$. For fixed $i$, every image edge has at most one preimage, since the position of the cut in $V=LA$ is then determined. The contribution from $i=0$ is at most the trial energy for one unmatched step. For $i\ge1$, remove the moving flat step as in the count in Section 6 of the proof of the full spectral gap. On a peak conversion edge, take the endpoint containing $00$ and delete the designated flat step of the two. If the deleted site lies in the left word, it must be within $O(J+1)$ of its end. Thus the resulting left word still begins with $L$. If its length is $a$, then $a-i\ge b-1$, and the total weight of left words returning to the baseline at site $i$ is
+\paperequation{}{q^{i(a-i)/2} Z_i Z_{a-i}\le C_{s,t}q^{i(b-1)/2}.}
+
+The total weight of the right words is bounded. For a fixed window and depth, the conductance coefficient after removing the flat step is $O_{s,t,K,J}(\rho_{N-1})$, and each remaining shape corresponds to a bounded number of projectors. Multiplying by $q^i$ from (7) and summing over $i\ge1$ gives an extra contribution of $O_{s,t,K,J}(\rho_{N-1} q^{(b+1)/2})$. The second factor is symmetric. Apply Eq. (18) of the proof of the full spectral gap, divide by $Z_m$, and take $N\to\infty$ followed by $J,K\to\infty$. This gives the upper bound in (1).
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Excited-state vectors}{4. Excited-state vectors}}
+
+Section 2 of the proof of the full spectral gap establishes that the graph of mark positions is connected. For each fixed direction of the mark, the off-diagonal entries are nonpositive, so the Perron–Frobenius theorem gives a simple lowest eigenvalue. The different directions of the mark have identical shape matrices. Thus the lowest neutral excitation has multiplicity exactly $s-1$.
+
+By (5), the norm of the projection outside $i=j=0$ is $O_{s,t}((\rho_{N-1}/\rho_{N-2})^{1/2})$. Within $i=j=0$, retain only the terms internal to $A$. The estimate following Eq. (11) of the proof of the full spectral gap gives an energy of at least $\exp[-O_{s,t}(N)]$ on the orthogonal complement of the ground state in the space of unmarked, balanced shapes of this segment. The squared norm of the projection onto that complement is therefore at most $\exp[O_{s,t}(N)]\delta_N$. The only remaining direction is the weighted Motzkin ground state of $A$. Returning to the original color basis gives the color factor $\sum_a\alpha_a|aa\rangle$ for the mark, proving (2).
+
+We record a stronger conclusion needed for the deformation. Let $\mathcal E_{\rm swap}$ be the expectation of the sum of all terms in the original Hamiltonian that exchange a flat step with a nonflat step. In an exact lowest neutral excited state,
+\paperequation{8}{\mathcal E_{\rm swap}=(1-o(1))\delta_N.}
+
+In the lower bound of Section 3, all leading contributions to the problem with one unmatched step come from the short paths summed in Eq. (15) of the proof of the full spectral gap. These paths use only exchanges of flat steps. The extensions and rearrangements serve only to control the endpoint values. The short paths for the two restricted blocks lie in their respective central windows and share no edges. Thus the sum of the two exchange energies alone is at least $(2K_{N-1}-o(1))\rho_{N-1}$. The total energy and nonnegativity of all other terms give (8). This argument also applies to linear combinations of mark directions, since the sum of exchange terms preserves the label of the mark.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Half-chain entropy and its constant term}{5. Half-chain entropy and its constant term}}
+
+At the middle cut, the left segment has length $a=\lfloor N/2\rfloor$ and the right segment length $a+\eta$, where $\eta=N\bmod 2$. Fix the height $h$ at the cut and the ordered string of colors crossing it. Superpose the allowed left and right half-paths separately. Conditional on these data, the halves are independent because areas add. Superpositions with different heights or different color strings are orthogonal on both sides. At fixed height, all $s^h$ weights are equal. Set $D=a-h$ and denote its ground-state distribution by $p_N$. This Schmidt decomposition gives
+\paperequation{9}{S(\Omega_N)=a\log s+\mathsf H(p_N)-\mathbb E_{p_N}D\log s .}
+
+We can read off the limiting distribution of $D$ from Eq. (4) of the proof of the full spectral gap. Set $F(x)=1+s^{-1/2}x+x^2$ and define
+\paperequation{}{u_r=[z^r]\prod_{h=0}^\infty F(q^{h+1/2}z),\qquad
+ v_r=[z^r]\prod_{h=1}^\infty F(q^hz).}
+
+Take coefficients with negative indices to be zero. The limiting distributions are
+\paperequation{10}{p^{(0)}_r=\frac{u_r^2}{P_0},\qquad
+ p^{(1)}_r=\frac{q^{1/4}v_r(v_{r-1}+s^{-1/2}v_r+v_{r+1})}{P_1}.}
+
+The deficit in the sum of step values on the left relative to an all-up path is exactly $D$. For even $N$, the deviation of the right half from an all-down path is also $D$. For odd lengths, the central step lies in the right half. When its value is $1,0,-1$, the deviation of the rest of the right half is $D-1,D,D+1$, respectively. A flat central step contributes an additional factor $s^{-1/2}$. Every configuration in a fixed central window satisfies the nonnegativity condition after sufficiently extending the two ends, so (10) gives the pointwise limits.
+
+These power series converge at every fixed positive real argument. Taking $z=2$ to increase the weight of the left-half deficit and using the single mountain to bound the denominator away from zero yields $\sup_N\mathbb E[2^D]<\infty$. Both the mean and the entropy therefore converge. For the entropy, the inequality $-x\log x\le C\sqrt{x}$ gives a uniform tail bound. Thus
+\paperequation{11}{S(\Omega_N)=a\log s+\mathsf H(p^{(\eta)})
+                  -\mathbb E_{p^{(\eta)}}D\log s+o(1).}
+
+The approximating state in (2) has a tensor product structure and entropy $S(\Omega_{N-2})+\mathsf H((|\alpha_a|^2)_a)$. The trace distance between the reduced density matrices is bounded by the norm error in (2). By the \href{https://arxiv.org/abs/quant-ph/0610146}{finite-dimensional entropy continuity bound}~\cite{ref4}, the entropy error is at most this distance times $a\log(2s+1)$ plus the binary entropy of the distance, which tends to zero. Since $N$ and $N-2$ have the same parity, the constant terms in (11) cancel, giving (3).
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Energy variance under a local Hermitian deformation}{6. Energy variance under a local Hermitian deformation}}
+
+Following \href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{Logarić et al., Eq. (20)}~\cite{ref1}, denote the full bulk term on bond $i$ by $D_i$, use the same two-site Hermitian matrix $h$ on every bond, and set
+\paperequation{}{H_{\rm S}=H_{\partial}+\sum_i D_i h D_i .}
+
+For $s>1$, the operator $D_i$ is generally not a projector because the peak terms for the different colors share $00$. By Section 2 of the proof of the full spectral gap, $0\le D_i\le M I$ with $M=(1+st^2)/(1+t^2)$. Write $B=\|h\|$ and take all expectations below in $\psi=\psi_{N,\alpha}$. Set
+\paperequation{}{\Phi_c=(|u^c0\rangle-t|0u^c\rangle)/\sqrt{1+t^2},\qquad
+ \Psi_c=(|0d^c\rangle-t|d^c0\rangle)/\sqrt{1+t^2}.}
+
+Let $b(h)$ be the minimum of $2s$ nonnegative numbers. For each color $c$, the two numbers are
+\paperequation{}{\sum_{a\ne b,\ a\ne c}|\langle u^a d^b|h|\Phi_c\rangle|^2,\qquad
+ \sum_{a\ne b,\ b\ne c}|\langle u^a d^b|h|\Psi_c\rangle|^2 .}
+
+If $b(h)>0$, then
+\paperequation{12}{(b(h)-o(1))\,\delta_N
+ \ \le\ \operatorname{Var}_\psi(H_{\rm S})\
+ \le B^2 M^2(\delta_N^2+4 M\delta_N).}
+
+In the space of real symmetric or complex Hermitian matrices with zero diagonal, the exceptional set $b(h)=0$ is a finite union of proper linear subspaces and has Lebesgue measure zero. Each column has at least one allowed row, and the relevant matrix element can be chosen nonzero independently of the diagonal. A hypothesis is needed for a positive lower bound on the variance, as the example $h=0$ shows.
+
+\textbf{Upper bound.} Treat the two boundary penalties as separate positive terms and use the common notation $D_i$ for all terms. The boundary penalties annihilate $\psi$. Write $R_i=D_i h D_i$ for bulk terms and $R_i=D_i$ for boundary penalties. We have $|\langle H_{\rm S}\rangle|\le BM\delta_N$ and $\sum_i\|R_i\psi\|^2\le B^2 M^3\delta_N$. Each term overlaps at most two distinct neighbors. Thus the total contribution of the diagonal and overlapping terms in the expansion of the square is at most $3B^2 M^3\delta_N$. For disjoint bulk terms, the inequalities $-BM D_i\le R_i\le BM D_i$ and the disjoint tensor supports give
+\paperequation{}{|\langle R_iR_j\rangle|\le B^2 M^2\langle D_iD_j\rangle .}
+
+Expectations of disjoint terms involving a boundary penalty vanish. In the expansion of $\|H_0\psi\|^2=\delta_N^2$, the distinct overlapping ordered pairs contribute at least $-2\sum_i\|D_i\psi\|^2$. After subtracting the diagonal terms, the sum of the expectations of $D_iD_j$ over disjoint pairs is at most $\delta_N^2+\sum_i\|D_i\psi\|^2\le\delta_N^2+M\delta_N$. Combining these estimates gives the right-hand side of (12).
+
+\textbf{Lower bound.} Project onto the space where the total magnetization is $\sum_a Q_a=\pm1$ and the full color-charge vector differs from every $\pm\mathbf e_c$. This projection annihilates $\psi$, so the squared norm of the projection of $H_{\rm S}\psi$ is a lower bound on the variance. The two outer factors $D_i$ restrict the two-site types at the input and output, respectively. Every physical word in $\psi$ is correctly colored. The only possible local inputs are $\Phi_c,\Psi_c$ and charge-zero combinations of same-color peaks and pairs of flat steps. If the input charge is zero, an output of exchange type necessarily has total color charge $\pm\mathbf e_c$ and is excluded. If both input and output are of exchange type, the total magnetization can change only by $0,\pm2$.
+
+The remaining transitions are precisely those from exchange inputs to adjacent peaks of different colors. For $\Phi_c\to u^a d^b$, the total color charge is $\mathbf e_a-\mathbf e_b-\mathbf e_c$, and the projection retains the output when $a\ne c$. For $\Psi_c$ the charge is $\mathbf e_a-\mathbf e_b+\mathbf e_c$, and the projection retains the output when $b\ne c$. The operator $D_i$ acts as the identity on all these input and output directions. Each output word has exactly one adjacent peak of different colors. Indeed, the inserted $ud$ cannot form another peak on either neighboring bond, and all other adjacent letters are unchanged. This unique peak determines $i,a,b$, and the color charge then determines the input type and $c$. The contributions are therefore pairwise orthogonal. The projected squared norm is at least $b(h)\mathcal E_{\rm swap}$. Substitution of (8) gives the left-hand side of (12).
+
+For a deterministic example, take the color indices cyclically and set
+\paperequation{}{h_*=\sum_c |u^{c+1}d^c\rangle(\langle0d^c|+\langle u^c0|)+\text{Hermitian conjugate}.}
+
+The condition $b(h)>0$ is only sufficient. In the output of $h_*$ on $\Psi_c$, the second color is precisely $c$, so $b(h_*)=0$. The conjugate term vanishes on the input. The position and colors of the mismatched peak and the sign of the total magnetization distinguish the remaining outputs. They are pairwise orthogonal even without the color-charge projection above, so $\operatorname{Var}_\psi H_{\rm S}(h_*)=\mathcal E_{\rm swap}/(1+t^2)$.
+
+Set $\hbar=1$. Applying $1-\cos x\le x^2/2$ to the difference of two independent samples from the spectral distribution, scaled by time, gives $1-|\langle\psi,e^{-i\tau H_{\rm S}}\psi\rangle|^2\le \tau^2\operatorname{Var}_\psi H_{\rm S}$. Thus the time required for the fidelity loss to reach any fixed positive value is bounded below by a quantity of order $\delta_N^{-1/2}$. The variance determines the initial curvature and gives this lower bound. It establishes neither a matching upper bound on the actual relaxation time nor exponential decay of the fidelity at long times.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Leonard Logarić, Shane Dooley, Tsuyoshi Okubo, Nobuyuki Yoshioka, \emph{Asymptotic scars arising from the remnants of quantum phase transitions}, \href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{arXiv:2610.32037v1} (2026).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/en/01.md}{\emph{Sharp spectral gap asymptotics for the deformed Motzkin chain in the high-area phase}}, Mathematical Physics, manuscript 002-01 (2026).
+
+\bibitem{ref3}
+Lionel Levine, Ramis Movassagh, \emph{The gap of the area-weighted Motzkin spin chain is exponentially small}, \href{https://arxiv.org/pdf/1611.03147\#page=13}{arXiv:1611.03147} (2016).
+
+\bibitem{ref4}
+Koenraad M. R. Audenaert, \emph{A Sharp Fannes-type Inequality for the von Neumann Entropy}, \href{https://arxiv.org/abs/quant-ph/0610146}{arXiv:quant-ph/0610146} (2006).
+\end{thebibliography}
+\end{document}

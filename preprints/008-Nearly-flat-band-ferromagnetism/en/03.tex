@@ -1,0 +1,149 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Finite-size error in the additive formula for spin-wave energies}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/en/03.md}{Finite-size error in the additive formula for spin-wave energies}}}{Finite-size error in the additive formula for spin-wave energies}}
+\begin{abstract}
+For a disordered Hubbard ferromagnet, we bound the difference between each fixed low-energy level at fixed spin deficit and the corresponding ordered sum of exact one-spin-flip energies of the same finite system. The error is $O(L^{-4}\log(2L))$ uniformly over admissible disorder realizations. Local estimates on nearby spin flips control both the projected residual and the coupling to higher energies. The bound allows arbitrarily close candidate sums and leaves open whether the logarithm is necessary.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+We retain all assumptions, notation, and equation numbers from \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/en/02.md}{the main paper on the one-spin-flip gap and low-energy counting}~\cite{ref1}. We quantify the remainder in (3) of that paper. For each disorder realization, we form sums over unordered multisets of exact one-spin-flip energies from \textbf{the same realization at the same system size}.
+
+\textbf{Theorem.} For every fixed $j\ge1$ and $a\ge1$, there exist $C_{j,a},L_{j,a}$ independent of the disorder realization such that for $L\ge L_{j,a}$,
+\paperequation{A}{\boxed{\qquad
+  |\xi_{j,a,L}-\sigma_{j,a,L}|
+          \le C_{j,a}\frac{\log(2L)}{L^4}.
+ \qquad}}
+
+Only finitely many such constants are needed in any fixed bounded window for $L^2 K$. The same conclusion holds in the sector with a fixed number $k$ of spin-down electrons, where the sums may also include the zero mode. We require no separation between the nonzero one-spin-flip energies. The theorem gives an upper bound and leaves open whether the logarithm is necessary.
+
+The main difficulty is that the direct estimate on the residual norm of a product state $V_{\mathbf i}$ in the main paper gives only $O(L^{-2})$, potentially of the same order as the energy itself. We use the local spin flips produced by the residual twice. First we control the linear term in the energy error. Then we control the second-order error due to transitions out of the target spectral subspace and back.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1 Matrix elements of the residual against two classes of vectors}{1 Matrix elements of the residual against two classes of vectors}}
+
+Write $\ell=\log(2L)$ and $\|u\|_{\mathcal E}=\|(1+L^2K)^{1/2}u\|$. Fix $k$ and consider only products with $\sum_b\lambda_{i_b,L}\le B_0/L^2$. The constants below are uniform over these products. Write
+\paperequation{}{d_{\mathbf i}=\sum_b\lambda_{i_b,L},\quad
+ R_{\mathbf i}=(K-d_{\mathbf i})V_{\mathbf i}.}
+
+The two matrix element bounds we need are
+\paperequation{B}{\begin{aligned}
+ |\langle\phi,R_{\mathbf i}\rangle|
+    &\le C\frac{\sqrt\ell}{L^3}\|\phi\|_{\mathcal E}
+             &&(\phi\in\mathcal H_k),\\
+ |\langle V_{\mathbf j},R_{\mathbf i}\rangle|
+    &\le C\frac{\ell}{L^4}.
+ \end{aligned}}
+
+Recall the decomposition in the proof in Section 4 of the main paper. After moving the local terms of (13) to the far left of the operator product, we obtain $R_{\mathbf i}$ as a sum of vectors $O_\alpha v_\alpha$. Each $O_\alpha$ is supported in a ball of radius $r_\alpha$ and induces a net increase of at least two in the number of spin-down electrons in that ball. For any fixed $p$,
+\paperequation{C}{\sum_\alpha(1+r_\alpha)^p\|O_\alpha\|\,\|v_\alpha\|
+ \le C_p L^{-2}.}
+
+Indeed, (12) of the main paper provides one difference, and commutation with the conserved total spin-lowering operator provides the other. For each displacement, use the product of the $\ell^2$ norms of the two differences. The remaining commutators introduce only polynomial factors in the radii of the local supports. For terms containing $\lambda_{i,L}$, use the $O(L^{-2})$ coefficient directly. Equation (15) of the main paper applies to arbitrary $\phi$ at distance $2r_\alpha$. Summation using (C) gives the first bound in (B).
+
+For the second bound we use the precise location of each term in the residual. Let $P_{x,r}^{(2)}$ project onto states with at least two spin-down electrons in the specified ball $B(x,r)$. By (7) of the main paper and two-dimensional Fourier summation,
+\paperequation{}{\|w_i\|_\infty
+ \le \frac1L\left(\sum_n\frac1{1+|n|^2}\right)^{1/2}
+     \left(\sum_n(1+|n|^2)|\widehat w_i(n)|^2\right)^{1/2}
+ \le C\sqrt\ell/L .}
+
+We use centered representatives for all frequencies. The quantity $\|w_i\|_2^2+L^2\|\nabla w_i\|_2^2$ controls the second factor. For every specified ball we then have
+\paperequation{D}{\big\|P_{x,r}^{(2)}V_{\mathbf j}\big\|
+          \le C(1+r)^4\ell/L^2 .}
+
+To prove (D), decompose each $B(w_i)$ into terms grouped by the radius $s_i$ of their local support. First fix $s_1,\ldots,s_k$ and set $s=1+\sum_i s_i$. At each radius, split the terms into a near part and a far part according to whether their centers are within distance $r+4s$ of $x$. Summing the norms of the near terms bounds the norm of the near part by $C_p(1+r+s)^2(1+s_i)^{-p}\sqrt\ell/L$. On the subspace with at most $k$ spin-down electrons, (11) of the main paper bounds the norm of the far part by $C_{p,k}(1+s_i)^{1-p}$.
+
+Only products containing at least two near parts contribute to the expansion. To see this, consider the individual local terms. If no support meets $B(x,r)$, no spin-down electron can appear in the ball. If there is just one near term and its support meets the ball, that support lies in $B(x,r+2s)$. Every far term has support disjoint from both the original ball and the support of the near term. We may therefore move this one local operator to the far right so that it acts directly on $|{\rm F}\rangle$, which has no spin-down electrons. It adds only one spin-down electron in total, and none of the other factors can change the spin-down occupation in the ball. The projection thus vanishes in this case as well. For a product containing at least two near parts, choose any two and use the sum of norms for each. Apply (11) of the main paper to all other parts, near and far. Finally, choose $p$ sufficiently large and sum over all radii to obtain (D). Inserting $P_{x,r_\alpha}^{(2)}$ at the corresponding location in each term of (C) gives the second bound in (B).
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2 The component outside the low-energy subspace}{2 The component outside the low-energy subspace}}
+
+First fix a cutoff $B_*$ above the target window. Let $\Pi=\mathbf1_{[0,B_*/L^2]}(K|_{\mathcal H_k})$. Consider all columns with $L^2 d_{\mathbf i}<B_*$. For now, assume that their rescaled energies lie at least a constant $\gamma>0$ away from the cutoff and that the number of these columns equals $\operatorname{rank}\Pi$. We show in the next section how to ensure both conditions.
+
+The first bound in (B) gives
+\paperequation{}{\|(1+L^2K)^{-1/2}R_{\mathbf i}\|\le C\sqrt\ell/L^3 .}
+
+For $u=(1-\Pi)V_{\mathbf i}$, the bound $\sup_{s>B_*}(1+s)/(s-L^2d_{\mathbf i})\le1+(1+B_*)/\gamma$ and the spectral theorem give
+\paperequation{E}{\|u\|_{\mathcal E}
+ \le C L^2\|(1+L^2K)^{-1/2}R_{\mathbf i}\|
+ \le C\sqrt\ell/L .}
+
+Combining (E) with the first bound in (B) yields $|\langle (1-\Pi)V_{\mathbf j},R_{\mathbf i}\rangle|\le C\ell/L^4$. Applying the second bound in (B) then gives
+\paperequation{F}{|\langle \Pi V_{\mathbf j},(K-d_{\mathbf i})\Pi V_{\mathbf i}\rangle|
+ \le C\ell/L^4 .}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3 From matrix elements to ordered matching}{3 From matrix elements to ordered matching}}
+
+To treat the fixed window $[0,B]$ simultaneously for $0\le k\le j$, first consider how many rescaled candidate sums lie near $[B+1,B+2]$. By the one-spin-flip counting bound in Section 2 of the main paper, the total number of these sums in $[0,B+3]$ is bounded by a fixed $N_*$. Thus for each realization we can choose $B_*$ in $[B+1,B+2]$ at distance at least $\gamma=1/[4(N_*+1)]$ from all these sums. No internal spacing assumption is needed for either the one-spin-flip or the multiple-spin-flip spectrum. The qualitative counting result in Section 6 of the main paper ensures that for sufficiently large sizes the rank of $\Pi$ equals the number of selected columns. Otherwise, along a sequence where equality fails, pass to a subsequence on which $B_*$ and the rescaled one-spin-flip energies for all fixed indices converge simultaneously. The limiting cutoff would still be separated from the candidate sums by at least $\gamma$, contradicting the interval counts in the main paper.
+
+Form the matrix $U_*$ with columns $\Pi V_{\mathbf i}$, let $D$ be the diagonal matrix with entries $d_{\mathbf i}$, and set $G=U_*^\dagger U_*$. Equation (16) of the main paper, (E), and the uniform dimension bound imply $cI\le G\le CI$. By (F),
+\paperequation{}{\|U_*^\dagger K U_*-GD\|\le C\ell/L^4,\qquad
+ \|[G,D]\|\le 2C\ell/L^4,}
+
+\noindent where the second estimate follows by subtracting the adjoint of the matrix in the first estimate from the matrix itself. The identity $G^{1/2}[G^{1/2},D]+[G^{1/2},D]G^{1/2}=[G,D]$ gives $\|[G^{1/2},D]\|\le C'\ell/L^4$. For example, in an eigenbasis of $G$, divide each entry by the sum of the two corresponding square roots and use the uniform dimension bound. Thus $V_*=U_*G^{-1/2}$ is a unitary map onto $\operatorname{ran}\Pi$ and
+\paperequation{}{\|V_*^\dagger K V_*-D\|\le C''\ell/L^4 .}
+
+The min–max principle for Hermitian matrices gives the error bound for each ordered eigenvalue at fixed spin-down electron number.
+
+It remains to remove the terms containing a zero mode. Write $\epsilon_L=C''\ell/L^4$ with a common constant for all $k\le j$. Below the chosen cutoff, the exact spectrum of $\mathcal H_j$ is the multiset union of the spectra of $\mathcal P_j$ and $\mathcal H_{j-1}$. The candidate sums admit the corresponding decomposition. We have a bijection with error at most $\epsilon_L$ between the two full lists and another such bijection between the two lists to be removed. Starting at a retained exact level, follow the full bijection to a candidate level. If that level is to be removed, follow the inverse of the second bijection back to an exact level to be removed, then follow the full bijection forward again. Injectivity of both matchings prevents a path from entering a cycle. This produces a bijection between the retained lists, with each path of length at most $2N_*+1$. Matching in sorted order cannot increase the maximum distance, so the error remains $O(\ell/L^4)$.
+
+Finally, for each fixed $j,a$, the plane-wave upper bound in Section 2 of the main paper gives a uniform bound on the $a$th entry of (2) multiplied by $L^2$. Choosing $B$ above that bound at the outset makes the preceding argument applicable. This proves (A).
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/en/02.md}{\emph{The first excitation and multiple spin waves in a disordered Hubbard ferromagnet}}, Mathematical Physics, manuscript 008-02 (2026).
+\end{thebibliography}
+\end{document}

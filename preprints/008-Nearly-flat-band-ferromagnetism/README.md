@@ -1,53 +1,39 @@
-# 近乎平带 Hubbard 铁磁体
+# Stability and spin waves in nearly flat-band Hubbard ferromagnets
 
-[数学物理](../../README.md) › [专题 008](../../CONTENTS.md#family-008) · 平带、磁性与超导 · 3 篇主文
+[Mathematical Physics](../../README.md) · [Family 008](../../CONTENTS.md#family-008) · [中文](README.zh-CN.md)
 
-1. [饱和铁磁性的稳定性与电荷隙](全局稳定性与能隙.md)
-2. [单次自旋翻转与多自旋波的低能谱](单翻转等隙与低能计数.md)
-3. [多自旋波能量相加的有限尺寸误差](多波能量的定量误差.md)
+The repulsive Hubbard model on a decorated square lattice is studied at one electron per cell, with all bands retained. Saturated ferromagnetism and a positive charge gap survive sufficiently weak spin-independent short-range perturbations, including disorder and band mixing. For sufficiently large finite systems the lowest excitation energy at fixed particle number equals the one-spin-flip gap in the same disorder realization.
 
----
+## Manuscripts
 
-取装饰方格的 $L\times L$ 环面。每个原胞有一个顶点和两条正向边的中点，共 $3L^2$ 个物理位置，放 $M=L^2$ 个电子。边 $e=\{x,y\}$ 对应 $b_e=|e\rangle+\nu(|x\rangle+|y\rangle)$，$\nu>0$。研究真实格点上的排斥模型
-$$
- H=\mathrm d\Gamma\!\left(t\sum_e |b_e\rangle\langle b_e|+W\right)
-      +U\sum_a n_{a\uparrow}n_{a\downarrow},\qquad t,U>0 .
-$$
-$W$ 可为任意自旋无关的厄米短程跃迁及格点势，包括无序、复数矩阵元和能带混合。在固定作用距离 $R$ 时，只要求最大绝对行和不超过 $c(\nu,R)\min(t,U)$，其中 $c>0$ 与尺寸无关。所有上带都保留。
+- 008.01  **[Global ferromagnetism, a particle-number plateau, and the spectral gap under general weak short-range perturbations](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](全局稳定性与能隙.pdf)
 
-## 一般扰动下，饱和铁磁性是否稳定
+  We study a repulsive Hubbard model with an isolated lowest flat band whose projection has positive diagonal entries and a connected overlap graph. For general weak spin-independent short-range perturbations, we bound the kinetic energy gain from intraband dispersion by the squared deviations from single occupancy of projected site orbitals. At one electron per lower-band orbital, the ground space consists exactly of the saturated ferromagnetic multiplet. The charge gap is bounded below uniformly in system size, and the spectral gap at fixed particle number is of order $`L^{-2}`$.
 
-**稳定。** 对充分大尺寸，基态正好是一个总自旋 $M/2$ 的多重态。令 $\tau=\min(t,U)$，固定该粒子数的第一正激发能为 $\Theta(\tau/L^2)$。若 $E_L(N)$ 为 $N$ 个电子的基态能量，对 $1\le k\le M$ 还有
-$$
- E_L(M+k)+E_L(M-k)-2E_L(M)=\Theta(k\tau).
-$$
-因此有正电荷隙和一段粒子数稳定的化学势区间。
+- 008.02  **[The first excitation and multiple spin waves in a disordered Hubbard ferromagnet](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](单翻转等隙与低能计数.pdf)
 
-- [全局稳定性与能隙](全局稳定性与能隙.md)的关键是式 (9)。任意态因低带色散获得的净动能收益，都能被各个投影轨道单占据偏差的平方和控制。第 7 节给出两组可手验但非常保守的充分条件。前六节也适用于有连通重叠图的一般孤立最低平带。
-- [选题](选题.md)与[先例对照](文献核对.md)说明与 [Tasaki 2003 年第 15 页所述推测](https://arxiv.org/pdf/cond-mat/0301071#page=15)的关系。特殊跃迁下的全局铁磁性和一般平移不变扰动下的单翻转稳定性已有证明。
-- 可独立核查[全空间动能估计](复核/全空间估计.md)和[单粒子显式常数](复核/显式单粒子常数.md)。[小环矩阵与复算脚本](checks/README.md)检验了费米算符恒等式、不同自旋的最低能量及电荷平台。
+  We study the full Hubbard Hamiltonian on a decorated square lattice with small, finite-range, spin-independent hopping disorder. For all sufficiently large systems, the first excitation has total spin one below saturation, and its energy and full multiplicity are determined by the one-spin-flip spectrum. At fixed spin deficit, we match the ordered low-energy levels, including multiplicities, to sums of positive one-spin-flip energies of the same disorder realization, allowing repeated modes. The error is $`o(L^{-2})`$ uniformly in the disorder, without assuming that the rescaled one-spin-flip energies converge.
 
-## 最低能级是否由单次自旋翻转给出
+- 008.03  **[Finite-size error in the additive formula for spin-wave energies](en/03.pdf)**<br>
+  [PDF](en/03.pdf) · [TeX](en/03.tex) · [Markdown](en/03.md) · [中文 PDF](多波能量的定量误差.pdf)
 
-**对充分大的 $L$ 精确成立。** 在单翻转空间中从零模之后排列能级 $\lambda_{1,L},\lambda_{2,L},\ldots$。全空间第一正能量恰为 $\lambda_{1,L}$，只来自总自旋 $M/2-1$，全空间重数为单翻转重数的 $M-1$ 倍。对任何固定的总自旋亏损 $j$，每个多重态计一次，低能级可按重数与
-$$
- \lambda_{i_1,L}+\cdots+\lambda_{i_j,L},
- \qquad 1\le i_1\le\cdots\le i_j
-$$
-配对。在任意固定的 $L^2(H-E_{\rm F})$ 有界窗口内，误差至多为 $O(L^{-4}\log L)$。比较总是使用同一无序样本、同一尺寸的实际单翻转能量，不要求无序平均或存在色散关系。
+  For a disordered Hubbard ferromagnet, we bound the difference between each fixed low-energy level at fixed spin deficit and the corresponding ordered sum of exact one-spin-flip energies of the same finite system. The error is $`O(L^{-4}\log(2L))`$ uniformly over admissible disorder realizations. Local estimates on nearby spin flips control both the projected residual and the coupling to higher energies. The bound allows arbitrarily close candidate sums and leaves open whether the logarithm is necessary.
 
-- [单翻转等隙与低能计数](单翻转等隙与低能计数.md)的核心是式 (6) 的精确生成公式、碰撞估计和双向维数比较。[定量误差](多波能量的定量误差.md)再控制窗口以外的混合，允许不同候选能级任意接近。
-- 辅助证明为[无序轨道的低能紧性](复核/无序轨道的低能紧性.md)与[局域算符的乘积](复核/局域算符的乘积.md)。[选题](低能谱选题.md)和[文献核对](低能谱查新.md)区分已知的自旋模型排序与当前的电子模型证明。
+## Supporting material
 
-没有给出“充分大”的数值尺寸阈值，也没有断言有限激发密度下仍可忽略相互作用。独立复核与有限矩阵核验均不代替外部同行评审。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-## 引用
+[Supplementary derivations](复核/) · [Computational checks and data](checks/)
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026008,
-  title = {近乎平带 Hubbard 铁磁体的稳定性与自旋波},
+  title = {Stability and spin waves in nearly flat-band Hubbard ferromagnets},
   year = {2026},
   howpublished = {Mathematical Physics, 008},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/008-Nearly-flat-band-ferromagnetism}

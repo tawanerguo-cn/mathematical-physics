@@ -1,0 +1,200 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={一对球面带电纹理的有限尺寸能量}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%B8\%A6\%E7\%94\%B5\%E8\%AF\%95\%E6\%8E\%A2\%E6\%80\%81.md}{一对球面带电纹理的有限尺寸能量}}}{一对球面带电纹理的有限尺寸能量}}
+\begin{abstract}
+在同一磁通和半径下，为多一个电子和少一个电子的体系分别构造带电纹理。直接计算两个斯莱特行列式的库仑能，得到有限球面的电荷隙上界，并分离出均匀净电荷的静电贡献。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+固定磁通 $m\ge 1$，取 $M=m+1$、$R=\ell_B\sqrt{m/2}$，相互作用为 $g\ell_B/|\mathbf r-\mathbf r'|$。按\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E9\%80\%89\%E9\%A2\%98.md}{选题}的约定，各粒子数扇区都用同一个球面，不另减随粒子数变化的背景能。则电荷隙满足
+\paperequation{1}{\begin{aligned}
+\Delta_m^{\rm c}
+&=E_m(M+1)+E_m(M-1)-2E_m(M)\\
+&\le U_m
+=g\sqrt{\frac{2}{m}}
++g\sqrt{\frac{\pi}{8}}\,
+\frac{\sqrt m\,\Gamma(m+1)}{\Gamma(m+3/2)} .
+\end{aligned}}
+
+第一项是球面均匀净电荷的贡献。第二项趋于 $g\sqrt{\pi/8}$，恰为有效理论给出的两个无限大斯格明子（skyrmion）的能量之和。下面直接在最低朗道能级中计算两个 Slater 行列式的期望值。式 (1) 给出 $\limsup_m\Delta_m^{\rm c}/g\le\sqrt{\pi/8}$，对带电基态的自旋和波函数没有假设。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{固定磁通下的能量基准}{固定磁通下的能量基准}}
+
+球面用概率测度 $d\mu=d\Omega/(4\pi)$。用单位旋量 $x=(u_x,v_x)$ 表示球面上的点，令
+\paperequation{}{b(x,y)=u_x\bar u_y+v_x\bar v_y,\qquad
+t=|b(x,y)|^2=\cos^2(\theta_{xy}/2).}
+
+固定 $x$ 后，$t$ 在 $[0,1]$ 上均匀分布。记 $a=g\ell_B/R=g\sqrt{2/m}$，则 $V(t)=a/(2\sqrt{1-t})$。次数 $m$ 的齐次多项式空间 $\mathcal H_m$ 有正交归一基 $\phi_k(x)=\sqrt{M\binom{m}{k}}\,u_x^{m-k}v_x^k$，$0\le k\le m$。故空间投影核为 $K_m(x,y)=M b(x,y)^m$。改变旋量的局部相位只改变核两端的相位，不影响下文的能量。
+
+先确定式 (1) 中被减去的基态能量。取关于 $d\mu$ 正交归一的实球谐函数 $Y_{\ell r}$，$Y_{00}=1$，令 $A_{\ell r}$ 为乘以 $Y_{\ell r}$ 后压回 $\mathcal H_m$ 的矩阵，$D(A)=d\Gamma(A\otimes I_2)$ 为对应的多体密度算符。弦长库仑核在第 $\ell$ 阶的积分算符本征值为 $c_\ell=a/(2\ell+1)$。由 Legendre 生成函数先展开 $a(1-2s\cos\theta+s^2)^{-1/2}$，再令 $s\uparrow1$ 即得此式。对 $s\ge1/2$，核被 $\sqrt{2}\,V$ 控制，而 $\bar\phi_k\phi_{k'}$ 的球谐次数至多为 $m$，故投影后只有有限项。
+
+从密度平方中扣掉同一个电子贡献的项，得到
+\paperequation{2}{\begin{aligned}
+H_m\big|_N&=\frac{aN^2-\kappa_m N}{2}+W_m,\\
+W_m&=\frac12\sum_{\ell=1}^{m} c_\ell\sum_r D(A_{\ell r})^2\ \ge 0,\\
+\kappa_m I_M&=\sum_{\ell=0}^{m} c_\ell\sum_r A_{\ell r}^2,\qquad
+\kappa_m=M\int_0^1 V(t)t^m\,dt .
+\end{aligned}}
+
+最后一行的矩阵因轨道旋转不变而为标量，取迹后用 $|K_m(x,y)|^2=M^2 t^m$ 即得积分。填满一个自旋分量的铁磁态 $F$ 满足 $D(A)F=(\operatorname{tr}A)F$。所有 $\ell>0$ 的 $A_{\ell r}$ 都无迹，所以 $W_m F=0$，式 (2) 的常数项在 $N=M$ 就是 $E_m(M)$。
+
+在固定正交基中，反幺正粒子空穴变换把各湮灭算符换成产生算符。对厄米的 $A$，它把 $D(A)$ 变为 $2\operatorname{tr}A-D(A)$，因此保持 $W_m$ 不变，并对换 $M-1$ 与 $M+1$ 两个扇区。特别地，
+\paperequation{3}{\Delta_m^{\rm c}=a+2\min\operatorname{spec}\!\left(W_m\big|_{M-1}\right).}
+
+这也说明为什么即使两个带电态都具有均匀密度，二阶差中仍要保留 $a$。式 (3) 单独只给出随半径增大而消失的下界。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{两个互补的占据子空间}{两个互补的占据子空间}}
+
+令 $j=m/2$，$\mathbf L$ 为 $\mathcal H_m$ 上的轨道角动量，$\boldsymbol\sigma$ 为自旋 Pauli 矩阵。轨道与自旋同时旋转时，单电子空间分成角动量 $j-1/2$ 和 $j+1/2$ 两个不可约分量。相应的正交投影为
+\paperequation{4}{P_-=\frac{jI-\mathbf L\cdot\boldsymbol\sigma}{M},\qquad
+P_+=I-P_- .}
+
+这是因为 $\mathbf L\cdot\boldsymbol\sigma$ 在两个分量上的本征值分别为 $-(j+1)$ 与 $j$。用 $\Psi_\pm$ 表示各自填满相应分量的 Slater 行列式，粒子数分别为 $M\pm1$。它们互为粒子空穴像。两个行列式都在轨道和自旋的同步旋转下不变，无须再投影到某个固定总自旋。
+
+为算出 $P_-$ 的核，取 $\chi(x)=(v_x,-u_x)^{\mathsf T}$。映射
+\paperequation{}{\mathcal H_{m-1}\longrightarrow\mathcal H_m\otimes\mathbb C^2,\qquad
+f(x)\longmapsto\chi(x)f(x)}
+
+因 $\chi^\dagger\chi=1$ 而等距。用 $L_+=u\partial_v$、$L_-=v\partial_u$、$L_z=(u\partial_u-v\partial_v)/2$，可直接验证 $(\mathbf L+\boldsymbol\sigma/2)\chi=0$，故像空间正是式 (4) 中维数为 $m$ 的分量。于是
+\paperequation{5}{\begin{aligned}
+P_-(x,y)&=m b(x,y)^{m-1}\chi(x)\chi(y)^\dagger,\\
+P_+(x,y)&=M b(x,y)^m I_2-P_-(x,y).
+\end{aligned}}
+
+这里的 $m-1$ 只用于构造轨道。乘上 $\chi$ 后每一项都是次数 $m$ 的最低朗道能级波函数。缺一个电子时，局部自旋沿 $\chi(x)$ 选定的方向排列，而总密度处处等于 $m$，缺失的单位电荷均匀分布在整个球面上。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{库仑积分}{库仑积分}}
+
+对占据投影为 $P$ 的行列式，令 $n_P(x)=\operatorname{tr}_{s}P(x,x)$、$X_P(x,y)=\operatorname{tr}_{s}[P(x,y)P(y,x)]$，其中迹只取自旋指标。反对称性给出精确期望值
+\paperequation{}{\mathcal E(P)=\frac12\iint V(t)
+\left[n_P(x)n_P(y)-X_P(x,y)\right]d\mu(x)d\mu(y).}
+
+由 $\chi(y)^\dagger\chi(x)=b(x,y)$，得 $\operatorname{tr}_s P_-(x,y)=m b(x,y)^m$。将此式用于 $P_+$ 的交叉项，三态所需的数据为
+
+\papertable{\begin{tabular}{@{}lrr@{}}
+\textbf{占据空间} & \textbf{$n_P$} & \textbf{$X_P$} \\
+\noalign{\vskip .25em}
+铁磁态 $F$ & $M$ & $M^2t^m$ \\
+$\Psi_-$ & $m$ & $m^2t^{m-1}$ \\
+$\Psi_+$ & $m+2$ & $m^2t^{m-1}+2Mt^m$ \\
+\end{tabular}}
+
+因为 $F$ 已达到基态能量，变分原理给出
+\paperequation{6}{\begin{aligned}
+\Delta_m^{\rm c}
+&\le \mathcal E(P_+)+\mathcal E(P_-)-2E_m(M)\\
+&=\int_0^1 V(t)\,[1+mM t^m-m^2 t^{m-1}]\,dt\\
+&=a+\frac{a}{2}\left[mM\,B(m+1,\tfrac12)-m^2B(m,\tfrac12)\right]\\
+&=a+\frac{am}{4}\,B(m+1,\tfrac12)
+=a+\frac{m}{2M}\,\kappa_m=U_m .
+\end{aligned}}
+
+最后一步用了 $B(m+1,1/2)=2m B(m,1/2)/(2m+1)$。将 Beta 函数写成 Gamma 函数即为式 (1)。由 Stirling 展开，
+\paperequation{7}{\frac{U_m}{g}=\sqrt{\frac{2}{m}}+
+\sqrt{\frac{\pi}{8}}
+\left(1-\frac{3}{8m}+\frac{25}{128m^2}+O(m^{-3})\right).}
+
+也可直接给出对每个 $m$ 有效的误差。将 Gamma 函数的对数凸性分别用于端点 $(m,m+1)$ 与 $(m+1/2,m+3/2)$，可得
+\paperequation{}{\frac{m}{m+1/2}
+\ \le\ \frac{\sqrt m\,\Gamma(m+1)}{\Gamma(m+3/2)}
+\ \le\ \sqrt{\frac m{m+1/2}}<1.}
+
+所以扣除 $a$ 后，试探能量距极限值最多为 $g\sqrt{\pi/8}/(2m+1)$。这个误差控制的是试探能量，不能据此估计它与真实带电基态之间的差。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{和轨道角动量一的自旋波的关系}{和轨道角动量一的自旋波的关系}}
+
+式 (4) 还给出两个能量之间的有限尺寸恒等式。设 $\varepsilon_{m,1}$ 是铁磁态上轨道角动量为一的单自旋波激发能。对轨道矩阵 $T$，单自旋翻转态
+\paperequation{}{|T\rangle=\sum_{p,q}T_{pq}c^\dagger_{p\downarrow}c_{q\uparrow}F}
+
+的范数平方为 $\|T\|_{\rm HS}^2=\operatorname{tr}(T^\dagger T)$。若 $\operatorname{tr}A=0$，则 $D(A)|T\rangle=|[A,T]\rangle$。矩阵空间在旋转下分解为 $0,1,\ldots,m$ 各一次，三个 $L_i$ 张成唯一的角动量一分量。由式 (2)，在这三个态上将能量分子和范数平方分别求和，就有
+\paperequation{}{2M j(j+1)\,\varepsilon_{m,1}
+=\sum_{\ell>0,r} c_\ell\sum_{i=1}^3
+\|[A_{\ell r},L_i]\|_{\rm HS}^2 .}
+
+另一方面，$\langle D(A)\rangle_{\Psi_-}=0$ 对所有无迹 $A$ 成立，因为 $\operatorname{tr}_s P_-=(m/M)I_M$。对厄米的 $A$，行列式中 $D(A)$ 的方差为
+\paperequation{}{\begin{aligned}
+\operatorname{tr}\left[P_-(A\otimes I_2)P_+(A\otimes I_2)\right]
+&=\tfrac12\|[A\otimes I_2,P_-]\|_{\rm HS}^2\\
+&=\frac{1}{M^2}\sum_{i=1}^3\|[A,L_i]\|_{\rm HS}^2 .
+\end{aligned}}
+
+代回式 (2)，利用 $U_m-a=2\langle W_m\rangle_{\Psi_-}$，得到
+\paperequation{8}{\boxed{U_m-a=\frac{m(m+2)}{2M}\,\varepsilon_{m,1}},
+\qquad
+\varepsilon_{m,1}=\frac{\kappa_m}{m+2}.}
+
+第一式只用了旋转对称的密度平方分解和试探态的占据投影。第二式还用到库仑积分 (6)。这解释了同一模型里，为什么单自旋波的 $1/m$ 能标能和这对带电纹理的常数量级能量同时出现。恒等式不涉及其他自旋扇区的能量排序。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{已有结果与复核}{已有结果与复核}}
+
+\href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{Moon 等的式 (126)–(128)}~\cite{ref1} 已给出这对球面径向纹理的多体波函数，\href{https://arxiv.org/pdf/cond-mat/9407031\#page=25}{同文式 (104)–(106)}~\cite{ref1} 由有效理论讨论了单个大纹理的能量和加减电子时的能量基准。\href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{Fertig 等的附录 A}~\cite{ref2} 写出对应的两个角动量多重态，并在\href{https://arxiv.org/pdf/cond-mat/9612210\#page=21}{附录末段}~\cite{ref2} 指出可减去单个净电荷的球面 Hartree 自能以改善收敛。按本文约定，每个净电荷贡献 $a/2$。此处保留两份自能，直接求出固定磁通二阶差的有限尺寸变分值。试探态和极限常数均沿用已有物理结果。
+
+数值复核时，直接用 $L_z,L_\pm$ 构造式 (4) 的投影矩阵，用基函数 $\phi_k$ 在北极和夹角 $\theta$ 处求值，再计算三个行列式的直接项和交换项。令 $s=\sin(\theta/2)$，则 $V(t)|dt|=a\,ds$，剩下的被积式为次数至多 $2m$ 的多项式，用 $m+1$ 点 Gauss–Legendre 求积即可。在 $m=1,2,3,5,10,20,50$ 上，双精度计算所得二阶差与式 (1) 的最大偏差小于 $7\times 10^{-14}g$。例如 $U_2/g=23/15$，$U_{20}/g\simeq0.931433161179$。这项核验只计算指定行列式的能量。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+K. Moon, H. Mori, Kun Yang, S. M. Girvin, A. H. MacDonald, L. Zheng, D. Yoshioka, Shou-Cheng Zhang, \emph{Spontaneous Inter-layer Coherence in Double-Layer Quantum-Hall Systems I: Charged Vortices and Kosterlitz-Thouless Phase Transitions}, \href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{arXiv:cond-mat/9407031} (1994).
+
+\bibitem{ref2}
+H. A. Fertig, L. Brey, R. Cote, A. H. MacDonald, A. Karlhede, S. L. Sondhi, \emph{Hartree-Fock Theory of Skyrmions in Quantum Hall Ferromagnets}, \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{arXiv:cond-mat/9612210} (1996).
+\end{thebibliography}
+\end{document}

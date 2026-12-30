@@ -1,0 +1,185 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={The lowest energy levels of the deformed Fredkin chain}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/en/02.md}{The lowest energy levels of the deformed Fredkin chain}}}{The lowest energy levels of the deformed Fredkin chain}}
+\begin{abstract}
+We determine the multiplicity and relative energies of the lowest excitations of the deformed Fredkin chain for fixed $t>1$. For sufficiently long chains with $s$ colors, the first positive eigenvalue has multiplicity exactly $2s^2$. A further $s^2-1$ states have energies asymptotic to twice the spectral gap. The ratio of the next energy to the gap grows exponentially with chain length, even though that energy still tends to zero. All estimates are uniform in the number of colors.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+We determine the number and relative positions of the lowest energy levels and identify the next energy scale. The Hamiltonian is defined in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/en/01.md}{Section 2 of the proof of the full spectral gap}~\cite{ref1}. We use the one-sided absorption estimates and trial functions established in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{derivation of the parity-dependent coefficients}. Here we also prove a matching upper bound for the second group of excitation energies and rule out all other excitations on the same scale.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{Theorem}{Theorem}}
+
+Let $t>1$, $q=t^{-2}$, $m=n-1$, and $\epsilon=m\bmod2$. Write
+\paperequation{}{\rho_r=q^{r+\lfloor r^2/4\rfloor},\qquad
+P=\prod_{a\ge1}(1-q^a)^{-1},\qquad
+C_\epsilon=\frac{(1-q)P}{2(1+q)\sum_{j\in\mathbb Z}q^{j(j-\epsilon)}} .}
+
+Number the eigenvalues on the full Hilbert space of the chain of length $2n$ in nondecreasing order, counting multiplicities and starting with $E_0=0$. For all sufficiently large $n$, the first eigenvalues are as follows.
+
+\papertable{\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.224\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}@{}}
+\textbf{Index} & \textbf{Energy} & \textbf{Subspace containing the states} \\
+\noalign{\vskip .25em}
+$0$ & $0$, simple & Weighted Dyck state with equal amplitudes for all colorings \\
+$1,\ldots,2s^2$ & Exactly degenerate at $(C_\epsilon+o(1))\rho_m$ & Exactly two unmatched steps in the same direction, with the color of every matched pair in the equal-amplitude state \\
+$2s^2+1,\ldots,3s^2-1$ & Each with energy $(2C_\epsilon+o(1))\rho_m$ & Fully matched, with the color of exactly one pair orthogonal to the equal-amplitude state \\
+$3s^2$ & $\asymp_t\rho_{m-1}$ & Lowest energy outside the first group of low-lying levels \\
+\end{tabular}}
+
+The third row is empty for the uncolored chain. For the colored chain, the $s(s-1)$ different-color directions and the $s-1$ orthogonal same-color directions in that row have the same leading term. We make no claim of exact degeneracy at finite size. All comparison constants, error bounds, and thresholds for sufficiently large sizes can be chosen uniformly for $s\ge1$.
+
+Thus the \textbf{ratio} of the energy scale of the remaining spectrum to that of the first $3s^2$ states grows exponentially with chain length, since $\rho_{m-1}/\rho_m=q^{-1-\lfloor m/2\rfloor}$. The higher energy scale itself still tends to zero.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. One-sided absorption estimates with and without a constraint}{1. One-sided absorption estimates with and without a constraint}}
+
+We represent uncolored shapes by the letters $u,d$. For a word $v$, let $I(v)$ count inversions in which a $d$ precedes a $u$. Write the amplitude as $q^{I(v)/2}f(v)$. The weight in the squared norm is $q^{I(v)}$, and the conductance of each three-site edge is the smaller endpoint weight divided by $1+q$. We may divide all the weights of a set of words by a common constant. The shape $M_r=u^r d^r$ is a single mountain. We write $|X|_p$ for the number of pairs in a Dyck word $X$.
+
+Let $\lambda_r$ be the lowest energy of the sum of all three-site terms on words $X d Y$ and a unit penalty when $X$ is empty, where $X,Y$ are Dyck words with a total of $r$ pairs. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{Sections 3–4 of the derivation of the parity-dependent coefficients},
+\paperequation{1}{\lambda_r=(C_{r\bmod2}+o(1))\rho_r,\qquad
+\inf_{0\le r\le h}\lambda_r\ge c_t\rho_h .}
+
+The first estimate remains valid if we multiply the three-site energy within the layer where $Y$ is empty by $1/2$. In the lower bound, the energy cost of rearranging shapes at most doubles, as do the resistances connecting single mountains in neighboring layers. The paths of finite depth that ultimately determine the leading coefficient all lie in layers with $|X|_p=r/2+O(1)$, so their resistances remain unchanged. The upper bound follows immediately from the decrease in energy. Denote the modified lowest energy by $\widetilde\lambda_r$.
+
+For functions on these words and every $r\ge1$, we also need to prove
+\paperequation{2}{f(M_r d)=0\quad\Longrightarrow\quad
+ \|q^{I/2}f\|^2\le C_t\rho_{r-1}^{-1}\mathcal E_r(f).}
+
+Here $\mathcal E_r$ is the unmodified one-sided absorption energy. Set $F_k=f(M_k dM_{r-k})$. First use \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{Eq. (12) of the same derivation} to replace the function on each layer by $F_k$. The total weighted squared error is at most $C_t(r+1)^7(4/q)^r\mathcal E_r$. The resistance of the path that transfers one peak at a time gives
+\paperequation{}{|F_k-F_{k-1}|\le C_t\,q^{(\lfloor r^2/4\rfloor-k(r-k))/2}
+              \sqrt{\mathcal E_r/\rho_r}.}
+
+The Gaussian sum is bounded and $F_r=0$, so $|F_k|^2\le C_t\mathcal E_r/\rho_r$ for all indices. The other layers have total weight $O_t(rq^r)$. Combining $rq^r/\rho_r=O_t(1/\rho_{r-1})$ with the crude exponential error estimate $(r+1)^7(4/q)^r=O_t(1/\rho_{r-1})$ gives (2).
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. A uniform lower bound after removing finitely many directions}{2. A uniform lower bound after removing finitely many directions}}
+
+Match the steps of each shape using a stack. On each matched pair, take $s^{-1/2}\sum_c|cc\rangle$ together with an orthonormal basis of its orthogonal complement. The complement splits into $s(s-1)$ different-color directions and $s-1$ same-color directions. Call a label in the orthogonal complement a \textbf{mark}. On an adjacent peak the penalty energies in the unmarked, different-color, and orthogonal same-color sectors are $0,1,s$, respectively. The three-site terms transport the label of the entire pair, as proved in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8B\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{color decomposition}. In the restrictions below we retain only complete positive semidefinite projectors, always keeping both endpoints connected by each projector.
+
+\textbf{No marks.} The fully matched subspace has a unique zero mode. On its orthogonal complement, the shape rearrangement gives an energy of at least $c_t(n+1)^{-7}(q/4)^n\gg\rho_{m-1}$. If there is an unmatched $d$, the word begins with $X d Y$, where $d$ is the first unmatched down-step and $Y$ extends up to the second unmatched step, excluding that step. Fix the suffix and retain the three-site terms in this interval and the left boundary penalty. This gives (1). If at least four steps are unmatched, then $r=|X|_p+|Y|_p\le m-1$. If the unmatched steps have directions $d,u$, the suffix is $uZ$. An empty $Z$ gives a right boundary penalty of 1 directly, and otherwise we still have $r\le m-1$. If the only unmatched steps are letters $u$, reverse the word and interchange up- and down-steps.
+
+This leaves $X d Y d Z$ and its reflection. Each choice of orientation and of colors for the unmatched steps gives a separate copy of the same matrix. For nonempty $Z$, (1) again gives the lower bound $c_t\rho_{m-1}$. In the block with empty $Z$, (2) gives the same bound if $f(M_m d d)=0$. We have imposed just one linear constraint on each matrix. By the min–max principle, at most one eigenvalue lies below $c_t\rho_{m-1}$. By (1) and the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{trial function with two unmatched down-steps}, this eigenvalue is $(C_\epsilon+o(1))\rho_m$. The $2s^2$ matrices are identical, so their lowest eigenvalues coincide exactly.
+
+\textbf{One or more marks.} If there are $a\ge1$ marks, designate one mark in each basis vector to track. Summing over all $a$ choices with coefficient $1/\sqrt a$ gives an isometric embedding. The three-site moves transport the designation along with the mark, preserving the three-site quadratic form. Retain only a unit penalty when the designated mark forms an adjacent peak. For each shape and position of the designated arc, replace the vector of amplitudes for the remaining labels by its norm. Since the permutations along three-site edges are unitary and $\|v-tUw\|\ge|\|v\|-t\|w\||$, this cannot increase the energy. It also preserves the total mass of any subset defined by the position of the designated arc.
+
+Write the designated arc as $\underline u\,X\,\underline d$. Take the longest Dyck prefix $Y$ to the right of $\underline d$. Freeze $\underline u$ and everything to its left, and freeze the suffix after $Y$. In the interval $X\,\underline d\,Y$, the only unmatched down-step is $\underline d$, and the peak penalty applies exactly when $X$ is empty. The three-site moves in the interval preserve the designated pairing in the full word and the frozen parts on both sides. This yields a disjoint family of one-sided absorption problems. If the full word has any unmatched steps, then $r\le m-1$. Even if the word is fully matched, $r=m$ is possible only when the designated arc starts at the first site. Thus
+\paperequation{3}{\mathcal E\ge c_t\rho_{m-1}\,
+\|\mathbf1_{\{\text{designated arc starts after the first site}\}}\psi\|^2 .}
+
+Reflection gives the corresponding estimate at the last site. For $a\ge2$, the fraction of the mass for which the designated arc starts at the first site is at most $1/a$. We therefore have the desired lower bound on the entire subspace.
+
+Only fully matched words with exactly one mark remain. Fix each of the $s^2-1$ possible labels in turn. If the amplitude of the vector in this block vanishes at $\underline u M_m\underline d$, apply (2) to the block with $r=m$ and (1) to the other blocks. This gives the lower bound $c_t\rho_{m-1}$. Apart from the zero mode, at most $2s^2+(s^2-1)$ low-energy directions remain.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Bounds from both ends for states with one mark}{3. Bounds from both ends for states with one mark}}
+
+Take a unit vector of energy $O_t(\rho_m)$ in a block with one mark. By (3) and its reflection, the mass for which the marked arc starts at the first site and the mass for which it ends at the last site are each $1-o(1)$. Use $\underline u X\underline d Y$ as coordinates in the first block and $L\underline u X\underline d$ in the second. In each block retain all edges and the unit penalty of the one-sided absorption problem. The blocks intersect only where the marked arc joins the first and last sites, and the only shared edges are internal to $X$. Halving the conductance of these edges in each block avoids counting any energy twice. For $m\ge1$ the intersection contains no penalty for an adjacent marked pair. The version of (1) with halved conductances gives
+\paperequation{4}{\mathcal E\ge(2-o(1))\widetilde\lambda_m=(2C_\epsilon-o(1))\rho_m .}
+
+The argument applies to any penalty coefficient of at least 1 for an adjacent marked pair.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. A trial state attaining twice the coefficient}{4. A trial state attaining twice the coefficient}}
+
+We construct a function for each end of the marked arc. As long as the arc encloses at least one pair of parentheses, it cannot move as a whole. If no other arc encloses it, deleting its left endpoint turns its right endpoint into an unmatched down-step. Moves in which the left endpoint crosses an adjacent peak disappear entirely upon deletion. We therefore pay only for moving the other endpoint. The same construction works in reverse.
+
+Specifically, let $\phi(X d Y)$ be the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{one-sided trial function in Eq. (9)} with $h=0$ and fixed cutoff widths $K,J$. We have $0\le\phi\le1$ because its value lies between $F_{|X|_p-1}$ and $F_{|X|_p+1}$, using the nearest endpoint value for indices outside the range. For a constant $c_K$ depending only on $K$, the function equals 1 when $|Y|_p<m/2-c_K$ and 0 when $|Y|_p>m/2+c_K$. Its value changes only on edges near $|Y|_p=m/2+O_K(1)$.
+
+Every word in which no outer pair encloses the designated arc has a unique decomposition
+\paperequation{}{L\,\underline u\,A\,\underline d\,R,\qquad
+i=|L|_p,\quad k=|A|_p,\quad j=|R|_p,\quad i+k+j=m .}
+
+Here $L,A,R$ are Dyck words. A star denotes reversal followed by interchange of up- and down-steps. On these words set
+\paperequation{5}{g=\mathbf1_{\{k\ge\lceil m/4\rceil\}}\,
+    \phi(LA\,d\,R)\,\phi(R^* A^*\,d\,L^*).}
+
+Set the function to zero elsewhere. An adjacent marked pair never contributes a penalty. Since $g=1$ when $i=j=0$, the squared norm is at least $Z_m=\sum_{A:|A|_p=m}q^{I(A)}\to P$. We estimate the trial energy in three steps.
+
+\textbf{Edges at the cutoff.} When the marked pair itself is not an adjacent peak, transferring another peak preserves the set of arcs enclosing the mark. Deleting the moving peak verifies this directly. The extra boundary of the support therefore lies entirely at $k=\lceil m/4\rceil+O(1)$. If the function is nonzero at one endpoint, then $i,j\le m/2+O_K(1)$ and $i+j=3m/4+O(1)$. The weights satisfy
+\paperequation{6}{q^{I(L\underline u A\underline d R)}
+=q^{(k+1)(i+j)+ij+I(L)+I(A)+I(R)} .}
+
+Here $ij\ge m^2/8-O_K(m)$, so the exponent is at least $5m^2/16-O_K(m)$. For each triple, summing over the shapes introduces a factor of at most $P^3$. Both the number of triples and the degree of each word grow at most polynomially. Hence the total energy at the cutoff is $o(\rho_m)$.
+
+\textbf{Each remaining edge changes at most one factor.} A change in the first factor requires $j=m/2+O_K(1)$, and a change in the second requires $i=m/2+O_K(1)$. These conditions cannot both hold when $k\ge m/4-O(1)$. Thus the edge energy of the product is at most that of the factor that changes.
+
+\textbf{Multiplicity after deleting an endpoint.} We estimate only the first factor, since reflection gives the other one. After deleting $\underline u$, moves across it become the identity and each remaining three-site move gives a three-site term in $LA\,d\,R$. Set $V=LA$. By (6),
+\paperequation{7}{q^{I(L\underline u A\underline d R)}=q^i q^{I(VdR)} .}
+
+Fix an image edge. Specifying $i$ fixes the cut in $V=LA$, leaving at most one original edge. Here we count individual three-site projectors. Letters on opposite sides of the deleted site that become adjacent upon deletion cannot both belong to an original three-site move that survives deletion. Thus the contribution from $i=0$ is at most the full energy $\mathcal E_m(\phi)$.
+
+Set $b=\lceil m/4\rceil$. For $i\ge1$, any original edge requires $V$ to return to the baseline at step $2i$. For each image edge with nonzero energy, remove the moving peak as in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{count for the one-sided trial function}. For edges between layers and edges changing the length of the final run of $V$, the removed peak lies within the last $J+2$ sites. When the length of the initial run of $R$ changes, the left word remains intact. Since $|A|_p\ge b$, the left word still begins with $L$ after the removal. If it has $a$ pairs, then $a-i\ge b-1$. This word is a concatenation of two Dyck words, with total weight at most $P^2q^{i(a-i)}$. For fixed $J,K$, the conductance factors obtained by removing the peak are all $O_{q,J,K}(\rho_m)$, the total weight of the right words is bounded, and each resulting shape corresponds to at most a bounded number of projectors. Including the factor $q^i$ from (7), the extra contribution from all positive $i$ is at most $C_{q,J,K}\rho_m\sum_{i\ge1}q^{ib}=o(\rho_m)$.
+
+The energy of the first factor is at most $\mathcal E_m(\phi)+o(\rho_m)$. Adding the contributions from the two ends, using the lower bound on the norm in (5), and finally letting $J,K$ tend to infinity gives
+\paperequation{}{\limsup_{m\bmod2=\epsilon}\frac{\inf\operatorname{spec} H_{\text{one mark, fixed label}}}{\rho_m}
+\le 2C_\epsilon .}
+
+Together with (4), this gives exactly $s^2-1$ such low-energy states, separated from the excitations with two unmatched steps.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. The next energy scale}{5. The next energy scale}}
+
+Section 2 gives $E_{3s^2}\ge c_t\rho_{m-1}$. For the reverse bound, take four unmatched letters $d$ and leave all remaining $m-1$ pairs unmarked. The word has the form $A d B d C d D d E$. Use the trial function with a single cut from \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/en/01.md}{Section 7 of the proof of the full spectral gap}~\cite{ref1}, cutting according to whether $|A|_p$ reaches a positive integer nearest to $(m-1)/2$. A crossing of the cut again requires us to remove an adjacent peak. The part to the right of the first separator now has three unmatched down-steps, and the total inversion weight for $l$ pairs is uniformly bounded. Indeed, let $Z_l^{(b)}$ denote the total weight with $b$ unmatched down-steps and no unmatched up-steps. Splitting at the first separator gives
+\paperequation{}{Z_l^{(b)}=\sum_{a=0}^l q^{(a+1)(l-a)}Z_a Z_{l-a}^{(b-1)} .}
+
+Starting from $Z_l^{(0)}\le P$, each induction step introduces a factor of at most $P/(1-q)$. The Rayleigh quotient of the trial function with a single cut is therefore $O_t(\rho_{m-1})$. The vector is orthogonal to the invariant subspaces containing all the preceding low-energy states. This gives the required upper bound and completes the proof.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/en/01.md}{\emph{The spectral gap of the deformed Fredkin chain in the high-area phase}}, Mathematical Physics, manuscript 001-01 (2026).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,437 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Strict binding of two like charges at fixed weak Zeeman splitting}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/10.md}{Strict binding of two like charges at fixed weak Zeeman splitting}}}{Strict binding of two like charges at fixed weak Zeeman splitting}}
+\begin{abstract}
+We prove strict binding of two like charges in a quantum Hall ferromagnet on the sphere at any sufficiently small fixed positive Zeeman splitting. The energy saved by placing both charges on one sphere stays bounded away from zero as the sphere grows. The proof uses a lower bound for a single charge at prescribed spin-flip number over the full many-electron space. In a joint limit of weak splitting and large radius, the binding energy exceeds the cube-root scale by a diverging factor for which we obtain a logarithmic upper bound.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\textbf{Fix a positive energy cost per spin flip, then let the sphere grow arbitrarily large. If this cost is sufficiently small relative to the Coulomb energy, two like charges have strictly lower energy on the same sphere than on separate spheres.} The energy difference stays strictly below zero in the large-sphere limit. We prove this over the full space of many-electron states.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1 Results and units}{1 Results and units}}
+
+The sphere carries $m$ magnetic flux quanta and has radius $\sqrt{m/2}\,\ell_B$. We retain only the lowest Landau level, with $M=m+1$ orbitals for each spin component. The layer has zero thickness, the electron–electron interaction $H_m(N)$ is the Coulomb repulsion evaluated using the three-dimensional chord distance, and the energy unit is $g=e^2/(\epsilon\ell_B)$. Let
+\paperequation{}{E_m(N,\tau)=\min\operatorname{spec}\big(H_m(N)-\tau g S^z\big),\qquad \tau\ge0 ,}
+
+\noindent where $S^z$ is the longitudinal component of the total spin. A single spin flip costs $\tau g$. For either sign $d=\pm1$, define
+\paperequation{1}{B_m^d(\tau)=
+ \frac{E_m(M+2d,\tau)+E_m(M,\tau)-2E_m(M+d,\tau)}g .}
+
+The three particle-number sectors have the same sphere, orbital magnetic field, and Zeeman splitting. We retain the electrostatic energy of the uniformly distributed net charge. The two charge distributions have the same total number of electrons, so the contributions of a common chemical potential and a fixed uniform background cancel in the comparison.
+
+\textbf{Theorem 1 (Binding of like charges).} There exists $\tau_0>0$ such that for every fixed $0<\tau<\tau_0$,
+\paperequation{2}{\boxed{\displaystyle
+   \limsup_{m\to\infty} B_m^d(\tau)<0 .}}
+
+More strongly, in any joint limit satisfying
+\paperequation{3}{\tau\downarrow0,\qquad M\tau^{2/3}\longrightarrow\infty}
+
+\noindent we have
+\paperequation{4}{\boxed{\displaystyle
+ \frac{-B_m^d(\tau)}{\tau^{1/3}}\longrightarrow+\infty,\qquad
+ -B_m^d(\tau)=O\big((\tau\log(1/\tau))^{1/3}\big).}}
+
+Thus $\log(-B_m^d(\tau))/\log\tau\to1/3$. Beyond this power law, the proof shows that the enhancement factor must diverge and gives a logarithmic upper bound on it. A matching asymptotic formula remains open.
+
+\href{https://arxiv.org/pdf/cond-mat/9703159\#page=2}{Nazarov and Khaetskii}~\cite{ref1} proposed that the far fields of two textures cancel. \href{https://arxiv.org/pdf/cond-mat/9704121\#page=2}{Lilliehöök et al.}~\cite{ref2} predicted distinct scaling laws for one and two charges on the plane at weak splitting and studied pairing using effective field theory and Hartree–Fock methods. Our aim is to derive (2) from the original Coulomb operator. In particular, we must rule out the possibility that correlated single-charge states below the known trial energies invalidate the binding inequality.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{1.1 Subtracting the common energy}{1.1 Subtracting the common energy}}
+
+For fixed $k=|N-M|$, follow the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{proof of the charge gap}~\cite{ref3} and write
+\paperequation{5}{\begin{gathered}
+ C_m=\frac{M}{\sqrt{2m}}\,\mathrm B(m+1,\tfrac12),\qquad
+ \gamma_m=\sqrt{2/m},\\
+ a_m(N)=\tfrac12(\gamma_m M^2-C_m M)
+                  +(\gamma_m M-C_m/2)(N-M),\\
+ \mathcal K=H_m(N)/g-a_m(N),\qquad
+ \mathcal V_{m,k}=\mathcal K-kC_m/4\ \ge0 .
+ \end{gathered}}
+
+The last inequality holds on the full space. In terms of $W_m$, which excludes the uniform net charge contribution, we have $\mathcal K=W_m+k^2/\sqrt{2m}$. Define
+\paperequation{6}{e_{m,k}(\tau)=\min\operatorname{spec}_{N=M-k}
+          [\mathcal V_{m,k}+\tau K],\qquad
+ K=N_\downarrow=(M-k)/2-S^z .}
+
+Both terms are nonnegative and commute. For $N=M+k$, the antiunitary particle–hole transformation on all modes followed by a half-turn in spin space gives exactly the same joint spectrum of $\mathcal K$ and $S^z$ as for $N=M-k$. Hence for both signs we have the exact identity
+\paperequation{7}{\frac{E_m(M+dk,\tau)}g
+ =a_m(M+dk)+\frac{k C_m}{4}-\tau\frac{M-k}{2}+e_{m,k}(\tau).}
+
+The spin-up filled band at $k=0$ gives $e_{m,0}=0$. It follows that
+\paperequation{8}{B_m^+(\tau)=B_m^-(\tau)=e_{m,2}(\tau)-2e_{m,1}(\tau).}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{1.2 The additional cost of a single charge}{1.2 The additional cost of a single charge}}
+
+\textbf{Theorem 2.} In the regime (3), write
+\paperequation{}{A=\tau^{-2/3},\qquad T=M/A,\qquad
+ \Lambda=1+\log\min\{T,\sqrt A\}.}
+
+Then
+\paperequation{9}{\begin{aligned}
+ &\sqrt A\,e_{m,1}\longrightarrow+\infty,\qquad
+      e_{m,1}\le C\Lambda^{1/3}/\sqrt A ,\\
+ &c_k/\sqrt A\le e_{m,k}\le C_k/\sqrt A\qquad(k\ge2\text{ fixed}).
+ \end{aligned}}
+
+For any eigenstate of $K$ in the ground-state space of (6), we have
+\paperequation{10}{\begin{aligned}
+ &\frac{K}{A\Lambda^{-2/3}}\longrightarrow+\infty,\qquad
+       K\le C A\Lambda^{1/3} &&(k=1),\\
+ &c_k A\le K\le C_k A &&(k\ge2\text{ fixed}).
+ \end{aligned}}
+
+In particular, for each fixed $k\ge1$, we have $\log K/\log(1/\tau)\to2/3$. On the side with excess electrons, (10) refers to the number of spin flips $(M-k)/2-S^z$ relative to the maximum allowed magnetization.
+
+The key to (9) is the single-charge lower bound. It follows from the next result, which has no Zeeman term.
+
+\textbf{Theorem 3 (Single-charge energy at prescribed spin-flip number).} For every sequence of real numbers $A\to\infty$ with $T=M/A\to\infty$ and every fixed $C_0>0$,
+\paperequation{11}{\boxed{\displaystyle
+ \sqrt A\min_{\substack{N=M-1,\ \|\psi\|=1\\
+              K\psi=j\psi,\ 0\le j\le C_0 A}}
+      \langle\psi,\mathcal V_{m,1}\psi\rangle
+                  \longrightarrow+\infty .}}
+
+Since $\mathcal V_{m,1}$ commutes with $K$, the same lower bound holds for every state supported on $K\le C_0 A$. There is no further restriction on the relative rates at which $A$ and $T$ tend to infinity. This freedom will ultimately allow us to fix the physical splitting first and take the sphere arbitrarily large.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2 Proof of the single-charge lower bound}{2 Proof of the single-charge lower bound}}
+
+Suppose to the contrary that there is a sequence of unit vectors $\psi$ with spin-down electron number $K\le C_0 A$ such that, for some fixed $B$,
+\paperequation{12}{\langle\mathcal V_{m,1}\rangle\le B/\sqrt A .}
+
+We work along this sequence throughout the following subsections. We use $K$ for both the operator and its eigenvalue in a fixed sector. Let $d\sigma$ be the probability measure on the unit sphere, and set $d\mu=M d\sigma$, $z_xz_x^\dagger=(I+x\cdot\boldsymbol\sigma)/2$, $u_x=z_x^{\otimes m}$, and $P_x=|u_x\rangle\langle u_x|$. Local quantities are always defined on the orbital $u_x$. Write
+\paperequation{}{\begin{gathered}
+ \mathscr D(H)=\mathrm d\Gamma(H\otimes I_2)-\operatorname{tr}H,\qquad
+ n_{xa}=c_{xa}^\dagger c_{xa},\qquad
+ D_x=\mathscr D(P_x)=n_{x\uparrow}+n_{x\downarrow}-1,\\
+ p_2(x)=n_{x\downarrow}n_{x\uparrow},\qquad
+ p_0(x)=(1-n_{x\downarrow})(1-n_{x\uparrow}),\qquad
+ s_x^+=c^\dagger_{x\uparrow}c_{x\downarrow}.
+ \end{gathered}}
+
+The central quantity in the comparison is the transition strength for moving an electron between two coherent orbitals after subtracting the filled-band contribution,
+\paperequation{13}{F_m(y)=\int\|\mathscr D(|u_{Rx}\rangle\langle u_{Rx'}|)\psi\|^2dR,
+ \qquad y=(1-x\cdot x')/2 ,}
+
+\noindent where $dR$ is Haar probability measure on $SO(3)$. We will show that (12) implies both estimates in (14).
+\paperequation{14}{\begin{array}{ll}
+ \displaystyle T^2\int_0^{L/T}F_m(y)\,dy\ge c>0
+       &\text{for some fixed }L\text{ and all sufficiently large }m,\\[4pt]
+ \displaystyle T^2\int_0^{L/T}F_m(y)\,dy\longrightarrow0
+       &\text{for every fixed }L>0 .
+ \end{array}}
+
+The first line follows from charge counting and the second from the spin fields allowed for a single charge. Their incompatibility rules out (12).
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.1 Vanishing total double occupancy}{2.1 Vanishing total double occupancy}}
+
+Write $\delta_m=\int\langle p_2(x)\rangle\,d\mu(x)$. The expected total number of vacancies is $1+\delta_m$, and $\int\langle D_x^2\rangle d\mu=1+2\delta_m$. Let $X=-\Delta_{S^2}/m$, and use $d\mu$ for the inner product of the vector-valued functions $D_x\psi$. Write
+\paperequation{}{G(s)=\langle D\psi,(X+s)^{-1}D\psi\rangle_{L^2(\mu)}
+         -(P,X(X+s)^{-1}P)_{\rm sp},}
+
+\noindent where the second term uses the Hilbert–Schmidt inner product and the probability measure $d\sigma$ for the function $x\mapsto P_x$. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{Equations (6)–(9) of the charge-gap proof}~\cite{ref3} and equation (5) of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E8\%B0\%90\%E6\%B3\%A2\%E4\%B8\%8E\%E6\%9D\%A1\%E4\%BB\%B6\%E6\%B5\%8B\%E5\%BA\%A6.md}{estimate retaining the first positive term} give $G(s)\ge0$ for every state and $G(s)\ge(2\delta_m)/8$ for $1\le s\le2$. Retaining the constant spherical harmonic and using the resolvent integral for the Coulomb kernel gives
+\paperequation{15}{\langle\mathcal V_{m,1}\rangle
+   =\frac{M}{2\sqrt2\,\pi m}
+     \int_0^\infty G\left(\frac1{4m}+t\right)\frac{dt}{\sqrt t}
+   \ge\frac{\delta_m}{16\pi}.}
+
+Thus $\delta_m=O_B(A^{-1/2})$. This step requires only the energy accuracy in (12), without the stronger energy hypothesis at the electrostatic scale of the sphere.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.2 Integer occupation numbers force transitions within a window}{2.2 Integer occupation numbers force transitions within a window}}
+
+Rescale the sphere in stereographic coordinates and write the rotated window as
+\paperequation{16}{\begin{gathered}X_0(z)=\frac{(2\operatorname{Re}z,2\operatorname{Im}z,1-|z|^2)}{1+|z|^2},
+ \quad x_R(z)=R X_0(z/\sqrt T),\\
+ f_R(x_R(z))=f(z),\quad
+ d\mu(x_R(z))=\frac{A\,d^2z}{\pi(1+|z|^2/T)^2}.\end{gathered}}
+
+Here $f$ is a smooth compactly supported function on the plane. A fixed window covers a number of orbitals of order $A$. Define the local charge $Q(f_R)=-\int f_R D_x\,d\mu$.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E7\%94\%B5\%E8\%8D\%B7\%E4\%B8\%8E\%E5\%B0\%8F\%E7\%90\%83\%E5\%86\%A0\%E7\%9A\%84\%E5\%B0\%BA\%E5\%BA\%A6\%E4\%B8\%8B\%E7\%95\%8C.md}{scale-dependent lower bound for local charges and small spherical caps} establishes the first line of (14) from (12) and also gives
+\paperequation{17}{T\int\|Q(f_R)\psi\|^2dR\le C_{B,f}.}
+
+We explain two steps that differ from the argument at a fixed scale on the sphere. Take the spherical harmonics $Y_{\ell a}$ to be a real orthonormal basis with respect to $d\sigma$. Positivity in (15) and the Jensen bound after removal of the low degrees give, for every $J\ge1$,
+\paperequation{18}{\sum_{\ell=1}^{\min(J,m)}\frac{\sum_a\|Q(Y_{\ell a})\psi\|^2}{2\ell+1}
+ \le C(B\sqrt T+1+J^3/m).}
+
+We have retained $J^3/m$ so that $J$ may exceed $m^{1/3}$. For the smooth window in (16), the projection onto degree $\ell$ has squared norm at most $C_f(2\ell+1)T^{-2}(1+\ell(\ell+1)/T)^{-4}$. Orthogonality under rotations and summation over dyadic intervals of $\ell$ yield (17).
+
+Next take the $i+1$ orbitals with the highest angular momentum components along a given direction. Write $\alpha_i=(i+1)/M$ and let $V_i$ be the variance, over both rotations and measurements, of the electron count relative to the filled band. This deviation has integer spectrum and mean $-\alpha_i$, so $V_i\ge\alpha_i(1-\alpha_i)$. Take $n=\lceil DT\rceil$, where $D$ is a sufficiently large fixed number. Then
+\paperequation{19}{\frac n m\sum_{i=0}^{m-1}(1-2\alpha_i)^{2n}
+             \frac{V_i}{\alpha_i(1-\alpha_i)}
+       \ge\frac12-o(1).}
+
+Decompose the left-hand side by angular momentum rank $\ell$. Equation (18) and the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%B4\%AF\%E8\%AE\%A1\%E8\%BD\%A8\%E9\%81\%93\%E6\%8A\%95\%E5\%BD\%B1\%E7\%9A\%84\%E8\%A7\%92\%E5\%8A\%A8\%E9\%87\%8F\%E5\%88\%86\%E5\%B8\%83.md}{moment bound valid for all $n$} bound the contribution of $\ell\le\sqrt m$ by $CB/\sqrt D+o(1)$. For the remaining ranks, use
+\paperequation{20}{F_m(y)\le C_{B,C_0}\min\{y+1/m,1/T\}.}
+
+The first bound follows from the path estimate between coherent orbitals and (15). The second follows directly from the counts of $K$ spin-down electrons and $K+1$ spin-up holes. For each $\ell$, the coherent transition kernel is positive, and after normalization the mean of $y$ is $1/(m+2)+\ell(\ell+1)/(m+2)^2$. Using this fact to estimate successive ranges of $\ell>\sqrt m$ shows that the ranks $\ell\asymp m/\sqrt T$ must contribute at least a positive constant to (19). This gives the first line of (14). The large-sphere limit formula obtained at fixed $n$ does not apply directly here.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.3 No single window can sustain a macroscopic spin-flip density}{2.3 No single window can sustain a macroscopic spin-flip density}}
+
+Let
+\paperequation{}{Y_R(f)=A^{-1}\int f_R(x)n_{x\downarrow}\,d\mu(x).}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%BF\%BB\%E8\%BD\%AC\%E5\%AF\%86\%E5\%BA\%A6\%E7\%9A\%84\%E5\%B1\%80\%E9\%83\%A8\%E8\%87\%AA\%E6\%97\%8B\%E6\%9E\%81\%E9\%99\%90.md}{local spin limit at finite spin-flip density} establishes
+\paperequation{21}{\sup_R|\langle Y_R(f)\rangle|\longrightarrow0}
+
+\noindent for every sequence of states with vanishing total double occupancy and support in $K\le C_0 A$. This result requires no additional energy upper bound. We will shortly apply it to modified states.
+
+The main step is to use the first bound in (20) and the two-point spin identity to show that, for any choice of centers, the local limiting spin field $w$ satisfies $|w|=1$. Here both points lie in a fixed window. Since the squared transition norm is nonnegative, one can enlarge the set of nearby local pairs to include all pairs on the sphere at the same separation. The estimate averaged over common rotations therefore suffices. Conditioning on the limiting field and using the single-occupancy constraint on coherent orbitals gives
+\paperequation{22}{\partial_2w=-w\times\partial_1w,\qquad
+ \frac1{8\pi}\int_{\mathbb C}|\nabla w|^2\,d^2z\le1,\qquad
+ \frac1{2\pi}\int_{\mathbb C}(1-w_3)\,d^2z\le C_0.}
+
+The constant 1 in the gradient energy bound comes from the single net vacancy. The last bound comes from the presence of at most $C_0 A$ spin-down electrons. A logarithmic cutoff extends the field of finite gradient energy across infinity. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%8E\%A5\%E8\%A7\%A6\%E7\%BA\%A6\%E6\%9D\%9F\%E4\%B8\%8E\%E5\%85\%B1\%E5\%BD\%A2\%E6\%96\%B9\%E7\%A8\%8B.md}{regularity for the weak anticonformal equation}, any nonconstant field must then be an antirational map of degree one in absolute value. It must approach the north pole at infinity, so for some $b$ and $c\ne0$,
+\paperequation{}{1-w_3(z)=\frac{2|c|^2}{|\bar z-b|^2+|c|^2}.}
+
+The area integral diverges logarithmically, contradicting (22). Only the constant field at the north pole remains, proving (21). This is where a single charge differs from multiple charges. A degree-two map can approach the north pole to second order at infinity.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.4 Excluding many small spin-flip contributions spread over the sphere}{2.4 Excluding many small spin-flip contributions spread over the sphere}}
+
+The sphere accommodates about $T$ windows, and $T$ can even exceed $e^A$. We cannot simply multiply (21) by $T$. We must also exclude the possibility that individually small signals in all the windows add up to the lower bound in the first line of (14).
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%B0\%91\%E6\%95\%B0\%E8\%87\%AA\%E6\%97\%8B\%E4\%B8\%8E\%E5\%A4\%8D\%E5\%AF\%BC\%E6\%95\%B0\%E7\%9A\%84\%E5\%9D\%87\%E6\%96\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{mean-square estimates for local minority spins and complex derivatives} use (17), (21), and $\delta_m\to0$ to prove
+\paperequation{23}{\begin{aligned}
+ T\int\|Y_R(f)\psi\|^2dR&\longrightarrow0 ,\\
+ T\int\left\|\int_{\mathbb C}(\partial_z f)(z)
+                         s^+_{x_R(z)}\psi\,d^2z\right\|^2dR
+      &\longrightarrow0 .
+ \end{aligned}}
+
+The first line involves a change of state. For nonnegative $f$, if the left-hand side fails to vanish, select a center with weight $\|Y_R(f)\psi\|^2$ and normalize $Y_R(f)\psi$ to obtain a new state. By the Cauchy–Schwarz inequality relating the first three moments, the new state can retain a nonzero spin-flip density in that window. At the same time, it stays in the same $K$ sector, and its double occupancy still tends to zero. Indeed, on the original state,
+\paperequation{}{T\iint\|[p_2(x),Y_R(f)]\psi\|^2\,d\mu(x)dR=O_f(1/A).}
+
+This contradicts (21). Replacing this estimate on the state by a bare operator norm bound would lose the factor representing the minority-spin fraction.
+
+The second line controls a vector norm. In a state of definite $K$, the expectation of $s_x^+$ is identically zero, so the expectation alone reveals no constraint. Integrating by parts in (23) gives a derivative $\partial_z s^+_{x_R(z)}$ proportional to $c^\dagger_{1\uparrow}c_{0\downarrow}$, where $0,1$ label the highest- and next-highest-weight orbitals at that point, respectively. Moving the derivative to the other side of the inner product turns the transition into one that adds a spin-down electron to the highest-weight orbital. A successful transition either produces double occupancy in the final state or takes a vacancy in the initial state to a minority spin in the final state. Equation (15) controls the former case. In the latter we must apply both (17) and the first line of (23) to the vector obtained by acting with the local spin-raising operator. Equations (10)–(14) of the supplement give the corresponding operator ordering and integral estimates.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.5 From transverse spin back to transitions}{2.5 From transverse spin back to transitions}}
+
+Regard $V_m(z)(R)=\sqrt T\,s^+_{x_R(z)}\psi$ as a vector in $L^2(dR;\mathcal H_m)$, where $\mathcal H_m$ is the $N$-electron space. Its squared norm is identically $(K-\delta_m)/A$. By the second line of (23), for any choice of a unit vector $u_m$ that may depend on $m$ but is fixed in the plane, every weak-star limit of the scalar functions $\langle u_m,V_m(z)\rangle$ is a bounded antiholomorphic function and hence constant. Thus for every smooth compactly supported function $f$ of integral zero,
+\paperequation{}{\left\|\int_{\mathbb C} f(z)V_m(z)\,d^2z\right\|\longrightarrow0 .}
+
+Otherwise, choosing $u_m$ parallel to the integral would give a contradiction.
+
+To eliminate short-wavelength oscillations that weak convergence might miss, we use the exact formula from \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%A8\%AA\%E5\%90\%91\%E8\%87\%AA\%E6\%97\%8B\%E6\%81\%92\%E7\%AD\%89\%E5\%BC\%8F\%E4\%B8\%8E\%E5\%B9\%B3\%E9\%9D\%A2\%E5\%88\%9A\%E6\%80\%A7.md}{The transverse spin identity and planar rigidity}. For $x=x_R(z)$, $x'=x_R(v)$, and $y=(1-x\cdot x')/2$, write
+\paperequation{}{P_d(y)=\int\|c_{x\downarrow}c_{x'\downarrow}\psi\|^2dR,\qquad
+ P_h(y)=\int\|c^\dagger_{x'\uparrow}c^\dagger_{x\uparrow}\psi\|^2dR .}
+
+Then
+\paperequation{24}{TF_m(y)=\|V_m(z)-V_m(v)\|^2
+        +\frac{1+2\delta_m}{A}-T(P_d(y)+P_h(y)).}
+
+The coherent orbitals overlap, so treating them as orthogonal would introduce an error. In (24) the anticommutation relations cancel the corresponding trace terms exactly before we take the limit.
+
+By the first line of (23), the integral of $T(P_d+P_h)$ over pairs of points in a fixed planar window tends to zero. Average (24) independently over $z,v$ with a smooth nonnegative weight $g$ of integral one. The mean squared norm of the vector difference is
+$2(K-\delta_m)/A-2\|\int gV_m\|^2$.
+Since the difference of any two such weights has integral zero, switching to an arbitrarily small fixed window changes this expression by only $o(1)$. If the window has radius $r$, then (20) gives $TF_m(y)\le C(r^2+1/A)$, so the limit superior of the mean squared norm of the vector difference is at most $C r^2$. Letting $r\downarrow0$ and substituting back into (24) shows that the integral of $TF_m$ over pairs of points in any fixed window tends to zero.
+
+Fix $L>0$. Let the first point range over $|z|\le1$ and the second over a disk of radius greater than $1+\sqrt L$. For all sufficiently large $T$, the disk includes, for each first point, every second point with $y\le L/T$. Moreover, $d^2v\ge\pi T d\sigma(x_R(v))$, and with the first point fixed and the second uniform on the sphere, $y$ is uniform on $[0,1]$. Thus the integral over pairs is at least $\pi^2 T^2\int_0^{L/T}F_m(y)dy$. The second line of (14) follows as well, giving the desired contradiction. This proves Theorem 3.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3 Energy and optimal spin-flip number for multiple charges}{3 Energy and optimal spin-flip number for multiple charges}}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1 A lower bound on the number of spin flips for each charge number}{3.1 A lower bound on the number of spin flips for each charge number}}
+
+We now use $\mathcal V_{m,k}$ from (5) for arbitrary fixed $k\ge1$. Take $N=M-k$. If $A,T\to\infty$ and an eigenstate of $K$ satisfies $\langle\mathcal V_{m,k}\rangle\le B/\sqrt A$, then
+\paperequation{25}{K\ge c_{k,B} A\qquad\text{for sufficiently large }A,T .}
+
+For $k=1$, Theorem 3 gives the stronger conclusion $K/A\to\infty$. To prove (25) in general, it suffices to examine $K\le A$, since the bound is immediate otherwise.
+
+The argument establishing the first line of (14) in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E7\%94\%B5\%E8\%8D\%B7\%E4\%B8\%8E\%E5\%B0\%8F\%E7\%90\%83\%E5\%86\%A0\%E7\%9A\%84\%E5\%B0\%BA\%E5\%BA\%A6\%E4\%B8\%8B\%E7\%95\%8C.md}{proof for local charges and small spherical caps} extends to fixed $k$. We detail the required changes.
+
+\begin{itemize}
+\item In equations (5)–(7) of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E8\%B0\%90\%E6\%B3\%A2\%E4\%B8\%8E\%E6\%9D\%A1\%E4\%BB\%B6\%E6\%B5\%8B\%E5\%BA\%A6.md}{integral bounds for multiple charges}, the contribution of the constant spherical harmonic changes from 1 to $k^2$ and the one-particle term in the resolvent comparison changes from $v$ to $kv$. Equation (15) still gives $\delta_m\le16\pi B/\sqrt A$. In equation (7) of that work, set the lower interval length to zero and the upper parameter to $b^2(J+1)^2/m$, where $b$ is a sufficiently large fixed constant. Using $M\Omega_J\le k^2+(2J+1)U_{m,J}$ to absorb the terms containing $U_{m,J}$ yields (18) with a constant that may depend on $k$.
+\item The variance $V_i$ is now at least $k\eta_i-k^2\eta_i^2$, where $\eta_i=\min(\alpha_i,1-\alpha_i)$, by \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B0\%8F\%E7\%90\%83\%E5\%86\%A0\%E4\%B8\%8E\%E8\%A6\%86\%E7\%9B\%96\%E6\%AC\%A1\%E6\%95\%B0\%E5\%AE\%88\%E6\%81\%92.md}{equation (6) of the small-cap proof}. After division by $\alpha_i(1-\alpha_i)$ the lower bound is $k-k(k-1)\eta_i/(1-\eta_i)$. The function obtained by multiplying by $(1-2\alpha_i)^{2n}$ has total variation $O_k(1)$, so even after multiplication by $n$ the Riemann sum error is $O_k(n/m)=o(1)$. The integral in equation (8) of the same work changes the lower bound in (19) to $k/2-o(1)$.
+\item The first bound in (20) requires only that $M\int\langle D_x^2\rangle d\sigma=k+2\delta_m$ remain bounded. The spin-up hole count becomes $K+k$, so the second bound can be written directly as $2(2K+k)/M$. The identities relating tensors of each positive rank to the transition kernel are unchanged. Thus Sections 4 and 5 of the proof cited in Section 2.2 still control the low and high ranks. First take $D$ sufficiently large, then choose an interval containing the ranks $\ell\asymp m/\sqrt T$.
+\end{itemize}
+
+Consequently, for some fixed $L,c>0$,
+\paperequation{}{c\le T^2\int_0^{L/T}F_m(y)\,dy\le 2L(2K+k)/A .}
+
+This proves (25). For $k\ge2$ the argument never invokes the logarithmic divergence due to a single covering in (22).
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2 Trial states attaining the $A^{-1/2}$ scale for multiple charges}{3.2 Trial states attaining the A\textasciicircum{}\{-1/2\} scale for multiple charges}}
+
+The following construction and error estimates are from \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%94\%B6\%E7\%BC\%A9\%E8\%BD\%B4\%E5\%AF\%B9\%E7\%A7\%B0\%E7\%BA\%B9\%E7\%90\%86\%E7\%9A\%84\%E7\%B2\%BE\%E7\%A1\%AE\%E4\%BA\%A4\%E6\%8D\%A2\%E5\%AD\%90\%E4\%B8\%8E\%E4\%B8\%8A\%E7\%95\%8C.md}{Exact commutators and upper bounds for shrinking axisymmetric textures}. Take $N=M-k$ and use the $J_3$ weight basis $|l\rangle$, counting from the highest weight. Occupy the orbitals
+\paperequation{26}{\varphi_l=\sqrt{t_l}|l,\downarrow\rangle
+     -\sqrt{1-t_l}|l+k,\uparrow\rangle,\qquad
+ \frac{t_l}{1-t_l}=(A/m)^k\frac{\binom m{l+k}}{\binom ml},
+ \quad 0\le l\le m-k .}
+
+Set $t_l$ equal to 1 below the indicated range and to 0 above it. Denote the occupied projection by $\Pi$. Using the orbital angular momentum raising and lowering operators, the supplement proves the exact identity
+\paperequation{}{\sum_{i=1}^3\|[J_i,\Pi]\|_{\rm HS}^2
+      = kM-k^2\sum_{l=-1}^{m-k}(t_l-t_{l+1})^2 .}
+
+It follows that the exchange term in the Slater determinant energy is at most $kC_m/4$. The electron deficit density with respect to $d\sigma$ has mass $k$ and lies between 0 and $C_k M/A$ everywhere. Use the density bound for chord distances up to $\sqrt{A/m}$ and the total mass for larger distances. The direct electrostatic energy is then at most $C_k/\sqrt A$. Hence $\langle\mathcal V_{m,k}\rangle\le C_k/\sqrt A$.
+
+For $k\ge2$, we have $t_l\le\min(1,(A/(l+1))^k)$, and summation gives $\langle K\rangle\le C_k A$. Taking $A=\tau^{-2/3}$ yields the upper bound in the second line of (9). Since both terms in (6) are nonnegative, every eigenstate of $K$ in the ground-state space satisfies $\langle\mathcal V_{m,k}\rangle\le C_k/\sqrt A$ and $\tau K\le C_k/\sqrt A$. Combining with (25) gives $K\asymp_k A$, and the term $\tau K$ then gives the energy lower bound. This proves the second lines of (9) and (10).
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.3 Two cutoff scales for a single charge}{3.3 Two cutoff scales for a single charge}}
+
+Again take $A=\tau^{-2/3}$. If $\sqrt A\,e_{m,1}$ were bounded along a subsequence, an eigenstate of $K$ in the ground-state space would satisfy $\langle\mathcal V_{m,1}\rangle=O(1/\sqrt A)$ and $K=O(A)$, contradicting (11). This proves the divergence in the first line of (9).
+
+For the upper bound, write $A'=A\Lambda^{-2/3}$. In both cases below, $A'\to\infty$ and $M/A'=T\Lambda^{2/3}\to\infty$. If $T\ge\sqrt A$, \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%94\%B6\%E7\%BC\%A9\%E8\%BD\%B4\%E5\%AF\%B9\%E7\%A7\%B0\%E7\%BA\%B9\%E7\%90\%86\%E7\%9A\%84\%E7\%B2\%BE\%E7\%A1\%AE\%E4\%BA\%A4\%E6\%8D\%A2\%E5\%AD\%90\%E4\%B8\%8E\%E4\%B8\%8A\%E7\%95\%8C.md}{Section 5 on truncated trial states} gives $e_{m,1}\le C(\tau\log(1/\tau))^{1/3}$ directly, and here $\Lambda=1+\tfrac13\log(1/\tau)$. If $T<\sqrt A$, set $k=1$ in (26) and replace $A$ there by $A'$. We then have $1\ll A'\ll M$, and the same estimates on the exchange and direct terms as above give $\langle\mathcal V_{m,1}\rangle\le C/\sqrt{A'}$. Moreover,
+\paperequation{}{\langle K\rangle=\sum_l t_l\le C A'(1+\log(M/A'))
+ \le C' A'\Lambda.}
+
+Since $\tau=A^{-3/2}$, we obtain $e_{m,1}\le C\Lambda^{1/3}/\sqrt A$. The inequality $\tau K\le e_{m,1}$ then gives the upper bound on the spin-flip number. If $K=O(A')$ along a subsequence, the bound $\langle\mathcal V_{m,1}\rangle\le C/\sqrt{A'}$ would again contradict (11), now with parameter $A'$. This proves Theorem 2.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4 Returning to fixed physical splitting}{4 Returning to fixed physical splitting}}
+
+By (8) and (9), along every sequence satisfying (3),
+\paperequation{}{-B_m^d(\tau)=2e_{m,1}(\tau)(1+o(1)),\qquad
+ \frac{-B_m^d(\tau)}{\tau^{1/3}}\longrightarrow+\infty.}
+
+Together with the upper bound, this gives (4). \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%94\%B6\%E7\%BC\%A9\%E8\%BD\%B4\%E5\%AF\%B9\%E7\%A7\%B0\%E7\%BA\%B9\%E7\%90\%86\%E7\%9A\%84\%E7\%B2\%BE\%E7\%A1\%AE\%E4\%BA\%A4\%E6\%8D\%A2\%E5\%AD\%90\%E4\%B8\%8E\%E4\%B8\%8A\%E7\%95\%8C.md}{Section 5 of the supplement on shrinking textures} also gives the explicit bound
+\paperequation{27}{\limsup_{\substack{\tau\downarrow0\\ M\tau^{2/3}\to\infty}}
+ \frac{-B_m^d(\tau)}{(\tau\log(1/\tau))^{1/3}}
+ \le\frac{(3\pi)^{4/3}}{16}.}
+
+The quantifiers in (3) are important. For each fixed $D>0$, there exist $a_D,t_D$ such that whenever $\tau^{-2/3}\ge a_D$ and $M\tau^{2/3}\ge t_D$,
+\paperequation{28}{B_m^d(\tau)\le -D\tau^{1/3}.}
+
+Otherwise, taking both thresholds equal to an integer tending to infinity would yield a sequence violating (4). Set $D=1$, then fix $\tau$ at any sufficiently small positive value. The second threshold holds for all sufficiently large spheres, proving (2). The argument does not assume the existence of any infinite-volume limit. This proves Theorem 1.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1 Combining the result with the spherical scale}{4.1 Combining the result with the spherical scale}}
+
+Let $h=\tau M\sqrt{2m}/2$. At fixed $h$, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/09.md}{earlier theorem at the spherical scale}~\cite{ref4} gives
+\paperequation{}{\sqrt{2m}\,B_m^d(\tau)\longrightarrow\Psi_2(h)-2\Psi_1(h).}
+
+The right-hand side is positive for $0\le h\le1$ and strictly negative for $h\ge100$. We can now make the large-sphere conclusions uniform over the entire weak-splitting regime.
+
+\textbf{Corollary.} There exist $\tau_*>0$ and $m_*$ such that for $m\ge m_*$,
+\paperequation{29}{\begin{array}{ll}
+ B_m^d(\tau)>0, & 0\le\tau\le 2/(M\sqrt{2m}),\\[2pt]
+ B_m^d(\tau)<0, & 200/(M\sqrt{2m})\le\tau\le\tau_* .
+ \end{array}}
+
+Indeed, first choose $\tau_*$ so that the first threshold in (28) always holds. If $T=M\tau^{2/3}\ge t_1$, negativity follows immediately. Otherwise $h=T^{3/2}\sqrt{m/(2M)}$ is uniformly bounded. The convergence in the earlier result is uniform on compact intervals of $h$, and the limit is bounded strictly away from zero on the negative side for $h\ge100$ and on the positive side for $0\le h\le1$. This proves both lines.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2 Large splitting and two sign changes}{4.2 Large splitting and two sign changes}}
+
+When $\tau\ge C_m/2+1/\sqrt{2m}$, we have
+\paperequation{30}{B_m^d(\tau)\ge\frac1{\sqrt{2m}},\qquad
+ \sqrt{2m}\, B_m^d(\tau)\longrightarrow1}
+
+\noindent where $\tau$ may vary with $m$ in the limit subject only to the stated condition.
+
+To prove this, take the electron-deficient side and first restrict to $K=0$. Apply the particle–hole transformation relative to the filled spin-up band. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{equation (5) of the projected density representation}~\cite{ref5}, $\mathcal K$ is then the two-body Coulomb repulsion of $k$ holes with the same spin plus $kC_m/2$. More precisely, $D_x$ becomes the negative of the hole density. Integrating the same-particle term in the product of two densities gives $C_m/2$ per hole, and the remaining terms form the orthogonal compression of the chord-distance potential. Thus $\mathcal V_{m,1}=C_m/4$ for $k=1$, and $\mathcal V_{m,2}\ge C_m/2+1/\sqrt{2m}$ for $k=2$ because the chord distance on the unit sphere is at most 2. For states with $K\ge1$, the term $\tau K$ alone is at least $C_m/2+1/\sqrt{2m}$. Equation (8) yields the lower bound in (30).
+
+For the upper bound, place one coherent-state hole at each of two opposite poles. The two orbitals are orthogonal. The exchange term is subtracted from the direct term and is nonnegative because the chord-distance kernel is positive definite. The direct term divided by $\sqrt{2/m}$ is the expected reciprocal chord distance between two independent points with respective probability densities $M[(1\pm x_3)/2]^m$ relative to $d\sigma$. This expectation tends to $1/2$. Indeed, on the product of two fixed disjoint polar caps the kernel is bounded, and the two distributions converge weakly to point masses at the respective poles. The contribution from either point lying outside its cap is $O(M e^{-cm})$, since this bounds the density there and the kernel integrates to 1 in that variable. Substitution into (8) completes the proof.
+
+On every sufficiently large sphere, as $\tau$ increases from zero to 1, the sign is therefore positive, negative, and positive on three successive intervals. The ground-state energy in finite dimension is continuous and piecewise affine, so there are at least two distinct zeros. We have neither proved that there are exactly two zeros nor determined the exact upper critical splitting.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.3 A further comparison for multiple charges}{4.3 A further comparison for multiple charges}}
+
+For every fixed integer $k\ge2$, equations (7) and (9) give, in the regime (3),
+\paperequation{}{\begin{aligned}
+ &\frac{E_m(M+dk,\tau)+E_m(M,\tau)
+           -E_m(M+d(k-1),\tau)-E_m(M+d,\tau)}g\\
+ &=e_{m,k}-e_{m,k-1}-e_{m,1}
+ \ \sim\
+ \begin{cases}
+   -2e_{m,1},& k=2,\\
+   -e_{m,1},& k\ge3 .
+ \end{cases}
+ \end{aligned}}
+
+Thus, for each such $k$ and every sufficiently small fixed positive splitting, separating one unit of charge from $k$ units on sufficiently large spheres costs positive energy. This conclusion compares only the two distributions shown. It leaves open whether four charges favor splitting into two pairs and which charge number minimizes the energy per charge.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5 Evidence and scope}{5 Evidence and scope}}
+
+Equation (2) gives a strictly negative upper bound on the limit superior of a difference of ground-state energies in three particle-number sectors. We have not constructed an isolated eigenvalue on the infinite plane after removing the translational degeneracy. The proof does not use Landau-level mixing, finite layer thickness, screening, or disorder. Equation (4) alone neither identifies the enhancement factor as $(\log(1/\tau))^{1/3}$ nor verifies earlier \href{https://arxiv.org/pdf/cond-mat/9809267\#page=8}{numerical estimates of the critical splitting}~\cite{ref6}.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/checks/bulk/README.md}{finite-size checks} cover 28 shrinking textures and 60 combinations of many-body states and angular separations. They check the commutators, the electron deficit, the direct energy, the same-spin contractions, and the normalization of (24). The lower bound on the full space rests on the contradiction between the two lines of (14). The numerical checks play no role in determining the sign.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%9B\%BA\%E5\%AE\%9A\%E7\%89\%A9\%E7\%90\%86\%E5\%8A\%88\%E8\%A3\%82\%E7\%9A\%84\%E6\%9D\%9F\%E7\%BC\%9A\%E9\%80\%89\%E9\%A2\%98.md}{Problem formulation}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{Model}~\cite{ref5}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%9B\%BA\%E5\%AE\%9A\%E7\%89\%A9\%E7\%90\%86\%E5\%8A\%88\%E8\%A3\%82\%E7\%9A\%84\%E6\%9D\%9F\%E7\%BC\%9A\%E6\%9F\%A5\%E6\%96\%B0.md}{Prior work}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/09.md}{A different order of limits}~\cite{ref4}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Yuli V. Nazarov, A. V. Khaetskii, \emph{Quantum Phase Transition in Skyrmion Lattices}, \href{https://arxiv.org/pdf/cond-mat/9703159\#page=2}{arXiv:cond-mat/9703159} (1997).
+
+\bibitem{ref2}
+D. Lilliehook, K. Lejnell, A. Karlhede, S. L. Sondhi, \emph{Quantum Hall Skyrmions with Higher Topological Charge}, \href{https://arxiv.org/pdf/cond-mat/9704121\#page=2}{arXiv:cond-mat/9704121} (1997).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{\emph{The limiting Coulomb charge gap from integer orbital occupations}}, Mathematical Physics, manuscript 007-02 (2026).
+
+\bibitem{ref4}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/09.md}{\emph{Binding of two like charges and the variational limit for an arbitrary fixed number of charges}}, Mathematical Physics, manuscript 007-09 (2026).
+
+\bibitem{ref5}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{\emph{A charge gap and a vanishing neutral gap in the spherical quantum Hall ferromagnet at filling one}}, Mathematical Physics, manuscript 007-01 (2026).
+
+\bibitem{ref6}
+K. Lejnell, A. Karlhede, S. L. Sondhi, \emph{Effective Action Studies of Quantum Hall Spin Textures}, \href{https://arxiv.org/pdf/cond-mat/9809267\#page=8}{arXiv:cond-mat/9809267} (1998).
+\end{thebibliography}
+\end{document}

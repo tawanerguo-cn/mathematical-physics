@@ -1,180 +1,114 @@
-# 库仑量子霍尔铁磁体的电荷隙和中性谱
+# Charge gaps and spin textures in a quantum Hall ferromagnet
 
-[数学物理](../../README.md) › [专题 007](../../CONTENTS.md#family-007) · 平带、磁性与超导 · 18 篇主文
+[Mathematical Physics](../../README.md) · [Family 007](../../CONTENTS.md#family-007) · [中文](README.zh-CN.md)
 
-1. [填充一处的电荷隙与中性隙](电荷隙与中性隙.md)
-2. [从轨道占据数求电荷隙的精确极限](电荷隙的精确极限.md)
-3. [球面带电纹理的有限尺寸能量](带电试探态.md)
-4. [稀释极限下的单位电荷能量](稀释电荷的能量.md)
-5. [单自旋波的精确色散](单自旋波.md)
-6. [多自旋波与完整中性低能谱](中性低能谱.md)
-7. [单电荷近基态的径向自旋纹理](单电荷的球面自旋纹理.md)
-8. [单电荷的共形纹理与磁化曲线](静电尺度的变分极限与磁化曲线.md)
-9. [多电荷的有理映射与同号束缚](多电荷的变分极限与双电荷束缚.md)
-10. [固定弱塞曼劈裂下的同号电荷束缚](固定物理劈裂下的同号电荷束缚.md)
-11. [无穷平面上的带电束缚本征态](平面双电荷和三电荷的束缚本征态.md)
-12. [多电荷的弱劈裂能量与翻转数](多电荷的弱劈裂精确首项.md)
-13. [双电荷的最优形状与能量系数](双电荷的最优形状与精确系数.md)
-14. [从两点关联和位置测量识别双电荷纹理](双电荷基态的可观测轮廓.md)
-15. [双电荷纹理中净电荷的高斯涨落](双电荷净电荷的高斯涨落.md)
-16. [单电荷的对数修正与双电荷束缚能](单电荷的对数修正与双电荷束缚能.md)
-17. [单电荷远场的交换能与弱劈裂展开](单电荷的远场交换能与常数项.md)
-18. [固定翻转数的单电荷能量与球面修正](规定翻转数时单电荷能量的常数项.md)
+Consider a layer of zero thickness at filling one in the lowest Landau level on a sphere, with Coulomb scale $`g`$ and $`m`$ flux quanta. At zero Zeeman splitting the charge gap tends to $`g\sqrt{\pi/8}`$ and the neutral gap vanishes as $`1/m`$. Two charges of the same sign can bind at sufficiently small positive splitting. In the weak-splitting limit the optimal two-charge texture has an annular charge distribution.
 
----
+## Manuscripts
 
-**同一个体系里，加减电荷的代价保持为正，最低的中性激发能却趋于零。** 取球面最低朗道能级、两个电子自旋分量、零 Zeeman 劈裂、严格二维层和按三维弦长计算的库仑势。$m$ 为磁通量子数，$M=m+1$ 为每个自旋的轨道数，$N=M$ 对应填充一。能量单位 $g=e^2/(\epsilon\ell_B)$。
+- 007.01  **[A charge gap and a vanishing neutral gap in the spherical quantum Hall ferromagnet at filling one](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](电荷隙与中性隙.pdf)
 
-## 电荷隙
+  We study the Coulomb interaction projected onto the lowest Landau level on a sphere at filling one and zero Zeeman energy. At fixed flux and radius, the sum of the energies required to add and remove an electron exceeds half the Coulomb energy at the magnetic length. A local moment estimate controls density fluctuations in every spin sector. Above the entire ferromagnetic ground multiplet, the first neutral excitation energy decays inversely with the number of flux quanta. For sufficiently large flux, this level has orbital angular momentum one and total spin one below the maximum.
 
-固定 $m$，所有粒子数都在同一半径上比较。若 $E_m(N)$ 为 $N$ 电子的基态能量，
-$$
- \boxed{\frac{E_m(M+1)+E_m(M-1)-2E_m(M)}g
- =\sqrt{\frac{\pi}{8}}+\sqrt{\frac2m}+O(m^{-3/4}).}
-$$
-第二项是均匀净电荷的球面静电能。若将它扣去，极限仍为 $0.6266570686\ldots$。
+- 007.02  **[The limiting Coulomb charge gap from integer orbital occupations](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](电荷隙的精确极限.pdf)
 
-- [精确极限的证明](电荷隙的精确极限.md)是最值得先读的部分。沿任意方向依次增加一个空间轨道，累计电荷偏差每次只能变化 $0,\pm1$。两个相邻的偏差不能异号。借此把库仑能量分解为一族可逐项下界的平方和。所得下界对**所有多体态**成立，允许任意多个翻转自旋。
-- [带电试探态](带电试探态.md)给出相合的上界。[另一份下界推导](复核/带电下界.md)还控制了球面静电修正。只要求看清为什么存在正电荷隙，可先读[主文第 3 节](电荷隙与中性隙.md)的两轨道短证。
+  We determine the limiting charge gap of the spherical quantum Hall ferromagnet at filling one and zero Zeeman splitting. As spatial orbitals are added successively along any direction, two adjacent cumulative charge deviations cannot have opposite signs. A positive resolvent decomposition of the Coulomb kernel turns this integer constraint into a lower bound valid for every many-body state. Together with a variational upper bound, it gives a limiting gap of $`\sqrt{\pi/8}`$ in units of the Coulomb energy at the magnetic length.
 
-## 从一个电荷到任意稀释序列
+- 007.03  **[Finite-size energy of a pair of charged spin textures on the sphere](en/03.pdf)**<br>
+  [PDF](en/03.pdf) · [TeX](en/03.tex) · [Markdown](en/03.md) · [中文 PDF](带电试探态.pdf)
 
-对所有正整数序列 $d=o(m)$，同样的系数控制净电荷为 $\pm d$ 的最低能量，
-$$
- \frac{E_m(M+d)+E_m(M-d)-2E_m(M)}{g}
- =\sqrt{\frac2m}\,d^2+\sqrt{\frac{\pi}{8}}\,d+o(d).
-$$
-即使 $d\gg\sqrt m$，扣掉首项后每个电荷的代价仍有确定的极限。以填充数为横轴，同时扣去均匀背景和线性的化学势项后，每轨道能量在填充一处的左右斜率分别为 $-g\sqrt{\pi/32}$ 与 $+g\sqrt{\pi/32}$。
+  We construct a pair of charged spin textures on a sphere at fixed flux and radius, with one electron added to or removed from the filling-one ferromagnet. Direct evaluation of the Coulomb energies of the two Slater determinants yields a finite-size upper bound on the charge gap. We isolate the electrostatic contribution of the uniform net charge and derive an exact relation between the remaining trial energy and the energy of the single spin wave of orbital angular momentum one.
 
-[稀释电荷的能量](稀释电荷的能量.md)给出两侧的误差界。下界对任意关联态成立，上界将恰好少一个电子的局部纹理放在球面不同位置，正交化后逐项估计静电能与交换能。[几何估计](复核/稀释几何.md)和[单中心恒等式与数值核验](checks/radial/README.md)可独立阅读。另见[选题](稀释极限选题.md)和[文献核对](稀释极限查新.md)。
+- 007.04  **[Energy per unit charge along arbitrary dilute sequences](en/04.pdf)**<br>
+  [PDF](en/04.pdf) · [TeX](en/04.tex) · [Markdown](en/04.md) · [中文 PDF](稀释电荷的能量.pdf)
 
-## 中性隙
+  For the spherical quantum Hall ferromagnet at filling one, let $`m`$ be the number of flux quanta and $`d`$ the absolute deviation from the filling-one electron number. After subtraction of the uniform electrostatic energy and the linear chemical potential term, the minimum energy per unit charge tends to $`\sqrt{\pi/32}`$ in units of the Coulomb energy at the magnetic length for every sequence $`1\le d=o(m)`$. The result includes sequences growing faster than $`\sqrt m`$. We combine a resolvent lower bound with a variational construction using orthogonalized clusters of orbitals.
 
-在 $N=M$ 时扣除整个 $M+1$ 维铁磁基态多重态。对充分大的 $m$，第一正激发能恰为
-$$
- \boxed{\frac{\Delta_m^{\rm n}}g
-   =\frac{(m+1)\mathrm B(m+1,1/2)}{\sqrt{2m}(m+2)}
-   =\frac{\sqrt{\pi/2}}m+O(m^{-2}).}
-$$
-它的轨道总角动量为 1，总自旋为 $M/2-1$，重数为 $3m$。证明没有给出“充分大”的数值阈值。
+- 007.05  **[Single spin waves in the spherical Coulomb ferromagnet](en/05.pdf)**<br>
+  [PDF](en/05.pdf) · [TeX](en/05.tex) · [Markdown](en/05.md) · [中文 PDF](单自旋波.pdf)
 
-- [单自旋波](单自旋波.md)给出所有单翻转能量和严格排序。仅有此支还无法排除多个翻转组成更低的激发。
-- [主文第 4–5 节](电荷隙与中性隙.md)先对所有总自旋给出下界。[完整中性低能谱](中性低能谱.md)再排除更低的多翻转态，得到任意固定 $m(E-E_{\rm F})/g$ 窗口中的能级及重数。
+  We represent a single spin flip in the spherical Coulomb ferromagnet at filling one as an orbital matrix. A positive-weight formula gives the exact energy of every single spin wave at finite flux and proves strict monotonicity in orbital angular momentum. After removing the global spin rotation, the lowest single spin wave has orbital angular momentum one. We derive the low-energy expansion at fixed angular momentum and recover the infinite-plane dispersion in the planar scaling limit.
 
-## 先例和核验
+- 007.06  **[The complete low-energy spectrum of neutral excitations in the Coulomb ferromagnet on the sphere](en/06.pdf)**<br>
+  [PDF](en/06.pdf) · [TeX](en/06.tex) · [Markdown](en/06.md) · [中文 PDF](中性低能谱.pdf)
 
-[选题](选题.md)与[文献核对](文献核对.md)记录了已知的能量预测、变分纹理、精确单波谱和多波数值研究。上述极限数值与以往的物理预测相符。需要区分的是微观全空间下界、精确中性排序和低能计数。所查文献中未找到直接覆盖这些命题的先前证明。
+  We determine the complete low-energy neutral spectrum of the Coulomb quantum Hall ferromagnet at filling one on the sphere. After multiplication by the number $`m`$ of flux quanta, the excitation energies in units of the Coulomb scale converge with multiplicities in every fixed bounded window to sums of spherical harmonic mode energies. A compactness argument controls configurations in which several spin flips approach one another. It excludes lower multispin excitations and gives an exact multiplicity of $`3m`$ for the first excited neutral level on every sufficiently large sphere.
 
-[小球面程序与全谱表](checks/README.md)从弦长势独立构造矩阵，覆盖 $m=1,\ldots,6$ 的 18 个粒子数空间。另用 $m=1,\ldots,4$ 的全部 32 个粒子数扇区核验仿射平移、带电下界和 160 组预解算子恒等式。有限计算仅用于核对。各文的 $d\mu$ 若采用不同归一化，均在文内说明。主文用总质量 $M$，单自旋波、试探态及独立下界稿用概率测度。
+- 007.07  **[Radial spin textures of near-ground states with a single charge on the sphere](en/07.pdf)**<br>
+  [PDF](en/07.pdf) · [TeX](en/07.tex) · [Markdown](en/07.md) · [中文 PDF](单电荷的球面自旋纹理.pdf)
 
-本题属于整数填充的自旋铁磁体，结论不涉及 Moore–Read 三体模型的中性隙。
+  We characterize all macroscopic spin moments for one electron added to or removed from a filling-one Coulomb ferromagnet on the sphere at zero Zeeman splitting. For states within $`o(g/\sqrt m)`$ of the ground-state energy, every limiting spin field is a probability mixture of orthogonal images of the radial texture. The charge sign fixes the orientation, and every such mixture is attainable. The total spin density vanishes in this regime. At an excess energy of order $`g/\sqrt m`$, explicit Slater determinants can have nonzero limiting spin density.
 
-## 一个净电荷时的自旋纹理
+- 007.08  **[Shape, electrostatic energy, and magnetization curve of a single skyrmion](en/08.pdf)**<br>
+  [PDF](en/08.pdf) · [TeX](en/08.tex) · [Markdown](en/08.md) · [中文 PDF](静电尺度的变分极限与磁化曲线.pdf)
 
-固定 $d=N-M=\pm1$，总能量只比同扇区基态高 $o(g/\sqrt m)$。对所有这样的纯态和混态，包括全部基态，宏观自旋场都只能是 $x\mapsto Ax$ 的概率混合，其中 $A$ 为正交矩阵，$\det A=d$。两点自旋内积对球面共同旋转取平均后，在固定夹角 $0<\theta<\pi$ 处趋于 $\cos\theta$。总自旋与 $M$ 的比值趋零。若将能量条件放宽到 $O(g/\sqrt m)$，有总自旋密度非零的反例。
+  We derive the variational limit at the electrostatic energy scale for a single charge in a filling-one Coulomb quantum Hall ferromagnet on the sphere. Limiting spin fields are conformal or anticonformal bijections, and their area Jacobians determine the conditional charge density. For each texture the least excess energy equals the electrostatic energy of this density relative to a uniform background. Strict convexity of the minimum energy as a function of magnetization determines the weak-field magnetization curve. Near minimizers have equal rescaled spin and orbital angular momenta in the limit.
 
-[主证明与反例](单电荷的球面自旋纹理.md)　·　[选题](带电自旋纹理选题.md)　·　[物理预言与先例](带电自旋纹理查新.md)　·　[小球面核对](checks/hedgehog/README.md)
+- 007.09  **[Binding of two like charges and the variational limit for an arbitrary fixed number of charges](en/09.pdf)**<br>
+  [PDF](en/09.pdf) · [TeX](en/09.tex) · [Markdown](en/09.md) · [中文 PDF](多电荷的变分极限与双电荷束缚.pdf)
 
-证明中的五个步骤可以独立检查。[电荷谐波](复核/近基态的电荷谐波.md)控制近基态在低角动量上的权重。[相干轨道跃迁](复核/相干轨道跃迁的两种尺度.md)和[大圆路径](复核/相干轨道的锐路径界.md)给出宏观上界。[累计电荷](复核/累计电荷与宏观跃迁下界.md)给出与之饱和的积分下界。最后用[联合矩与手性](复核/自旋场的联合矩与手性.md)从二点关联确定整幅宏观图像的取向。
+  For a quantum Hall ferromagnet on the sphere at fixed net charge, we derive the variational limit of the many-body energy at the electrostatic scale. The limiting spin textures are rational or antirational maps whose degree accounts for every charge. When the Zeeman splitting scales as $`m^{-3/2}`$ with the magnetic flux $`m`$, two like charges favor separate spheres for sufficiently small prefactors and bind on one sphere for sufficiently large prefactors. We also obtain the large-field asymptotics of the limiting binding energy.
 
-## 同一电荷在弱磁场下怎样变形
+- 007.10  **[Strict binding of two like charges at fixed weak Zeeman splitting](en/10.pdf)**<br>
+  [PDF](en/10.pdf) · [TeX](en/10.tex) · [Markdown](en/10.md) · [中文 PDF](固定物理劈裂下的同号电荷束缚.pdf)
 
-把总能量的分辨率放宽到 $O(g/\sqrt m)$，就会看到完整的共形变形族。每个极限自旋场都是覆盖球面一次的 Möbius 或反 Möbius 映射 $w$，电荷由面积雅可比 $J_w$ 给出。对所有可能的概率混合，最低超额能量恰为相应静电能的平均。令 $p=|\int w\,d\sigma|$，以 $g/\sqrt{2m}$ 为单位，该能量是严格凸函数 $\Phi(p)$。它也是固定磁量子数 $2|S^z|/M\to p$ 时的最低能量极限。物理劈裂取 $2hg/(M\sqrt{2m})$ 后，极限磁化长度由 $\Phi'(p_h)=|h|$ 唯一确定。在近极小态上，总自旋和总轨道角动量除以 $M/2$ 都收敛到同一数值。
+  We prove strict binding of two like charges in a quantum Hall ferromagnet on the sphere at any sufficiently small fixed positive Zeeman splitting. The energy saved by placing both charges on one sphere stays bounded away from zero as the sphere grows. The proof uses a lower bound for a single charge at prescribed spin-flip number over the full many-electron space. In a joint limit of weak splitting and large radius, the binding energy exceeds the cube-root scale by a diverging factor for which we obtain a logarithmic upper bound.
 
-[完整证明与磁化曲线](静电尺度的变分极限与磁化曲线.md)　·　[选题](静电尺度选题.md)　·　[查新](静电尺度查新.md)　·　[有限球面与积分核对](checks/conformal/README.md)
+- 007.11  **[Bound states of doubly and triply charged complexes on the infinite plane](en/11.pdf)**<br>
+  [PDF](en/11.pdf) · [TeX](en/11.tex) · [Markdown](en/11.md) · [中文 PDF](平面双电荷和三电荷的束缚本征态.pdf)
 
-[谐波下界](复核/静电尺度上的谐波能量下界.md)保留了电荷二阶矩。[条件电荷测度](复核/自旋场与条件电荷测度.md)与[接触约束](复核/接触约束与共形方程.md)给出共形方程，还需用[占据数整数性和双对易子](复核/排除满极化电荷集中.md)排除满极化。[经典变分](复核/共形纹理的静电能与磁化曲线.md)给出曲线的严格凸性、一维积分和端点系数。极限先固定 $h$，再让磁通趋于无穷。
+  We study a two-component quantum Hall ferromagnet with Coulomb interactions at filling factor one on the infinite plane. After factoring out simultaneous magnetic translations, we prove that for net charges of magnitude one, two, or three and sufficiently small positive Zeeman splitting, the internal ground energy is an isolated eigenvalue of finite multiplicity. All ground states are exponentially localized in the relative distances. The internal essential spectrum fills the half-line beginning one Zeeman splitting above the ground energy. We also derive dissociation criteria for arbitrary positive splitting and prove convergence of the spherical energies after subtraction of a common affine reference energy.
 
-## 多个电荷的形状和同号束缚
+- 007.12  **[Leading asymptotics for multiply charged textures at weak Zeeman splitting](en/12.pdf)**<br>
+  [PDF](en/12.pdf) · [TeX](en/12.tex) · [Markdown](en/12.md) · [中文 PDF](多电荷的弱劈裂精确首项.pdf)
 
-固定 $k\ge1$，令 $N=M\pm k$。超出 $k$ 份单电荷首项的能量在 $O(g/\sqrt m)$ 内时，所有宏观样本都是**恰好覆盖球面 $k$ 次**的有理或反有理映射，并由面积雅可比确定电荷。完整静电能加磁化代价给出匹配的最低能量。取劈裂 $2hg/(M\sqrt{2m})$ 并固定 $h$，则在充分大球面上，$E(M\pm2)+E(M)-2E(M\pm1)$ 在 $0\le h\le1$ 时为正，在 $h\ge100$ 时为负，均匀净电荷能保留在内。
+  For a Coulomb quantum Hall ferromagnet at filling factor one with fixed net charge of magnitude $`k\ge2`$, we determine the leading energy correction and the optimal number of spin flips as the dimensionless Zeeman splitting $`\tau`$ tends to zero and the sphere becomes large compared with the texture. The correction is of order $`\tau^{1/3}`$ and the optimal spin-flip number is of order $`\tau^{-2/3}`$. A single variational problem over planar rational functions determines both coefficients and the minimum Coulomb cost at fixed spin-flip number. The same constants apply on the infinite plane.
 
-[主证明](多电荷的变分极限与双电荷束缚.md)　·　[选题](多电荷与束缚选题.md)　·　[查新](多电荷与束缚查新.md)　·　[非轴对称例子及数值核对](checks/multiple/README.md)
+- 007.13  **[Optimal shape, energy, and spin-flip number of a doubly charged texture](en/13.pdf)**<br>
+  [PDF](en/13.pdf) · [TeX](en/13.tex) · [Markdown](en/13.md) · [中文 PDF](双电荷的最优形状与精确系数.pdf)
 
-[谐波和条件测度](复核/多电荷的谐波与条件测度.md)先给出覆盖次数上界。[小球冠证明](复核/小球冠与覆盖次数守恒.md)利用[角动量分布](复核/累计轨道投影的角动量分布.md)排除次数下降。[多体实现](复核/任意有理纹理的多体实现.md)给出反向构造。[显式充分条件](复核/双电荷束缚的显式充分条件.md)含[有理数复算](checks/binding_certificate/verify.py)。[强场端的平面极限](复核/双电荷在强场端的平面极限.md)证明在经典曲线上两个电荷不会分离到无穷远。
+  We prove that the leading weak-Zeeman-splitting energy of a doubly charged texture in the lowest-Landau-level Coulomb model at filling factor one is minimized uniquely, up to symmetries, by a double pole. A quantitative inequality holds for every rescaled pole separation and gives a strict energy increase whenever the poles are distinct. The optimal texture has an annular charge density that vanishes at its center. We compute the exact leading coefficients of the energy and spin-flip number and determine the characteristic radii of the texture.
 
-## 每次翻转的能量固定时，同号电荷仍能束缚
+- 007.14  **[Observable profiles of charge-two ground states](en/14.pdf)**<br>
+  [PDF](en/14.pdf) · [TeX](en/14.tex) · [Markdown](en/14.md) · [中文 PDF](双电荷基态的可观测轮廓.pdf)
 
-令 $E_m(N,\tau)$ 为加 $-\tau gS^z$ 后的最低能量，保留均匀电荷能。对每个充分小但**固定**的 $\tau>0$，有
-$$
- \limsup_{m\to\infty}\frac{E_m(M\pm2,\tau)+E_m(M,\tau)-2E_m(M\pm1,\tau)}{g}<0.
-$$
-若 $\tau\to0$ 且 $M\tau^{2/3}\to\infty$，束缚能除以 $g\tau^{1/3}$ 发散，上界为 $O((\log(1/\tau))^{1/3})$。这解决了弱正劈裂下的符号问题，仍未确定精确的对数渐近或临界劈裂。与球面尺度的定理合用，充分大的有限球面上二阶差随劈裂从零增加至少有两次变号。
+  We determine the observable profiles of near-ground states of charge two in a quantum Hall ferromagnet at weak spin splitting. Two-point transition intensities and the projected charge structure factor reveal the internal texture even when the expected charge density is uniform. In a single position measurement, the rescaled empirical measures of spin-down electrons and spin-up holes converge in probability to a common radial profile up to a shared translation. We compute the additional contribution to the net charge second moment from position measurements and extend the results to the infinite plane.
 
-[固定物理劈裂的证明](固定物理劈裂下的同号电荷束缚.md)　·　[选题](固定物理劈裂的束缚选题.md)　·　[物理预言和反向证据](固定物理劈裂的束缚查新.md)　·　[有限尺寸核对](checks/bulk/README.md)
+- 007.15  **[Gaussian fluctuations of the net charge in a charge-two texture](en/15.pdf)**<br>
+  [PDF](en/15.pdf) · [TeX](en/15.tex) · [Markdown](en/15.md) · [中文 PDF](双电荷净电荷的高斯涨落.pdf)
 
-最难的一步是对任意单电荷关联态给出下界。若其代价可以降到双电荷的量级，[小球冠内的跃迁](复核/局部电荷与小球冠的尺度下界.md)就必须有正的积分下界。然而[局部平面极限](复核/有限翻转密度的局部自旋极限.md)排除了能容纳有限翻转密度的一次纹理，[按窗口加权的估计](复核/局部少数自旋与复导数的均方估计.md)排除了分散在许多窗口的涨落，最后由[横向自旋恒等式](复核/横向自旋恒等式与平面刚性.md)得到相反的零极限。[收缩纹理与变分上界](复核/收缩轴对称纹理的精确交换子与上界.md)对多个净电荷有效。
+  We prove a Gaussian limit for smooth net charge measurements in charge-two near-ground states of a quantum Hall ferromagnet at weak spin splitting. We estimate the texture center from the spin-down electron positions in the same measurement. Measuring all physical electrons against a filled-band background and measuring electrons and holes separately give the same annular mean profile but different covariance functionals. The result holds on the sphere and on the infinite plane. Expanding smooth windows recover the total charge in an iterated limit.
 
-## 无穷平面上真正的束缚本征态
+- 007.16  **[Logarithmic corrections for a single charge and the binding energy of two like charges](en/16.pdf)**<br>
+  [PDF](en/16.pdf) · [TeX](en/16.tex) · [Markdown](en/16.md) · [中文 PDF](单电荷的对数修正与双电荷束缚能.pdf)
 
-以向上自旋满带为真空，对所有给定净电荷的电子空穴扇区取直和。分离整体磁平移后，对充分小的固定 $\tau>0$，电荷绝对值为 $1,2,3$ 个单位时均有**孤立、有限重的内部最低本征值**。本质谱从其上方 $\tau g$ 处起覆盖整条半直线。粒子间最大距离的分布有指数尾。最低连续谱可以通过在远处加入一个中性自旋波逼近，该构造比基态多一次翻转。不能据此把 $\tau g$ 当成第一激发能隙。
+  In a quantum Hall ferromagnet at filling factor one, the size of the sphere and the spin-flip energy jointly limit the long tail of a single-charge texture. Starting from the microscopic Coulomb Hamiltonian, we determine the logarithmic and double-logarithmic terms in the cube of the energy correction, uniformly in the relative sizes of the two cutoffs. We obtain quantitative estimates for the spin-flip count, a corresponding expansion at fixed longitudinal spin, and the first two terms of the binding energy of two like charges. We also derive the infinite-plane formulas.
 
-[主文](平面双电荷和三电荷的束缚本征态.md)　·　[选题](平面束缚本征态选题.md)　·　[查新](平面束缚本征态查新.md)　·　[矩阵元与归一化核验](checks/plane/README.md)
+- 007.17  **[Far-field exchange energy and the constant term in the weak-field expansion for a single charge](en/17.pdf)**<br>
+  [PDF](en/17.pdf) · [TeX](en/17.tex) · [Markdown](en/17.md) · [中文 PDF](单电荷的远场交换能与常数项.pdf)
 
-[分块投影核比较](复核/从大球面到平面各扇区的谱底.md)给出固定粒子数时 $O_{a+b}(m^{-1/5})$ 的球面与平面谱底误差。[磁平移与内部紧性](复核/整体磁平移与内部紧性.md)和[全部团簇谱的公式](复核/平面投影相互作用的解离阈值.md)判定内部本质谱。[中性对谱区间](复核/平面中性电子空穴对的连续谱.md)和[指数局域性](复核/内禀束缚态的指数局域性.md)给出连续谱形状和束缚态的衰减。
+  We derive the weak-Zeeman-field expansion of the lowest energy of a single charge in the full many-body space of the lowest-Landau-level Coulomb problem. Truncation of the spin texture raises the exchange energy. On the infinite plane this contribution increases the constant term in the normalized cube of the energy correction by exactly $`3`$, to approximately $`-3.44152`$. On the sphere we obtain a crossover formula when both the system size and the Zeeman field limit the tail, with inverse-logarithmic error estimates for the energy and the optimal number of spin flips.
 
-## 弱劈裂时多电荷的首项系数
+- 007.18  **[The constant term in the energy of a single charge at a fixed number of spin flips](en/18.pdf)**<br>
+  [PDF](en/18.pdf) · [TeX](en/18.tex) · [Markdown](en/18.md) · [中文 PDF](规定翻转数时单电荷能量的常数项.pdf)
 
-固定 $k\ge2$，令 $\tau\downarrow0$、$M\tau^{2/3}\to\infty$，两者相对快慢任意。扣除共同基准、$k C_m/4$ 及最大磁化的 Zeeman 能后，余下最低能量除以 $g$ 恰为 $(\mathfrak e_k+o(1))\tau^{1/3}$，最优翻转数为 $(\mathfrak e_k/3+o(1))\tau^{-2/3}$。规定翻转数 $1\ll j\ll M$ 时，剩余库仑代价等于 $[2(\mathfrak e_k/3)^{3/2}+o(1)]/\sqrt j$。无穷平面取得相同常数。
+  We remove one electron from a quantum Hall ferromagnet at filling factor one and prescribe a number of spin flips that diverges while remaining a vanishing fraction of the orbital count. We determine the constant term in the normalized square of the minimum Coulomb energy correction as the spin texture spreads over the sphere. An auxiliary Zeeman splitting gives the lower bound. For the upper bound, we control fluctuations in a Slater determinant and use total-spin lowering to reach the prescribed sector. The crossover correction approaches the planar value continuously from below.
 
-[主证明](多电荷的弱劈裂精确首项.md)　·　[选题](多电荷弱劈裂首项选题.md)　·　[查新与径向形状的严格比较](多电荷弱劈裂首项查新.md)
+## Supporting material
 
-$\mathfrak e_k$ 由[平面有理函数的变分问题](复核/平面多电荷变分常数与分裂.md)给出。全空间下界的关键是[逐个选出纹理](复核/在最低能量尺度逐个选出纹理.md)，同时保留[能量精度](复核/保持最低能量的局部自旋测量.md)。[局部极限](复核/多电荷局部极限与跃迁密度.md)决定每块的场和电荷。[余下区域的涨落](复核/已知纹理之外的涨落消失.md)与[球冠计数](复核/收缩球冠的精确次数下界.md)保证所有电荷都已找到，[各窗口的静电能](复核/分离窗口的静电能下界.md)给出匹配的下界。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-## 双电荷的最优形状和绝对系数
+[Supplementary derivations](复核/) · [Computational checks and data](checks/)
 
-极点重合是双电荷首项的唯一最优形状，允许平移、空间转动和绕外场的自旋相位。两个极点只要在首项尺度下分开，代价就严格增加。对整个双电荷，能量修正为 $(2.868899484129\ldots+o(1))g\tau^{1/3}$，最优翻转数为 $(0.956299828043\ldots+o(1))\tau^{-2/3}$。在有确定中心的局部场中，纵向自旋在半径 $1.103448575008\ldots\,\ell_B\tau^{-1/3}$ 处变号。
+## Compilation and citation
 
-[全局比较与定量下界](双电荷的最优形状与精确系数.md)　·　[选题](双电荷最优形状选题.md)　·　[正系数展开](复核/双极点库仑积分的正系数展开.md)　·　[重极点自能与常数](复核/双电荷重极点的精确常数.md)　·　[十三步有理数复算](checks/two_poles/verify.py)
-
-## 不指定中心也能测到双电荷形状
-
-在所有双电荷近极小态上，包括旋转不变的混态，两点跃迁在全部距离上一致趋于最优纹理的位移积分，低波数投影电荷结构因子在径向积分中趋于该环形电荷分布的 Fourier 模平方。同时测量向下电子和向上空穴的位置，两张图分别除以 $\tau^{-2/3}$ 后，共用同一中心且依概率接近同一径向模板。直接测得的位置电荷和投影电荷有不同的二阶矩。
-
-[三个定理与证明](双电荷基态的可观测轮廓.md)　·　[选题](双电荷的可观测轮廓选题.md)　·　[可测量与先例](双电荷的可观测轮廓查新.md)
-
-[微扰方法](复核/用微小扰动检验原始近极小态.md)通过[双交换子估计](复核/保留观测量的双交换子估计.md)把有确定中心的结论传回未经选取的原态。[一次位置测量](复核/一次位置测量中的双电荷轮廓.md)给出只靠向下电子确定中心的办法。[平面极限](复核/双电荷观测量的平面极限.md)涵盖任意归一化束缚基态及其混合。
-
-## 净电荷的高斯涨落
-
-由同一张位置图上的向下电子估计中心，在纹理尺度上作光滑净电荷测量，所得联合分布趋于以环形电荷密度为均值的高斯场。直接测量全部实际电子时，测试 $f$ 的极限方差为 $\int|\nabla f|^2 d^2z/(4\pi)$。在电子空穴表象中，积分内多出因子 $2n_*(z)$，其中 $n_*$ 是局部翻转密度。两种测量均适用于球面和无穷平面上的一般近极小态。
-
-[主证明与总电荷读数](双电荷净电荷的高斯涨落.md)　·　[选题](净电荷涨落选题.md)　·　[查新](净电荷涨落查新.md)
-
-[单粒子相位的迹范数展开](复核/局部相位乘法的迹范数展开.md)控制任意粒子数外幂的误差，[多电子特征算符](复核/位置统计的多电子特征算符.md)给出确定场的高斯极限。[联合局部图像](复核/从确定场的特征函数到随机局部图像.md)允许用同次测量选取中心。[平面满带的位置点过程](复核/满带真空的位置测量与平面涨落.md)处理实际电子有无穷多个的情形。
-
-## 单电荷对数修正与同号束缚能的前两项
-
-令 $\tau\downarrow0$、$M\tau^{2/3}\to\infty$，记 $L=\log\min\{M\tau^{2/3},\tau^{-1/3}\}$，$\lambda_*=(3\pi^2/(128\sqrt2))^{1/3}$。单电荷能量修正 $e_{m,1}$ 满足
-$$
- \frac{e_{m,1}^3}{27\lambda_*^6\tau}=L+\tfrac23\log L+O(1).
-$$
-两份单电荷相对一份双电荷和一份中性体系多出的能量除以 $g$，等于 $6\lambda_*^2(\tau L)^{1/3}-\mathfrak e_2\tau^{1/3}+o(\tau^{1/3})$。这补上了[较早的束缚定理](固定物理劈裂下的同号电荷束缚.md)留下的对数缺口。
-
-[主证明和固定翻转数公式](单电荷的对数修正与双电荷束缚能.md)　·　[选题](单电荷对数首项选题.md)　·　[先例与系数核算](单电荷对数首项查新.md)
-
-[行列式上界](复核/单电荷的两个截断尺度与系数上界.md)同时处理球面大小和外场截断。[球冠内跃迁](复核/单电荷核心尺度的跃迁下界.md)保证能[找到核心所在的窗口](复核/单电荷核心窗口的检出.md)。经[多次局部测量](复核/保持能量的多次自旋测量.md)和[自旋场平滑](复核/从定向自旋平均到近反共形场.md)，[球面刚性](复核/一次纹理的定量球面刚性.md)确定核心的形状。[远场留数估计](复核/核心的次数尺度和远场留数.md)将长尾的翻转数、双占代价与核心的静电能相加，给出完整多体空间的下界。
-
-## 截尾的交换能和球面到平面的过渡
-
-无穷平面上记 $\ell=\log(1/\tau)$、$C_1=(3\pi)^{4/3}/32$。上节的有界误差可以进一步确定，
-$$
- \frac{e_1(\tau)^3}{C_1^3\tau}
-   =\ell+2\log\ell-3.4415224628\ldots+o(1).
-$$
-最优自旋尾部的额外交换能在这个归一化下贡献 $3$。这个平面系数可以从 Fal’ko 与 Iordanski 的有效场计算中推出。下述证明从完整微观库仑空间得到该值，确定任意 $M\tau$ 下的过渡函数，并给出能量和翻转数精确到任意固定阶逆对数的公式。
-
-[主证明与无穷平面公式](单电荷的远场交换能与常数项.md)　·　[固定翻转数](规定翻转数时单电荷能量的常数项.md)　·　[选题](单电荷常数项选题.md)　·　[两种早期计算的差别](单电荷常数项查新.md)　·　[数值积分和系数核验](checks/single_tail/README.md)
-
-[占据数偏差的平方和](复核/累计占据数给出的远场交换能.md)给出远场导数项的锐系数。[微观上界](复核/按远场最优衰减截尾的微观上界.md)和[精确匹配](复核/核心与远场之间的精确匹配.md)把问题化为[一维变分式](复核/远场一维变分问题的解.md)，在球面和外场两种截断位置接近时仍可统一求解。
-
-## 引用
-
-引用具体结论时，请注明篇名和所用版本的提交号。
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026007,
-  title = {量子霍尔铁磁体的能隙与带电自旋纹理},
+  title = {Charge gaps and spin textures in a quantum Hall ferromagnet},
   year = {2026},
   howpublished = {Mathematical Physics, 007},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/007-Quantum-Hall-ferromagnets}

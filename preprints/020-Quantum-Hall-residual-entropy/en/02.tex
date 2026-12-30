@@ -1,0 +1,254 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={The complete zero-temperature entropy curve for the Laughlin model at finite coupling}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/en/02.md}{The complete zero-temperature entropy curve for the Laughlin model at finite coupling}}}{The complete zero-temperature entropy curve for the Laughlin model at finite coupling}}
+\begin{abstract}
+For the Laughlin contact model with pair exponent $m\ge2$ on closed surfaces, we bound the entropy density of every mixed state with subextensive mean energy by the exclusion-statistics entropy curve. At each fixed filling $0<\nu<1/m$, the zero-mode count, the count in any subextensive energy window starting at zero, and the canonical ensemble at any cooling rate yield the same limiting entropy density. A strict concavity estimate rules out large-scale density separation in states that attain the bound.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+In a finite-dimensional lowest Landau level, one can count many zero-energy states by requiring a zero of order at least $m$ whenever two particles meet. At infinite repulsion, only these states contribute to the thermodynamics. At finite repulsion, taking the thermodynamic limit first may allow an increasing number of low-energy states to contribute. \textbf{Do these states change the zero-temperature entropy density?}
+
+The answer is no. We prove the full entropy curve at low filling. At each fixed subcritical filling, the leading term agrees with the count of zero modes alone, even if the temperature tends to zero arbitrarily slowly or if we count all states in a window whose energy cutoff grows with system size while its energy density vanishes.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Theorem}{1. Theorem}}
+
+Fix an integer $m\ge2$, with Bose statistics for even values and Fermi statistics for odd values. We use the closed surfaces, magnetic fields, and one-particle inner products of \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/en/01.md}{Section 1 of the preceding paper}~\cite{ref1}. These include spheres and arbitrary flat tori whose shortest period tends to infinity. We allow arbitrary flat unitary twists and measurable weights $0<a\le w\le A$. The number of flux quanta $L$ tends to infinity, $d\mu=d{\rm Area}/\pi$, and the total measure satisfies $V\sim L$. The positive two-body contact Hamiltonian $H$ penalizes all channels of relative degree $<m$ at every common position, with a uniform positive lower bound on the strengths. This is the case $k=1,M=m-2$ of the preceding paper. One can also use the corresponding sum of orthogonal projections or a model with the same kernel bounded above and below by constant multiples of these forms. The comparison constants must be bounded away from zero and infinity uniformly in particle number and system size.
+
+For $0\le v\le1/m$, define
+\paperequation{1}{\begin{aligned}
+ d(v)&=1-(m-1)v,\qquad l(v)=1-mv,\\
+ s_m(v)&=d(v)\log d(v)-v\log v-l(v)\log l(v).
+ \end{aligned}}
+
+We use natural logarithms and the convention $0\log0=0$.
+
+\textbf{Theorem 1.} Suppose $N/L\to\nu\in[0,1/m]$. For every $N$-particle mixed state $\rho$,
+\paperequation{2}{\boxed{\displaystyle
+ {\rm Tr}\,\rho H=o(L)
+ \quad\Longrightarrow\quad
+ \limsup_{L\to\infty}S(\rho)/L\le s_m(\nu).}}
+
+If $0<\nu<1/m$, then for every choice of $E_L\ge0$ with $E_L/L\to0$ and $T_L>0$ with $T_L\to0$,
+\paperequation{3}{\boxed{\begin{aligned}
+ \lim L^{-1}\log\dim\ker H
+ &=\lim L^{-1}\log {\rm rank}\,\mathbf1_{[0,E_L]}(H)\\
+ &=\lim S(\rho_{T_L})/L
+ =\lim\frac{-F(T_L)}{T_LL}=s_m(\nu).
+ \end{aligned}}}
+
+Here $\rho_T$ is the canonical Gibbs state, $F(T)=-T\log{\rm Tr}\,e^{-H/T}$, and all traces are taken in the sector of fixed particle number $N$. We also have $\operatorname{Tr}\rho_{T_L}H=o(T_L L)$. Equation (3) holds at the endpoints as well if zero modes exist throughout the sequence. Taking the upper and lower limits in system size before sending the temperature to zero gives the same answer.
+
+Tevosyan and MacDonald computed this exclusion-statistics entropy in the infinite hard-core limit in \href{https://arxiv.org/pdf/cond-mat/9701178\#page=3}{Section III of their paper}~\cite{ref2}. The new upper bound (2) includes positive-energy states from the outset.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. The entropy contribution of zero modes}{2. The entropy contribution of zero modes}}
+
+Let $g$ be the genus of the surface and $\mathcal L$ the magnetic line bundle. Since the local curvature tends to zero, the Gauss–Bonnet formula gives $g=o(L)$. Choose any holomorphic line bundle $\mathcal A$ of degree $N+g-1$. By Riemann–Roch it has at least $N$ independent sections. Form a nonzero Slater determinant $D_{\mathcal A}$ from such sections. Set $\mathcal B=\mathcal L\otimes\mathcal A^{-m}$. Then
+\paperequation{}{d_B=\dim H^0(X,\mathcal B)
+ \ge L-m(N+g-1)+1-g=(1-m\nu)L+o(L).}
+
+This lower bound tends to infinity at interior fillings. Multiply any symmetric $N$-particle section of $\mathcal B$ by $D_{\mathcal A}^m$. The result has the required magnetic line bundle and exchange symmetry and vanishes to order at least $m$ along every pair diagonal. Multiplication is injective because one can divide on the open set where the determinant is nonzero and then use analytic continuation. Thus
+\paperequation{4}{\dim\ker H\ge\binom{d_B+N-1}{N},\qquad
+ \liminf L^{-1}\log\dim\ker H\ge s_m(\nu).}
+
+The last step uses Stirling's formula. The argument requires neither a fixed surface shape nor a choice of topological sector.
+
+Once (2) is established, applying it to the uniform mixture in any nonempty energy window and using (4) gives the microcanonical conclusion. Write $Z={\rm Tr}\,e^{-H/T}$. Since the full space has dimension at most $\binom{D+N-1}{N}$, with one-particle dimension $D\sim L$, we have
+\paperequation{}{\log\dim\ker H\le\log Z
+ =S(\rho_T)-\operatorname{Tr}(\rho_T H)/T
+ \le S(\rho_T)\le O(L).}
+
+Hence $\operatorname{Tr}(\rho_{T_L}H)=o(L)$. Applying (2) to the upper end of this chain of inequalities yields (3) and the energy estimate by squeezing. The preceding paper already proves the upper bound at the endpoints. We first prove (2) for $0<\nu<1/m$ and then extend the same argument to both endpoints.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Which configurations in a disk must be counted?}{3. Which configurations in a disk must be counted?}}
+
+Work first along a subsequence attaining the upper limit on the left of the entropy bound. Choose a reference center and a tangent direction uniformly. In the holomorphic chart at the center take the disk $D_R$ of coordinate radius $R\ge2$ and write $r=R^2$. The symbol $x$ denotes both the center and the direction, and an overbar denotes averaging over both. Restrict $\rho$ to the disk to obtain the reduced state $\rho_x$. Write $\rho_{x,n}$ for the block with local particle number $n$. Its trace is the probability of that particle number. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%B7\%B7\%E6\%80\%81\%E7\%9A\%84\%E5\%AE\%9E\%E7\%A9\%BA\%E9\%97\%B4\%E5\%9C\%86\%E7\%9B\%98\%E8\%A6\%86\%E7\%9B\%96.md}{real-space disk covering estimate} gives
+\paperequation{5}{\frac{S(\rho)}L\le
+ \frac{V}{L(r-o_R(1))}\overline{S(\rho_x)} .}
+
+Here $o_R(1)$ tends to zero as $L\to\infty$ for each fixed $R$. We first take the thermodynamic limit on each fixed disk and only then let $R$ grow.
+
+By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%9A\%8F\%E6\%9C\%BA\%E4\%B8\%AD\%E5\%BF\%83\%E4\%B8\%8E\%E5\%85\%B8\%E5\%9E\%8B\%E4\%BD\%8D\%E7\%BD\%AE.md}{Random centers and typical positions}, we can pass to a further subsequence along which local position measurements converge to a stationary point process. Set $q=n/r$. Along this subsequence,
+\paperequation{6}{\lim_{L\to\infty}\overline{\langle q\rangle}=\nu,\qquad
+ \limsup_{L\to\infty}\overline{\langle q^2\rangle}\le C_2 .}
+
+The second bound is uniform for $R\ge2$. Local densities may differ from one large region to another. We need only that within a single large region the empirical measure be close to uniform after rescaling by the radius.
+
+Choose $\eta_R\downarrow0$ sufficiently slowly and use the typical set $G_{R,n}$ of \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%85\%B8\%E5\%9E\%8B\%E6\%9E\%84\%E5\%9E\%8B\%E7\%9A\%84\%E5\%88\%86\%E6\%89\%B9\%E5\%8F\%96\%E6\%A0\%B7.md}{equation (2) in the proposition on sampling in batches}. Let $T_n$ denote multiplication by its indicator. Let $\mathbb P_L$ include both the random choice of region and the position measurement. Then
+\paperequation{7}{\lim_{R\to\infty}\limsup_{L\to\infty}
+ \mathbb P_L\{Z\notin G_{R,n}\}=0 .}
+
+Specifically, in the limiting point process choose $\eta_R$ so that the probability that the bounded Lipschitz distance between the empirical measure on the unit disk and $q$ times the uniform measure reaches $\eta_R^3$ tends to zero. The bound on the second factorial moment density of this process implies that the probability that the logarithmic sum over close pairs reaches $\eta_R r^2$ is $O(\eta_R)$. Weak convergence transfers the two strict inequalities back to finite surfaces, as shown in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%9A\%8F\%E6\%9C\%BA\%E4\%B8\%AD\%E5\%BF\%83\%E4\%B8\%8E\%E5\%85\%B8\%E5\%9E\%8B\%E4\%BD\%8D\%E7\%BD\%AE.md}{Section 5 of the point process proof}.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Capturing almost all local probability in a finite-dimensional space}{4. Capturing almost all local probability in a finite-dimensional space}}
+
+Fix $C>1$, consider only $n\le Cr$, and fix $0<\epsilon,\delta<1$. Let $d_{r,n}$ be the floor of the quantity in equation (3) of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%85\%B8\%E5\%9E\%8B\%E6\%9E\%84\%E5\%9E\%8B\%E7\%9A\%84\%E5\%88\%86\%E6\%89\%B9\%E5\%8F\%96\%E6\%A0\%B7.md}{proposition on sampling in batches}, and set it to zero for $n>Cr$. The total number of lattice points there is
+\paperequation{}{M=\max\{\epsilon,1-(m-1)n/r+\epsilon\}\,r+O_C(\sqrt r+1).}
+
+Each $n$ has its own lattice points, whose positions are independent of the outcome of the measurement on the quantum state.
+
+\textbf{The role of the two radii.} Let $J$ be the restriction map from $D_{2R}^n$ to $D_R^n$, a contraction, and let $P$ project onto the holomorphic subspace on the larger disk with pairwise zeros of order at least $m$. By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%AE\%9E\%E7\%A9\%BA\%E9\%97\%B4\%E5\%9C\%86\%E7\%9B\%98\%E4\%B8\%8A\%E7\%9A\%84\%E8\%BF\%91\%E9\%9B\%B6\%E6\%94\%AF\%E6\%92\%91.md}{support estimate for near-zero-energy states on real-space disks}, there exists a positive operator $\sigma_{x,n}$ on the larger disk such that
+\paperequation{8}{\begin{gathered}
+ 0\preceq J\sigma_{x,n}J^*\preceq\rho_{x,n},\qquad
+ {\rm Tr}\,\sigma_{x,n}\le\binom{n+\lceil r^2\rceil}{n},\\
+ \limsup_L\sum_{n\ge0}\overline{{\rm Tr}\,(\rho_{x,n}-J\sigma_{x,n}J^*)}
+                    \le C_3/r,\qquad
+ \overline{{\rm Tr}\,(I-P)\sigma_{x,n}}\longrightarrow0
+                       \quad(R,n\text{ fixed}).
+ \end{gathered}}
+
+The construction contracts only the spectator particles outside the smaller disk and allows at most $\lceil r^2\rceil$ of them within three times its radius. The trace on the larger disk can greatly exceed one, but for $n\le Cr$ it is bounded by $\exp(O_C(r\log r))$. The extra radial margin allows us to apply growth bounds for holomorphic functions even to the unsampled variables.
+
+\textbf{Low-rank approximation on the typical set.} Within the range of $P$, let $U$ be the orthogonal projection onto the span of the Riesz representatives of the sampling functionals. Let $Q$ be the projection onto the range of $T_n J U$, of rank at most $d_{r,n}$. We take $Q$ in the full $n$-particle space on the smaller disk. Its range need not consist of holomorphic functions. For each sufficiently large fixed $R$ and then all sufficiently large $L$, the ratio of the inner product density in the holomorphic chart to $e^{-|z|^2}d^2z/\pi$ is bounded above and below by positive constants independent of $R$, by the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{local holomorphic kernel lemma}. Equation (4) of the sampling proposition therefore gives
+\paperequation{9}{\|T_n J(P-U)\|^2\le e^{-c_0r^2}.}
+
+We have decreased $c_0$ to absorb the volume and weight factors. Since $Q\preceq T_n$,
+\paperequation{10}{\|(I-Q)J f\|^2
+ \le \|(I-T_n)J f\|^2+
+      2 e^{-c_0r^2}\|f\|^2+2\|(I-P)f\|^2.}
+
+To see this, separate the contributions inside and outside the typical set. Inside, write $I=U+(P-U)+(I-P)$. The contribution of the first term vanishes under $I-Q$.
+
+Let $p_{x,n}$ be the sum of the largest $d_{r,n}$ eigenvalues of $\rho_{x,n}$, with value zero when the dimension is zero. Define
+\paperequation{}{u_x=1-\sum_n p_{x,n}.}
+
+By the Ky Fan variational principle, $p_{x,n}\ge {\rm Tr}\,Q\rho_{x,n}$. This formulation avoids requiring $Q$ to commute with the local auxiliary energy operator in the entropy estimate.
+
+Take the trace of (10) against $\sigma_{x,n}$ and use (8). Even if we enlarge the contribution outside the typical set to that of $\rho_{x,n}$, its total is still controlled by (7). The exponential bound (9) absorbs both the trace on the larger disk and the $O_C(r)$ particle-number blocks. For each fixed $r$, the local contribution violating the vanishing conditions tends to zero by (8). Finally, (6) controls the probability of $n>Cr$. Thus
+\paperequation{11}{\limsup_{R\to\infty} U_R\le C_2/C^2,\qquad
+ U_R=\limsup_{L\to\infty}\overline{u_x}.}
+
+We need no sampling error bound uniform in $C,\epsilon,\delta$. We fix all three before taking these limits.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Summing over local densities}{5. Summing over local densities}}
+
+By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%B7\%B7\%E6\%80\%81\%E7\%9A\%84\%E5\%AE\%9E\%E7\%A9\%BA\%E9\%97\%B4\%E5\%9C\%86\%E7\%9B\%98\%E8\%A6\%86\%E7\%9B\%96.md}{equation (11) of the disk covering estimate for mixed states},
+\paperequation{12}{\limsup_L S(\rho)/L\le
+ \limsup_L\frac1r\overline{\sum_n p_{x,n}\log(d_{r,n}\vee1)}
+ +C_4\left(\frac{\log(1+r)}r+\sqrt{U_R}\right).}
+
+This inequality accounts for two errors. The entropy of the distribution of weights across particle-number blocks is at most of order $\log r$. The discarded part may still involve infinitely many orbitals in the disk. Nevertheless, if we assign cost $1+j/r$ to orbital number $j$ obtained by orthonormalizing the holomorphic monomials, the mean auxiliary energy is $O(r)$. Applying the Gibbs bound for this operator to the discarded \textbf{eigenvectors} gives the last term in (12).
+
+The function $s_m$ is strictly concave. In the interior of its domain,
+\paperequation{}{s_m''(v)=-\frac{1}{v(1-mv)(1-(m-1)v)}.}
+
+Let $\ell_\nu(q)=s_m(\nu)+s_m'(\nu)(q-\nu)$ be the supporting line. There exists a fixed $\kappa>0$ such that $s_m(v)\le\ell_\nu(v)-\kappa(v-\nu)^2$ throughout the closed interval. For $d_{r,n}\ge1$ we have
+\paperequation{13}{r^{-1}\log d_{r,n}\le
+    \ell_\nu(q)-\kappa(q-\nu)^2+\omega_C(\epsilon,\delta)+o(1),}
+
+\noindent where $\omega_C(\epsilon,\delta)\to0$ as $\epsilon,\delta\to0$, and the term $o(1)$ refers to $R\to\infty$ with the parameters fixed.
+
+To verify (13), bound the sum in equation (3) of the sampling proposition by its largest term times the number of terms. For a nonzero binomial coefficient, write $b'=M/r,\ v'=(n-h)/r$. Then $0\le v'\le b'$ and
+\paperequation{}{\frac1r\log\binom{M}{n-h}
+ \le b'\log b'-v'\log v'-(b'-v')\log(b'-v').}
+
+This follows directly from the fact that each probability in a binomial distribution is at most one. The remaining factors add only $C_1\sqrt\delta+O_C(\log r/r)$. Along any sequence with $\epsilon,\delta\to0,\ R\to\infty$, pass to a convergent subsequence with $q\to v$. Necessarily $v'=v+o(1)$ and $b'\to\max(0,1-(m-1)v)$. Since $v'\le b'$, we have $v\le1/m$, and the right-hand side tends to $s_m(v)$. Continuity and compactness now give (13). This comparison takes limits only in the combinatorial counts. We always apply the sampling lemma at fixed parameters.
+
+Let $f(q)=\min(1,(q-\nu)^2)$. Weaken the right-hand side of (13) by using $-\kappa f(q)$ for the quadratic penalty, and sum with weights $p_{x,n}$. Replacing $p_{x,n}$ by the full weight $\operatorname{Tr}\rho_{x,n}$ incurs an average error of at most $C_\nu(U_R+\sqrt{C_2 U_R})$ after taking the upper limit in $L$. Indeed, the differences of the weights are nonnegative and sum to $u_x$, and (6) controls the second moment of $q$. In (12), take the limits in the following order.
+
+\begin{enumerate}[start=1]
+\item At fixed $C,\epsilon,\delta,R$, let $L\to\infty$ along the chosen subsequence.
+\item Let $R\to\infty$, using (11) and the convergence $q\to Q_\infty$ from \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%9A\%8F\%E6\%9C\%BA\%E4\%B8\%AD\%E5\%BF\%83\%E4\%B8\%8E\%E5\%85\%B8\%E5\%9E\%8B\%E4\%BD\%8D\%E7\%BD\%AE.md}{equation (2) on random centers}. Here $Q_\infty$ is the random limiting density in large disks for the limiting stationary point process, with mean $\nu$.
+\item Send $\epsilon,\delta$ to zero and then let $C\to\infty$.
+\end{enumerate}
+
+We obtain
+\paperequation{14}{\limsup_L S(\rho)/L\le s_m(\nu)-\kappa\,\mathbb E f(Q_\infty).}
+
+In particular, (2) holds. Together with Section 2 this proves Theorem 1. $\square$
+
+\textbf{A stronger statement at the endpoints.} If $\nu=0$ or $1/m$, replace the point of tangency $\nu$ in (13) by an arbitrary interior point $v_0$. The formula for the second derivative allows a uniform choice of $\kappa$. Taking all the preceding limits at fixed $v_0$ first, we obtain
+\paperequation{}{\limsup_L S(\rho)/L
+ \le s_m(v_0)+s_m'(v_0)(\nu-v_0)
+ -\kappa\,\mathbb E\min(1,(Q_\infty-v_0)^2).}
+
+Since $s_m'$ diverges at most logarithmically at both endpoints, letting $v_0\to\nu$ again gives (14). In particular, at either endpoint all low-energy states satisfy $Q_\infty=\nu$ almost surely.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Saturation of the entropy bound excludes large-scale density separation}{6. Saturation of the entropy bound excludes large-scale density separation}}
+
+\textbf{Corollary.} Let $0\le\nu\le1/m$ and suppose that, in addition to the hypotheses of (2), we have $S(\rho)/L\to s_m(\nu)$. Examples include the uniform microcanonical state and the low-temperature Gibbs state in (3). Measure the real-space positions of all particles and denote their counting measure by $\mathcal N$. For every $\alpha_L\downarrow0$,
+\paperequation{15}{\mathbb E\sup_{\|g\|_\infty\le1,\ {\rm Lip}(g)\le\alpha_L}
+ \frac1V\left|\int_X g\,d(\mathcal N-\nu\mu)\right|
+ \longrightarrow0 .}
+
+The supremum precedes the expectation. One can choose the slowly varying test function after observing the position configuration.
+
+\textbf{Proof.} From any subsequence, extract a convergent subsequence as in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%9A\%8F\%E6\%9C\%BA\%E4\%B8\%AD\%E5\%BF\%83\%E4\%B8\%8E\%E5\%85\%B8\%E5\%9E\%8B\%E4\%BD\%8D\%E7\%BD\%AE.md}{proof for the position process}. By (14), $Q_\infty=\nu$ almost surely. Fix $R$ and write $n_x$ for the number of particles in $D_R$ in the chart at each center. Let $\chi_x(y)$ be the indicator of this region. By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%B7\%B7\%E6\%80\%81\%E7\%9A\%84\%E5\%AE\%9E\%E7\%A9\%BA\%E9\%97\%B4\%E5\%9C\%86\%E7\%9B\%98\%E8\%A6\%86\%E7\%9B\%96.md}{covering estimate},
+\paperequation{}{\int_X\chi_x(y)d\mu(x)=r+o_R(1)}
+
+\noindent uniformly in $y$, and $\chi_x(y)=1$ implies $d(x,y)\le2R$. Thus replacing $\int g\,d\mathcal N$ by $\int g(x)n_x/r\,d\mu(x)$ costs at most $N(O(R\alpha_L)+o_R(1))$. The upper limit of the left-hand side of (15) is bounded by $\mathbb E|q-\nu|$ in the limiting point process, which tends to zero as $R\to\infty$. This argument applies to every subsequence, so the conclusion holds for the full sequence. $\square$
+
+On spheres and flat tori, we also have a result for every sequence of growing radii $t_L\to\infty$. Choose a center $x$ independently and uniformly. Then
+\paperequation{}{\mathbb E\left|\frac{\mathcal N(B(x,t_L))}{\mu(B(x,t_L))}-\nu\right|\to0.}
+
+Indeed, let $A_t$ be the ball averaging operator of radius $t=t_L$. The ball volume is independent of the center, and the kernel is symmetric. The left-hand side above equals the quantity obtained by restricting $g$ in (15) to functions $A_t h$ with $|h|\le1$ for each configuration, then taking the supremum and the expectation. When the centers are a distance $u\le t$ apart, the volume of the symmetric difference is at most twice the volume of the shell between radii $t$ and $t+u$. Under nonnegative curvature, the ratio of this shell volume to the ball volume is at most $(1+u/t)^2-1$, so $\|A_t h\|_\infty\le1,\ {\rm Lip}(A_t h)\le 6/t$. Equation (15) gives the result. The conclusion averages over a random center and does not exclude local defects at a given position.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E9\%80\%89\%E9\%A2\%98-\%E4\%BA\%9A\%E4\%B8\%B4\%E7\%95\%8C.md}{Problem selection}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/en/01.md}{The many-body theorem at the densest filling}~\cite{ref1}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%85\%B8\%E5\%9E\%8B\%E6\%9E\%84\%E5\%9E\%8B\%E7\%9A\%84\%E5\%88\%86\%E6\%89\%B9\%E5\%8F\%96\%E6\%A0\%B7.md}{The key sampling estimate}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{Literature review}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/020-Quantum-Hall-residual-entropy/en/01.md}{\emph{Zero-temperature entropy density in contact models of finite strength}}, Mathematical Physics, manuscript 020-01 (2026).
+
+\bibitem{ref2}
+Kahren Tevosyan, A. H. MacDonald, \emph{Virial Expansions, Exclusion Statistics, and the Fractional Quantum Hall Effect}, \href{https://arxiv.org/pdf/cond-mat/9701178\#page=3}{arXiv:cond-mat/9701178} (1997).
+\end{thebibliography}
+\end{document}

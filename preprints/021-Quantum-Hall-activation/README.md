@@ -1,32 +1,29 @@
-# 量子霍尔模型的低温激活
+# Low-temperature activation in the Laughlin and Moore–Read models
 
-[数学物理](../../README.md) › [专题 021](../../CONTENTS.md#family-021) · 分数量子霍尔效应 · 1 篇主文
+[Mathematical Physics](../../README.md) · [Family 021](../../CONTENTS.md#family-021) · [中文](README.zh-CN.md)
 
-1. [严格正能态的计数与低温激活界](严格正能态数与低温激活.md)
+The manuscripts compare the count of positive-energy states with that of zero modes for fermionic Laughlin $`V_1`$ on the sphere and fermionic Moore–Read on the sphere and large tori. In fixed-number sectors with zero modes and filling bounded away from zero, the internal energy and excess entropy per flux quantum satisfy two-sided exponential bounds at low temperature. A unique activation energy has yet to be determined.
 
----
+## Manuscripts
 
-[主定理与证明](严格正能态数与低温激活.md)　·　[选题](选题.md)　·　[文献和证据](文献核对.md)
+- 021.01  **[Positive-energy state counts and low-temperature activation in fermionic Laughlin and Moore–Read models](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](严格正能态数与低温激活.pdf)
 
-球面费米 Laughlin $V_1$，以及球面和大平坦环面的费米 Moore–Read 三体模型，都有如下双边界。令 $d_N$ 为零模数，$D_N^+(E)$ 为不超过 $E$ 的严格正能态数，$L$ 为磁通，固定人数扇区的填充率有正下界且存在零模。则
-$$
- \log(D_N^+(E)/d_N)\asymp E\log(L/E),\qquad E_*\le E\le e_*L .
-$$
-这里 $E_*$ 足够大，$e_*$ 足够小。低温中 $L^{-1}\log(Z_N/d_N)$、每磁通内能和扣除零模熵后的每磁通熵，各自在两个正的指数函数 $a e^{-A/T}, B e^{-b/T}$ 之间。指数常数未求到一致。
+  We count strictly positive-energy states for the fermionic Laughlin model on the sphere and the Moore–Read model on the sphere and torus. In sectors with zero modes and filling bounded away from zero, the logarithm of the ratio of the state count in $`(0,E]`$ to the zero-mode degeneracy is of order $`E\log(L/E)`$ for $`E_*\le E\le e_*L`$, where $`L`$ is the flux. Local energy-lowering estimates and sparse excitations yield two-sided exponential bounds in inverse temperature for the excess entropy and internal energy per flux quantum, uniform in system size.
 
-- [如何构造激发](复核/保持人数的局部激发.md)在最低朗道能级中移动局部轨道，整个过程保留总粒子数。适用的模型更广，含玻色子、可测正权重和部分无隙模型。
-- [怎样只数正能态](复核/稀疏激发的位置与正谱计数.md)利用局部位置可以读出的信息。先把高能和精确零能部分都投掉，再对余下混态计熵。
-- [为什么不能有更多低能态](复核/跨越致密点附近的配分函数上界.md)结合降能操作、精确零模数和带粒子数权重的配分函数，处理从亚临界到致密填充的所有尺寸。
+## Supporting material
 
-相对照，[Haffnian 亲本](../018-Haffnian-thermodynamics/README.md)在致密填充时无此激活上界，但在二维极限仍有[零温熵密度消失](../020-Quantum-Hall-residual-entropy/README.md)。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-## 引用
+[Supplementary derivations](复核/)
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026021,
-  title = {费米 Laughlin 与 Moore–Read 模型的低温激活},
+  title = {Low-temperature activation in the Laughlin and Moore–Read models},
   year = {2026},
   howpublished = {Mathematical Physics, 021},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/021-Quantum-Hall-activation}

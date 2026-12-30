@@ -1,0 +1,255 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={A charge gap and a vanishing neutral gap in the spherical quantum Hall ferromagnet at filling one}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{A charge gap and a vanishing neutral gap in the spherical quantum Hall ferromagnet at filling one}}}{A charge gap and a vanishing neutral gap in the spherical quantum Hall ferromagnet at filling one}}
+\begin{abstract}
+We study the Coulomb interaction projected onto the lowest Landau level on a sphere at filling one and zero Zeeman energy. At fixed flux and radius, the sum of the energies required to add and remove an electron exceeds half the Coulomb energy at the magnetic length. A local moment estimate controls density fluctuations in every spin sector. Above the entire ferromagnetic ground multiplet, the first neutral excitation energy decays inversely with the number of flux quanta. For sufficiently large flux, this level has orbital angular momentum one and total spin one below the maximum.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. The model and two distinct energy differences}{1. The model and two distinct energy differences}}
+
+The sphere carries $m\ge1$ flux quanta and has radius $R=\sqrt{m/2}\,\ell_B$. The lowest Landau level has $M=m+1$ spatial orbitals. Each electron has two spin states, and the Zeeman energy is zero. We set $g=e^2/(\epsilon\ell_B)$, absorbing the dielectric constant and the prefactor in Coulomb's law into this definition. Unit vectors $x,y\in S^2$ specify the physical positions $Rx,Ry$. For a strictly two-dimensional electron layer, we take the Coulomb potential defined by the \textbf{three-dimensional chord distance}
+\paperequation{}{V(x,y)=\frac{g\ell_B}{R|x-y|}
+       =\frac{g}{\sqrt{2m}}\frac1{\sqrt{1-t}},\qquad
+ t=\frac{1+x\cdot y}{2}.}
+
+On the antisymmetric $N$-particle space, compress $\sum_{i<j} V(x_i,x_j)$ to the lowest Landau level by orthogonal projection. Denote the resulting Hamiltonian by $H_m(N)$ and its lowest eigenvalue by $E_m(N)$. We introduce no neutralizing background that varies with $N$. At fixed flux, subtracting any affine function of $N$ leaves both results below unchanged.
+
+\textbf{Theorem 1 (Charge gap).} For all $m\ge1$,
+\paperequation{1}{\boxed{\ E_m(M+1)+E_m(M-1)-2E_m(M)
+ \ \ge\ g\,\frac{M\sqrt{2/m}}{\sqrt{8m+1}}
+ \ >\ \frac{g}{2}.\ }}
+
+We make no assumptions about the spin, angular momentum, or wave function of the charged ground states. Combining the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/03.md}{charged trial states}~\cite{ref1} with the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{sharp lower bound from cumulative orbital occupations}~\cite{ref2} gives the stronger result
+\paperequation{}{\boxed{\displaystyle\lim_{m\to\infty}\frac{E_m(M+1)+E_m(M-1)-2E_m(M)}g=\sqrt{\pi/8}.}}
+
+More precisely, under our convention of retaining the uniform net-charge term, the finite-size correction to the value on the right is $\sqrt{2/m}+O(m^{-3/4})$. See the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B8\%A6\%E7\%94\%B5\%E4\%B8\%8B\%E7\%95\%8C.md}{electrostatic correction}. We first give a short proof of (1). This coarser inequality also controls density fluctuations in the neutral sector, as needed for the second theorem.
+
+\textbf{Theorem 2 (Neutral gap).} At $N=M$, the ground space consists of a single multiplet of total spin $S=M/2$. Let $\Delta_m^{\rm n}$ denote the first positive excitation energy above this multiplet. For all sufficiently large $m$,
+\paperequation{2}{\boxed{\ \frac{\Delta_m^{\rm n}}{g}
+ =\frac{M\,\mathrm B(m+1,\tfrac12)}
+             {\sqrt{2m}\,(m+2)}
+ =\frac{\sqrt{\pi/2}}{m}+O(m^{-2}).\ }}
+
+Here $\mathrm B$ is Euler's beta function. This level has total orbital angular momentum $1$ and total spin $M/2-1$. Its multiplicity, summed over all spin projections, is exactly $3(M-1)$. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/06.md}{low-energy neutral spectrum}~\cite{ref3} also gives the asymptotic values and multiplicities of all excitation energies for which $m(E-E_m(M))/g$ remains bounded.
+
+The exact single-spin-wave dispersion has long been available from the \href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{angular momentum formulas on the sphere}~\cite{ref4}. \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Wójs and Quinn}~\cite{ref5} studied multiple spin waves using spectra of small spherical systems. The key step in (2) is to prove that no state of any other total spin can lower the minimum excitation energy. The charge gap also involves a change in electron number, so the neutral spin-wave energies alone cannot determine it.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. An exact representation in terms of projected densities}{2. An exact representation in terms of projected densities}}
+
+All matrices below act on finite-dimensional spaces. Write $d\sigma=d\Omega/(4\pi)$ for the uniform probability measure on the sphere and set $d\mu=M\,d\sigma$. The orbital space is $\mathcal K_m=\operatorname{Sym}^m\mathbb C^2$, with angular momentum $j=m/2$. For $x\in S^2$, choose a unit spinor $z_x$ satisfying $z_x z_x^\dagger=(I+x\cdot\boldsymbol\sigma)/2$ and set $u_x=z_x^{\otimes m}$ and $P_x=|u_x\rangle\langle u_x|$. The spinor phase cancels in the projection. Then
+\paperequation{3}{\int P_x\,d\mu(x)=I,\qquad
+ \operatorname{tr}(P_xP_y)=|\langle u_x,u_y\rangle|^2=t^m.}
+
+The first identity follows from rotation invariance, irreducibility, and evaluation of the trace. The second follows from the inner product of the two spinors. In the homogeneous polynomial representation of the spherical lowest Landau level, the compression of multiplication by $a(x)$ is $\int a(x)P_x\,d\mu(x)$. Indeed, the orbital functions with respect to $d\mu$ are $\phi_l(x)=\langle u_x|l\rangle=\sqrt{\binom m l}\,\bar z_0^{m-l}\bar z_1^l$, so the matrix elements of the compression are $\int \bar\phi_i a\phi_j\,d\mu$. Reversing the magnetic field amounts to complex conjugation throughout and leaves the spectrum unchanged.
+
+Let $\rho_x=\mathrm d\Gamma(P_x\otimes I_{\rm spin})$ be the sum of the occupation numbers for both spins in this normalized orbital, and set $D_x=\rho_x-1$. Observe that
+\paperequation{4}{\int D_x\,d\mu(x)=(N-M)I,\qquad
+ \operatorname{spec}D_x\ \subseteq\{-1,0,1\}.}
+
+For ease of comparison we divide energies by $g$. Set
+\paperequation{}{v=V/g,\quad
+ a_0=\int v(x,y)d\mu(y)=M\sqrt{2/m},\qquad
+ c_0=\int v(x,y)t^m d\mu(y)
+     =\frac{M}{\sqrt{2m}}\mathrm B(m+1,\tfrac12).}
+
+Here $t$ has the uniform distribution under $d\sigma(y)$ on the interval $[0,1]$. We have the exact identity
+\paperequation{5}{\frac{H_m(N)}g=\mathcal K(N)+a_0(N-M/2)I-\frac{c_0}2 N I,\qquad
+ \mathcal K(N)=\frac12\int\!\!\int
+                 v(x,y)D_xD_y\,d\mu(x)d\mu(y).}
+
+To prove it, split $\rho_x\rho_y$ into terms acting on distinct particles and terms acting on the same particle. Integrating the first sum and dividing by 2 gives precisely the two-body interaction. The second sum involves $\int\!\!\int v P_xP_y$, which commutes with all rotations and equals $c_0 I$ by evaluation of its trace. Substituting $\rho_x=D_x+1$ gives the identity. By symmetry of the kernel, (5) requires neither commutativity of projected densities at distinct points nor a separate normal-ordering prescription.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. A local moment bound for the charge gap}{3. A local moment bound for the charge gap}}
+
+For any unit vector $\psi$, set $F(x)=D_x\psi$, decompose it into spherical harmonics of degree $\ell$, and write
+\paperequation{}{S_\ell=\|\Pi_\ell F\|_{L^2(d\mu)}^2,\qquad
+ S=\sum_{\ell=0}^m S_\ell=\int\|D_x\psi\|^2 d\mu(x).}
+
+Since $P_x$ is a polynomial in $x$ of degree at most $m$, all components of degree greater than $m$ vanish. Applying the spherical harmonic addition theorem to the Coulomb kernel gives
+\paperequation{6}{2\langle\psi,\mathcal K(N)\psi\rangle
+ =M\sqrt{2/m}\sum_{\ell=0}^m\frac{S_\ell}{2\ell+1} .}
+
+One can first use $\sum_{\ell\ge0}r^\ell P_\ell^{\rm Leg}(x\cdot y)=(1-2r x\cdot y+r^2)^{-1/2}$ for $r<1$ and then let $r\uparrow1$. For $r\ge1/2$, a constant times $|x-y|^{-1}$ dominates the right-hand side, justifying passage to the limit. In particular, $\mathcal K(N)\ge0$.
+
+High angular momenta carry little weight in (6). Using only $\ell\le m$ would give a lower bound that vanishes as $m$ grows. The key observation is that density fluctuations cannot concentrate at such high angular momenta.
+
+\textbf{Lemma.} For every electron number and every state,
+\paperequation{7}{\sum_\ell\ell(\ell+1)S_\ell\le2m S .}
+
+\textbf{Proof.} Let $P_{x,1}$ project onto the orbital whose angular momentum component along $x$ is $j-1$, whereas $P_x$ corresponds to component $j$. Take the Laplacian $\Delta$ on the unit sphere with eigenvalues $-\ell(\ell+1)$ on spherical harmonics. We have the exact identity
+\paperequation{}{\Delta P_x=m(P_{x,1}-P_x).}
+
+It suffices to check this at the north pole. The sum of the second derivatives along two orthogonal great circles is
+$-[J_1,[J_1,P_x]]-[J_2,[J_2,P_x]]$.
+The identity now follows from $J_-|j,j\rangle=\sqrt m\,|j,j-1\rangle$. Set $D_{x,1}=\mathrm d\Gamma(P_{x,1}\otimes I_{\rm spin})-1$. Orthogonality of the two orbitals implies that $D_{x,1}$ and $D_x$ commute. Both take values in $\{-1,0,1\}$, so
+\paperequation{}{-D_x^2\le D_xD_{x,1}\le D_x^2 .}
+
+Taking the inner product of $-\Delta F(x)=m(D_x-D_{x,1})\psi$ with $F(x)$ and integrating gives (7). \ensuremath{\blacksquare}
+
+The function $(1+4s)^{-1/2}$ is convex and decreasing on $s\ge0$. For $S>0$, Jensen's inequality with probabilities $S_\ell/S$ and the bound (7) give
+\paperequation{8}{\boxed{\quad
+ 2\langle\psi,\mathcal K(N)\psi\rangle
+ \ge \frac{M\sqrt{2/m}}{\sqrt{8m+1}}\,S
+ \ge \frac12 S .\quad}}
+
+This is immediate for $S=0$ as well. The comparison of quadratic forms holds for all particle numbers and spins.
+
+From $D_x^2\ge\pm D_x$ and (4) we obtain $S\ge |N-M|$. When $N=M$ and all orbitals of one spin component are filled, every $D_x$ annihilates the state, so $\min\mathcal K(M)=0$. Hence (5) and (8) also yield the more general inequality
+\paperequation{9}{\frac{E_m(M+d)-E_m(M)}g
+ \ \ge\ (a_0-c_0/2)d+\frac{M\sqrt{2/m}}{2\sqrt{8m+1}}|d|,
+ \qquad -M\le d\le M.}
+
+Adding the bounds for $d=\pm1$ cancels the linear terms and proves the lower bound in Theorem 1. The derivation makes no assumption that a charge defect arises from the removal of a localized electron. The integer occupation constraint in (4) holds even when the charge spreads over the entire sphere.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. A global comparison in the neutral sector}{4. A global comparison in the neutral sector}}
+
+From now on take $N=M$. Use the filled band of one spin component as the reference state and perform a particle–hole transformation on that component. If the other component has $k$ electrons, the reference component has $k$ holes. The corresponding space is $\bigwedge^k\mathcal K_m\otimes\overline{\bigwedge^k\mathcal K_m}$, which we may also view as the space of matrices on $\bigwedge^k\mathcal K_m$. For a one-particle matrix $A$, define
+\paperequation{}{T(A)=\mathrm d\Gamma_a(A)-\mathrm d\Gamma_b(A^{\mathsf T}).}
+
+Here $a,b$ denote electrons and holes, respectively. The transpose in the hole term gives $D_x=T(P_x)$. On the matrix space this action is the commutator with $\mathrm d\Gamma(A)$. Moreover,
+\paperequation{}{[T(A),T(B)]=T([A,B]),\qquad \|T(A)\|\le2\|A\|_1 ,}
+
+\noindent where $\|\cdot\|_1$ is the trace norm. The second bound follows from the singular value decomposition and the norm bounds for fermionic operators.
+
+Write $b(x)=\|T(P_x)\psi\|$ and $E_{xy}=|u_x\rangle\langle u_y|$. We will prove that
+\paperequation{10}{\int\!\!\int\|T(E_{xy})\psi\|^2\,d\mu(x)d\mu(y)
+       \le C M m\, S .}
+
+This estimate holds simultaneously for all $k$. The phases of the coherent states are arbitrary, since changing them leaves the norm on the left unchanged.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1. Short-range rotations}{4.1. Short-range rotations}}
+
+Let $\rho(x,y)$ be the angle between two points on the unit sphere. If $\rho(y,z)\le A/\sqrt m$ with $A$ fixed and $m$ sufficiently large, then $|\langle u_y,u_z\rangle|=\cos^m(\rho(y,z)/2)\ge c_A>0$. Choose phases so that this inner product is a positive real number $a$. The identities
+\paperequation{}{[P_y,P_z]=a(E_{yz}-E_{zy}),\qquad
+ [P_y,[P_y,P_z]]=a(E_{yz}+E_{zy})-2a^2P_y,}
+
+\noindent together with the commutator property and $\|T(P_y)\|,\|T(P_z)\|\le2$ give
+\paperequation{}{\|T(E_{yz})\psi\|+\|T(E_{zy})\psi\|\le C_A(b(y)+b(z)).}
+
+Set $w=(u_y+u_z)/\sqrt{2+2a}$. The reflection $S_w=I-2|w\rangle\langle w|$ sends $u_y$ to $-u_z$. Its many-body implementation $U=\exp(i\pi T(|w\rangle\langle w|))$ satisfies
+\paperequation{}{\|(U-I)\psi\|+\|(U^\dagger-I)\psi\|
+     \le C_A(b(y)+b(z)).}
+
+Moreover, $UT(E_{xy})U^\dagger=T(S_wE_{xy}S_w)$, where the matrix in parentheses is $-E_{xz}$ plus a linear combination of $E_{yz},P_z$ with bounded coefficients. Thus
+\paperequation{11}{\|T(E_{xz})\psi\|\le\|T(E_{xy})\psi\|+C_A(b(y)+b(z)).}
+
+The accumulated error carries over with coefficient 1. A smooth global choice of phases for the one-particle coherent states need not exist. Equation (11) uses only the relative phase of two states and estimates a phase-independent norm.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2. Averaging along great circles}{4.2. Averaging along great circles}}
+
+Fix the angle $\rho$ and divide the shorter arc on a reference great circle into $n=\max(1,\lceil\sqrt m\,\rho\rceil)$ equal segments. Apply a single Haar-distributed rotation in three dimensions to the entire path. Each subdivision point has marginal distribution $d\sigma$. The step length is at most $1/\sqrt m$, so the overlap bound above holds with a uniform constant for all $m\ge1$. Iterating (11), squaring, and applying Cauchy–Schwarz gives
+\paperequation{12}{\mathbb E_{\rho}\|T(E_{xy})\psi\|^2
+  \le C(1+m\rho^2)\frac{S}{M}.}
+
+\noindent where $\mathbb E_\rho$ denotes averaging over the uniform rotation above. Taking $\rho$ with density $\sin\rho/2$ gives two independent uniform points. Restoring the factor $M^2$ yields (10). For every $a>0$, (12) also gives
+\paperequation{13}{\int\!\!\int e^{-am\rho(x,y)^2}\|T(E_{xy})\psi\|^2\,d\mu(x)d\mu(y)
+ \le C_a S .}
+
+Indeed, $\int_0^\pi (1+m\rho^2)e^{-am\rho^2}\sin\rho\,d\rho\le C_a/m$. The local weight eliminates the loss of a factor $M m$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. A uniform lower bound for all spins}{5. A uniform lower bound for all spins}}
+
+By (3), the left-hand side of (10) equals $\langle\psi,\mathcal C\psi\rangle$, where in any orthonormal orbital basis
+\paperequation{}{\mathcal C=\sum_{i,j=1}^M
+        (a_i^\dagger a_j-b_j^\dagger b_i)^\dagger
+        (a_i^\dagger a_j-b_j^\dagger b_i).}
+
+Here $b_i$ denotes a hole operator, distinct from the function $b(x)$ above. Under the particle–hole transformation the original spin-flip operators become $J^+_{\rm s}=\sum_i a_i^\dagger b_i^\dagger$ and its adjoint. Expanding the square and using the anticommutation relations on the space of $k$ electrons and $k$ holes gives
+\paperequation{}{\mathcal C=2k(M+1-k)-2J^+_{\rm s}J^-_{\rm s}.}
+
+Take the spin projection $J_{\rm s}^z=k-M/2$. For total spin $S_{\rm tot}=M/2-r$, the spin ladder formulas give
+\paperequation{}{\mathcal C=2r(M+1-r),\qquad 0\le r\le \min(k,M-k).}
+
+Combining this with (8) and (10) yields the rigorous bound on the full space
+\paperequation{14}{\left.\mathcal K(M)\right|_{S_{\rm tot}=M/2-r}\ge c\,r/m .}
+
+The lowest-weight space of maximal spin consists of a single Slater determinant with one spin component completely filled. By the spin-rotation symmetry of the original model, every state in the $M+1$-dimensional multiplet it generates is a ground state. Equation (14) rules out all other zero modes. In any fixed bounded spectral window of $m\mathcal K(M)$, only finitely many values of $r$ require further analysis.
+
+By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/05.md}{single-spin-wave formula}~\cite{ref6}, the lowest positive energy at $r=1$ is exactly the right-hand side of (2), with orbital angular momentum $1$. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/06.md}{proof for the full low-energy spectrum}~\cite{ref3} shows that for every fixed $r\ge2$, the minimum of $m\mathcal K(M)$ tends to $r\sqrt{\pi/2}$. Thus for sufficiently large $m$, (14) and the results for finitely many fixed values of $r$ imply that the lowest positive level comes precisely from $r=1$. Its orbital multiplicity is 3 and its spin multiplicity is $M-1$. This proves Theorem 2.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/checks/README.md}{finite-sphere checks} reconstruct the Hamiltonian from the three-dimensional chord-distance potential. They test the normalization and the level ordering at small sizes. They do not provide a uniform size threshold for Theorem 2.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E9\%80\%89\%E9\%A2\%98.md}{Problem and conventions}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/03.md}{Upper bound on the charge gap}~\cite{ref1}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/05.md}{Single spin waves}~\cite{ref6}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/06.md}{Full low-energy neutral spectrum}~\cite{ref3}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{Literature review}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/03.md}{\emph{Finite-size energy of a pair of charged spin textures on the sphere}}, Mathematical Physics, manuscript 007-03 (2026).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{\emph{The limiting Coulomb charge gap from integer orbital occupations}}, Mathematical Physics, manuscript 007-02 (2026).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/06.md}{\emph{The complete low-energy spectrum of neutral excitations in the Coulomb ferromagnet on the sphere}}, Mathematical Physics, manuscript 007-06 (2026).
+
+\bibitem{ref4}
+T. Nakajima, H. Aoki, \emph{Composite-Fermion Picture for the Spin-Wave Excitation in the fractional quantum Hall system}, \href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{arXiv:cond-mat/9408004} (1994).
+
+\bibitem{ref5}
+Arkadiusz Wojs, John J. Quinn, \emph{Spin excitation spectra of integral and fractional quantum Hall systems}, \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{arXiv:cond-mat/0109548} (2001).
+
+\bibitem{ref6}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/05.md}{\emph{Single spin waves in the spherical Coulomb ferromagnet}}, Mathematical Physics, manuscript 007-05 (2026).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,110 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Sharpness of the energy exponent on the first levels of the residue filtration}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/en/02.md}{Sharpness of the energy exponent on the first levels of the residue filtration}}}{Sharpness of the energy exponent on the first levels of the residue filtration}}
+\begin{abstract}
+We compare the energy of a many-body deformation of the Haffnian model on a residue trial space with the gap of the two-body Laughlin parent Hamiltonian. If the shortest torus period tends to infinity and the reference gap stays uniformly positive, the energy of every normalized trial state orthogonal to the zero modes is of order $N^{-t}$ for any fixed finite cutoff in the residue filtration. The lower bound applies only to this trial space.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/en/01.md}{theorem at the momentum origin}~\cite{ref1} gives upper bounds on the actual eigenvalues. Here we complement them with a lower bound on the residue subspace used for the trial states. \textbf{The lower bound on the restricted space measures the performance of this variational method alone. It gives no lower bound on the positive spectrum of the full sector.}
+
+We use the notation of the main paper and assume in addition that $a\to\infty$. Let the two-body Laughlin parent Hamiltonian be
+\paperequation{}{D_{\rm L}=\sum_{m<R}\int_X B_m(x)^* B_m(x)d\mu(x)}
+
+\noindent and denote its lowest positive eigenvalue at the same $N,L$, torus shape, and twist by $g_{\rm L}$. The orders of vanishing give $\ker D_{\rm L}=V_0$. Write $q=t+1$ and recall that $a$ is the shortest period. Decreasing $\delta$ from the main paper if necessary, we obtain
+\paperequation{1}{\boxed{\displaystyle
+ c\,g_{\rm L}^{\,q} N^{-t}\|v\|^2
+ \le\langle v,K_t v\rangle
+ \le C j^q N^{-t}\|v\|^2,\qquad
+ v\in V_j\ominus V_t,\quad
+ q\le j\le\frac{\delta N}{(1+\log(1+a))^2}.}}
+
+In particular, if the reference gap is uniformly positive on these tori, the upper and lower bounds on the quadratic form restricted to $V_j\ominus V_t$ have the same power of $N$ for every fixed $j>t$. The comparison in (1) with $g_{\rm L}$ retained holds without invoking any theorem on the reference gap.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Controlling the kernel under repeated lowering}{1. Controlling the kernel under repeated lowering}}
+
+Taking $b=2$ in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/en/01.md}{collision formula and field bound of the main paper}~\cite{ref1} gives, for $v\in V_j$,
+\paperequation{}{\langle v,D_{\rm L}v\rangle=\int\|B_{R-2}(x)v\|^2d\mu
+ \le C N\|\mathcal L v\|^2 .}
+
+The map $\mathcal L:V_l\to V_{l-1}$ is surjective with kernel $V_0$. The inverse $S_l$ of its restriction to $V_l\ominus V_0$ therefore satisfies $\|S_l\|\le(C N/g_{\rm L})^{1/2}$. The composition $S_j\cdots S_{j-q+1}$ is a right inverse of $\mathcal L^q$ on $V_{j-q}$. Its image need not lie in $V_j\ominus V_t$, but orthogonal projection onto that space can only decrease the norm. Since $\ker(\mathcal L^q|_{V_j})=V_t$, we obtain for $v\in V_j\ominus V_t$
+\paperequation{2}{\|\mathcal L^q v\|\ge(g_{\rm L}/(C N))^{q/2}\|v\| .}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. Ordinary and marked clustering channels}{2. Ordinary and marked clustering channels}}
+
+Let $w=\mathcal L^qv\in V_{j-q}$ and $b=2q$. Denote by $C_b(x)$ the degree-$D_b$ coefficient of the ordinary $b$-particle field along the relative polynomial $\Delta_b^R/\|\Delta_b^R\|$. Apply the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8D\%95\%E4\%B8\%80\%E6\%88\%90\%E5\%9B\%A2\%E9\%80\%9A\%E9\%81\%93.md}{compression energy estimate for a single clustering channel} to $w$ with $M=R,k=b-1$. The contribution from pair degrees below $R$ is precisely $D_{\rm L}$. The critical filling of this model,
+\paperequation{}{\nu_*=\frac{b-1}{R(b-1)+2}<\frac1R}
+
+\noindent lies a fixed positive distance below the present filling. Hence, sufficiently far along the sequence of surfaces,
+\paperequation{}{\int\|C_b(x)w\|^2d\mu+\langle w,D_{\rm L}w\rangle\ge c_1 N\|w\|^2 .}
+
+By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{pair estimate}, the second term is at most $C j\|w\|^2$. Choosing $\delta$ small enough makes the first term at least $(c_1/2)N\|w\|^2$.
+
+The marked field omits all pairings involving any of the selected $b$ particles. By the fixed-degree coefficient estimate in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%95\%99\%E6\%95\%B0\%E9\%99\%8D\%E9\%98\%B6\%E7\%9A\%84\%E8\%8C\%83\%E6\%95\%B0.md}{proposition on the norm of the residue-lowering map},
+\paperequation{}{\sup_x \|T_b(w;x)-C_b(x)w\|
+ \le C (1+\log(1+a))\sqrt{j/N}\|w\|\le C\sqrt\delta\,\|w\| .}
+
+Decreasing $\delta$ further and applying the triangle inequality in the square-integrable norm over $x$ gives
+$\int\|T_b(w;x)\|^2d\mu\ge c_2 N\|w\|^2$.
+Combining the exact coefficient in (8) of the main paper with (2) gives the lower bound in (1). The main paper already proves the upper bound. $\square$
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/en/01.md}{\emph{Positive energy levels approaching zero in the zero-momentum sector of many-body deformations of the Haffnian model}}, Mathematical Physics, manuscript 017-01 (2026).
+\end{thebibliography}
+\end{document}

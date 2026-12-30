@@ -1,0 +1,374 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Radial spin textures of near-ground states with a single charge on the sphere}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/07.md}{Radial spin textures of near-ground states with a single charge on the sphere}}}{Radial spin textures of near-ground states with a single charge on the sphere}}
+\begin{abstract}
+We characterize all macroscopic spin moments for one electron added to or removed from a filling-one Coulomb ferromagnet on the sphere at zero Zeeman splitting. For states within $o(g/\sqrt m)$ of the ground-state energy, every limiting spin field is a probability mixture of orthogonal images of the radial texture. The charge sign fixes the orientation, and every such mixture is attainable. The total spin density vanishes in this regime. At an excess energy of order $g/\sqrt m$, explicit Slater determinants can have nonzero limiting spin density.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Results}{1. Results}}
+
+The sphere carries $m$ flux quanta. The lowest Landau level has $M=m+1$ orbitals for each electron spin. The sphere has radius $\sqrt{m/2}\,\ell_B$, the interaction is the three-dimensional Coulomb potential evaluated at the chord distance, and there is no Zeeman field. We use the Hamiltonian $H_m(N)$ and energy unit $g=e^2/(\epsilon\ell_B)$ of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{original model}~\cite{ref1}. We add one electron to or remove one electron from the system at filling one, keeping the sign of $d$ fixed throughout. Thus
+\paperequation{}{N=M+d,\qquad d\in\{-1,+1\}.}
+
+Let $E_m(N)$ be the lowest energy in this particle-number sector. We consider arbitrary sequences of pure or mixed states subject only to the energy condition
+\paperequation{1}{\boxed{\qquad \langle H_m(N)\rangle-E_m(N)=o(g/\sqrt m).\qquad}}
+
+In particular, \textbf{every exact Coulomb ground state} satisfies (1). We make no assumptions on the wave function, total spin, or orbital angular momentum. For a mixed state $\rho$, we interpret all norm and inner product estimates for $A\psi$ below in terms of the Hilbert–Schmidt norm and inner product of $A\sqrt\rho$. Individual pure components need not satisfy (1).
+
+For points $x$ on the unit sphere, let $d\sigma$ denote the uniform probability measure. Set $z_xz_x^\dagger=(I+x\cdot\boldsymbol\sigma)/2$, $u_x=z_x^{\otimes m}$, and $P_x=|u_x\rangle\langle u_x|$. In the Pauli matrix normalization, the local spin and its macroscopic averages are
+\paperequation{2}{{\bf s}(x)=\mathrm d\Gamma(P_x\otimes\boldsymbol\sigma),\qquad
+ {\bf M}_m(f)=\int f(x){\bf s}(x)\,d\sigma(x).}
+
+The physical total spin is $\mathbf S_{\rm tot}=(M/2)\mathbf M_m(1)$. This coherent-state convention fixes the relative orientation of physical space and spin space.
+
+\textbf{Theorem 1. Total spin and spatial correlations.} Fix $0<\theta<\pi$, choose $x\cdot z=\cos\theta$, and let $R$ have the Haar probability distribution on $SO(3)$. Then
+\paperequation{3}{\begin{aligned}
+ \lim_{m\to\infty}
+   \int_{SO(3)}\langle {\bf s}(Rx)\cdot{\bf s}(Rz)\rangle\,dR
+    &=\cos\theta ,\\
+ \lim_{m\to\infty} M^{-2}\langle{\bf S}_{\rm tot}^2\rangle&=0 .
+ \end{aligned}}
+
+For a state of definite total spin $S$, the second limit reads $S/M\to0$. In the highest-weight component with one electron removed, the number of down spins is $m/2-o(m)$. This does not establish that every finite-size ground state has the minimum possible total spin.
+
+\textbf{Theorem 2. All macroscopic spin moments and the orientation of the texture.} Every sequence satisfying (1) admits a subsequence and a probability measure $\pi$ supported on
+\paperequation{}{\mathcal R_d=\{A\in O(3):\det A=d\}}
+
+\noindent such that, along this subsequence, for every finite collection of continuous test functions and every choice of spin components,
+\paperequation{4}{\boxed{\displaystyle
+ \lim_{m\to\infty}
+  \left\langle\prod_{j=1}^k M_m^{a_j}(f_j)\right\rangle
+   =\int_{\mathcal R_d}
+        \prod_{j=1}^k\left[\int f_j(x)(Ax)_{a_j}\,d\sigma(x)\right]
+            d\pi(A).}}
+
+Every subsequential limit has this form. Conversely, every such probability mixture can be realized by states satisfying (1). In particular, if at each size we take the normalized projection onto the ground-state subspace, then $\pi$ is the uniform measure on the corresponding component, and convergence holds along the full sequence.
+
+Thus each sample of the limiting field has unit length and wraps the sphere once. With one electron removed, it is a global spin rotation of $-x$. With one electron added, it is a global spin rotation of $x$. For the matrix of observables
+\paperequation{}{B^{(m)}_{ab}=3 M_m^a(x_b)}
+
+\noindent equation (4) gives, in particular, $\langle\det B^{(m)}\rangle\to d$, where the factors in each cubic monomial may be taken in any fixed order or fully symmetrized. In a uniform mixture over all orientations within a component, the one-point spin expectation vanishes, yet (3) and this three-point statistic still reveal the texture and its orientation.
+
+\textbf{Theorem 3. Necessity of the energy precision.} If we relax (1) to $O(g/\sqrt m)$, there exist Slater determinants satisfying the relaxed bound for which the length of the total spin expectation is of order $M$. Knowing that $g\langle W_m\rangle$ tends to $\sqrt{\pi/32}\,g$ after the uniform term of Section 2 is subtracted is insufficient to deduce (3), even if the error is known to be of order $m^{-1/2}$.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Physical predictions and the problem of proof}{Physical predictions and the problem of proof}}
+
+\href{https://arxiv.org/pdf/cond-mat/9507054\#page=2}{Studies of small systems on the sphere}~\cite{ref2} proposed the macroscopic picture of a radial texture, and \href{https://arxiv.org/pdf/cond-mat/9806363\#page=3}{Yoshioka}~\cite{ref3} obtained the corresponding semiclassical spin correlations. Exact many-body states are known for the \href{https://arxiv.org/pdf/cond-mat/9510080\#page=3}{hard-core interaction}~\cite{ref4}, and \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{Hartree–Fock theory}~\cite{ref5} has long supplied trial textures on the sphere. The task here is to rule out other macroscopic spin fields for \textbf{all} Coulomb states with energies nearly equal to those of these trial states. We first determine the transition strength between two orbitals separated by several magnetic lengths and then extend the estimate along a great circle. An independent constraint comes from the integrality of orbital occupations. In any direction, the total occupation of the $i+1$ orbitals with the highest angular momentum projections has only integer eigenvalues. In the limit, the two inequalities must be saturated simultaneously.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. Constraints from the charge energy at different length scales}{2. Constraints from the charge energy at different length scales}}
+
+We henceforth measure energies in units of $g$. Set $T(B)=\mathrm d\Gamma(B\otimes I_{\rm spin})-\operatorname{tr}B$ and $D_x=T(P_x)$. The operator obtained by subtracting the uniform charge term and the exchange integral are
+\paperequation{}{W_m=H_m(N)/g-\tfrac12\big(\sqrt{2/m}\,N^2-C_m N\big),\qquad
+ C_m=\frac{M}{\sqrt{2m}}\mathrm B(m+1,\tfrac12).}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/03.md}{single-charge trial states}~\cite{ref6} and the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B8\%A6\%E7\%94\%B5\%E4\%B8\%8B\%E7\%95\%8C.md}{lower bound with an electrostatic correction} give
+\paperequation{}{\frac{C_m}4-O(m^{-3/4})\le\min\operatorname{spec} W_m
+           \le \frac{m}{M}\frac{C_m}4 .}
+
+Thus (1) is equivalent to $\langle W_m\rangle=C_m/4+o(m^{-1/2})$. We will need this precision for the low-degree spherical harmonics.
+
+Equip the one-particle orbital matrices with the Hilbert–Schmidt inner product. Choose an orthonormal basis $A_{l r}$ adapted to the decomposition under rotations, with $0\le l\le m$ and $2l+1$ matrices at each fixed $l$. Define
+\paperequation{5}{\begin{gathered}
+ L_l=l(l+1),\qquad X_l=L_l/m,\qquad
+ p_l=\frac{(2l+1)(m!)^2}{(m-l)!(m+l+1)!},\\
+ d_l=\frac1{2l+1}\sum_r
+     \langle T(A_{lr})^\dagger T(A_{lr})\rangle,\qquad
+ \nu_m=\sum_{l=0}^m M p_l d_l\,\delta_{X_l}.
+ \end{gathered}}
+
+Here the $d_l$ are nonnegative spectral weights, with $d_0=1/M$. The number $p_l$ is the squared norm of the projection of $P_x$ onto the irreducible subspace of degree $l$.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%BF\%91\%E5\%9F\%BA\%E6\%80\%81\%E7\%9A\%84\%E7\%94\%B5\%E8\%8D\%B7\%E8\%B0\%90\%E6\%B3\%A2.md}{analysis of charge harmonics in near-ground states} proves that
+\paperequation{6}{\begin{aligned}
+ \|\nu_m\|=M\int\langle D_x^2\rangle\,d\sigma(x)&\longrightarrow1,
+       &\nu_m&\ \Longrightarrow\ v e^{-v}dv,\\
+ \int_{v>0}\frac{d\nu_m(v)}v&\longrightarrow 1,
+       &\frac1m\sum_{1\le l\le\sqrt m}\frac{M^2d_l}{L_l}
+       &\longrightarrow0 .
+ \end{aligned}}
+
+With one electron removed, the first limit also implies
+\paperequation{7}{M\int\langle n_{x\uparrow}n_{x\downarrow}\rangle\,d\sigma(x)
+       =\tfrac12(\|\nu_m\|-1)\longrightarrow0 ,}
+
+\noindent where $n_{x\sigma}$ is the corresponding spin occupation number in the coherent orbital $u_x$. The mean probability that the orbital is empty, multiplied by $M$, tends to 1. Here we used $D_x^2=1-\rho_x+2n_{x\uparrow}n_{x\downarrow}$, where $\rho_x$ is the total occupation.
+
+To explain how the energy gives (6), write $\mathcal G(s)=\int(v+s)^{-1}d\nu_m(v)$ and $v_m(s)=\sum_l p_l X_l/(X_l+s)$. By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{cumulative charge identity (6)}~\cite{ref7}, $\mathcal G(s)-v_m(s)$ is a sum of nonnegative terms and also controls $\|\nu_m\|-1$ on any fixed compact interval in the positive half-line. The density-squared term in the Coulomb energy is a constant times an integral of $\mathcal G$ with positive weight. As the energy approaches the lower bound, the Stieltjes transform at every fixed positive $s$ approaches $v_m(s)$. This determines the first line of (6).
+
+To control $\mathcal G^\circ(s)=\mathcal G(s)-1/(Ms)$ down to $s=0$, first subtract the constant spherical harmonic. Set $\epsilon=1/(4m)$ and compare $\mathcal G^\circ$ with $v_m$ at $\epsilon+t$, integrating with weight $dt/\sqrt t$. For $t\ge m^{-1/2}$, using $\mathcal G^\circ(s)\ge v_m(s)-1/(Ms)$ costs at most $O(m^{-3/4})$ in the integral. On the remaining interval, monotonicity and the lower bound at the right endpoint give $\mathcal G^\circ\ge1-O(m^{-1/2}\log m)$, while $v_m\le1$. Since the error in (1) is $o(m^{-1/2})$ in these units, a positive excess of order one cannot persist on an interval where $t\asymp1/m$. The first positive spectral point $X_1=2/m$ then gives control down to zero, yielding the second line of (6). The accompanying derivation gives sharper quantitative estimates using the remainder in Jensen's inequality.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. From microscopic orbital transitions to an entire great circle}{3. From microscopic orbital transitions to an entire great circle}}
+
+Write $y=\sin^2(\theta/2)$ with $x\cdot z=\cos\theta$, and define
+\paperequation{8}{F_m(y)=\int_{SO(3)}
+      \big\langle T(E_{Rx,Rz})^\dagger T(E_{Rx,Rz})\big\rangle\,dR,
+ \qquad E_{xz}=|u_x\rangle\langle u_z|.}
+
+This quantity is independent of the phases of the coherent states. We rotate the initial and final points together without averaging over spin. For all $y$ it satisfies
+\paperequation{9}{0\le F_m(y)\le C(y+1/m).}
+
+The proof of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{charge–neutral comparison bound (12)}~\cite{ref1} uses only the commutators of $T$, bounds on the norms of rank-one operators, and $M\int\langle D_x^2\rangle d\sigma=O(1)$. It does not require the particle number to be exactly $M$, so (6) makes it applicable here.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1. Separation by a fixed number of magnetic lengths}{3.1. Separation by a fixed number of magnetic lengths}}
+
+Write $\mathsf P_l$ for the Legendre polynomial. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%9B\%B8\%E5\%B9\%B2\%E8\%BD\%A8\%E9\%81\%93\%E8\%B7\%83\%E8\%BF\%81\%E7\%9A\%84\%E4\%B8\%A4\%E7\%A7\%8D\%E5\%B0\%BA\%E5\%BA\%A6.md}{analysis of coherent orbital transitions at two scales} gives the exact formulas
+\paperequation{10}{\begin{aligned}
+ F_m(y)&=\sum_{l=0}^m p_l(y)d_l,\\
+ p_l(y)&=p_l(0)\,(1-y)^m\,\mathsf P_l\left(\frac{1+y}{1-y}\right),\\
+ \int_0^1p_l(y)\,dy&=\frac{2l+1}{M^2},\qquad
+ \frac{\int_0^1 y p_l(y)\,dy}{\int_0^1 p_l(y)\,dy}
+   =\frac1{m+2}+\frac{L_l}{(m+2)^2}.
+ \end{aligned}}
+
+On the right-hand side of the second line, the coefficient $p_l$ from (5) is $p_l(0)$, with $(1-y)^m$ as a multiplicative factor. At $y=1$ we take the continuous extension. For $y=s^2/m$ with fixed $s\ge0$, the same analysis deduces from (6) and (9) that
+\paperequation{11}{\lim_{m\to\infty}M F_m(s^2/m)
+   =e^{-s^2}\int_0^\infty v e^{-v} I_0(2s\sqrt v)\,dv=1+s^2}
+
+\noindent uniformly on compact intervals of $s$. Here $I_0(2s\sqrt v)=\sum_{n\ge0}(s^2v)^n/(n!)^2$. Because $p_l(y)/p_l(0)$ can grow at large $l$, weak convergence alone does not justify substituting (6). The coefficients of the Legendre polynomials expanded about $1$ are nonnegative. Comparing the tail with (9) at a slightly larger fixed value of $s$ therefore gives uniform integrability.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2. Separation by a fixed angle}{3.2. Separation by a fixed angle}}
+
+Now fix $0<\theta<\pi$. Divide a great-circle arc of length $\theta$ into $n\sim\theta\sqrt m/(2s)$ equal segments, where $s$ is a large constant. The $n+1$ coherent orbitals along the arc are nearly orthogonal. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%9B\%B8\%E5\%B9\%B2\%E8\%BD\%A8\%E9\%81\%93\%E7\%9A\%84\%E9\%94\%90\%E8\%B7\%AF\%E5\%BE\%84\%E7\%95\%8C.md}{sharp path bound for coherent orbitals} uses the inverse square root of their Gram matrix. Orthogonalization changes the root mean square of each nearest-neighbor transition amplitude by at most $C(1+s)e^{-cs^2}/\sqrt m$. Achieving this scale requires (9). An operator norm estimate alone would lose a factor of $\sqrt m$.
+
+In the subspace in which all these orthogonal orbitals are singly occupied, the squared modulus of the spin-independent transition operator from one orbital to another is twice the singlet projection for the two spins. On a spin chain with $n$ edges, the singlet projections satisfy
+\paperequation{}{p^-_{0n}\ \le\ n\sum_{i=0}^{n-1}p^-_{i,i+1}.}
+
+The constant is exactly 1. A weighted square inequality for two spin differences at three sites allows successive segments to be combined. The probability of leaving the subspace of single occupation at every site is at most $C(n+1)/m$. This error enters only once, when estimating the transition between the endpoints of the full arc. Thus (11) gives
+\paperequation{}{\limsup_{m\to\infty}\sqrt{F_m(\sin^2(\theta/2))}
+ \le\frac{\theta}{2s}\big(\sqrt{1+s^2}+C(1+s)e^{-cs^2}\big)+C e^{-cs^2}.}
+
+Taking first $m\to\infty$ and then $s\to\infty$ yields
+\paperequation{12}{\limsup_m F_m(\sin^2(\theta/2))\le \theta^2/4 .}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. From arc length to chord length by positive definiteness of the spin correlations}{4. From arc length to chord length by positive definiteness of the spin correlations}}
+
+Write
+\paperequation{}{C_m^{\rm s}(x\cdot z)=
+       \int\langle{\bf s}(Rx)\cdot{\bf s}(Rz)\rangle\,dR,\qquad
+ C_m^{\rm d}(x\cdot z)=
+       \int\langle D_{Rx}D_{Rz}\rangle\,dR .}
+
+The rotational average is invariant under interchange of the two points, so both kernels are real and symmetric. By (6) and Cauchy–Schwarz, $|C_m^{\rm d}|\le\|\nu_m\|/M$. We have the exact identity
+\paperequation{13}{\boxed{\quad
+ F_m(y)=\tfrac12-\tfrac12\big[C_m^{\rm s}(1-2y)+C_m^{\rm d}(1-2y)\big]
+                 +(1-y)^m .
+ \quad}}
+
+For the proof, write $R_{xz}=\sum_\alpha c^\dagger_{x\alpha}c_{z\alpha}$ and $a=\langle u_x,u_z\rangle$, so that $T(E_{xz})=R_{xz}-\bar a$. The anticommutation relations and $\sum_i\sigma^i_{ab}\sigma^i_{cd}=2\delta_{ad}\delta_{bc}-\delta_{ab}\delta_{cd}$ give
+\paperequation{}{T(E_{xz})^\dagger T(E_{xz})
+ =\rho_z-\tfrac12(\rho_z\rho_x+{\bf s}(z)\cdot{\bf s}(x))
+        +\bar a R_{xz}^\dagger-aR_{xz}+|a|^2 .}
+
+The two terms linear in the transition operators cancel upon interchanging the points, and $|a|^2=(1-y)^m$. Substituting $\rho_z=1+D_z$ and averaging over rotations gives (13).
+
+The kernel $C_m^{\rm s}$ is positive definite on the sphere. Its quadratic form on any test function is a sum of expectations of squared moduli of the three spin averages, averaged over rotations. The spherical harmonic expansion of a coherent projection stops at degree $m$, so the addition theorem gives
+\paperequation{}{C_m^{\rm s}(t)=\sum_{l=0}^m b_{m,l}\mathsf P_l(t),\qquad
+ b_{m,l}\ge0,\qquad \sum_l b_{m,l}=C_m^{\rm s}(1)\le3 .}
+
+The last bound also follows directly from $\mathbf s(x)^2=3(1-D_x^2)$. From any subsequence we can extract a further subsequence along which $b_{m,l}\to b_l$ for each fixed $l$. For $-1<t<1$, we have $\mathsf P_l(t)\to0$ by the integral representation $\mathsf P_l(t)=\pi^{-1}\int_0^\pi(t+i\sqrt{1-t^2}\cos v)^l\,dv$ and dominated convergence. Thus along this subsequence, at every interior point,
+\paperequation{14}{C_m^{\rm s}(t)\to C(t)=\sum_{l\ge0}b_l\mathsf P_l(t),\qquad
+ F_m(y)\to F(y)=\tfrac12[1-C(1-2y)] .}
+
+Since $\sum b_l\le3$, the limiting series converges uniformly on the closed interval. The continuous extension of $C$ at $t=1$ need not agree with the limit of the coincident-point observable on finite spheres.
+
+By (12) and nonnegativity, $F(y)\to0$ as $y\downarrow0$, so $\sum b_l=C(1)=1$. Using $\mathsf P'_l(1)=L_l/2$ and Fatou's lemma, we find
+\paperequation{}{\frac12\sum_l b_l L_l
+ \le\liminf_{t\uparrow1}\frac{1-C(t)}{1-t}
+ \le1 .}
+
+The last step follows from (12) with $t=\cos\theta$. On the other hand, for $-1\le t\le1$ we have
+\paperequation{}{0\le1-\mathsf P_l(t)\le(1-t)L_l/2 .}
+
+For example, integrate $\mathsf P_l'=\sum_{j=l-1,l-3,\ldots\ge0}(2j+1)\mathsf P_j$ from $t$ to 1 and use $|\mathsf P_j|\le1$. Substitution into (14) gives the chord-length bound, sharper than (12),
+\paperequation{15}{\boxed{\quad 0\le F(y)\le y,\qquad 0<y<1 .\quad}}
+
+Any factor lost in the path estimate of Section 3 would reappear here.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Integrality of the cumulative charge forces saturation of the upper bound}{5. Integrality of the cumulative charge forces saturation of the upper bound}}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%B4\%AF\%E8\%AE\%A1\%E7\%94\%B5\%E8\%8D\%B7\%E4\%B8\%8E\%E5\%AE\%8F\%E8\%A7\%82\%E8\%B7\%83\%E8\%BF\%81\%E4\%B8\%8B\%E7\%95\%8C.md}{lower bound on macroscopic transitions from cumulative charge} gives
+\paperequation{16}{\boxed{\qquad \frac12\int_0^1 y^{-3/2}F(y)\,dy\ge1 .\qquad}}
+
+We explain the normalization on which this bound depends. Let $Q_i(x)$ project onto the $i+1$ orbitals starting at the highest weight along $x$, with $0\le i<m$, and let $Z_i=T(Q_i)$. Its spectrum consists of integers, and its rotational average is $\int Z_i\,d\sigma=(i+1)d/M$. Consequently,
+\paperequation{}{\int\langle Z_i^2\rangle\,d\sigma
+     -\left(\frac{i+1}M\right)^2
+ \ge\frac{(i+1)(m-i)}{M^2}.}
+
+After removing the scalar component in the expansion of $Q_i$, the squared norms of the components of degree $l$ multiplied by $L_l/[(i+1)(m-i)]$ are precisely the squared moduli of the entries of an orthogonal matrix. Indeed, with $X=-\Delta_{S^2}/m$, the matrices $X^{1/2}Q_i/\sqrt{(i+1)(m-i)/m}$ form an orthonormal system by the three-term recurrence in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{Section 3 of the charge gap analysis}~\cite{ref7}. They have exactly $m$ coordinates along the axisymmetric matrix directions of angular momenta $l=1,\ldots,m$. Summing the variance bound above row by row gives
+\paperequation{17}{\frac1m\sum_{l=1}^m\frac{M^2 d_l}{L_l}\ge1.}
+
+By (6), the sum over $l\le\sqrt m$ tends to zero. Group the terms with $\sqrt m<l<\delta m$ into dyadic intervals. In each group $h\le l<2h$, the first moment in (10) shows that at least half the mass of $p_l(y)$ lies in $0\le y\le C h^2/m^2$. Integrating (9) over this interval bounds the contribution of the group to (17) by $C h/m$ and that of all such groups by $C\delta$. Thus the leading contribution to (17) must come from angular momenta $l$ of order $m$.
+
+For the remaining terms $l\ge\delta m$, apply Jensen's inequality to bound the average of $(y+\varepsilon)^{-3/2}$ from below under the normalized distribution associated with $p_l(y)$. By (10),
+\paperequation{}{\liminf_m\frac12\int_0^1\frac{F_m(y)}{(y+\varepsilon)^{3/2}}\,dy
+ \ge (1-C\delta)(1+\varepsilon/\delta^2)^{-3/2}.}
+
+Along the subsequence in (14), first pass to the limit at fixed $\varepsilon>0$, then let $\varepsilon,\delta$ tend to zero in that order to obtain (16). We cannot apply the unregularized singular weight directly to $F_m$ at finite size because $F_m(0)>0$.
+
+Together, (15), (16), and $\frac12\int_0^1 y^{-1/2}\,dy=1$ force the continuous function to satisfy $F(y)=y$. Hence $C(t)=t$. Every subsequence gives the same result, establishing the first part of (3). Integrating over the two points independently and using $\int x\cdot z\,d\sigma(x)d\sigma(z)=0$, we obtain the second part of (3) by bounded convergence. This proves Theorem 1.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Recovering the full spin field from the correlations and determining its chirality}{6. Recovering the full spin field from the correlations and determining its chirality}}
+
+An \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%87\%AA\%E6\%97\%8B\%E5\%9C\%BA\%E7\%9A\%84\%E8\%81\%94\%E5\%90\%88\%E7\%9F\%A9\%E4\%B8\%8E\%E6\%89\%8B\%E6\%80\%A7.md}{independent derivation} is available for this step. For a real vector field $f$, set $X_m(f)=\int f(x)\cdot\mathbf s(x)\,d\sigma$. The local spin of a single orbital acts by Pauli matrices on the singly occupied subspace and vanishes on the empty and doubly occupied subspaces. Hence
+\paperequation{}{\|X_m(f)\|\le\|f\|_1,\qquad
+ \|[X_m(f),X_m(h)]\|\le \frac{2N}{M^2}\|f\|_\infty\|h\|_\infty .}
+
+The second estimate uses the bound $\|f\|_\infty/M$ on the norm of the one-particle matrix. First take limits of all products associated with a countable dense family of smooth test fields, then apply the joint spectral theorem for commuting bounded self-adjoint operators. This gives the moments of a classical random field $w$ with $|w|\le1$ almost everywhere. The $L^1$ norm bound extends the class of tests to all continuous functions. By (3), the degree-one spherical harmonic projection $\Pi_1 w(x)=Ax$ satisfies
+\paperequation{}{\mathbb E\|\Pi_1 w\|_2^2
+ =3\iint(x\cdot z)^2\,d\sigma(x)d\sigma(z)=1 .}
+
+But $\|\Pi_1 w\|_2^2\le\|w\|_2^2\le1$. Thus almost every sample satisfies $w(x)=Ax$ and $|Ax|=1$, so $A\in O(3)$. So far we have used only two-point correlations, which cannot distinguish the two orientations.
+
+For $N=M-1$, take any proper rotation $U$ and write $n(x)=Ux$ and $q=\langle X_m(n)\rangle$. In a positively oriented local tangent frame $e_1,e_2$, the derivatives along the two directions satisfy
+\paperequation{}{(\partial_1+i\partial_2)P_x=\sqrt m\,|0\rangle\langle1| .}
+
+Here $0$ denotes the highest-weight coherent orbital and $1$ the next orbital, with phases chosen consistently with the tangent frame. Let $\alpha,\beta$ denote the spins parallel to $n(x)$ and antiparallel to $n(x)$, respectively. Using the Pauli matrices and $\Delta n=-2n$, integration by parts on the sphere gives
+\paperequation{}{q=\sqrt m\int\operatorname{Re}\langle c^\dagger_{0\beta}c_{1\alpha}\rangle
+                            \,d\sigma(x) .}
+
+If the highest-weight orbital already contains an electron of spin $\alpha$, this transition creates double occupation. The only other possibility is that the orbital was empty and contains an electron of spin $\beta$ after the transition. Write $\delta=M\int\langle n_{x\uparrow}n_{x\downarrow}\rangle\,d\sigma$. Applying Cauchy–Schwarz to the two contributions separately gives
+\paperequation{18}{q\le\sqrt{m/M}\left(\sqrt\delta+
+               \sqrt{(1+\delta)(m/M-q)/2}\right).}
+
+By (7), every limiting value satisfies $q_*\le1/2$.
+
+Suppose the support of the limiting distribution contains $U$. Set $K_m=(1+X_m(n))/2$, multiply the original density matrix on both sides by $K_m^p$, and normalize. For each fixed $p$, the limiting distribution is obtained by reweighting by $\left[(1+\operatorname{tr}(U^{\mathsf T}A)/3)/2\right]^{2p}$ and normalizing, with a strictly positive limiting denominator. Since $\|[K_m^p,n_{x\uparrow}n_{x\downarrow}]\|\le2p/M$, the double-occupation estimate (7) still holds for these conditioned states. To see this, commute the double-occupation projection past $K_m^p$, estimate the squared norm, and then multiply by $M$. The commutator costs only $O(p^2/M)$. Thus (18) still bounds $q_*$ by $1/2$ for each conditioned limit. But as $p\to\infty$, the weight attains its maximum only at $A=U$, so $q_*$ must tend to 1. This contradiction excludes every proper rotation.
+
+For Hermitian matrices, the full antiunitary particle–hole transformation takes $\mathrm d\Gamma(B)$ to $\operatorname{tr}(B)-\mathrm d\Gamma(B)$. It preserves $W_m$, interchanges the two signs of $d$, and reverses all three spin components. The classical moments are real, so the complex conjugation induced by the antiunitary transformation leaves them unchanged. Thus the orientation is reversed for one extra electron, giving $\det A=+1$. For the normalized ground-state projection, invariance under global spin rotations makes $\pi$ left invariant and hence uniform on the corresponding component.
+
+Conversely, the construction in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/03.md}{Eq. (4) for the trial states}~\cite{ref6} couples orbital angular momentum $m/2$ to spin $1/2$ and fills either the lower or the upper branch. For the two resulting Slater determinants, the spin expectation is $d(m/M)x$ with the corresponding sign, and the energies satisfy (1). In any Slater state, the variance of the one-body observable $X_m(f)=\mathrm d\Gamma(b)$ is at most $N\|b\|^2=O_f(M^{-1})$, since for occupation projection $\Pi$ the variance equals $\operatorname{Tr}\Pi b(I-\Pi)b$. Thus all moments of fixed order converge to the moments of the deterministic field. Applying global spin rotations and mixing the resulting states according to a prescribed probability distribution realizes any mixture on the corresponding component. This proves Theorem 2.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7. Failure at the electrostatic energy scale}{7. Failure at the electrostatic energy scale}}
+
+We give an explicit family. Again take $N=M-1=m$. In the orbital basis $|l\rangle$ quantized along the north polar axis, occupy the $m$ orthogonal states
+\paperequation{19}{\varphi_l=a_l |l,\downarrow\rangle-b_l |l+1,\uparrow\rangle,\qquad
+ a_l^2=t_l=\frac{\lambda(m-l)}{\lambda(m-l)+l+1},
+ \qquad b_l^2=1-t_l,\quad 0\le l<m,}
+
+\noindent where $a_l,b_l$ are positive and $\lambda>0$ is fixed and different from 1. Write $\Pi$ for the occupation projection and set $t_{-1}=1,t_m=0$. Then
+\paperequation{}{\frac{\langle S_{\rm tot}^z\rangle}{M}
+ \ \longrightarrow\
+ \frac12-\int_0^1\frac{\lambda(1-z)}{\lambda(1-z)+z}\,dz\ne0 .}
+
+\noindent because the integral equals $1/2$ at $\lambda=1$ and is strictly increasing in $\lambda$.
+
+We now verify the energy upper bound. The orbital occupation differences between the fully polarized filled band and $\Pi$ are $h_l=t_{l-1}-t_l$. They are nonnegative, sum to 1, and satisfy $h_l\le C_\lambda/m$ by (19). Thus the electron deficit density $\rho(x)=M\sum_{l=0}^{m} h_l|\langle l|u_x\rangle|^2$ is uniformly bounded. The electrostatic contribution relative to the uniform density in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/04.md}{Eq. (5) for dilute charges}~\cite{ref8} is at most $C_\lambda/\sqrt m$, since the reciprocal chord distance is integrable on the unit sphere.
+
+Let $J_i$ denote the orbital angular momentum components. Set $b_m=1,a_m=0$. The calculation for adjacent orbitals in Eq. (10) of the same paper gives
+\paperequation{}{\sum_i\|[J_i,\Pi]\|_{\rm HS}^2
+       =m+2E_- -2\sum_{l=0}^{m-1} t_l^2,\qquad
+ E_-=\|(I-\Pi)J_-\Pi\|_{\rm HS}^2 .}
+
+Project $J_-\varphi_l$ onto the direction orthogonal to $\varphi_{l+1}$ in the next pair. The absolute value of the amplitude is
+\paperequation{}{b_lb_{l+1}\left|
+ \sqrt{(m-l)(l+1)}\,\frac{a_l}{b_l}
+ -\sqrt{(m-l-1)(l+2)}\,\frac{a_{l+1}}{b_{l+1}}
+ \right|=\sqrt\lambda\, b_l b_{l+1}.}
+
+For the final pair, take $|m,\downarrow\rangle$ directly as the unoccupied direction. Thus $E_-=\lambda\sum_{l=0}^{m-1}b_l^2 b_{l+1}^2$.
+
+Let $D(z)=\lambda(1-z)+z$. Subtracting $\sum t_l^2$ from the preceding expression and using Riemann sums for smooth functions gives
+\paperequation{}{E_- -\sum_l t_l^2
+ =m\int_0^1\frac{\lambda z^2-\lambda^2(1-z)^2}{D(z)^2}\,dz
+   +O_\lambda(1)=O_\lambda(1),}
+
+\noindent because the integrand is $-\lambda\,d[z(1-z)/D(z)]/dz$. Hence the sum of the squared norms of the angular momentum commutators is $m+O_\lambda(1)$. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/04.md}{Eqs. (5)–(7) for dilute charges}~\cite{ref8}, the exchange contribution is at most $C_m/4+O_\lambda(m^{-1})$. Including the electrostatic energy gives $\langle W_m\rangle\le C_m/4+O_\lambda(m^{-1/2})$. The particle–hole transformation supplies the examples for the opposite charge. If a subsequence approached the ground-state energy at the precision in (1), Theorem 1 would force the total spin density to tend to zero, a contradiction. Thus the excess energy of these examples is $\Theta_\lambda(g/\sqrt m)$. This proves Theorem 3.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{8. Scope}{8. Scope}}
+
+The result concerns a single net charge in the lowest Landau level on the sphere, with no Zeeman splitting or finite-thickness corrections. It determines all moments of the macroscopic averages. It makes no claim that an exact ground state approaches any Slater determinant in vector norm. The two-point formula (3) averages over simultaneous spatial rotations, and (4) allows states without rotational symmetry. We have not established pointwise convergence for every fixed pair of points without averaging, and we do not identify coincident-point quantum spin fluctuations with the length of a classical vector. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/checks/hedgehog/README.md}{checks on small spheres} test the finite-size coefficients, particle–hole signs, and normalizations of the observables.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%B8\%A6\%E7\%94\%B5\%E8\%87\%AA\%E6\%97\%8B\%E7\%BA\%B9\%E7\%90\%86\%E9\%80\%89\%E9\%A2\%98.md}{Research question}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{Spherical model}~\cite{ref1}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{Charge gap}~\cite{ref7}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%B8\%A6\%E7\%94\%B5\%E8\%87\%AA\%E6\%97\%8B\%E7\%BA\%B9\%E7\%90\%86\%E6\%9F\%A5\%E6\%96\%B0.md}{Prior work}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/01.md}{\emph{A charge gap and a vanishing neutral gap in the spherical quantum Hall ferromagnet at filling one}}, Mathematical Physics, manuscript 007-01 (2026).
+
+\bibitem{ref2}
+X. C. Xie, Song He, \emph{Skyrmion Excitations in Quantum Hall Systems}, \href{https://arxiv.org/pdf/cond-mat/9507054\#page=2}{arXiv:cond-mat/9507054} (1995).
+
+\bibitem{ref3}
+Daijiro Yoshioka, \emph{Wave Function of the Largest Skyrmion on a Sphere}, \href{https://arxiv.org/pdf/cond-mat/9806363\#page=3}{arXiv:cond-mat/9806363} (1998).
+
+\bibitem{ref4}
+A. H. MacDonald, H. A. Fertig, Luis Brey, \emph{Skyrmions without Sigma Models in Quantum Hall Ferromagnets}, \href{https://arxiv.org/pdf/cond-mat/9510080\#page=3}{arXiv:cond-mat/9510080} (1995).
+
+\bibitem{ref5}
+H. A. Fertig, L. Brey, R. Cote, A. H. MacDonald, A. Karlhede, S. L. Sondhi, \emph{Hartree-Fock Theory of Skyrmions in Quantum Hall Ferromagnets}, \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{arXiv:cond-mat/9612210} (1996).
+
+\bibitem{ref6}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/03.md}{\emph{Finite-size energy of a pair of charged spin textures on the sphere}}, Mathematical Physics, manuscript 007-03 (2026).
+
+\bibitem{ref7}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/02.md}{\emph{The limiting Coulomb charge gap from integer orbital occupations}}, Mathematical Physics, manuscript 007-02 (2026).
+
+\bibitem{ref8}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/en/04.md}{\emph{Energy per unit charge along arbitrary dilute sequences}}, Mathematical Physics, manuscript 007-04 (2026).
+\end{thebibliography}
+\end{document}

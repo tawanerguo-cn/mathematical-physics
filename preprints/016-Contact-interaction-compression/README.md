@@ -1,33 +1,29 @@
-# 多体接触模型的体压缩能
+# Critical filling and bulk compression energy for contact interactions
 
-[数学物理](../../README.md) › [专题 016](../../CONTENTS.md#family-016) · 分数量子霍尔效应 · 1 篇主文
+[Mathematical Physics](../../README.md) · [Family 016](../../CONTENTS.md#family-016) · [中文](README.zh-CN.md)
 
-1. [从局部占据限制到多体压缩能下界](大环面与闭曲面上的多体压缩能.md)
+For the Laughlin and Read–Rezayi interactions, a filling fraction greater than $`k/(kM+2)`$ by a fixed positive amount implies a strictly positive lower bound on the energy per flux quantum. The setting includes large tori and closed surfaces that become locally flat on the magnetic length scale. The argument applies to bosons and fermions and allows uniformly positive, bounded one-particle weights.
 
----
+## Manuscripts
 
-[主定理与证明](大环面与闭曲面上的多体压缩能.md)　·　[选题](选题.md)　·　[与已有工作的关系](文献核对.md)
+- 016.01  **[Many-body compression energy on large tori and closed surfaces](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](大环面与闭曲面上的多体压缩能.pdf)
 
-对单组分的 Laughlin 和 Read–Rezayi 模型，取交换符号 $(-1)^M$，粒子对有 $M$ 阶零点，去掉这些零点后禁止 $k+1$ 人重合。对相应的局部正接触能，任给 $\epsilon>0$，在充分大的二维环面及磁长尺度局部趋平的闭曲面上，
-$$
- N\le\left(\frac{k}{kM+2}+\epsilon\right)L+C_\epsilon\langle H\rangle .
-$$
-允许所有粒子数、边界扭角和有固定正上下界的可测单粒子权重。费米、玻色两种统计都适用。零能态在任何半径趋于无穷的物理球内，平均粒子数与球内磁通之比也至多为 $k/(kM+2)+o(1)$。
+  We prove a strictly positive lower bound on the minimum energy per flux quantum for local contact models in the Laughlin and Read–Rezayi families when the filling stays a fixed amount above $`k/(kM+2)`$. The result holds on large tori and locally asymptotically flat closed surfaces, for bosons and fermions with bounded, uniformly positive weights. Orders of vanishing at particle coincidences constrain local orbital occupations. Averaging over disk centers yields global and local inequalities and bounds the mean filling of zero-energy states in balls of diverging radius.
 
-这给出 [Liang 与 Yao 第 40 页问题 1](https://arxiv.org/pdf/2612.12659#page=40)所问的大环面与多通道结果。要求超过临界值一个固定正数，由此得到每个磁通量子的能量为正。它不直接给出中性激发隙或稀疏过填时的斜率。[费米三体模型](../015-Three-body-compression/README.md)在更窄范围已有线性下界。
+## Supporting material
 
-- [主文第 2 至 4 节](大环面与闭曲面上的多体压缩能.md)给出次数限制、由受罚行生成低次单项式的证明，以及玻色高占据的矩估计。
-- [加权圆盘投影的平均](复核/加权圆盘投影的平均.md)在算符范数下控制权重改变时的误差，按窗口半径的倒数趋零。
-- [赝势通道与局部全纯行](复核/赝势通道与局部全纯行.md)核对周期化、傅里叶表示和固定体数投影之和。
-- [单一成团通道](复核/单一成团通道.md)证明除两体项外，仅惩罚成团顶次的一个适当方向也够用。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-## 引用
+[Supplementary derivations](复核/)
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026016,
-  title = {多体接触模型的临界填充与体压缩能},
+  title = {Critical filling and bulk compression energy for contact interactions},
   year = {2026},
   howpublished = {Mathematical Physics, 016},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/016-Contact-interaction-compression}

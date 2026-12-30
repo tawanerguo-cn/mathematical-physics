@@ -1,0 +1,222 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={零磁化 Motzkin 链的第一激发态与纠缠}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/\%E9\%9B\%B6\%E7\%A3\%81\%E5\%8C\%96\%E6\%BF\%80\%E5\%8F\%91\%E6\%80\%81\%E4\%B8\%8E\%E7\%BA\%A0\%E7\%BC\%A0.md}{零磁化 Motzkin 链的第一激发态与纠缠}}}{零磁化 Motzkin 链的第一激发态与纠缠}}
+\begin{abstract}
+对带单位端点罚的长链，颜色数 $s\ge2$ 时第一中性激发恰有 $s-1$ 重。由首尾自旋的颜色叠加求出半链熵的常数项，证明双色时激发态与基态的熵差趋于零。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{Logarić 等，图 2 和 §II.3}~\cite{ref1} 在每种颜色磁化分别为零的子空间研究了第一激发态。作者观察到高面积相的体积律纠缠，并指出当时缺少激发态熵的解析结论。下面给出该扇区能隙、激发向量和熵的渐近式。最后考察同一论文式 (20) 的局域厄米形变。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}结果}{1 结果}}
+
+沿用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/\%E5\%85\%A8\%E8\%B0\%B1\%E9\%9A\%99\%E4\%B8\%8E\%E5\%A5\%87\%E5\%81\%B6\%E7\%B3\%BB\%E6\%95\%B0.md}{全谱证明}~\cite{ref2}的 $N$ 格哈密顿量 $H_0$，取单位边界罚，$s\ge2,\ t>1$ 固定。$q=t^{-2}$，$\rho_l=q^{l^2/8+l/2+1/4}$，$K_l$ 由全谱证明式 (5) 给出。记标准归一化基态为 $\Omega_N$，令
+\paperequation{}{Q_a=\sum_i\bigl([u^a]_i-[d^a]_i\bigr),\qquad
+\mathcal H_{\rm neu}=\bigcap_a\ker Q_a .}
+
+$H_0$ 保持这个空间。记其第一正特征值为 $\delta_N$。以下熵用自然对数。
+
+\textbf{定理。} 当 $N$ 充分大时，$\delta_N$ 的重数恰为 $s-1$，且
+\paperequation{1}{\delta_N=(2K_{N-1}+o(1))\rho_{N-1}.}
+
+按总格点数 $N$，(1) 给出 $\delta_N/(8Ns\,t^{-N^2/3})\to\infty$，与 \href{https://arxiv.org/html/2610.32037v1\#S2.E19}{Logarić 等式 (19)}~\cite{ref1} 的转述不符。被引的 \href{https://arxiv.org/pdf/1611.03147\#page=13}{Levine 与 Movassagh 定理 1}~\cite{ref3} 用半链长 $n$，故 $N=2n$ 时上界为 $4Ns\,t^{-N^2/12}$，详见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{文献核对}。每个归一化的第一激发态可以用一个单位向量 $\alpha\in\mathbb C^s$、$\sum_a\alpha_a=0$ 表示，适当选取整体相位后有
+\paperequation{2}{\left\|\psi_{N,\alpha}-\sum_{a=1}^s\alpha_a
+ |u^a\rangle_1\,|\Omega_{N-2}\rangle_{2,\ldots,N-1}\,|d^a\rangle_N\right\|
+ \le C_{s,t}\,e^{-c_t N}.}
+
+记 $S$ 为取前半链的 von Neumann 熵，$\mathsf H$ 为 Shannon 熵。于是
+\paperequation{3}{S(\psi_{N,\alpha})=S(\Omega_N)-\log s+\mathsf H((|\alpha_a|^2)_a)+o(1)
+ =\lfloor N/2\rfloor\log s+O_{s,t}(1).}
+
+第 5 节给出常数项的收敛表达。特别地，\textbf{$s=2$ 时该扇区最低激发唯一，且半链熵与基态之差趋于零}。其首尾颜色系数为 $(1,-1)/\sqrt2$。全空间第一激发带一个未配对步，不属于这个扇区。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}先找出可能处于这个尺度的空间}{2 先找出可能处于这个尺度的空间}}
+
+用全谱证明 §2 的分解。删去平步和所有能化为平步的无标记对后，所剩字母的方向、标签和顺序固定。单标记有两种，异色 $|ab\rangle$ 的荷为 $\mathbf e_a-\mathbf e_b$，同色正交方向 $\sum_a\alpha_a|aa\rangle$ 的荷为零。标记峰出现时，后者的罚系数为 $\beta_*=1/(1+t^2)$。令 $D$ 为固定字母数。
+
+\begin{itemize}
+\item $D=0$ 块除唯一零模外，能量至少为 $\exp[-O_{s,t}(N)]$，由全谱证明式 (11) 得到。$D=1$ 块有一个非零色荷。
+\item $D\ge3$ 时，由全谱证明 §7 的分块法，每个块的能量至少为 $c_{s,t}\rho_{N-2}$。
+\item $D=2$ 且有两个未配对步时，中性要求方向依次为 $d,u$ 且同色。写成 $A d B u C$。若 $C$ 为空，末格罚为 1。$C$ 非空时，固定 $uC$，保留左段 $A d B$ 和首格罚，其长度至多 $N-2$，下界仍为 $c_{s,t}\rho_{N-2}$。跨组的非负投影可丢弃。
+\end{itemize}
+
+因此只剩一类。它有一个标记对，没有外弧，标记方向是同色正交补。对每个基方向矩阵完全相同，形状为
+\paperequation{4}{L\,\underline u\,A\,\underline d\,R,\qquad
+|L|=i,\quad |A|=k,\quad |R|=j,\qquad i+k+j=m=N-2 .}
+
+三段普通词都允许为空。在此块内，标记不能变成平步，只有 $k=0$ 时才受罚。下文所有长度均按格点计。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}两个端点各贡献一次}{3 两个端点各贡献一次}}
+
+设该块的单位向量有能量 $O(\rho_{N-1})$。固定 $L\underline u$ 并保留 $A\underline d R$ 内的所有投影及标记罚。$i>0$ 时这是长度至多 $N-2$ 的单未配对步问题。因此
+\paperequation{5}{\Pr(i>0)+\Pr(j>0)\le C_{s,t}\,\rho_{N-1}/\rho_{N-2}.}
+
+第二项用镜像证明。右侧指数小。
+
+以下分块时丢弃跨组投影的整个二次型，包括它的对角贡献。这样 $i=0$ 块等于长度 $N-1$、左罚 $\beta_*$ 的单步问题，$j=0$ 块是其镜像。两个块的公共边仅在 $i=j=0$ 的层内。各自把这一层内部的电导减半，两个二次型之和就不超过原二次型。减半后单步最低能量仍为 $(K_{N-1}+o(1))\rho_{N-1}$。这是因为全谱证明的 (11)、(12)、(14) 至多损失固定倍数，而给出最终下界的 (15) 只求和中央窗口内的边，完全避开被减半的层。上界直接由能量单调性得到。由 (5)，两块内的范数平方之和为 $2-o(1)$，从而得到 (1) 的下界。
+
+下面给出匹配上界。取全谱证明式 (17) 的单步试探函数 $\phi$，总长 $N-1$，先固定其中的 $K,J$。以星号表示反序并互换 $u,d$，令 $b=\lceil m/4\rceil$，取
+\paperequation{6}{g=\mathbf1_{\{k\ge b\}}\,
+     \phi(LA\,d\,R)\,\phi(R^*A^*\,d\,L^*).}
+
+第一个因子将标记起点删去，第二个因子将终点删去并作反射。在 $i=j=0$ 时两个因子都是 1。采用全谱证明式 (3) 的 $w_l$，把 (4) 上的形状权重归一化为
+\paperequation{7}{w=q^{(k/2+1)(i+j)+ij/2} w_i(L) w_k(A) w_j(R)
+   =q^i w_{\rm one}(LA\,d\,R),}
+
+其中 $w_{\rm one}$ 为全谱证明式 (7)。第一式来自内部比外侧高一格，第二式用 $A(LA)=A(L)+A(A)$。故范数平方至少为 $Z_m\to P_{[m]}$。标记峰罚在试探态上为零。
+
+截断边的 $k=m/4+O(1)$。若有一端函数值非零，则 $i,j\le m/2+O_K(1)$，$i+j=3m/4+O(1)$。由此 $ij\ge m^2/8-O_K(m)$，(7) 的显式指数至少为 $5m^2/32-O_K(m)$。形状权重之和按 (3) 一致有界，长度三元组与每词的边数均至多多项式。截断边总能量为 $o(\rho_{N-1})$。
+
+在保留区域内，第一因子变化要求 $j=m/2+O_K(1)$，第二因子变化要求 $i=m/2+O_K(1)$。由于 $k\ge b$，不可能同时发生。两个因子都在 $[0,1]$，故可分别按变化的因子估计能量。
+
+考虑第一因子。平步跨过标记的左端时，删除该端后词不变。其余边投到 $LA\,d\,R$ 中的真实两格边，且由 (7) 电导乘以 $q^i$。固定 $i$ 时，像边至多有一个原像，因为切分 $V=LA$ 的位置随即确定。$i=0$ 的贡献至多是单步试探能量。若 $i\ge1$，按全谱证明 §6 的计数删去移动平步。在峰转换边上，选 $00$ 端删去其中指定的一个平步。删去的位置如在左词，就只能距其末尾 $O(J+1)$。故所得左词仍以 $L$ 为首段。设其长度为 $a$，则 $a-i\ge b-1$，而在第 $i$ 格回到基线的左词总权重为
+\paperequation{}{q^{i(a-i)/2} Z_i Z_{a-i}\le C_{s,t}q^{i(b-1)/2}.}
+
+右词总权重有界，固定窗口和深度时剥离平步后的电导系数为 $O_{s,t,K,J}(\rho_{N-1})$，每个剩余形状对应有界个投影。再乘 (7) 的 $q^i$ 并对 $i\ge1$ 求和，额外贡献为 $O_{s,t,K,J}(\rho_{N-1} q^{(b+1)/2})$。第二因子完全对称。用全谱证明式 (18)，除以 $Z_m$，先令 $N\to\infty$，再令 $J,K\to\infty$，就得到 (1) 的上界。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}激发向量}{4 激发向量}}
+
+标记位置之间的图连通，见全谱证明 §2。在每个固定标记方向内，非对角元非正，最低态由 Perron–Frobenius 定理知单重。不同标记方向有完全相同的形状矩阵，故中性最低激发恰为 $s-1$ 重。
+
+由 (5)，投影到 $i=j=0$ 以外的范数为 $O_{s,t}((\rho_{N-1}/\rho_{N-2})^{1/2})$。在 $i=j=0$ 内只保留 $A$ 的内部项。全谱证明 (11) 后的估计给出该段无标记、配平形状空间中基态正交补的能量至少为 $\exp[-O_{s,t}(N)]$。所以投到该正交补的范数平方至多为 $\exp[O_{s,t}(N)]\delta_N$。其余方向只能是 $A$ 的加权 Motzkin 基态。映回原始颜色基，标记的颜色因子为 $\sum_a\alpha_a|aa\rangle$，由此得到 (2)。
+
+最后记录形变所需的一个加强结论。令 $\mathcal E_{\rm swap}$ 为原哈密顿量中全部平步与非平步交换项的期望。在真实最低中性态上，
+\paperequation{8}{\mathcal E_{\rm swap}=(1-o(1))\delta_N.}
+
+在 §3 的下界里，单步问题的所有领先贡献均来自全谱证明式 (15) 求和的短路径。这些路径只使用平步交换，延长部分和整理步骤仅用于控制端值。两个限制块各自的短路径都在中央窗口，边不重叠。故两组交换能量之和已经有 $(2K_{N-1}-o(1))\rho_{N-1}$ 的下界。总能量和其余项非负给出 (8)。论证对标记方向的线性组合仍成立，因为整组交换项保持标记标签。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}半链熵及其常数项}{5 半链熵及其常数项}}
+
+对中间切口，左段长 $a=\lfloor N/2\rfloor$，右段长 $a+\eta$，$\eta=N\bmod 2$。给定切口高度 $h$ 和穿过切口的有序颜色串，允许的左右半路分别叠加。两半在这个条件下相互独立，因为面积可加。不同高度或不同颜色串的叠加在左右两侧都正交，固定高度的 $s^h$ 个权重相同。令 $D=a-h$，基态下的分布为 $p_N$。这个 Schmidt 分解给出
+\paperequation{9}{S(\Omega_N)=a\log s+\mathsf H(p_N)-\mathbb E_{p_N}D\log s .}
+
+可从全谱证明 (4) 中读出 $D$ 的极限分布。令 $F(x)=1+s^{-1/2}x+x^2$，定义
+\paperequation{}{u_r=[z^r]\prod_{h=0}^\infty F(q^{h+1/2}z),\qquad
+ v_r=[z^r]\prod_{h=1}^\infty F(q^hz).}
+
+下标为负时系数记为零。则极限分布为
+\paperequation{10}{p^{(0)}_r=\frac{u_r^2}{P_0},\qquad
+ p^{(1)}_r=\frac{q^{1/4}v_r(v_{r-1}+s^{-1/2}v_r+v_{r+1})}{P_1}.}
+
+左半段相对全上升少的步值就是 $D$。若 $N$ 为偶数，右半段相对全下降的偏差也为 $D$。若为奇数，中央步在右半段，其步值为 $1,0,-1$ 时，余下右半段的偏差依次为 $D-1,D,D+1$，中央平步另乘 $s^{-1/2}$。任意固定中心窗口的配置，在加长两端后都满足非负限制，故 (10) 给出逐点极限。
+
+这些幂级数在任意固定正实数处收敛。用 $z=2$ 放大左半偏差，在分母用单山给出正下界，得 $\sup_N\mathbb E[2^D]<\infty$。于是均值与熵均收敛，后者可用 $-x\log x\le C\sqrt{x}$ 作一致尾估计。因此
+\paperequation{11}{S(\Omega_N)=a\log s+\mathsf H(p^{(\eta)})
+                  -\mathbb E_{p^{(\eta)}}D\log s+o(1).}
+
+(2) 中的近似态有直积结构，熵为 $S(\Omega_{N-2})+\mathsf H((|\alpha_a|^2)_a)$。约化密度矩阵的迹距离至多为 (2) 的范数误差。由\href{https://arxiv.org/abs/quant-ph/0610146}{有限维熵连续性界}~\cite{ref4}，熵误差至多为该距离乘 $a\log(2s+1)$ 再加二元熵，趋于零。$N$ 与 $N-2$ 奇偶相同，(11) 的常数相消，得到 (3)。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6\quad{}局域厄米形变下的能量方差}{6 局域厄米形变下的能量方差}}
+
+按 \href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{Logarić 等式 (20)}~\cite{ref1}，记第 $i$ 条键上的完整体项为 $D_i$，取同一个两格厄米矩阵 $h$，令
+\paperequation{}{H_{\rm S}=H_{\partial}+\sum_i D_i h D_i .}
+
+$s>1$ 时 $D_i$ 一般不是投影，因为不同颜色的峰项共享 $00$。由全谱证明 §2，$0\le D_i\le M I$，$M=(1+st^2)/(1+t^2)$。记 $B=\|h\|$，以下所有期望均在 $\psi=\psi_{N,\alpha}$ 上。写
+\paperequation{}{\Phi_c=(|u^c0\rangle-t|0u^c\rangle)/\sqrt{1+t^2},\qquad
+ \Psi_c=(|0d^c\rangle-t|d^c0\rangle)/\sqrt{1+t^2}.}
+
+定义 $b(h)$ 为下列 $2s$ 个非负数中的最小值，对每个颜色 $c$ 各取两个数，
+\paperequation{}{\sum_{a\ne b,\ a\ne c}|\langle u^a d^b|h|\Phi_c\rangle|^2,\qquad
+ \sum_{a\ne b,\ b\ne c}|\langle u^a d^b|h|\Psi_c\rangle|^2 .}
+
+若 $b(h)>0$，则
+\paperequation{12}{(b(h)-o(1))\,\delta_N
+ \ \le\ \operatorname{Var}_\psi(H_{\rm S})\
+ \le B^2 M^2(\delta_N^2+4 M\delta_N).}
+
+对角元为零的实对称或复厄米矩阵空间里，例外集合 $b(h)=0$ 是有限个真线性子空间的并，Lebesgue 测度为零。每一列至少有一个允许行，且相关矩阵元可以独立于对角线取为非零。这也解释了为何要给出条件，例如 $h=0$ 时没有正的方差下界。
+
+\textbf{上界。} 将两个端罚也视为单独的正项，仍用 $D_i$ 作统一记号。它们在 $\psi$ 上为零。对体项写 $R_i=D_i h D_i$，对端罚写 $R_i=D_i$。有 $|\langle H_{\rm S}\rangle|\le BM\delta_N$，且
+$\sum_i\|R_i\psi\|^2\le B^2 M^3\delta_N$。
+每项至多有两个不同的相交邻项。故平方展开中自身与相交项的总贡献至多为 $3B^2 M^3\delta_N$。对不相交的体项，由 $-BM D_i\le R_i\le BM D_i$ 和分离的张量支撑，
+\paperequation{}{|\langle R_iR_j\rangle|\le B^2 M^2\langle D_iD_j\rangle .}
+
+含端罚的不相交期望为零。展开 $\|H_0\psi\|^2=\delta_N^2$，相交的不同有序对贡献至少为 $-2\sum_i\|D_i\psi\|^2$。扣除自身项后，不相交的 $D_iD_j$ 之和至多为 $\delta_N^2+\sum_i\|D_i\psi\|^2\le\delta_N^2+M\delta_N$。合并给出 (12) 右侧。
+
+\textbf{下界。} 投影到总磁化 $\sum_a Q_a=\pm1$，且完整色荷向量不等于任何 $\pm\mathbf e_c$ 的空间。该投影消去 $\psi$，所以投后 $H_{\rm S}\psi$ 的范数平方是方差下界。外侧的两个 $D_i$ 分别限制输入、输出的两格类型。$\psi$ 的物理词全部正确配色。局部输入只可能是 $\Phi_c,\Psi_c$ 或荷为零的同色峰与双平步组合。若输入荷为零，输出交换峰的总色荷必为 $\pm\mathbf e_c$，因此被排除。若两端都是交换类型，总磁化变化只可能为 $0,\pm2$。
+
+剩下的正是交换输入到异色相邻峰的输出。$\Phi_c\to u^a d^b$ 的总色荷为 $\mathbf e_a-\mathbf e_b-\mathbf e_c$，当 $a\ne c$ 时被保留。$\Psi_c$ 情形为 $\mathbf e_a-\mathbf e_b+\mathbf e_c$，当 $b\ne c$ 时被保留。$D_i$ 在这些输入、输出方向上均为恒等。每个输出词恰有一处相邻异色峰，因为插入的 $ud$ 不能在相邻键上再构成峰，其余相邻字母保持原样。由这一处读出 $i,a,b$，再由色荷读出输入类型和 $c$，故这些贡献两两正交。于是投影所得范数平方至少为 $b(h)\mathcal E_{\rm swap}$。代入 (8) 即得 (12) 左侧。
+
+作为不需要随机性的例子，取颜色下标循环，并令
+\paperequation{}{h_*=\sum_c |u^{c+1}d^c\rangle(\langle0d^c|+\langle u^c0|)+\text{厄米共轭}.}
+
+这里 $b(h)>0$ 只是充分条件。$h_*$ 的 $\Psi_c$ 输出中第二个颜色恰为 $c$，故 $b(h_*)=0$。共轭项在输入上为零，其余输出以错色峰位置、颜色及总磁化符号区分。即使不做前述色荷投影，它们也两两正交，故
+$\operatorname{Var}_\psi H_{\rm S}(h_*)=\mathcal E_{\rm swap}/(1+t^2)$。
+
+取 $\hbar=1$，由 $1-\cos x\le x^2/2$ 对谱分布的两份独立样本作差可得
+$1-|\langle\psi,e^{-i\tau H_{\rm S}}\psi\rangle|^2\le \tau^2\operatorname{Var}_\psi H_{\rm S}$。所以保真度损失达到固定正数前，至少需要与 $\delta_N^{-1/2}$ 同阶的时间下界。方差给出初期曲率和这个下界，不能据此断言实际弛豫时间有匹配上界，或长时间保真度服从指数衰减。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Leonard Logarić, Shane Dooley, Tsuyoshi Okubo, Nobuyuki Yoshioka, \emph{Asymptotic scars arising from the remnants of quantum phase transitions}, \href{https://arxiv.org/html/2610.32037v1\#S2.SS3}{arXiv:2610.32037v1} (2026).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/002-Motzkin-chain/\%E5\%85\%A8\%E8\%B0\%B1\%E9\%9A\%99\%E4\%B8\%8E\%E5\%A5\%87\%E5\%81\%B6\%E7\%B3\%BB\%E6\%95\%B0.md}{\emph{奇偶链长下的全谱隙与四周期系数}}, 数学物理手稿集，主文 002-01 (2026).
+
+\bibitem{ref3}
+Lionel Levine, Ramis Movassagh, \emph{The gap of the area-weighted Motzkin spin chain is exponentially small}, \href{https://arxiv.org/pdf/1611.03147\#page=13}{arXiv:1611.03147} (2016).
+
+\bibitem{ref4}
+Koenraad M. R. Audenaert, \emph{A Sharp Fannes-type Inequality for the von Neumann Entropy}, \href{https://arxiv.org/abs/quant-ph/0610146}{arXiv:quant-ph/0610146} (2006).
+\end{thebibliography}
+\end{document}

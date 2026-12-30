@@ -1,0 +1,132 @@
+% !TeX program = xelatex
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.13}
+\usepackage{needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={数学物理手稿集}}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=5000 \widowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+\begin{document}
+\pagestyle{plain}
+\title{数学物理手稿集}
+\begin{abstract}
+本文概述数学物理手稿集的 22 个专题，共 68 份主文。前 21 个专题研究量子多体系统的能谱、纠缠和响应函数。最后一个专题讨论无质量量子色动力学中的能量关联。各条目列出主要结论及其适用范围，区分谱估计、态数计算和微扰恒等式。点击条目标题可查阅正文、补充证明和计算核验材料。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{10\baselineskip}
+\section{自旋链与纠缠}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-001}{001.~形变 Fredkin 链的能隙与最低激发}}
+在长 $2n$、带端点罚的 Fredkin 链上，固定形变参数 $t>1$。单色链的基态纠缠熵有界，多色链的半链熵随链长线性增长，两者的能隙却有相同的渐近式。最低激发含两个同向的未配对步，移动配对自旋越过它们时损失的路径面积决定了能隙的衰减速度。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-002}{002.~形变 Motzkin 链的能隙与零磁化激发}}
+固定形变参数 $t>1$，让 Motzkin 路径的基态振幅正比于 $t^A$，其中 $A$ 是路径面积。全链最低激发含一个未配对步，能隙的首项系数随链长以四为周期变化。若要求每种颜色的磁化分别为零，多色链的最低激发由首尾自旋的颜色叠加决定，其半链纠缠熵服从体积律。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-003}{003.~临界 Fredkin 与 Motzkin 链的低能态}}
+临界点附近的局部移动很少改变长弧的分布。用弧长构造试探态，再对多个长度尺度取平均，得到两种开链的能隙上界 $C/(N^3\log N)$。该界在 $\lvert\log t\rvert=O(N^{-3/2})$ 的范围内一致成立，也适用于硬边界，精确的动力学指数仍待确定。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-004}{004.~直接产生最大纠缠对的开链}}
+用一个最近邻投影把两格空态与最大纠缠对耦合，保留交换、端点和异色峰罚。多色链有指数多个零能态，整个零空间上方的能隙仍有逆多项式下界。将全空态投影到零空间，所得基态的半链熵按链长的平方根增长，而从零空间均匀抽取的纯态通常服从体积律。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-005}{005.~全谱相同、基态纠缠不同的自旋链}}
+构造两条最近邻自旋链，只改变局域投影中允许的一个颜色方向。对每个有限链长，两条链在逐色总荷的每个扇区内都有相同的能级与重数。固定形变参数 $t>1$ 时，一条链的唯一基态在任意切口的纠缠熵都有界，另一条链的唯一基态却有随链长线性增长的半链熵。
+
+\Needspace{10\baselineskip}
+\section{平带、磁性与超导}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-006}{006.~二维平带超导体的多体能隙与磁通响应}}
+在两个二维吸引 Hubbard 模型中，只保留下带投影后的自旋密度差平方项。对充分大的有限环面，两种自旋的电子数相等且下带非空、未满时，零磁通多体能隙精确等于一对电子的能隙。固定填充率后，基态能量与电子扭角到最近的 $\pi$ 整数倍的距离平方同阶。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-007}{007.~量子霍尔铁磁体的能隙与带电自旋纹理}}
+在填充一的球面最低朗道能级中，取零厚度电子层和库仑排斥，记磁长处的库仑能为 $g$，磁通量子数为 $m$。零塞曼劈裂时，电荷隙趋于 $g\sqrt{\pi/8}$，中性隙按 $1/m$ 消失。固定充分小的正劈裂时，两个同号电荷可以束缚，弱劈裂极限下的最优纹理具有环形电荷分布。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-008}{008.~近乎平带 Hubbard 铁磁体的稳定性与自旋波}}
+在装饰方格的排斥 Hubbard 模型中，每个原胞平均放一个电子，保留全部能带。充分弱且与自旋无关的短程扰动即使引入无序和能带混合，也保留饱和铁磁基态与正电荷隙。对充分大的有限系统，固定粒子数的最低激发能精确等于同一无序样本的单次自旋翻转能隙。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-009}{009.~二聚化 Lieb 格子的超导响应与低能谱}}
+二聚化 Lieb 格子的平带没有单粒子色散，弱吸引怎样使电子对承载电流？在保留全部三条能带的 Hubbard 模型中，固定充分弱的吸引作用和平带内部填充，零温超流刚度正定，静态横向响应为正。单电子激发有隙，最低中性激发能却与系统边长的平方成反比。
+
+\clearpage
+\section{闭曲面上的谱隙、零模与准空穴输运}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-010}{010.~闭曲面上费米三体模型的能隙}}
+费米 Moore–Read 模型中，与全部零模正交的态能否有任意低的能量？在均匀场下，借助 Seidel 与 Tang 的平面证书，证明充分大的局部趋平闭曲面上正谱底至少为 $0.021973974496$。下界对所有粒子数和边界扭角同时成立。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-011}{011.~环面上的三体零模与准空穴输运}}
+在任意平坦环面上，对任意边界扭角，从费米 Moore–Read 三体接触条件构造全部零模。半填充且至少有三个电子时，偶数电子有六个零模，奇数电子有两个。增加磁通后，按钉扎的准空穴数目计算简并度，并由零模丛的陈特征求出移动准空穴时的平均泵电荷。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-012}{012.~高亏格曲面上的三体零模与拓扑简并}}
+在亏格 $g\ge2$ 的光滑闭曲面上，费米 Moore–Read 基态数如何随亏格与电子数的奇偶性变化？余磁通为 $s\ge0$、电子数 $N\ge2g+\max(g,s)$ 时，求出固定全部 $2s$ 枚准空穴的简并度，以及各个把手上的平均霍尔电导。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-013}{013.~移动一枚准空穴的局部贝里群}}
+在有限平坦环面的费米 Moore–Read 模型中，取 $N\ge3$ 个电子、$2N+1$ 个磁通量子，固定边界扭角和两枚准空穴中的一枚。另一枚只在避开它的任意小圆盘内运动，闭路贝里输运就能实现八维零空间中的全部酉变换。圆盘缩小时，最坏情形所需的路径长度按幂律增长。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-014}{014.~Read–Rezayi 多体零模与曲面响应}}
+在环面和高亏格曲面上，考察 Read–Rezayi 模型的多体接触条件何时给出融合规则预言的全部基态。在指定磁通和粒子数范围内，证明含互异准空穴标记的简并公式。让曲面形状、边界扭角和标记位置共同变化，还可由零模丛的陈特征求出平均输运。
+
+\clearpage
+\section{压缩能与低能谱}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-015}{015.~费米三体模型过填后的能量代价}}
+费米 Moore–Read 模型超过最后一个零能粒子数后，最低能量怎样随超额电子数增长？在均匀场、充分大的局部趋平闭曲面上，从多加一个电子到满占据，最低总能量都有线性上下界。由此得到一段化学势区间，其间基态粒子数保持不变。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-016}{016.~多体接触模型的临界填充与体压缩能}}
+在均匀场下，对大环面及磁长尺度上局部趋平的闭曲面，考察 Laughlin 与 Read–Rezayi 模型的过填代价。填充率超过 $k/(kM+2)$ 一个固定正数时，每个磁通量子的最低能量都有严格正下界。结论适用于费米子、玻色子及有一致正上下界的单粒子权重。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-017}{017.~Haffnian 模型的原点低能谱与长波激发}}
+在填充率为 $1/R$、最短周期有统一正下界的平坦环面上，Haffnian 的 $2(t+1)$ 体变形在基态所在的动量扇区中有一列趋零的正能级。按重数排列，每个固定序号的正能级至多为 $O(N^{-t})$。在小非零动量处，亲本和变形模型的最低能量均有二次上界。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-018}{018.~Haffnian 模型的低能态数与低温热力学}}
+在填充率为 $1/R$、最短周期有统一正下界的平坦环面上，考察 Haffnian 亲本及其多体变形。扣除全部零模后，只要每粒子的能量上限固定为正，窗口内的态数就随粒子数指数增长。由此可得低温自由能的上界和熵的下界。
+
+\clearpage
+\section{纠缠与低温热力学}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-019}{019.~分数量子霍尔基态的实空间纠缠面积律}}
+对 Laughlin、Moore–Read、一般 Read–Rezayi 和 Haffnian 模型的致密零能态，球冠和环面圆盘的实空间纠缠熵都与边界长度同阶。结论还适用于按比例放大的一类分片光滑区域，允许角点、孔洞和环面上不可收缩的边界。证明无需假设谱隙。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-020}{020.~有限排斥强度下的分数量子霍尔残余熵}}
+在局部趋于平面的闭曲面上，考察能量密度趋零的混态。致密填充时，Read–Rezayi 系列和 Haffnian 模型的每磁通熵均趋于零，包括无隙情形。对低于致密填充的 Laughlin 模型，计入次广延能窗内的全部正能态后，零温熵密度仍由精确零模数决定。
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-021}{021.~费米 Laughlin 与 Moore–Read 模型的低温激活}}
+对球面上的费米 Laughlin $V_1$ 模型及球面和大环面上的费米 Moore–Read 模型，在存在零模且填充率有正下界的固定粒子数扇区，估计正能态数与零模数之比。每磁通内能及扣除零模贡献后的每磁通熵在低温下都有指数型上下界，尚未确定唯一的激活能。
+
+\Needspace{10\baselineskip}
+\section{微扰量子色动力学}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.zh-CN.md\#family-022}{022.~电子正电子湮没的能量关联}}
+在无质量矢量流 QCD 中，研究能量关联随夹角 $\chi$ 的变化。令 $z=(1-\cos\chi)/2$。NNLO 的小角展开已算到 $z^1$，包含七种颜色结构。更高阶的逐幂对数上界在领先颜色下已推广到任意阶，完整颜色下仍有未决情形。
+
+例如，记 $a=\alpha_s(Q)/(2\pi)$，$L=\ln z$。取五味标准电荷、$\mu=Q$ 和 Born 截面归一化。按 $dz$ 计的开角谱中，$a^3$ 项的第二个幂修正为
+\[
+ z\left(486.8171069151-98.1049768801\,L+4.2607507440\,L^2\right).
+\]
+利用已归档的实辐射分支和虚修正表可以复核组成上式的 21 个解析系数。该检查没有重做原始积分。
+
+\section*{收录范围}
+这些手稿在 AI 辅助下完成，未经统一的同行评审或形式化验证。各稿分别给出了适用条件、外部依据和复核方法。配对态的零温熵仍有未证步骤，作为草稿单列，未计入 68 份主文。
+\end{document}

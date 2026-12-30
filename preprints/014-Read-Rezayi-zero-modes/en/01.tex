@@ -1,0 +1,339 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Derivation of the full Read–Rezayi degeneracy from the contact Hamiltonian}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/en/01.md}{Derivation of the full Read–Rezayi degeneracy from the contact Hamiltonian}}}{Derivation of the full Read–Rezayi degeneracy from the contact Hamiltonian}}
+\begin{abstract}
+We derive the fusion-rule degeneracy of the full kernel of the Read–Rezayi contact Hamiltonian on compact Riemann surfaces of positive genus with prescribed quasihole labels. By comparing the zero-mode spaces at particle numbers $N-kg$, $N$, and $N+kg$, we prove that multiplication by center-of-mass wave functions generates all zero modes on a finite cover. We give explicit sufficient particle-number bounds for the degeneracy formula at critical flux and for the absence of zero modes below it. On the unmarked torus, the critical-flux formula holds at every admissible system size.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+Consider the fermionic four-body model at filling $3/5$, with the particle number a multiple of three and the flux adjusted for curvature. On a torus there are ten ground states. On a surface of genus two, the number rises to 125 for sufficiently many particles. Pinning quasiholes at prescribed positions gives further degeneracies that depend on the number of positions and their labels. Long-standing fusion rules predict these numbers. We ask when the full kernel of the microscopic Hamiltonian at finite particle number has precisely the predicted dimension.
+
+The main difficulty comes from the zeros required for every pair of electrons. On a surface of higher genus, removing these zeros leaves a factor that depends on the sum of all particle coordinates. On a finite cover of the space of such sums, we multiply sections stripped of their center-of-mass dependence by center-of-mass wave functions. \textbf{To prove that the resulting states span the full space, we compare systems whose particle numbers differ by $kg$.} The comparison uses additional vanishing conditions that no nonzero state can satisfy simultaneously. It requires no prior assumption that conformal blocks exhaust the ground states.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Hamiltonian and microscopic conditions}{1. Hamiltonian and microscopic conditions}}
+
+Let $X$ be a connected smooth compact Riemann surface of genus $g\ge1$. The single-particle lowest Landau level is the space of sections of a holomorphic line bundle $\mathcal L$ of degree $L$. Fix integers $k\ge2$ and $M\ge0$. The $N$ particles have no internal degrees of freedom and transform under permutations by $\operatorname{sgn}^M$. The parity of $M$ determines the statistics, with fermions for odd values and bosons for even values.
+
+Write the Hamiltonian as
+\paperequation{1}{H=\sum_{\lvert I\rvert=2}H_{2,I}
+     +\sum_{\lvert I\rvert=k+1}H_{k+1,I}
+     +\sum_{\alpha=1}^r\sum_{\lvert I\rvert=k-m_\alpha+1}H_{\alpha,I}.}
+
+Here $I$ is an unordered subset of particles. The marked points $p_1,\ldots,p_r$ are distinct, with $1\le m_\alpha\le k$. We allow the set of marked points to be empty. We define the positive operators term by term.
+
+\begin{enumerate}[start=1]
+\item $H_{2,I}$ penalizes every coefficient of order less than $M$ in the relative coordinate of the pair. A zero mode thus vanishes to order at least $M$ along every pairwise diagonal.
+\item For $h=k+1$, expand the wave function about a common position of the particles in the group. Subject to the pairwise conditions above, $H_{k+1,I}$ requires the constant term after division by $\prod_{i<j\in I}(z_i-z_j)^M$ within the group to vanish at every common position.
+\item For $h=k-m_\alpha+1$, the operator $H_{\alpha,I}$ imposes the same condition only at $p_\alpha$. An elementary quasihole with $m_\alpha=1$ requires a test on $k$ particles. For $m_\alpha=k$, it suffices to evaluate the wave function with a single particle at the marked point.
+\end{enumerate}
+
+Concretely, for the last two terms one can take the squared norm of the collection of all normal Taylor coefficients through total order $M\binom h2$. At a fixed point, use all local Taylor coefficients through the same order. For states already satisfying condition 1 within the group, all lower orders vanish, and the highest order considered is precisely the product of differences above times the remaining constant term. This gives a choice of positive operators implementing the kernel conditions on the \textbf{full} Hilbert space. We take the norm in the remaining particle coordinates using the original inner product and integrate the variable common position over the surface. Any positive definite norms on the coefficients and strictly positive weights for the terms give the same kernel. Terms of the same type related by permutations may be assigned equal weights and norms. We study only the kernel.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. Results and ranges of particle numbers}{2. Results and ranges of particle numbers}}
+
+Set
+\paperequation{}{\begin{gathered}
+ A=\sum_{\alpha=1}^r m_\alpha,\qquad
+ W=kr-A,\qquad d=\frac{2N+A}{k},\\
+ L_* = M(N+g-1)+2g-2+d,\qquad
+ S_{ij}=\sqrt{\frac{2}{k+2}}\,
+     \sin\frac{\pi(i+1)(j+1)}{k+2},\quad 0\le i,j\le k .
+ \end{gathered}}
+
+\textbf{Theorem 1.} Suppose that $d$ is an integer and $L=L_*$. If
+\paperequation{2}{\boxed{\quad
+ d\ge4g+\max(0,2r-1),\qquad
+ N-\frac W2>(3g-1)k-g ,
+ \quad}}
+
+\noindent then for every curve, magnetic line bundle, and set of distinct marked points as above,
+\paperequation{3}{\boxed{\displaystyle
+ \dim\ker H
+ =\left(\frac{kM+2}{2}\right)^g
+       \sum_{j=0}^k(-1)^{dj} S_{0j}^{\,2-2g}
+              \prod_{\alpha=1}^r\frac{S_{m_\alpha j}}{S_{0j}}
+ >0 .}}
+
+Both bounds are sufficient. The particle number enters (3) only through the parity of $d$. For $M=0$, the single condition $d\ge 2g+\max(0,2r-1)$ suffices. If $g=1$ and there are no marked points, (3) holds for every $N\ge1$ with integral $d=2N/k$.
+
+\textbf{Theorem 2.} If $L<L_*$ and
+\paperequation{4}{N-W/2\ge g(2k-1),}
+
+\noindent then the kernel is zero. Here $d$ need not be an integer. In particular, in the absence of marked points and for $N\ge g(2k-1)$, the same parent Hamiltonian has no zero-energy states at flux below $L_*$. On the unmarked torus, $N>k$ suffices.
+
+When all $m_\alpha=1$, each marked point contributes $2\cos((j+1)\pi/(k+2))$, and (3) agrees exactly with \href{https://arxiv.org/pdf/0802.0675\#page=14}{Eq. (D1) in Appendix D of Ardonne et al.}~\cite{ref1} in the absence of quasielectrons. A value $m_\alpha>1$ specifies \textbf{a particular higher fusion label}. There is no sum over distinct fusion channels. To merge several elementary pinning sites while retaining all channels, one must prescribe additional conditions at collisions.
+
+For example, take $k=3,M=1$ with $N$ a multiple of three. The table gives the full degeneracy from (3), including the center-of-mass degrees of freedom.
+
+\papertable{\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.141\linewidth}>{\raggedright\arraybackslash}p{0.291\linewidth}>{\raggedright\arraybackslash}p{0.138\linewidth}>{\raggedright\arraybackslash}p{0.142\linewidth}>{\raggedright\arraybackslash}p{0.213\linewidth}@{}}
+\textbf{Surface} & \textbf{Marked points} & \textbf{$L$} & \textbf{Dimension} & \textbf{Range of $N$ guaranteed by the theorem} \\
+\noalign{\vskip .25em}
+Torus & None & $5N/3$ & 10 & $N\ge3$ \\
+Genus two & None & $5N/3+3$ & 125 & $N\ge15$ \\
+Torus & Three elementary labels & $5N/3+1$ & 20 & $N\ge12$ \\
+Torus & One label 2 and one label 1 & $5N/3+1$ & 15 & $N\ge9$ \\
+Torus & One label 3 & $5N/3+1$ & 10 & $N\ge6$ \\
+\end{tabular}}
+
+Below these sufficient bounds, the formula holds in some cases and fails in others. In a \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/checks/torus/README.md}{finite-size example} with $N=4,L=9$ and seven elementary marked points, extrapolating (3) gives 145, which already exceeds the dimension $\binom94=126$ of the entire four-electron space. A more discriminating example occurs at $N=4,L=8$. For four elementary pinning sites the extrapolated value 35 is below the full dimension 70, yet a \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/checks/small/README.md}{direct calculation for arbitrary complex modulus and distinct pinning positions} gives a kernel of dimension only 26 in every case. Some restriction on the particle number is therefore necessary.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Removing pairwise zeros and treating low flux}{3. Removing pairwise zeros and treating low flux}}
+
+Fix $o\in X$ and write $J=\operatorname{Pic}^0 X$, $a(z)=[z-o]$, and $T_N=\sum_i a(z_i)$. Choose a symmetric representative $\Theta$ of the canonical principal polarization of $J$. Let $P_c$ denote the flat line bundle whose pullback along $a$ is $c\in J$. By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{diagonal identity and the exchange sign for odd powers}, dividing out the zeros of order $M$ for all pairs identifies the physical zero-mode space with
+\paperequation{5}{\begin{aligned}
+ \mathcal F_{N,M}(B)
+   &\subset H^0(X^N,B^{\boxtimes N}\otimes T_N^*\Theta^M)^{S_N},\\
+ B&=\mathcal L(-M(N-1)o)\otimes a^*\Theta^{-M},\\
+ b&=\deg B=L-M(N+g-1).
+ \end{aligned}}
+
+Here and below the subspace notation imposes \textbf{all} remaining vanishing conditions of both types, namely, coincidence of $k+1$ particles anywhere and coincidence of $k-m_\alpha+1$ particles at the marked point $p_\alpha$. First factor out the product of differences with all other positions distinct and away from the position under consideration. Holomorphic continuation then gives the conditions at higher coincidences as well. Multiplication by the product of differences recovers the original physical state.
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%A2\%B0\%E6\%92\%9E\%E9\%98\%B6\%E6\%95\%B0\%E4\%B8\%8E\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E7\%9A\%84\%E5\%8D\%95\%E5\%B0\%84\%E6\%80\%A7.md}{lemma on collision orders and injectivity} proves Theorem 2 directly. Choose the lexicographically largest partition for which the restricted section can still be nonzero, and move the largest $g+1$ groups of particles simultaneously. Remove the zeros forced by intergroup collisions and marked points, then intersect the residual divisor with the pullback of a point on the Jacobian. The center-of-mass line bundle contributes zero to the intersection number. If $b<2g-2+d$ and (4) holds, the remaining intersection number is strictly negative, contradicting the existence of a nonzero section. This argument includes equality in (4). If the partition already contains $g+1$ full clusters, \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{Eq. (10) for restriction to clusters} gives another proof by negative degree along an Abel fiber. The same injectivity lemma gives the improved bound for the torus.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Counting without the additional center-of-mass line bundle}{4. Counting without the additional center-of-mass line bundle}}
+
+From now on, $b=2g-2+d$. First set $M$ equal to zero. Then $B=K_X\Lambda$ with $\deg\Lambda=d$. Write
+\paperequation{}{V_{g,k}(d;\mathbf m)=
+ \sum_{j=0}^k(-1)^{dj} S_{0j}^{\,2-2g}
+              \prod_\alpha\frac{S_{m_\alpha j}}{S_{0j}}}
+
+\noindent for the sum in (3). Two lemmas give
+\paperequation{6}{\dim\mathcal F_{N,0}(B)=V_{g,k}(d;\mathbf m)
+ \qquad\left(d\ge 2g+\max(0,2r-1)\right).}
+
+The equality holds for every $\Lambda$.
+
+\href{https://m.mathnet.ru/php/getFT.phtml?jrnid=faa\&option_lang=eng\&paperid=667\&what=fullt\#page=7}{Theorem 3\ensuremath{\prime} of Stoyanovsky and Feigin, p. 48 of the original Russian publication}~\cite{ref2}, already states explicitly the correspondence between these two collision conditions and the space of symmetric sections with marked points. \href{https://m.mathnet.ru/php/getFT.phtml?jrnid=faa\&option_lang=eng\&paperid=667\&what=fullt\#page=22}{Pages 63–64 of the same paper}~\cite{ref2} attribute the corresponding geometric result on parabolic bundles to Bertram. We give a direct argument with an explicit range, an arbitrary determinant line bundle, and the requisite constant line factor.
+
+First, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BB\%8E\%E7\%A2\%B0\%E6\%92\%9E\%E5\%A4\%9A\%E9\%A1\%B9\%E5\%BC\%8F\%E5\%88\%B0\%E5\%B8\%A6\%E6\%A0\%87\%E8\%AE\%B0\%E6\%88\%AA\%E9\%9D\%A2.md}{lemma on collision polynomials} identifies $\mathcal F_{N,0}(B)$ with a space of sections on the stack of rank-two bundles with fixed determinant $\Lambda$, tensored with a constant line. Indeed, the wave function defines a homogeneous polynomial $P$ of degree $N$ on $H^1(X,\Lambda^{-1})$. Its degree in the evaluation direction at any point is at most $k$, and at a marked point it is at most $k-m_\alpha$. A nowhere-vanishing section $s$ of a rank-two bundle determines an extension class $e(s)$. When $s$ acquires a simple zero, $e(s)$ develops a simple pole precisely in the evaluation direction. Multiplying by the $k$th power of the corresponding determinant section cancels the pole and leaves a zero of order at least $m_\alpha$ where $s(p_\alpha)=0$. These zeros account for the entire homogeneous degree $kd-2N=A$. The lemma proves both directions, including the extension of the polynomials to special bundles.
+
+Second, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%8A\%9B\%E7\%89\%A9\%E6\%88\%AA\%E9\%9D\%A2\%E4\%B8\%8E\%E8\%9E\%8D\%E5\%90\%88\%E7\%BB\%B4\%E6\%95\%B0.md}{lemma on parabolic sections} computes the dimension of this space of sections using the \href{https://arxiv.org/pdf/alg-geom/9507002\#page=2}{Laszlo–Sorger correspondence}~\cite{ref3} and the Verlinde formula. For odd $d$, a rank-one modification gives an additional label $k$, which contributes precisely $(-1)^j$ to the term indexed by $j$. The identity $kd=2N+A$ automatically ensures the required parity condition, so $V_{g,k}(d;\mathbf m)>0$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Multiplication and restriction on a finite cover}{5. Multiplication and restriction on a finite cover}}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.1. Separating the two types of dependence}{5.1. Separating the two types of dependence}}
+
+Introduce a $k$-division point $v$ of $T_N$ as an additional variable and set
+\paperequation{}{Y_N=\{(\mathbf z,v)\in X^N\times J:[k]v=T_N(\mathbf z)\},
+ \qquad \pi:Y_N\to X^N .}
+
+This is an unramified cover of degree $k^{2g}$ with deck group $J[k]$. Write $Z=\sum_\alpha m_\alpha[p_\alpha]$. The equality defining the flux at maximal density ensures that there is a unique $c\in J$ satisfying
+\paperequation{}{a^*P_c\simeq (B K_X^{-1})^k(-2No-Z).}
+
+Define
+\paperequation{7}{\begin{aligned}
+ \mathcal A_N&=\pi^*B^{\boxtimes N}\otimes v^*(\Theta^{-2k}\otimes P_{-c}),\\
+ H_M&=\Theta^{k(kM+2)}\otimes P_c,\qquad U_M=H^0(J,H_M).
+ \end{aligned}}
+
+Let $\mathcal W_N(B)$ be the space of symmetric sections of $\mathcal A_N$ satisfying the vanishing conditions of Section 3. We call this the neutral space because, as we will see, moving a full cluster of $k$ particles leaves the section unchanged once the forced zeros have been removed. Let $\widetilde{\mathcal F}_{N,M}(B)$ denote the symmetric sections of the bundle in (5) pulled back to $Y_N$, with the same vanishing conditions and no requirement of invariance under deck transformations.
+
+Since $[k]^*\Theta=\Theta^{k^2}$, multiplication gives a map
+\paperequation{8}{\mu_{N,M}:\mathcal W_N(B)\otimes U_M
+   \longrightarrow\widetilde{\mathcal F}_{N,M}(B),\qquad
+ q\otimes f\longmapsto q(\mathbf z,v)f(v).}
+
+It remains to determine its kernel and image.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.2. Simultaneous restriction to $g$ clusters}{5.2. Simultaneous restriction to g clusters}}
+
+Set $n=N-kg$ and $B'=B(-2g\,o)$. Then $d'=d-2g$ and $c$ is unchanged. Let $g$ groups of $k$ particles each coincide at $x_1,\ldots,x_g$, respectively, and place the remaining particles at $y_1,\ldots,y_n$. In the coordinates $u=\sum a(x_i)$ and $v'=v-u$, we have $[k]v'=T_n(\mathbf y)$. Factor out the zeros along the divisor
+\paperequation{9}{2k\sum_{i<j}\{x_i=x_j\}
+    +2\sum_{i,j}\{x_i=y_j\}
+    +\sum_i Z(x_i).}
+
+The orders follow directly. When particle $k+1$ meets a full cluster, the first derivatives are all equal and sum to zero, giving a double zero. Applying this to each of the $k$ particles of another full cluster gives order $2k$. At a pinning site the section must vanish as soon as $k-m_\alpha+1$ particles are there. Each Taylor monomial must therefore involve at least $m_\alpha$ distinct coordinates in the cluster, giving the stated order at the marked point.
+
+By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{Eqs. (6) and (9) for restriction to clusters}, we obtain the respective maps
+\paperequation{10}{\begin{aligned}
+ r_N:\mathcal W_N(B)&\longrightarrow\mathcal W_n(B'),\\
+ R_{N,M}:\widetilde{\mathcal F}_{N,M}(B)
+    &\longrightarrow\mathcal W_n(B')\otimes U_M .
+ \end{aligned}}
+
+In the first line the residual section is independent of all $x_i$. In the second line it has a unique expansion $\sum_j q_j(\mathbf y,v') f_j(u+v')$, where the $f_j$ form a basis of $U_M$. Indeed, $X^{(g)}\to J$ is surjective with connected projective spaces as fibers, and the direct image of its structure sheaf is $\mathcal O_J$. Holding $(\mathbf y,v')$ fixed and letting $u$ range over $J$ recovers all vanishing conditions on the remaining particles coefficient by coefficient.
+
+The two restrictions are compatible with multiplication in the sense that
+\paperequation{11}{R_{N,M}\mu_{N,M}=r_N\otimes 1 .}
+
+\textbf{Injectivity of restriction with the center-of-mass factor.} The sheaf $[k]_*\mathcal O_J$ splits into $k^{2g}$ lines indexed by all characters of $J[k]$. Each character line becomes trivial under pullback by $[k]$, so it is a flat torsion line bundle of order dividing $k$. On pulling back to $X^N$, we have $T_N^*P_\gamma=(a^*P_\gamma)^{\boxtimes N}$. Hence
+\paperequation{12}{\widetilde{\mathcal F}_{N,M}(B)
+ \simeq\bigoplus_{\gamma\in J[k]}
+       \mathcal F_{N,M}(B\otimes a^*P_\gamma).}
+
+For instance, one can check the vanishing conditions componentwise by a finite Fourier transform in a local trivialization of the cover. Distinct characters give distinct line bundles, since only the trivial character admits a nonzero constant global eigenfunction and the character lines multiply according to the character law. There are exactly $k^{2g}$ such flat torsion line bundles.
+
+If $N-W/2\ge g(2k-1)$, \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%A2\%B0\%E6\%92\%9E\%E9\%98\%B6\%E6\%95\%B0\%E4\%B8\%8E\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E7\%9A\%84\%E5\%8D\%95\%E5\%B0\%84\%E6\%80\%A7.md}{injectivity of restriction to clusters} implies that restriction to $g$ clusters determines each character component. Thus $R_{N,M}$ is injective.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.3. Neutral restriction requires fewer particles}{5.3. Neutral restriction requires fewer particles}}
+
+We will need $r_n$ for the smaller system of $n$ particles. To this end we prove that
+\paperequation{13}{s-W/2>(2g-1)k-g
+ \quad\Longrightarrow\quad
+ r_s\text{ is injective}.}
+
+Here $s$ temporarily denotes the particle number, and we choose the input line bundle on the curve to have the degree corresponding to maximal density for $s$ particles. We first show that restriction to a single full cluster is injective when $s-W/2>g(k-1)$.
+
+Suppose a nonzero neutral section vanishes identically when $k$ particles coincide. Choose the largest number $i<k$ of coincident particles for which the restriction can still be nonzero. Place these $i$ particles at $x$ and fix the remaining $s-i$ particles at generic distinct positions. Since the section vanishes identically when $i+1$ particles coincide, the section has a double zero whenever $x$ meets a fixed particle. The marked points contribute additional zeros of total order $\phi_i=\sum_\alpha (i-k+m_\alpha)_+$.
+
+On the finite cover of the curve parametrized by $x$, choose a connected component on which the section is not identically zero. Normalize all degrees by dividing by the degree of the covering map from this component to $X$. The normalized degree of $v^*\Theta$ is $i^2g/k^2$, since $[k]v=i a(x)+\mathrm{const}$ and $\deg a^*\Theta=g$. The flat factor has degree zero, so
+\paperequation{}{\begin{aligned}
+ 0&\le i\left(2g-2+\frac{2s+A}{k}\right)
+               -\frac{2gi^2}{k}-2(s-i)-\phi_i\\
+  &=\frac{k-i}{k}(2gi-2s)+\frac{iA}{k}-\phi_i\\
+  &\le\frac{k-i}{k}(2gi-2s+W).
+ \end{aligned}}
+
+The last step uses $i m_\alpha-k(i-k+m_\alpha)_+\le(k-i)(k-m_\alpha)$ for each marked point. This contradicts $s-W/2>g(k-1)$.
+
+By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{Eq. (6) for restriction to clusters}, each restriction to a full cluster gives another neutral section of the same type, with the particle number reduced by $k$ and the markings unchanged. Restrict successively to $g$ clusters. The inequality required at the last step is $s-(g-1)k-W/2>g(k-1)$, exactly the hypothesis in (13). Thus (11) implies that all $\mu_{s,M}$ are injective in the range (13).
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Surjectivity of multiplication by comparison at three particle numbers}{6. Surjectivity of multiplication by comparison at three particle numbers}}
+
+For the three particle numbers $n=N-kg,N,N+kg$, take the line bundles $B(-2g\,o),B,B(2g\,o)$ on the curve, respectively. The corresponding values of $d$ decrease by $2g$, stay unchanged, and increase by $2g$, so all have the same parity. By (2), even the smallest value $d-2g$ lies in the range of (6). Write $V=V_{g,k}(d;\mathbf m)$. At each of the three particle numbers, (6) and (12) give
+\paperequation{14}{\dim\widetilde{\mathcal F}_{s,0}=k^{2g} V .}
+
+For a positive integral power of the principal polarization line bundle on the Jacobian, the dimension of the space of sections is the exponent raised to the power $g$, independently of the flat twist. This follows immediately from the vanishing of higher cohomology for positive line bundles and Riemann–Roch. Thus
+\paperequation{}{\dim U_M=[k(kM+2)]^g,\qquad \dim U_0=(2k)^g .}
+
+Take $s=n$ or $N$. Condition (2) ensures that $s$ satisfies (13), so $\mu_{s,0}$ is injective. The larger particle number $s+kg$ satisfies $(s+kg)-W/2\ge g(2k-1)$, so $R_{s+kg,0}$ is also injective. The resulting pair of injections places the same unknown space between two known spaces of equal dimension.
+\paperequation{}{\widetilde{\mathcal F}_{s+kg,0}
+   \ \hookrightarrow\
+ \mathcal W_s\otimes U_0
+   \ \hookrightarrow\
+ \widetilde{\mathcal F}_{s,0}.}
+
+It follows that
+\paperequation{15}{\dim\mathcal W_n=\dim\mathcal W_N
+        =\frac{k^{2g}}{(2k)^g}\,V .}
+
+Finally, restore arbitrary $M$. By (2), (11), (13), and the injectivity of $R_{N,M}$, we have
+\paperequation{}{\mathcal W_N\otimes U_M
+    \ \hookrightarrow\ \widetilde{\mathcal F}_{N,M}
+    \ \hookrightarrow\ \mathcal W_n\otimes U_M .}
+
+The two outer spaces have equal dimension by (15), so both maps are isomorphisms. In particular, \textbf{multiplication in (8) yields every zero mode. The corresponding tensor on the cover is unique, as are its coefficients once a center-of-mass basis is fixed.} At no stage does this argument directly extend arbitrary data on a diagonal to the original particle coordinates.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7. Descent to the physical electron space}{7. Descent to the physical electron space}}
+
+To count physical states, we must take $J[k]$-invariants. The translation $v\mapsto v+\eta$ lifts to each factor of (8), and the lifts together give the genuine action of the deck group. See \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{scalar factors and compatibility of the lifts}. The lift on an individual factor may vary by a scalar, but the product is unambiguous.
+
+For every $0\ne\eta\in J[k]$, any lift to $U_M$ has trace zero. Let $\eta$ have order $h$, and rescale the lift so that its $h$th power is the identity. Then $H_M$ descends to a positive line bundle on $J/\langle\eta\rangle$. Each character space consists of sections of this descended bundle tensored with the corresponding flat character line. Riemann–Roch and the vanishing of higher cohomology give equal dimensions for these spaces, and the sum of all $h$th roots of unity is zero. Rescaling the lift again preserves the zero trace.
+
+Thus only the identity contributes to the average over the deck group, and the dimension of the invariant space is given by
+\paperequation{}{\begin{aligned}
+ \dim\ker H
+ &=\dim(\mathcal W_N\otimes U_M)^{J[k]}\\
+ &=k^{-2g}\frac{k^{2g} V}{(2k)^g}[k(kM+2)]^g
+ =\left(\frac{kM+2}{2}\right)^g V .
+ \end{aligned}}
+
+This proves the general part of Theorem 1. $\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{8. All system sizes on the unmarked torus}{8. All system sizes on the unmarked torus}}
+
+Let $X=J$ be an elliptic curve with no marked points. The following comparison holds for every degree $b=\deg B>0$, including fluxes away from maximal density. Pull back the sum map $T_N$ along the multiplication-by-$N$ cover. The new coordinates satisfy
+\paperequation{}{z_i=y_i+t,\qquad \sum_i y_i=0,\qquad [N]t=\sum_i z_i .}
+
+Thus the covering space is $X\times X_0^N$, where $X_0^N=\{(\mathbf y):\sum y_i=0\}$. The addition formula gives
+\paperequation{}{\bigotimes_i B(y_i+t)\simeq
+       B(t)^{N}\otimes\bigotimes_i B(y_i)}
+
+\noindent up to constant factors at the origin. Indeed, $B$ is the tensor product of $\Theta^b$ with a flat line, and the mixed terms multiply to $\mathcal P(t,\sum y_i)^{-b}$, which is trivial.
+
+All collision conditions depend only on $\mathbf y$. Let $D_0$ be the dimension of the space of symmetric sections on $X_0^N$ satisfying these conditions. The full space on the cover is the tensor product of this relative space with $H^0(X,B^N\otimes[N]^*\Theta^M)$, the latter of dimension $N(b+NM)$. The deck group $X[N]$ acts by opposite translations on the two sets of variables. Since the degree of the center-of-mass line bundle is a multiple of $N$, each translation lifts to this bundle. The action on the product then determines a lift on the other factor. Alternatively, fix $t$ and restrict the deck action to a relative fiber. The two actions separate because invertible holomorphic functions on a compact connected space are constant. The same trace argument as in Section 7 gives
+\paperequation{16}{\dim\mathcal F_{N,M}(B)
+ =D_0\frac{b+NM}{N}
+ =\frac{b+NM}{b}\dim\mathcal F_{N,0}(B).}
+
+Take $b=d=2N/k$. If $d\ge2$, the symmetric part lies in the range of Section 4. If $d=1$, then $k$ is even and $N=k/2$. There is only one single-particle orbital and no condition involving the coincidence of $k+1$ particles. The symmetric part has dimension one, which also equals $V_{1,k}(1;\varnothing)$. Substituting into (16) gives (3) for every admissible $N$, namely,
+\paperequation{}{\boxed{
+ \dim\ker H=
+ \begin{cases}
+ (k+1)(kM+2)/2,& N\equiv0\pmod k,\\
+ (kM+2)/2,& k\ {\rm even},\ N\equiv k/2\pmod k .
+ \end{cases}}}
+
+These two congruence classes exhaust the possibilities for integral $2N/k$. $\square$
+
+The tensor product decompositions here and in Section 6 are isomorphisms of spaces of holomorphic sections. They impose no orthogonality requirement on different fusion bases in the physical inner product. The theorem itself gives neither the bottom of the positive spectrum nor the actual Berry matrices for quasihole braiding. It also leaves open the full orbital count at higher flux without pinning on a general surface.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E9\%80\%89\%E9\%A2\%98.md}{Problem selection}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{Literature and previous results}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/checks/torus/README.md}{Four-body examples}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Eddy Ardonne, Emil J. Bergholtz, Janik Kailasvuori, Emma Wikberg, \emph{Degeneracy of non-abelian quantum Hall states on the torus: domain walls and conformal field theory}, \href{https://arxiv.org/pdf/0802.0675\#page=14}{arXiv:0802.0675} (2008).
+
+\bibitem{ref2}
+A. V. Stoyanovskii, B. L. Feigin, \emph{A Realization of the Modular Functor in the Space of Differentials and the Geometric Approximation of the Moduli Space of $G$-Bundles}, \href{https://m.mathnet.ru/php/getFT.phtml?jrnid=faa\&option_lang=eng\&paperid=667\&what=fullt\#page=7}{doi:10.1007/BF01076110} (1994).
+
+\bibitem{ref3}
+Yves Laszlo, Christoph Sorger, \emph{The line bundles on the stack of parabolic $G$-bundles over curves and their sections}, \href{https://arxiv.org/pdf/alg-geom/9507002\#page=2}{arXiv:alg-geom/9507002} (1995).
+\end{thebibliography}
+\end{document}

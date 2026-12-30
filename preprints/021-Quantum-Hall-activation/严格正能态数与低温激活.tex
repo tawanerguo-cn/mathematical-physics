@@ -1,0 +1,194 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={费米 Laughlin 和 Moore–Read 模型的正能态数及低温激活}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E4\%B8\%A5\%E6\%A0\%BC\%E6\%AD\%A3\%E8\%83\%BD\%E6\%80\%81\%E6\%95\%B0\%E4\%B8\%8E\%E4\%BD\%8E\%E6\%B8\%A9\%E6\%BF\%80\%E6\%B4\%BB.md}{费米 Laughlin 和 Moore–Read 模型的正能态数及低温激活}}}{费米 Laughlin 和 Moore–Read 模型的正能态数及低温激活}}
+\begin{abstract}
+用局部降能估计求上界，构造稀疏激发求下界。当 $E_*\le E\le e_*L$ 时，$(0,E]$ 内态数与零模数之比的对数与 $E\log(L/E)$ 同阶，其中 $L$ 为磁通。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+知道激发谱有正隙，还不能判断温度很低时有多少个态参与热平衡。例如，若第一个激发能级的简并度随面积指数增长，它给出的热熵就很大。反过来，如果只构造有限个激发，即使这些激发的能量有统一上界，也无法推出热力学极限下每单位面积的熵有正下界。
+
+下面给出两种费米母哈密顿量在\textbf{任意固定正填充直至致密点}的低能态数双边界。低温下，每个磁通量子分摊到的熵减去零模熵后，有指数形式的上、下界。整个论证在固定电子数扇区计数，允许全部零模参与，也分别数出严格正能态。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}模型与结论}{1 模型与结论}}
+
+均匀磁场，磁通量子数为 $L$，最低朗道能级上的电子自旋完全极化。圆球的 $L\to\infty$，平坦环面的最短周期趋于无穷，允许任意平坦酉扭转。取以下哈密顿量之一。
+
+\papertable{\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.228\linewidth}>{\raggedright\arraybackslash}p{0.396\linewidth}>{\raggedright\arraybackslash}p{0.323\linewidth}@{}}
+\textbf{模型} & \textbf{相互作用} & \textbf{有零模的条件（充分大尺寸）} \\
+\noalign{\vskip .25em}
+球面 Laughlin $V_1$ & 每一对的相对角动量一投影，系数一 & $L\ge3(N-1)$ \\
+球面 Moore–Read & 三人最低反对称相对次数三的接触，或相应投影之和 & $L>2N-3$，或等号且 $N$ 偶 \\
+环面 Moore–Read & 同一\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{三体模型}~\cite{ref1}，平面紧三电子的能量为一 & $L\ge2N$ \\
+\end{tabular}}
+
+以上算符也可在统一的两个正倍数之间作二次型变形，结论中的常数相应改变。取固定 $\nu_->0$，考虑表中一切满足 $N/L\ge\nu_-$ 的有零模扇区。令
+\paperequation{}{d_N=\dim\ker H_N,\qquad D_N^+(E)=\operatorname{rank}\mathbf1_{(0,E]}(H_N).}
+
+特别地 $D_N^+$ \textbf{不包括} $d_N$。令 $\beta=1/T$，取 $k_B=1$，配分函数为 $Z_N(\beta)$，Gibbs 熵为 $S_N$，内能为 $U_N$，自由能为 $F_N$。均用自然对数。
+
+\textbf{定理 1。} 有与 $N,L$、扭角及环面形状无关的正常数，使得对所有充分大尺寸，
+\paperequation{1}{\boxed{\displaystyle
+ c E\log(L/E)
+ \le \log\frac{D_N^+(E)}{d_N}
+ \le C E\log(L/E),\qquad E_*\le E\le e_* L.}}
+
+$E_*$ 为固定的充分大常数，$e_*$ 为固定的充分小常数。在第一激发能以下正能态数为零，故不能任意降低式 (1) 的左端门槛。
+
+进一步，对于全部 $\beta\ge\beta_*$，有
+\paperequation{2}{\boxed{\displaystyle
+ a e^{-A\beta}\ \le\
+ \frac1L\log\frac{Z_N(\beta)}{d_N},\
+ \frac{S_N-\log d_N}{L},\
+ \frac{U_N}{L}
+ \ \le\ B e^{-b\beta}.}}
+
+中间三项各自满足两边的不等式。第一项也是 $(-F_N-T\log d_N)/(TL)$。容许 $\beta$ 大于系统大小，不要求先取热力学极限。定理给出了激活型的衰减，未确定单一的激活能，亦未求出比热渐近式。
+
+\textbf{例子。} 在 $L=2N$ 的平坦环面上，偶数 $N$ 有 $d_N=6$，奇数 $N$ 有 $d_N=2$。一个足够大的固定总能量 $E$ 以内，严格正能态有多项式数量，幂次上下界都与 $E$ 成正比。当 $E=\sqrt L$ 时，其数目的对数则与 $\sqrt L\log L$ 同阶。对 $N/L$ 严格低于 $1/2$ 的固定填充，$d_N$ 本身已经随面积指数增长，故式 (1) 专门比较\textbf{正能态数与零模数的比值}。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}上界为何需要比谱隙更强的条件}{2 上界为何需要比谱隙更强的条件}}
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B7\%A8\%E8\%B6\%8A\%E8\%87\%B4\%E5\%AF\%86\%E7\%82\%B9\%E9\%99\%84\%E8\%BF\%91\%E7\%9A\%84\%E9\%85\%8D\%E5\%88\%86\%E5\%87\%BD\%E6\%95\%B0\%E4\%B8\%8A\%E7\%95\%8C.md}{配分函数证明}的输入是一个移走电子的完全正映射 $\mathcal J$。记 $H=\bigoplus_n H_n$。有
+\paperequation{3}{\mathcal J^*(I)=H,\qquad
+ \mathcal J^*(H)\preceq H^2-\lambda H,\qquad
+ \mathcal J(I)\preceq C_0 L I.}
+
+每次至多移除固定 $K$ 人。第二项使有正能量的本征态在按跳跃概率平均后，至少降能 $\lambda$。第三项控制有多少其他态可在这一过程中流向同一个方向。
+
+球面 $V_1$ 用 \href{https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex\#L295-L350}{OpenAI 的降能定理}~\cite{ref2}。三体接触用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/015-Three-body-compression/\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%A8\%A1\%E5\%9E\%8B\%E8\%BF\%87\%E5\%A1\%AB\%E5\%90\%8E\%E7\%9A\%84\%E8\%83\%BD\%E9\%87\%8F.md}{三体压缩能第 3、4 节}~\cite{ref3}。后者依赖\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{曲面正隙的远处双接触项}~\cite{ref1}，该项取自 \href{https://doi.org/10.5281/zenodo.25621111}{Seidel 和 Tang 的平面有限证书}~\cite{ref4}在曲面上的应用。
+
+给 $n\le N$ 人扇区乘以权重 $e^{-\alpha(N-n)}$。对各跳跃的能量差使用 Jensen 不等式再积分，得到
+\paperequation{}{\log\frac{Z_N(\beta)}{d_N}
+ \le\log\!\left(\sum_{j=0}^N\frac{d_{N-j}}{d_N}e^{-\alpha j}\right)
+     +\frac{C_0 L}{\lambda}e^{-\lambda\beta+K\alpha}.}
+
+关键在于控制靠近致密点时零模简并的急剧增长。用精确计数可得 $d_{N-j}/d_N\le((4L)^j/j!)^\kappa$，两体和三体分别取 $\kappa=3,4$。取 $\alpha=\kappa\lambda\beta/(1+\kappa K)$，便得到
+\paperequation{4}{\log(Z_N/d_N)\le C_1 L e^{-b_0\beta}.}
+
+这也给出式 (1) 的上界，取 $\beta=b_0^{-1}\log(L/E)$，再用 $D_N^+(E)e^{-\beta E}\le Z_N$ 即可。上述每一步和端点计数见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B7\%A8\%E8\%B6\%8A\%E8\%87\%B4\%E5\%AF\%86\%E7\%82\%B9\%E9\%99\%84\%E8\%BF\%91\%E7\%9A\%84\%E9\%85\%8D\%E5\%88\%86\%E5\%87\%BD\%E6\%95\%B0\%E4\%B8\%8A\%E7\%95\%8C.md}{逐项证明}。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}严格正谱的下界}{3 严格正谱的下界}}
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BF\%9D\%E6\%8C\%81\%E4\%BA\%BA\%E6\%95\%B0\%E7\%9A\%84\%E5\%B1\%80\%E9\%83\%A8\%E6\%BF\%80\%E5\%8F\%91.md}{局部激发命题}给出了接触算符的下界。它从零空间上的等权混态出发，取 $M\ge c_0' L$ 个分离中心。每选定 $j$ 个中心，就在最低朗道能级内作一次保持人数的酉变换，满足
+
+\begin{itemize}
+\item 能量期望至多为 $C_2j$，密度矩阵的最大本征值仍为 $1/d_N$。
+\item 每个选中位置都有固定的最低检出概率。全部位置检测效应之和受哈密顿量的常数倍控制，遇到任何精确零能态都不会误报。
+\end{itemize}
+
+把每份试探态投到严格正的窗口 $(0,C_3j]$，$C_3$ 取足够大。高能尾部的删除只使检出率降低一个小常数，删除零空间则完全不改变未归一化的检出概率。故投影成功概率有正下界，归一化后至少还保有 $\log d_N-O(1)$ 的熵。
+
+把 $M$ 个位置分成 $j$ 组，每组独立、均匀选一个中心。从单个选中位置的测量看，该处的条件检出概率至少是常数。仅知道总能量时，所有位置的平均检出概率至多为 $O(j/M)$。由二元相对熵与强次可加性，平均态除保留的原有熵外，还能增加至少 $c j\log(M/j)$ 的熵。故窗口的维数至少为 $d_N\exp(c'j\log(M/j))$。取 $j=\lfloor E/C_3\rfloor$ 即得式 (1) 的下界。完整的投影和熵论证见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%A8\%80\%E7\%96\%8F\%E6\%BF\%80\%E5\%8F\%91\%E7\%9A\%84\%E4\%BD\%8D\%E7\%BD\%AE\%E4\%B8\%8E\%E6\%AD\%A3\%E8\%B0\%B1\%E8\%AE\%A1\%E6\%95\%B0.md}{位置读出证明}。
+
+\textbf{投影和接触的换算。} 在球面上，以中心 $y$ 为北极，前两条轨道的外积是自旋 $L-1$ 的最高权，旋转遍历该多重态。相应两人秩一投影按 $d\mu$ 积分，由 Schur 引理及迹恰为 $L/(2L-1)$ 倍的 $V_1$ 投影。提升到 $N$ 人后就是局部检测行模方的积分，故上段适用。对球面和环面的三体问题，\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{曲面正隙}~\cite{ref1}在三人扇区同时给出
+\paperequation{}{c_* P_{(\ker T)^\perp}\preceq T^*T
+                   \preceq(1+o(1))P_{(\ker T)^\perp},
+ \qquad c_*=0.021973974496 .}
+
+对所有无序三元组求和，核相同。按极小极大原理逐个比较本征值，就把式 (1)、(4) 在两种归一化之间传递。对任何以固定正常数倍上下夹住的变形，论证完全相同。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}低温双边界及其尺寸一致性}{4 低温双边界及其尺寸一致性}}
+
+写 $\phi(\beta)=\log(Z_N(\beta)/d_N)$。由式 (1) 和零模项，
+\paperequation{5}{\phi(\beta)\ge
+ \log\!\left(1+\exp\{c E\log(L/E)-\beta E\}\right)
+ \qquad(E_*\le E\le e_*L).}
+
+取 $A_0\ge 2/c$，先令 $E=L e^{-A_0\beta}$。$\beta\ge1$ 充分大时已满足右端的上限。若 $E\ge E_*$，则 $\phi(\beta)\ge\beta L e^{-A_0\beta}$。
+
+否则 $L<E_* e^{A_0\beta}$，将式 (5) 用在固定的 $E_*$，得
+\paperequation{}{\phi(\beta)\ge\tfrac12 e^{-\beta E_*}
+       \ge (2E_*)^{-1} L e^{-(A_0+E_*)\beta}.}
+
+所以 $\phi(\beta)/L$ 有对全部低温和尺寸一致的指数下界。这个论证只用到了式 (1) 的下界。
+
+记所得两边界为 $a_1e^{-A_1\beta}\le\phi(\beta)/L\le B_1e^{-b_1\beta}$。函数 $\phi$ 递减且凸，$U_N=-\phi'(\beta)$。固定 $D>1$ 使 $b_1D>A_1$。于是
+\paperequation{}{\frac{\phi(\beta)-\phi(D\beta)}{(D-1)\beta}
+ \le U_N\le
+ \frac{\phi(\beta/2)-\phi(\beta)}{\beta/2}.}
+
+充分低温时左端分子至少为 $\phi(\beta)/2$。吸收多项式因子得到式 (2) 的内能界。再用
+$S_N-\log d_N=\phi(\beta)+\beta U_N$
+即得熵界。$\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}适用范围}{5 适用范围}}
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BF\%9D\%E6\%8C\%81\%E4\%BA\%BA\%E6\%95\%B0\%E7\%9A\%84\%E5\%B1\%80\%E9\%83\%A8\%E6\%BF\%80\%E5\%8F\%91.md}{局部激发证明}单独给出的式 (1) 下界和由此产生的配分函数下界，还适用于局部趋平闭曲面上的玻色、费米 Read–Rezayi 及 Haffnian \textbf{接触}模型，要求单粒子内积权重 $0<a\le w\le A$，各受罚行强度有一致正下界和有限上界，相应扇区含零模，填充率有正下界。这些模型不一定具备式 (3)。例如平坦环面 $L=RN$ 的\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/018-Haffnian-thermodynamics/README.md}{标准 Haffnian 模型}在 $E=C/N$ 以下就有严格正能态。若式 (4) 对全部低温及尺寸成立，固定尺寸让 $\beta\to\infty$ 即迫使最小正能量至少为 $b_0$，矛盾。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E9\%80\%89\%E9\%A2\%98.md}{选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{已有工作}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B7\%A8\%E8\%B6\%8A\%E8\%87\%B4\%E5\%AF\%86\%E7\%82\%B9\%E9\%99\%84\%E8\%BF\%91\%E7\%9A\%84\%E9\%85\%8D\%E5\%88\%86\%E5\%87\%BD\%E6\%95\%B0\%E4\%B8\%8A\%E7\%95\%8C.md}{配分函数上界}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BF\%9D\%E6\%8C\%81\%E4\%BA\%BA\%E6\%95\%B0\%E7\%9A\%84\%E5\%B1\%80\%E9\%83\%A8\%E6\%BF\%80\%E5\%8F\%91.md}{激发的构造}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/021-Quantum-Hall-activation/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%A8\%80\%E7\%96\%8F\%E6\%BF\%80\%E5\%8F\%91\%E7\%9A\%84\%E4\%BD\%8D\%E7\%BD\%AE\%E4\%B8\%8E\%E6\%AD\%A3\%E8\%B0\%B1\%E8\%AE\%A1\%E6\%95\%B0.md}{严格正谱的计数}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{\emph{从平面证书到闭曲面的三体正隙}}, 数学物理手稿集，主文 010-01 (2026).
+
+\bibitem{ref2}
+OpenAI, \href{https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex\#L295-L350}{\emph{Uniform Stability of the Spherical Laughlin Gap}} (2026).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/015-Three-body-compression/\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%A8\%A1\%E5\%9E\%8B\%E8\%BF\%87\%E5\%A1\%AB\%E5\%90\%8E\%E7\%9A\%84\%E8\%83\%BD\%E9\%87\%8F.md}{\emph{从局部移除电子推导压缩能的线性界}}, 数学物理手稿集，主文 015-01 (2026).
+
+\bibitem{ref4}
+Alexander Seidel, Xiang Tang, \emph{The fermionic Moore–Read spectral gap}, \href{https://doi.org/10.5281/zenodo.25621111}{doi:10.5281/zenodo.25621111} (2026).
+\end{thebibliography}
+\end{document}

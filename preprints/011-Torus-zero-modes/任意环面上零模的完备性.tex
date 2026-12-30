@@ -1,0 +1,266 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={任意环面上 Moore–Read 零模的完备性}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E4\%BB\%BB\%E6\%84\%8F\%E7\%8E\%AF\%E9\%9D\%A2\%E4\%B8\%8A\%E9\%9B\%B6\%E6\%A8\%A1\%E7\%9A\%84\%E5\%AE\%8C\%E5\%A4\%87\%E6\%80\%A7.md}{任意环面上 Moore–Read 零模的完备性}}}{任意环面上 Moore–Read 零模的完备性}}
+\begin{abstract}
+对互不相交的电子对依次取留数，再从留数重建波函数。由此求出无钉扎、部分钉扎和全部钉扎时的零模数，位置重合时按重数施加导数条件。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+通常的环面配对波函数给出了若干个零模。要确定整个基态空间，仍须排除另外的零模。这件事也影响输运计算，因为在简并基态中平均时，分母应当包括所有基态。
+
+\href{https://arxiv.org/pdf/2612.12659v1\#page=43}{Liang 与 Yao}~\cite{ref1}已经证明负余磁通无零模和半填充时至多余一个未配对电子。\href{https://arxiv.org/pdf/1103.1903v2\#page=10}{Seidel 与 Yang 的式 (35)}~\cite{ref2}已给出无钉扎的相同组合公式。本文直接求微观哈密顿量的核。核心是依次记录波函数在互不相交的电子对上的首项。这既给出维数上界，也给出构造全部零模的办法。证明不取薄环面极限。准空穴计数的物理预言、已有构造和本文结果的关系见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{文献核对}。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}模型与答案}{1 模型与答案}}
+
+取任意椭圆曲线 $E=\mathbb C/(\mathbb Z+\tau\mathbb Z)$，$\operatorname{Im}\tau>0$。固定一个原点。单电子最低朗道能级为次数 $L>0$ 的全纯线丛 $\mathcal L$ 的截面空间，允许任意平坦酉扭转。$N\ge3$，电子完全极化，$L$ 是磁通量子数。用 $H_N$ 表示\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{费米三电子接触}~\cite{ref3}或相应投影之和。它的核由交替全纯截面 $\Psi\in H^0(E^N,\mathcal L^{\boxtimes N})$ 给出，条件是任意三人重合时，三次 Vandermonde 首项为零。
+
+准空穴的位置用有效除子 $D=\sum_w m_w[w]$ 指定，$t=\deg D$。在 $H_N$ 外另加如下正项。对一对电子在 $z$ 附近写
+\paperequation{}{\Psi(z_1,z_2,\mathbf y)=(z_1-z_2)\,a(z,\mathbf y)
+                +O((z_1-z_2)^2),\qquad z=(z_1+z_2)/2 .}
+
+在每个 $w$ 惩罚 $a$ 关于 $z$ 的第 $0,\ldots,m_w-1$ 阶系数。对各电子对求和，其他电子按原内积取范数平方。这些系数的联合消失与局部标架无关，取任意正定范数都给出相同的核。$m_w=1$ 时这是电子对的相对一次接触在 $w$ 的钉扎项。位置合并时采用重数对应的导数条件，区别于在同一点重复加同一项。零空间记为 $\mathcal Z_N(\mathcal L,D)$。
+
+\textbf{定理 1。} 写 $s=L-2N$。无钉扎时，
+\paperequation{1}{\dim\mathcal Z_N(\mathcal L,0)=
+ \begin{cases}
+ 0,&s<0,\\
+ 6,&s=0,\quad N\text{ 偶},\\
+ 2,&s=0,\quad N\text{ 奇},\\[1mm]
+ \displaystyle\frac Ls\sum_{2p+d=N}
+       \binom{2s+p-1}{p}\binom{s}{d},&s>0 .
+ \end{cases}}
+
+所有和中 $p,d$ 为非负整数，组合数下标超出允许范围即取零。最后一行也等于\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%BE\%AA\%E7\%8E\%AF\%E5\%9B\%BE\%E6\%A0\%B7\%E4\%B8\%8E\%E6\%97\%A0\%E9\%92\%89\%E6\%89\%8E\%E8\%AE\%A1\%E6\%95\%B0.md}{标记的循环占据图样数}，即每四个连续轨道至多放两个电子，逐一计入平移所得的不同图样。
+
+\textbf{定理 2。} 设 $s>0$，$0\le t\le 2s$，$r=2s-t$。则
+\paperequation{2}{\dim\mathcal Z_N(\mathcal L,D)=\sum_{2p+d=N}R_{p,d},\qquad
+ R_{p,d}=
+ \begin{cases}
+ \displaystyle\left(1+\frac{8p}r+\frac{2d}s\right)
+       \binom{r+p-1}p\binom{s}d,& r>0,\\[1mm]
+ \displaystyle 8\binom{s}d,& r=0,\quad p>0,\\[1mm]
+ \displaystyle(1+2N/s)\binom{s}N,&r=0,\quad p=0 .
+ \end{cases}}
+
+特别地，全部 $2s$ 个位置都固定，且 $N>s$ 时，
+\paperequation{3}{\boxed{\dim\mathcal Z_N(\mathcal L,D)=2^{s+2}.}}
+
+该值已包括质心简并。取两个位置得到 8，四个位置得到 16。任意指定的 $\mathcal L,D$ 都能用下文的构造取遍这些零模。若把重复位置按上面的导数条件处理，维数也不跳变。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}把三电子条件变成关于留数的条件}{2 把三电子条件变成关于留数的条件}}
+
+令 $\Theta=\mathcal O_E([0])$，$M=\Theta^2$，$B=\mathcal L\otimes\Theta^{-2N}$，$\deg B=s$。用 $\theta(z)$ 表示 $\Theta$ 的奇 theta 截面，取 $\theta'(0)=1$。记 $\Sigma=\sum_i z_i$。将波函数除以每对电子的二次因子，
+\paperequation{4}{F=\frac{\Psi}{\prod_{i<j}\theta(z_i-z_j)^2}.}
+
+$F$ 是交替亚纯截面，取值于
+\paperequation{5}{\Sigma^* M\otimes B^{\boxtimes N}.}
+
+事实上 $\sum_{i<j}(z_i-z_j)^2+(\sum_i z_i)^2=N\sum_i z_i^2$。在每个坐标分别平移 $1,\tau$，用\href{https://dlmf.nist.gov/20.2}{奇 theta 函数的准周期律}~\cite{ref4}即可核对相应的线丛等式，平方消去了符号。若 $\mathcal L$ 另含平坦因子，它只出现在 $B$ 中。式 (4) 保留所有标签置换的符号。令 $\Delta_{ij}$ 表示两人重合的除子。因 $\Psi$ 的交替性，$F$ 只允许在这些除子上有至多一阶的极点。
+
+固定全局微分 $dz$，定义
+\paperequation{}{R_{12}F(x;\mathbf y)=
+       \left.(z_1-z_2)F\right|_{z_1=z_2=x}.}
+
+该记号先在其余点互异且不等于 $x$ 时使用。它是取一阶极点系数的操作。全局平移坐标的差在对角线附近有确定的一阶意义，故此系数全局良定。
+
+\textbf{引理。} $\Psi$ 是三电子零模，当且仅当每次取一对留数后，所得截面在这个新配对位置上全纯，包括它与其余任一电子重合处。钉扎条件等价于该截面在配对位置上还须沿 $D$ 消失。
+
+\textbf{证明。} 在三人接近、其余点远离的小邻域内写
+\paperequation{}{F=\frac{G(z_1,z_2,z_3;\ldots)}
+         {(z_1-z_2)(z_1-z_3)(z_2-z_3)} .}
+
+$G$ 全纯且对这三人对称。式 (4) 表明三电子零模条件正是 $G(x,x,x;\ldots)=0$。将这个等式沿公共坐标求导，三项相等，因而三个一阶偏导也都为零。于是 $G(x,x,y)$ 可被 $(x-y)^2$ 整除，恰好消去留数分母中的两个因子。反向蕴含从同一式子立即推出。
+
+由此已在每个可能极点除子的一般点排除了涉及配对位置的极点。将其余电子间的对角线局部方程各乘一次后，得到没有极点除子的亚纯截面，在光滑空间上即全纯，故更高重合处也已包括。最后，$R_{12}F$ 与原来的一次系数 $a$ 在其余点避开钉扎位置时只差非零全纯因子。于是沿 $D$ 有相同的消失条件，且该条件由解析延拓在全部其余变量上成立。$\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}按最多能取几对留数来分层}{3 按最多能取几对留数来分层}}
+
+对 $p$ 对互不相交的电子取留数，记 $d=N-2p$，配对变量为 $\mathbf x=(x_1,\ldots,x_p)$，其余变量为 $\mathbf y=(y_1,\ldots,y_d)$。规定配对依次为 $(1,2),(3,4),\ldots$，其余次序只差符号。记
+\paperequation{6}{\Sigma_{p,d}=2\sum_i x_i+\sum_j y_j,\qquad
+ A=B^2\otimes\mathcal O_E(-D),\qquad
+ \mathcal Q_{p,d}=\Sigma_{p,d}^*M\otimes
+                      A^{\boxtimes p}\boxtimes B^{\boxtimes d}.}
+
+由第 2 节引理，取第一对后只有其余电子间的简单极点。取下一对时，可以先乘掉其余未配对电子间的所有极点，再限制到新对角线上。原有配对变量的全纯性及沿 $D$ 的消失都保留。新配对变量也满足同样的性质，因为互不相交的两个留数可以交换次序，先在配对中心互异的开集验证即可。由归纳，取 $p$ 对后，对 $\mathbf x$ 全纯，对 $\mathbf y$ 至多有两两重合时的简单极点。每个配对位置的 $B^2$ 降为 $A$，这就是 (6) 中的 $-D$。
+
+令 $\mathcal Z^{\le p}$ 为所有取 $p+1$ 对后必为零的态，$\mathcal Z^{\le-1}=0$，当 $p=\lfloor N/2\rfloor$ 时取整个零空间。在 $\mathcal Z^{\le p}$ 内，最后 $d$ 个变量的任何一对留数也为零，所以剩下的所有极点都可去。对调两对是偶置换，交换两个单电子是奇置换。因此有单射
+\paperequation{7}{\mathcal Z^{\le p}/\mathcal Z^{\le p-1}
+ \ \hookrightarrow\
+ \mathcal R_{p,d}:=
+ H^0(E^{p+d},\mathcal Q_{p,d})^{\mathrm{sym}_p,\mathrm{alt}_d}.}
+
+核恰是下一层，因为任何指定的 $p$ 对都能从前 $2p$ 个变量经置换得到。$p=0$ 的右端是全纯的交替截面。下面将判明 (7) 的像。
+
+\textbf{负余磁通。} 下面在此记号下重证 Liang 与 Yao 的必要条件。 $s<0$ 且 $D=0$ 时，$A$ 和 $B$ 的次数分别为 $2s,s$。因 $N\ge3$，一定有 $p+d\ge2$。任选两变量，其在 $\Sigma_{p,d}$ 中的系数为 $a,b\in\{1,2\}$。让两者从任一点分别移动 $b z,-a z$，$z\in E$。和坐标不变，其余线丛的拉回总次数严格为负。每一点都在这样一条曲线上，故右端为零。此即 (1) 第一行。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}两种截面空间}{4 两种截面空间}}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.1\quad{}配对与单电子因子均为正次数}{4.1 配对与单电子因子均为正次数}}
+
+若 $r=\deg A>0$、$s=\deg B>0$，\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%AD\%A3\%E6\%AC\%A1\%E6\%95\%B0\%E4\%BD\%99\%E9\%A1\%B9\%E7\%9A\%84\%E7\%94\%9F\%E6\%88\%90\%E4\%B8\%8E\%E7\%BB\%B4\%E6\%95\%B0.md}{正次数截面引理}给出 (2) 第一行的维数。它还表明，$\mathcal R_{p,d}$ 由下列积张成。让 $\alpha$ 遍历平坦线丛，取
+\paperequation{8}{f\in H^0(M\otimes\alpha),\quad
+ g_1,\ldots,g_p\in H^0(A\otimes\alpha^{-2}),\quad
+ h_1,\ldots,h_d\in H^0(B\otimes\alpha^{-1}).}
+
+把 $f(\Sigma_{p,d})$ 乘上 $g_i(x_i)$ 的对称积和 $h_j(y_j)$ 的行列式即可。平坦因子在有权和坐标下按权重分配，正好相消。若 $p=0$，同一结论只需要 $s>0$，适用于任意 $r$。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{4.2\quad{}配对因子次数为零}{4.2 配对因子次数为零}}
+
+设 $p\ge1$，$r=0$。对每个 $\alpha\in\operatorname{Pic}^0 E$ 满足 $\alpha^2=A$，记 $C_\alpha=B\otimes\alpha^{-1}$。此时有四个 $\alpha$，且 $C_\alpha^2\simeq\mathcal O_E(D)$。固定这些同构，则
+\paperequation{9}{\mathcal R_{p,d}\simeq
+ \bigoplus_{\alpha^2=A}
+        H^0(M\otimes\alpha)\otimes
+        \bigwedge^d H^0(C_\alpha).}
+
+每个配对变量还隐含一个 $H^0(A\otimes\alpha^{-2})$ 的一维因子。固定除子时可略去，随位置变化时要保留。
+
+为证 (9)，选定一个根 $\alpha_0$，先把 $A$ 吸收到和坐标中的 $M\otimes\alpha_0$，单电子处则余下 $C_{\alpha_0}$。令 $X=\sum_i x_i$，其余 $p-1$ 个配对变量与 $X$ 共同给出积坐标。现在截面对这 $p-1$ 个变量为全纯函数，故常数。对映射
+\paperequation{}{\pi:(X,\mathbf y)\longmapsto
+     (u=2X+\textstyle\sum_j y_j,\mathbf y)}
+
+作四重覆盖的角色分解。它是把 $[2]:E\to E$ 沿 $u-\sum y_j$ 拉回。$[2]_*\mathcal O_E$ 分解为四个二阶扭点线丛 $\chi$ 的直和，这里包括平凡丛。事实上，核群的四个角色各给出秩一子丛，张量平方平凡，非平凡角色没有非零常数截面，各个子丛因而互异。由投影公式，每一角色在 $u$ 上添 $\chi$，在各 $y_j$ 上添 $\chi^{-1}$。这正好依次得到 $\alpha=\alpha_0\chi$。所有截面都只通过 $X$ 依赖配对位置，已经对称。对单电子取交替部分即得 (9)。
+
+同一分解除去单电子之间指定的极点后仍成立，更精确地，若允许 $\mathbf y$ 上有沿给定对角线除子的极点，只需将其线丛放在 $\pi$ 的目标空间拉回。这一点在半填充的偶数情形中要用。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}从留数重建零模}{5 从留数重建零模}}
+
+先设 $s>0$。在 (8) 或 (9) 的一个分量上，令 $C=B\otimes\alpha^{-1}$。每个配对因子 $g_i$ 是 $C^2(-D)$ 的全纯截面，视为 $C^2$ 上沿 $D$ 消失的截面。在 $E^2$ 中以 $\Delta$ 记对角线。用 $dz$ 平凡化其法丛，有短正合列
+\paperequation{10}{0\to C\boxtimes C\longrightarrow
+ (C\boxtimes C)(\Delta)
+ \xrightarrow{\;\operatorname{Res}\;} C^2|_\Delta\to0 .}
+
+最右端表示支撑在对角线上的线丛。$C$ 次数为正，故 $H^1(E,C)=0$，由 \href{https://stacks.math.columbia.edu/tag/0BEC}{Künneth 公式}~\cite{ref5} 得 $H^1(E^2,C\boxtimes C)=0$。于是每个 $g_i$ 都有两电子亚纯核 $K_i(z,z')$，只有对角线上的简单极点，留数为 $g_i$。换序使留数变号，取 $[K_i(z,z')-K_i(z',z)]/2$ 保留指定留数。
+
+取
+\paperequation{11}{F=f(\Sigma)\,\operatorname{Alt}\!
+  \left[
+      \prod_{i=1}^p K_i(z_{2i-1},z_{2i})
+      \prod_{j=1}^d h_j(z_{2p+j})
+  \right].}
+
+$\operatorname{Alt}$ 为带符号置换求和。式 (11) 的线丛恰为 (5)。每项只在互不相交的电子对上有简单极点，取任一对留数后，该配对中心不会再同别的电子产生极点，而且留数沿 $D$ 消失。第 2 节引理表明乘回 (4) 的分母就得到物理零模。再取 $p$ 对指定的留数，恰好只剩所有配对都吻合的项。每对内部翻转的符号与留数符号相消，整对互换符号为正，余下 $d$ 人给出行列式。若对称积按置换直接求和，所得恰为 (8) 的对称交替积乘 $2^p$。
+
+这就证明了 $s>0$ 时 (7) 满射，包括 $r=0$ 时的每个根分量。此时 (9) 的四项各为 $2\binom{s}{d}$。当 $p=0$ 时无需两电子核，(7) 自动满射。相加给出 (2)，代 $r=2s$ 得 (1) 最后一行。当 $r=0,N>s$ 时，$p=0$ 项消失，$0\le d\le s$ 且 $d\equiv N\pmod2$ 的所有 $d$ 都给出 $p>0$。相应二项式系数之和为 $2^{s-1}$，故得 (3)。$\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6\quad{}半填充的一个留数障碍}{6 半填充的一个留数障碍}}
+
+设 $s=t=0$，$B$ 平坦。$p=0$ 时，(5) 直接等于 $\Sigma^*(M\otimes B)$。和映射的纤维连通，所有全纯截面均来自和坐标，因此全对称，没有非零交替部分。
+
+对 $p\ge1$，(9) 中 $C_\alpha$ 恰为四个二阶扭点线丛。次数零的线丛只有平凡者有截面，截面空间是一维。故 $d\ge2$ 时所有层都消失，只需看最大配对数。
+
+\textbf{偶数 $N=2p$。} 形式上 (9) 允许四个根，每个根有两个质心函数。三个非平凡的 $C_\alpha$ 均有 $H^0=H^1=0$，故仍能用 (10) 构造留数为一的核。式 (11) 构造出六个线性无关的零模。
+
+剩下的平凡 $C_\alpha$ 在 (7) 中不可能出现。此处 $p\ge2$，只取前 $p-1$ 对留数后还留有一对 $y_1,y_2$。用第 4.2 节的分解，允许这两个变量间有简单极点。各个根的质心函数乘以
+\paperequation{}{k_\alpha\in H^0(E^2,(C_\alpha\boxtimes C_\alpha)(\Delta)).}
+
+对最后一对取留数只作用于 $k_\alpha$ 的极部，仍在同一个根的分量内。由覆盖也可看出，在 $y_1=y_2=x_p$ 时，和坐标变为 $2(X+x_p)$，其余配对位置的二阶扭点平移作用不变。对平凡 $C_\alpha$，固定 $y_2$ 后 $k_\alpha$ 是椭圆函数，至多有一个简单极点。由留数定理它的留数必为零。故至多六态。
+
+\textbf{奇数 $N=2p+1$。} 此时 $d=1$，仅平凡 $C_\alpha$ 可有贡献，至多两态。为构造它们，令
+\paperequation{}{k(z)=\theta'(z)/\theta(z),\qquad
+ \mathcal K=
+ \begin{pmatrix}
+  (k(z_i-z_j))_{i,j\le N}&\mathbf 1\\
+  -\mathbf 1^\top&0
+ \end{pmatrix},}
+
+其中左上块对角取零。$k$ 为奇函数，留数一。将单个坐标绕任意周期平移，$k$ 的变化为常数，故 $\mathcal K$ 只对该行与该列加最后一行与最后一列的适当倍数。这是行列式为一的合同变换，Pfaffian 不变。因而 $\operatorname{Pf}\mathcal K$ 是良定的交替椭圆函数。
+
+在 Pfaffian 展开中，额外一行配走一名电子，其余电子不相交地配对。对任意一对取留数即得到缩小的同类 Pfaffian，差一个排列符号。连续取 $p$ 对后为非零常数。它满足第 2 节的全纯要求，乘以任一 $f(\Sigma)$，$f\in H^0(M\otimes B)$，再乘回 (4) 的分母，恰得两态。由此 (1) 全部得证。$\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7\quad{}放回谱中看半填充}{7 放回谱中看半填充}}
+
+令 $E_0(n,L)$ 为固定磁通和扭角时 $n$ 电子的基态能量。固定 $L=2N$。由 (1)，$N$ 与 $N-1$ 粒子扇区有零模，$N+1$ 扇区没有零模。若 $N=3$，减一后直接用 $H_2=0$。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{闭曲面正隙定理}~\cite{ref3}，在均匀场且最短周期充分大时，记 $c_0=0.021973974496$，有
+\paperequation{}{\begin{aligned}
+ \operatorname{spec}H_N&\subset \{0\}\cup[c_0,\infty),&
+ \dim\ker H_N&=
+     \begin{cases}6&N\text{ 偶},\\2&N\text{ 奇},\end{cases}\\
+ E_0(N+1,L)-2E_0(N,L)+E_0(N-1,L)&\ge c_0.
+ \end{aligned}}
+
+这也适用于投影之和。三体模型本身移去一个电子的能量代价为零，电荷隙在此处取加电子和减电子化学势之差。类似地，固定 $N$ 把磁通减一会使最低能量至少为 $c_0$，加一仍有零模，只要相应环面序列也满足几何条件。
+
+式 (2) 的钉扎项另加在三体模型上。对于给定有限磁通和一条避开碰撞的闭路径，核维数恒定和谱的连续性保证路径上存在正隙。无钉扎模型的大体积下界本身没有给出钉扎模型对粒子数一致的下界。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E9\%80\%89\%E9\%A2\%98.md}{选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%AD\%A3\%E6\%AC\%A1\%E6\%95\%B0\%E4\%BD\%99\%E9\%A1\%B9\%E7\%9A\%84\%E7\%94\%9F\%E6\%88\%90\%E4\%B8\%8E\%E7\%BB\%B4\%E6\%95\%B0.md}{正次数的截面引理}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/011-Torus-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%BE\%AA\%E7\%8E\%AF\%E5\%9B\%BE\%E6\%A0\%B7\%E4\%B8\%8E\%E6\%97\%A0\%E9\%92\%89\%E6\%89\%8E\%E8\%AE\%A1\%E6\%95\%B0.md}{循环计数}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Bokai Liang, Hong Yao, \emph{Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects}, \href{https://arxiv.org/pdf/2612.12659v1\#page=43}{arXiv:2612.12659v1} (2026).
+
+\bibitem{ref2}
+Alexander Seidel, Kun Yang, \emph{Gapless excitations in the Haldane-Rezayi state: The thin torus limit}, \href{https://arxiv.org/pdf/1103.1903v2\#page=10}{arXiv:1103.1903v2} (2011).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E8\%B4\%B9\%E7\%B1\%B3\%E4\%B8\%89\%E4\%BD\%93\%E6\%AD\%A3\%E9\%9A\%99.md}{\emph{从平面证书到闭曲面的三体正隙}}, 数学物理手稿集，主文 010-01 (2026).
+
+\bibitem{ref4}
+W. P. Reinhardt, P. L. Walker, \emph{Theta Functions, §20.2. Definitions and Periodic Properties}, \href{https://dlmf.nist.gov/20.2}{NIST DLMF 1.2.9, §20.2} (2026).
+
+\bibitem{ref5}
+The Stacks project authors, \emph{Künneth formula, I}, \href{https://stacks.math.columbia.edu/tag/0BEC}{The Stacks project, Tag 0BEC} (2026).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,279 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={大环面与闭曲面上的多体压缩能}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%A7\%E7\%8E\%AF\%E9\%9D\%A2\%E4\%B8\%8E\%E9\%97\%AD\%E6\%9B\%B2\%E9\%9D\%A2\%E4\%B8\%8A\%E7\%9A\%84\%E5\%A4\%9A\%E4\%BD\%93\%E5\%8E\%8B\%E7\%BC\%A9\%E8\%83\%BD.md}{大环面与闭曲面上的多体压缩能}}}{大环面与闭曲面上的多体压缩能}}
+\begin{abstract}
+由粒子重合时波函数的消失阶限制局部轨道的占据数，再对圆盘中心取平均。所得不等式同时控制总粒子数和局部密度，给出半径趋于无穷的球内零能态的平均填充上界。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+考虑有 $L$ 个磁通量子的二维环面。最低朗道能级中，一旦超过某个填充，任何态都难免发生受罚的粒子碰撞。有限体系上排除零能态，还容许每单位面积的能量趋于零。下面证明对 Laughlin 和 Read–Rezayi 系列的局部正接触模型，\textbf{只要超过临界填充的比例保持为正，每个磁通量子的最低能量就有严格正的下界。} 这包括玻色子、费米子和有界正权对单粒子波函数的调制。
+
+例如，粒子对的相对角动量 $1$ 和 $3$ 都受罚时，临界填充为 $1/5$。仅惩罚四个同自旋电子重合时的最低反对称阶，临界填充为 $3/5$。仅惩罚四个玻色子在同一点出现，临界填充为 $3/2$。证明不要求态有任何平移对称性。
+
+\href{https://arxiv.org/pdf/2612.12659\#page=15}{Liang 与 Yao 第 15、21 页}~\cite{ref1}对最小阶费米接触提出了有限轨道窗口法，证明了均匀平面、增长球面及周期加权平面的相关定理。下文处理他们\href{https://arxiv.org/pdf/2612.12659\#page=40}{第 40 页问题 1}~\cite{ref1}中的大环面和多通道问题，同时给出加权曲面及玻色情形的证明。会用到他们的局部次数限制和三角基变换。处理玻色子需要另行控制无限占据，处理变化的权重则要在算符范数下比较整个局部子空间的平均。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}模型与结论}{1 模型与结论}}
+
+沿用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{局部几何与全纯投影核第 1 节}。$X$ 是连通闭曲面（非连通时逐分支应用），$d\mu$ 是面积元除以 $\pi$，$L=\int b\,d\mu$。在磁长尺度上，所有中心的任意固定大小圆盘一致趋于平面，$b\to1$，各正阶导数趋零。允许任意平坦酉扭转。应用于环面时只要求最短非零周期趋于无穷。取
+\paperequation{}{U_w=H^0(X,\mathcal L),\qquad
+ \|v\|_w^2=\int_X |v(z)|_{\mathcal L}^2 w(z)\,d\mu(z),
+ \qquad 0<a\le w(z)\le A<\infty .}
+
+权重可测即可，可以随曲面改变。全纯波函数取这个内积，故实际粒子数密度带有 $w$。所有导数作用在全纯部分上。
+
+固定整数 $k\ge1,\ M\ge0$，粒子交换符号为 $\operatorname{sgn}^M$。对 $s$ 个粒子，在每个 $z$ 的标准中心全纯图和标架（$|e_z(z)|=1$）下，把 $s$ 个局部变量正交分为共同中心 $u=(z_1+\cdots+z_s)/\sqrt s$ 和 $s-1$ 个相对变量 $v$。记 $A_{s,\alpha}(z)$ 为取 $u=0$、提取 $v^\alpha$ 系数的湮灭算符。可用归一化单项式 $v^\alpha/\sqrt{\alpha!}$。具体说，将 $N$ 人波函数在前 $s$ 个变量中作此操作，乘 $\sqrt{N!/(N-s)!}$，其余变量保留。$N<s$ 时取零。改成对无序子集求和的约定只差固定的 $s!$。
+
+取两组 $(s,T)$，
+\paperequation{}{(2,M),\qquad \left(k+1,M\binom{k+1}{2}+1\right).}
+
+定义局部能量和总哈密顿量
+\paperequation{1}{h(z)=\sum_{(s,T)}\sum_{|\alpha|<T} A_{s,\alpha}(z)^* A_{s,\alpha}(z),
+ \qquad H=\int_X h(z)\,d\mu(z).}
+
+可以删去因交换性恒为零的行。若 $k=1$，两组取并，阈值为 $M+1$，等价于强制 $M+2$ 阶粒子对零点。各组行的范数平方可改为有一致正下界、系数可测且在每张曲面上可积的正定二次型。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8D\%95\%E4\%B8\%80\%E6\%88\%90\%E5\%9B\%A2\%E9\%80\%9A\%E9\%81\%93.md}{单一成团通道}证明，保留两体项后，成团项仅取归一化 $\Delta_{k+1}^M$ 的方向也足够。采用上述全纯图时，要求固定阶的换图及换标架估计一致，见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{局部几何引理 1}。不同选择给出的算符未必相等。下面的结论对每种这样的选择成立。
+
+\textbf{定理 1。} 设 $\nu_0=k/(kM+2)$。给定任意 $\epsilon>0$，存在常数 $C_\epsilon<\infty$，沿序列充分靠后，在所有粒子数扇区上有
+\paperequation{2}{\boxed{\ \mathcal N\preceq(\nu_0+\epsilon)L I+C_\epsilon H.\ }}
+
+常数可依赖 $k,M,a,A$ 及接触强度的统一下界，与粒子数、扭角和权重的具体形状无关。故 $N/L\ge\nu_0+\delta$ 时取 $\epsilon=\delta/2$，得 $E_0(N)/L\ge \delta/(2C_{\delta/2})>0$。没有断言 $C_\epsilon$ 在 $\epsilon\downarrow0$ 时有界。
+
+还有一个局部版本。以 $\varrho_\psi(z)d\mu(z)$ 表示归一化态 $\psi$ 的粒子数期望测度，$e_\psi(z)=\langle h(z)\rangle_\psi$。存在 $\tau_\epsilon>0$，使所有满足
+\paperequation{}{F>0,\qquad |\log F(x)-\log F(y)|\le\tau_\epsilon d(x,y)}
+
+的测试函数都满足
+\paperequation{3}{\boxed{\ \int_X F\varrho_\psi\,d\mu
+ \le(\nu_0+\epsilon)\int_X F b\,d\mu+
+ C_\epsilon\int_X F e_\psi\,d\mu .\ }}
+
+特别可以取 $F=e^{-\tau_\epsilon d(\,\cdot\,,\Omega)}$ 来检验某一片区域。式 (2) 是 $F=1$ 的情形。对正交投影之和的比较只需式 (2)，见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B5\%9D\%E5\%8A\%BF\%E9\%80\%9A\%E9\%81\%93\%E4\%B8\%8E\%E5\%B1\%80\%E9\%83\%A8\%E5\%85\%A8\%E7\%BA\%AF\%E8\%A1\%8C.md}{赝势通道与局部全纯行}。
+
+常数 $\nu_0$ 无法统一降低。无权平坦环面上取 $N$ 为 $k$ 的倍数，$L=(M+2/k)N$。$k\ge2$ 时有\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E4\%BB\%8E\%E5\%A4\%9A\%E4\%BD\%93\%E6\%8E\%A5\%E8\%A7\%A6\%E6\%A0\%B8\%E8\%AF\%81\%E6\%98\%8E\%E8\%9E\%8D\%E5\%90\%88\%E7\%AE\%80\%E5\%B9\%B6.md}{完整零模定理}~\cite{ref2}的非零核。$k=1$ 时，取任意次数 $N$ 线丛的 $N$ 个基截面的 Slater 行列式，升到 $M+2$ 次幂，便是相应磁通上的非零态。给定磁线丛时可对其取 $M+2$ 次根，因为环面上次数零线丛的乘法映射满射。改变权重不改变这些零点条件。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}从消失阶得到局部占据限制}{2 从消失阶得到局部占据限制}}
+
+在标准中心图中记未正交化的全纯场为
+\paperequation{}{\mathfrak a_x(z)=\sum_{i\ge0} a_i(x) z^i/\sqrt{i!}.}
+
+若 $f_\ell$ 是任意加权正交归一基的局部系数，场就是 $\sum_\ell f_\ell(z)c_\ell$。取 $r$ 个最低阶 Taylor 泛函的代表向量，按次数顺序正交归一化，对应湮灭算符记为 $d_0,\ldots,d_{r-1}$。其数算符为 $n_i=d_i^*d_i$，令
+\paperequation{4}{n_r^{\rm in}=\sum_{i<r} n_i,\qquad
+ J_r=\sum_{i<r} i n_i,\qquad
+ Y_r=r n_r^{\rm in}-J_r .}
+
+不同中心使用各自的算符。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{引理 2\quad{}低总次数的单项式可以由受罚行生成}{引理 2 低总次数的单项式可以由受罚行生成}}
+
+置
+\paperequation{5}{D(n)=M\binom n2+2\sum_{i=0}^{n-1}\left\lfloor i/k\right\rfloor
+ =\frac{n^2}{2\nu_0}-\gamma n+\frac{b_n(k-b_n)}{k},
+ \qquad \gamma=M/2+1,\quad b_n=n\bmod k .}
+
+对任一 $n$ 个局部湮灭算符的乘积 $d_{i_1}\cdots d_{i_n}$，若 $J=\sum i_\ell<D(n)$，就可以写成有限和
+\paperequation{6}{\sum C\,d_{j_1}\cdots d_{j_{n-s}} B_{s,\alpha,t}(x),
+ \qquad |\alpha|<T,\quad t+|\alpha|\le J.}
+
+这里 $B_{s,\alpha,t}(x)$ 将 $\prod_{a=1}^s\mathfrak a_x(z_a)$ 正交变换为 $(u,v)$ 变量后取 $u^t v^\alpha$ 系数，变量顺序只影响固定符号。全部所用下标不超过 $J$，所需时在充分大的曲面上把正交化继续至第 $J$ 阶。在固定的 $n,J$ 范围内，系数对 $x,w$ 和足够大的曲面一致有界。
+
+\textbf{证明。} 先看 $n$ 人交换型齐次多项式，假定每组粒子都没有受罚相对项，允许任意共同中心和旁观变量。它被 $\Delta_n^M=\prod_{i<j}(z_i-z_j)^M$ 整除。商 $G$ 对称，在任意 $k+1$ 人重合时为零。后者先让旁观变量互异且远离重合点，再用多项式恒等式。$k=1$ 的同一说法利用受罚的第 $M$ 阶系数。
+
+若 $G\ne0$，取使前 $l$ 个变量相同后限制仍非零的最大 $l$，则 $1\le l\le\min(n,k)$。设公共位置为 $z$。每个剩余变量趋于 $z$ 时，限制至少二阶消失。事实上，$l+1$ 人重合时的取值恒为零，沿共同坐标求导，$l+1$ 个相等的偏导之和为零。除去所有 $(z_j-z)^2$ 并固定一个使商非零的 $z$，余下的 $n-l$ 人仍满足同样的成团消失条件。于是归纳给出
+\paperequation{}{\deg G\ge 2(n-l)+2\sum_{i=0}^{n-l-1}\lfloor i/k\rfloor
+ \ge2\sum_{i=0}^{n-1}\lfloor i/k\rfloor .}
+
+最后用 $\sum_{i=n-l}^{n-1}\lfloor i/k\rfloor\le\sum_{i=n-l}^{n-1}\lfloor i/l\rfloor=n-l$。这证明了所需的次数下界。
+
+现在固定 $J'<D(n)$。在次数恰为 $J'$ 的有限维交换型多项式空间上，把受罚相对系数按共同中心和旁观变量全部展开。上面的论证说明这些线性泛函的公共核为零，故它们张成对偶空间。将此恒等式用在 $\prod_{a=1}^n\mathfrak a_x(z_a)$ 的齐次部分，得到所有总下标 $J'$ 的 $a_i$ 乘积均是右侧的行乘旁观 $a_j$ 的线性组合。这个推导对算符值多项式逐矩阵元成立。
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{局部全纯核的平面极限}给出任意固定个数的无权 Taylor 泛函的 Gram 矩阵趋于单位阵。加权对偶范数平方在无权的 $1/A$ 和 $1/a$ 倍之间。因此固定窗口内 $a_i$ 与 $d_i$ 之间是双向一致有界的下三角变换。先把左侧 $d$ 换成 $a$，总次数只会降低，对所得各个 $J'\le J$ 用上段结论，再把旁观 $a$ 换回 $d$，即得式 (6)。$\square$
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{引理 3\quad{}共同中心的各固定阶也受能量控制}{引理 3 共同中心的各固定阶也受能量控制}}
+
+对任一固定 $J$，有
+\paperequation{7}{\sum_{s,\alpha,t:\ |\alpha|<T,\ t+|\alpha|\le J}
+ \|B_{s,\alpha,t}(x)\psi\|^2
+ \le C_J\int_{B(x,2)} e_\psi(y)\,d\mu(y) .}
+
+这里及以下 $\psi$ 先取在单一有限粒子数扇区。没有要求 $\psi$ 为本征态。
+
+\textbf{证明。} 在 $x$ 的单位坐标盘中，把前 $s$ 人场乘积在共同点 $\xi$ 处按相对变量展开，记相对系数作用于 $\psi$ 的向量为 $b_\alpha(\xi)$。它是 $\xi$ 的全纯函数。求其在零点的 $t$ 阶导数，乘一个固定系数，就得到式 (7) 的一行。
+
+换到 $y$ 点自身的中心图，$\xi=z_x(y)$。在新相对变量 $v'$ 中，旧相对变量为非零标量乘 $v'$ 加二阶以上项，旧共同位置为 $\xi+O(|v'|^2)$。标架的乘子是非零全纯函数。故新的 $m$ 阶相对系数是原 $m$ 阶系数的可逆线性组合，另加 $|\beta|<m$ 的 $b_\beta$ 及其至多 $m$ 阶共同位置导数的线性组合。由换图引理，固定阶的这些系数及对角块的逆一致有界。
+
+从 $m=0$ 向上归纳。第零阶的平方积分由能量控制。每升一级，将上一级所在坐标盘略缩，用向量值 Cauchy 估计控制所需导数，再解出本级系数的平方积分。阈值固定，可以使最后剩下半径 $1/2$ 的盘。在原点再用 Cauchy 估计即得式 (7)。坐标面积与 $d\mu$ 一致可比，原单位盘包含在物理半径二的盘内。$\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}玻色子高占据的控制}{3 玻色子高占据的控制}}
+
+设 $n_{[K]}=\sum_{i<K}n_i$。费米子有 $n_{[K]}\le K$。玻色子取 $p=2$ 若 $M\ge2$，否则取 $p=k+1$。式 (1) 此时总有一行正比于同点的 $p$ 重湮灭。
+
+\textbf{引理 4。} 玻色情形下，对固定 $K$ 有
+\paperequation{8}{\langle n_{[K]}^p\rangle_\psi
+ \le C_K\left(1+\int_{B(x,2)}e_\psi\,d\mu\right).}
+
+常数不依赖 $N$。
+
+\textbf{证明。} 在有限维 $U_w$ 上用归一化玻色相干态
+\paperequation{}{|z\rangle=e^{-\|z\|_w^2/2}\bigoplus_{n\ge0}z^{\otimes n}/\sqrt{n!},
+ \qquad d\mathbb P_\psi(z)=|\langle z|\psi\rangle|^2\,d^{2D}z/\pi^D,
+ \quad D=\dim U_w .}
+
+这里 $z$ 同时是单粒子空间中的一条全纯截面。对单位向量 $v$，逐坐标高斯积分给出
+\paperequation{9}{\mathbb E_\psi|\langle v,z\rangle_w|^{2p}
+ =\langle(n_v+1)\cdots(n_v+p)\rangle_\psi .}
+
+事实上，取 $v$ 为第一坐标，各坐标的角积分消去不同占据数的交叉项，径向积分给阶乘之比。取 $p=0$ 亦得概率归一。对一般 $v$ 另乘 $\|v\|_w^{2p}$。
+
+对点值泛函，代表向量范数一致有界。对整数 $m\ge0$，
+$(m+1)\cdots(m+p)\le C_p(1+m(m-1)\cdots(m-p+1))$。
+故在任意 $y$，由同点受罚行
+\paperequation{10}{\mathbb E_\psi |z(y)|_{\mathcal L}^{2p}\le C_p'(1+e_\psi(y)).}
+
+前 $K$ 个正交化泛函是有界系数的前 $K$ 个 Taylor 泛函的组合。逐个全纯截面应用单位盘上的 Cauchy 估计与次平均不等式，得这些泛函取值的 $2p$ 次方至多为 $C_K\int_{B(x,2)}|z(y)|_{\mathcal L}^{2p}d\mu(y)$。取期望，用式 (9)、(10) 及 $n_{[K]}^p\le K^{p-1}\sum_{i<K} n_i^p$ 即得式 (8)。$\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}单个窗口的估计}{4 单个窗口的估计}}
+
+固定 $r$。把 $J_r<D(n_r^{\rm in})$ 的占据方式称为超出次数限制。未超出时由式 (5)
+\paperequation{11}{Y_r\le(r+\gamma)n_r^{\rm in}-(n_r^{\rm in})^2/(2\nu_0)
+ \le \tfrac{\nu_0}{2}(r+\gamma)^2.}
+
+以下把超出部分的代价压到小常数加附近能量的倍数。
+
+先取固定 $n_0$ 使 $D(n_0)>(r-1)n_0$，再取
+$K\ge\max(r,1+(r-1)n_0)$。
+任一超出限制的占据方式都含一个见证，即内圈至多 $n_0$ 个粒子，满足其下标之和低于相应的 $D$。内圈总数不到 $n_0$ 时就取全部，达到 $n_0$ 时任取 $n_0$ 个即可。玻色子允许重复下标。所有见证只有有限种。对见证 $I$ 记 $D_I=\prod_{i\in I}d_i$。$D_I^*D_I$ 在含有该见证的占据基矢上至少为一。
+
+令 $P_B=\mathbf1_{\{n_{[K]}\le B\}}$。引理 2 中的每一项都只使用前 $K$ 个模式，行 $B_{s,\alpha,t}$ 恰好降低这一区域的占据数 $s$。因此
+\paperequation{}{\|B_{s,\alpha,t}P_B\psi\|
+ =\|\mathbf1_{\{n_{[K]}\le B-s\}}B_{s,\alpha,t}\psi\|
+ \le\|B_{s,\alpha,t}\psi\|.}
+
+其后每个旁观湮灭算符的范数在所涉子空间上至多为 $\sqrt B$。由式 (6)、(7) 可得
+\paperequation{12}{\sum_I\|D_I P_B\psi\|^2\le C_{r,B}\int_{B(x,2)}e_\psi\,d\mu .}
+
+在 $P_B$ 内用 $Y_r\le rB$ 乘式 (12) 控制超出部分。其外用 $Y_r\le r n_{[K]}$。费米子取 $B=K$，外部为空。玻色子用引理 4 将外部代价压至
+$r C_K B^{1-p}(1+\int_{B(x,2)}e_\psi\,d\mu)$。
+注意 $K$ 已固定，与 $B$ 无关。取 $B$ 足够大使常数项至多为一。结合式 (11)，对任意态及中心得到
+\paperequation{13}{\boxed{\ \langle Y_r(x)\rangle_\psi
+ \le \tfrac{\nu_0}{2}(r+\gamma)^2+1+
+ C_r\int_{B(x,2)}e_\psi\,d\mu .\ }}
+
+这里的 $C_r$ 可以随窗口很快增大。先固定 $r$ 再取曲面极限就够了。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}从局部轨道平均回到实际粒子数}{5 从局部轨道平均回到实际粒子数}}
+
+记 $Q_j(x)$ 为 $U_w$ 上前 $j$ 个 Taylor 泛函代表向量张成空间的正交投影。$Y_r(x)$ 等于单粒子算符 $S_r(x)=\sum_{j=1}^r Q_j(x)$ 的各粒子求和。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8A\%A0\%E6\%9D\%83\%E5\%9C\%86\%E7\%9B\%98\%E6\%8A\%95\%E5\%BD\%B1\%E7\%9A\%84\%E5\%B9\%B3\%E5\%9D\%87.md}{加权圆盘投影的平均}，
+\paperequation{14}{\limsup_{X\to\infty}
+ \left\|j^{-1}\int_X Q_j(x)d\mu(x)-I\right\|_{\rm op}
+ \le C A/(a\sqrt j).}
+
+这里先固定 $j$。这个算符范数结论允许任意多玻色子处在同一单粒子态中。对 $j\le r$ 相加，给定小 $\eta>0$，对充分大的固定 $r$ 及随后充分大的曲面有
+\paperequation{15}{\int_X\langle v,S_r(x)v\rangle_w\,d\mu(x)
+ \ge (1-\eta)\tfrac{r(r+1)}2\|v\|_w^2 .}
+
+为证明式 (3)，还要让式 (15) 两边分别带上中心的 $F(x)$ 和粒子位置的 $F$。写 $g=\sqrt F$。我们证明固定 $r$ 后，只需把 $\eta$ 改为 $2\eta$，再取足够小的 $\tau_\epsilon$。
+
+令 $P$ 为无权全纯投影，$G=P w P+I-P$ 作用在整个无权 $L^2$ 上，$P_w=G^{-1}P w$ 为加权全纯投影。对任意实的 1-Lipschitz 函数 $\chi$，由 $P$ 的指数衰减、球体积界及 Schur 检验，
+\paperequation{}{\|e^{t\chi}P e^{-t\chi}-P\|\le C|t|\qquad(|t|\le t_0).}
+
+因为核差被 $C|t|d(y,z)e^{-(\beta-|t|)d(y,z)}$ 控制。$G\succeq\min(a,1)I$，故乘开 $G$ 后取逆，必要时缩小 $t_0$，同一结论适用于 $G^{-1}$ 和 $P_w$。加权与无权的算符范数一致可比。取 $\chi=\tau_\epsilon^{-1}\log F$、$t=\tau_\epsilon/2$，对全纯 $v$ 有
+\paperequation{16}{\|P_w(gv)-gv\|_w\le C\tau_\epsilon\|gv\|_w.}
+
+把 $Q_j(x)$ 延拓到整个加权 $L^2$，在全纯空间正交补上为零。其前 $j$ 个代表向量是无权代表向量经过 $G^{-1}$ 的像。对 $\chi=d(x,\cdot)$ 应用上段估计，并用无权代表向量的指数尾，知固定 $j\le r$ 时，其正交化后每个向量 $u$ 均满足
+$\|e^{t_0 d(x,\cdot)}u\|_w\le C_r$。
+于是
+\paperequation{17}{\int_X\|Q_j(x)((g-g(x))v)\|_w^2d\mu(x)
+ \le C_r\tau_\epsilon^2\|gv\|_w^2.}
+
+具体地，逐个 $u$ 用 Cauchy–Schwarz，将指数正权放在 $u$ 一侧，另一侧用
+$|1-g(x)/g(y)|\le(\tau_\epsilon/2)d(x,y)e^{\tau_\epsilon d(x,y)/2}$。
+对 $x$ 积分时只剩可积的指数核。
+
+把式 (15) 用于 $P_w(gv)$，由 $Q_j(x)P_w=Q_j(x)$、式 (16)、(17) 和对 $(j,x)$ 的平方和范数的三角不等式，可使
+\paperequation{}{\int_X F(x)\langle v,S_r(x)v\rangle_w\,d\mu(x)
+ \ge (1-2\eta)\tfrac{r(r+1)}2\int_X F|v|_{\mathcal L}^2w\,d\mu .}
+
+对各粒子相加，再将式 (13) 乘 $F(x)$ 积分。由于 $d(x,y)\le2$ 时 $F(x)\le e^{2\tau_\epsilon}F(y)$，得到
+\paperequation{}{(1-2\eta)\tfrac{r(r+1)}2\int F\varrho_\psi\,d\mu
+ \le\left(\tfrac{\nu_0}2(r+\gamma)^2+1\right)\int Fd\mu+
+ C'_r\int F e_\psi\,d\mu .}
+
+先取小 $\eta$，再取大 $r$、小 $\tau_\epsilon$，最后利用 $b\to1$，就得到式 (3)。定理得证。$\square$
+
+\textbf{局部推论。} 对零能态，在任意中心、任意半径 $R\to\infty$ 的物理球上，平均粒子数除以球内磁通的上极限至多为 $\nu_0$。不要求球可嵌入平面。事实上，设高斯曲率不低于 $-\kappa^2$，其中 $\kappa\to0$。在测地极坐标中，径向面积密度 $J(s)$ 与 $\sinh(\kappa s)/\kappa$ 之比沿射线不增，割点以后取零。这从\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{局部几何第 1 节}的 Jacobi 方程作 Wronskian 比较即得。由此对径向积分再取比，有
+\paperequation{}{\frac{\mu(B(x,R+t))}{\mu(B(x,R))}
+ \le\frac{\sinh^2(\kappa(R+t)/2)}{\sinh^2(\kappa R/2)}
+ \le(1+t/R)^2 e^{\kappa t}.}
+
+$\kappa=0$ 按极限解释。对每个固定 $\epsilon$ 在式 (3) 取 $\Omega=B(x,R)$。将 $F$ 写成指示函数 $\mathbf1_{B(x,R+t)}$ 按 $\tau_\epsilon e^{-\tau_\epsilon t}dt$ 的积分，上式与支配收敛说明 $\int F\,d\mu/\mu(B(x,R))\to1$。再用 $b\to1$ 并令 $\epsilon$ 趋零。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E9\%80\%89\%E9\%A2\%98.md}{选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{文献核对}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B5\%9D\%E5\%8A\%BF\%E9\%80\%9A\%E9\%81\%93\%E4\%B8\%8E\%E5\%B1\%80\%E9\%83\%A8\%E5\%85\%A8\%E7\%BA\%AF\%E8\%A1\%8C.md}{接触与赝势的关系}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Bokai Liang, Hong Yao, \emph{Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects}, \href{https://arxiv.org/pdf/2612.12659\#page=15}{arXiv:2612.12659} (2026).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E4\%BB\%8E\%E5\%A4\%9A\%E4\%BD\%93\%E6\%8E\%A5\%E8\%A7\%A6\%E6\%A0\%B8\%E8\%AF\%81\%E6\%98\%8E\%E8\%9E\%8D\%E5\%90\%88\%E7\%AE\%80\%E5\%B9\%B6.md}{\emph{从多体接触条件证明融合简并公式}}, 数学物理手稿集，主文 014-01 (2026).
+\end{thebibliography}
+\end{document}

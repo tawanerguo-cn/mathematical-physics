@@ -1,0 +1,262 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={The single-electron gap at weak attraction and the charge gap at weak repulsion}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/03.md}{The single-electron gap at weak attraction and the charge gap at weak repulsion}}}{The single-electron gap at weak attraction and the charge gap at weak repulsion}}
+\begin{abstract}
+We prove volume-uniform weak-coupling bounds for the full three-band Hubbard model on the dimerized two-dimensional Lieb lattice. At balanced fillings in the interior of the flat band, the centered attractive interaction gives a minimum cost of $U/4+O_r(U^2/t)$ to add or remove one electron and $U/2+O_r(U^2/t)$ to break a pair at fixed particle number. A particle–hole transformation yields the corresponding charge gap at half filling in the repulsive model. The proof compares operators on the full Fock space and allows arbitrarily many low-energy neutral fluctuations.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Results}{1. Results}}
+
+We again consider the dimerized two-dimensional Lieb lattice at zero field, with real hopping amplitudes $t,rt$, $0<r<1$, and $M=L^2$. Write $H_\pm$ for the full three-band Hamiltonians with interactions
+$\pm U\sum_a(n_{a\uparrow}-1/2)(n_{a\downarrow}-1/2)$,
+where $U>0$. Let $\mathcal E_\pm(n_\uparrow,n_\downarrow)$ denote the lowest energy at fixed electron numbers for the two spin species, and let $E_+(N)$ denote the lowest energy of the repulsive model at fixed total electron number. Set $E_*=E_+(3M)$. The zero-field particle–hole transformation gives
+\paperequation{}{\mathcal E_-(n_\uparrow,n_\downarrow)
+       =\mathcal E_+(n_\uparrow,3M-n_\downarrow).}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/01.md}{spin multiplet at half filling}~\cite{ref1} then implies that the spin-balanced attractive model satisfies $\mathcal E_-(n,n)=E_*$ for $M\le n\le2M$.
+
+\textbf{Theorem 1.} For each fixed $r$, there exist constants $c,C>0$ depending only on $r$ such that, for $0<U/t\le c$ and all sufficiently large $L$, we have, for all particle numbers,
+\paperequation{1}{\boxed{\quad
+ \mathcal E_-(n_\uparrow,n_\downarrow)-E_*
+ \ge \left(\frac U4-C\frac{U^2}t\right)|n_\uparrow-n_\downarrow| .
+ \quad}}
+
+If $M\le n_\uparrow,n_\downarrow\le2M$, we also have
+\paperequation{2}{\boxed{\quad
+ \mathcal E_-(n_\uparrow,n_\downarrow)-E_*
+ \le\left(\frac U4+C\frac{U^2}t\right)|n_\uparrow-n_\downarrow| .
+ \quad}}
+
+In particular, at a balanced filling $M<n<2M$, adding or removing one electron raises the minimum energy over the entire resulting odd-particle sector by $U/4+O_r(U^2/t)$. At fixed total number $2n$, the minimum energy cost of changing $S^z$ from 0 to 1 is $U/2+O_r(U^2/t)$. Here the centered interaction fixes the chemical potential convention. With an uncentered interaction one must restore the corresponding linear term in the first energy difference.
+
+\textbf{Equivalent result for the insulating state.} For every $d=N-3M$, the repulsive model satisfies
+\paperequation{}{E_+(3M+d)-E_*\ge\left(\frac U4-C\frac{U^2}t\right)|d|.}
+
+For $|d|\le M$, we have the uniform expansion
+\paperequation{3}{\boxed{\qquad E_+(3M+d)-E_*=\frac U4|d|+O_r\!\left(\frac{U^2}t|d|\right).\qquad}}
+
+Thus the second difference of the energy with respect to charge at half filling is $U/2+O_r(U^2/t)$. This gives a weak-coupling charge gap uniform in the volume for arbitrarily small fixed positive repulsion. The filling remains pinned at half filling at least throughout the interval $|\mu|<U/4-CU^2/t$ around zero chemical potential.
+
+\href{https://arxiv.org/pdf/2612.19847\#page=1}{Grover}~\cite{ref2} gives a bound for all particle numbers on general graphs at strong coupling. The lower bound of \href{https://arxiv.org/pdf/2509.19780\#page=19}{Goto, Koma, and Yoshida}~\cite{ref3} for a class of single-fermion excitations on the Lieb lattice assumes strong coupling and low density. The difficulty here is the abundance of low-energy neutral fluctuations at very weak coupling. We compare two operators directly on the full Fock space, allowing arbitrarily many such fluctuations.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. Full spin-rotation symmetry after removal of the auxiliary field}{2. Full spin-rotation symmetry after removal of the auxiliary field}}
+
+It suffices to prove the result for the repulsive model. We now measure energies in units of $t$ and set $u=U/t$. We use the orthonormal band basis at zero field from Section 2 of \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/02.md}{Construction of the two-body effective operator}~\cite{ref4}. Each cell has three orthogonal orbitals, one for each of the negative-, zero-, and positive-energy bands. Both spin species use the same real orbitals. In the reference state $\Omega$, the negative band is full, the positive band is empty, and the zero band has one spin-up electron per cell. Write
+\paperequation{}{N_{\rm h}=\sum_{x,\sigma}(1-n_{x,-,\sigma}+n_{x,+,\sigma}),\qquad
+ N_0=\sum_{x,\sigma} n_{x,0,\sigma}.}
+
+Here the high-energy excitation number $N_{\rm h}$ counts only holes in the negative band and particles in the positive band. The earlier number $N_{\rm ex}$ also counted flat-band excitations. Let $H_{\rm b}$ be the free Hamiltonian without the auxiliary magnetic field, with its expectation in $\Omega$ subtracted. The single-particle gap $\Delta=\sqrt2(1-r)$ gives
+\paperequation{4}{\Delta N_{\rm h}\le H_{\rm b}\le \sqrt2(1+r) N_{\rm h}.}
+
+Let $V$ denote the interaction coefficient. We use the spectral flow $Y_s$ from (12) of the preceding paper. Although the construction temporarily adds $-b(N_\uparrow-N_\downarrow)$, the real-time evolution in the generator satisfies
+\paperequation{}{e^{iv(H_{\rm b}+sV-b(N_\uparrow-N_\downarrow))}
+       V e^{-iv(H_{\rm b}+sV-b(N_\uparrow-N_\downarrow))}
+ =e^{iv(H_{\rm b}+sV)}V e^{-iv(H_{\rm b}+sV)} .}
+
+Indeed, $H_{\rm b},V$ both conserve the particle numbers of the two spin species separately. The right-hand side is invariant under all spin rotations, so $Y_s$ \textbf{commutes with every component of the total spin and with the total particle number}. Using holes in the filled bands as quasiparticles is just a choice of coordinates. Upon returning to electron operators for the orthonormal band orbitals, spin rotations at zero field act within each cell.
+
+Subtracting the half-filling energy, we define
+\paperequation{}{\mathcal K_u=Y_u^\dagger(H_+/t)Y_u-E_*/t .}
+
+Section 6 of the preceding paper shows that $Y_u\Omega$ is the lowest state in the highest-weight sector. Together with the spin theorem in Section 2 of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/01.md}{main paper on stiffness}~\cite{ref1}, this gives $\mathcal K_u\Omega=0$. Alternatively, we may initially define $E_*$ as the energy of this highest-weight state. The lower bound on the full space below will itself prove that this is the minimum energy.
+
+The locality of the spectral flow established in the preceding paper and Taylor's formula with integral remainder give
+\paperequation{5}{\mathcal K_u=H_{\rm b}+uB+u^2 R_u .}
+
+Both $B,R_u$ conserve particle number and are invariant under spin rotations, and $B\Omega=R_u\Omega=0$. Each operator is a sum of even fermionic terms centered at the cells and supported in balls of radius $R$. For every $p$, the norm of each term is at most $C_p(1+R)^{-p}$, with constants uniform in small $u$ and system size. To remove the scalar part, we subtract the expectation in $\Omega$ term by term. If the original operator has the stated symmetries, averaging each local term over particle-number phases and the spin rotation group gives a local decomposition with the same symmetries.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. A comparison operator in the flat band}{3. A comparison operator in the flat band}}
+
+Take the partial expectation $\mathbb E_{\rm h}$ with the negative and positive bands in their reference occupations, leaving all zero-band degrees of freedom free. Extend the resulting even operator to the full system by the identity on the two dispersive bands. Since $H_{\rm b}$ vanishes on this subspace, the spectral-flow commutator in $B$ in (5) vanishes under this compression. Hence
+\paperequation{}{\mathbb E_{\rm h}B=\mathbb E_{\rm h} V-\langle\Omega,V\Omega\rangle=:G .}
+
+We show that $G$ controls two quantities. The first bounds the charge deviation, and the second allows us to absorb the remainder in (5).
+
+Let $P$ be the zero-band projection. At each edge site $a$, we have $p_a=P_{aa}=1/2$ and set $u_a=P|a\rangle/\sqrt{p_a}$. Write $T_a=n_\uparrow(u_a)+n_\downarrow(u_a)-1$. For each spin, the expected occupation of the negative band at $a$ is $(1-p_a)/2$. The two density factors in the centered interaction therefore each compress to $p_a(n_\sigma(u_a)-1/2)$, while the flat-band component vanishes at the center sites. Using $n_\sigma(u_a)^2=n_\sigma(u_a)$ and subtracting the expectation in the fully polarized state gives
+\paperequation{6}{G=\tfrac12\sum_{a\ {\rm edge\ site}}p_a^2 T_a^2
+    =\tfrac14\sum_a p_a T_a^2,\qquad
+ G\ge\tfrac14|N_0-M| .}
+
+From now on, sums involving $u_a$ run only over edge sites. The last inequality follows by using $T_a^2\ge\pm T_a$ and $\sum_a p_a T_a=N_0-M$ and then decomposing into sectors of fixed $N_0$.
+
+Let $d_x$ project onto the states in which the orthonormal zero-band orbital $x$ is empty or doubly occupied. Let $P^-_{xy}$ project onto the states in which two neighboring zero-band orbitals are both singly occupied and their spins form a singlet. Set
+\paperequation{}{D_0=\sum_x d_x+\sum_{x\sim y}P^-_{xy}.}
+
+The second key bound is
+\paperequation{7}{\boxed{\qquad D_0\le C G .\qquad}}
+
+See \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B9\%B3\%E5\%B8\%A6\%E7\%94\%B5\%E8\%8D\%B7\%E4\%B8\%8E\%E8\%87\%AA\%E6\%97\%8B\%E6\%AF\%94\%E8\%BE\%83.md}{Charge and spin comparison in the flat band} for the full proof. We outline the main steps. For each of the two types of edge sites, the projection has nonzero nearest-neighbor entries along both axes. There are also links of bounded length connecting the two types, as shown in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/01.md}{Section 4.1 of the main paper on stiffness}~\cite{ref1}. The normalized overlaps along these links have a uniform positive lower bound. By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/en/01.md}{path estimate (11) for intraband hopping}~\cite{ref5}, for any displacement $z$ and any pair of endpoint types,
+\paperequation{}{\sum_a\|\rho(|u_a\rangle\langle u_{a+z}|)\psi\|^2
+      \le C(1+|z|)^2\langle G\rangle_\psi,\qquad
+ \rho(A)=\mathrm d\Gamma(A)-\operatorname{Tr}A .}
+
+Here $\mathrm d\Gamma$ acts on both spins in the zero band simultaneously. Expand the orthonormal orbitals $\eta_x$ as
+$\eta_x=\sum_a\sqrt{p_a}\langle a|\eta_x\rangle u_a$.
+Since $\eta_x$ is exponentially localized, we can first fix the displacements and take the $\ell^2$ norm over $x$, then sum over the displacements at both ends using the triangle inequality. This yields
+\paperequation{}{\sum_x\|\rho(|\eta_x\rangle\langle\eta_{x+e}|)\psi\|^2
+      \le C\langle G\rangle_\psi,\qquad e=0,\pm e_1,\pm e_2.}
+
+The case $e=0$ gives $d_x$. For $e\ne0$, the squared modulus of the directed hopping operator preserves the occupation of each of the two sites. It equals $2P^-_{x,x+e}$ on the subspace where both sites are singly occupied and is nonnegative elsewhere. This proves (7).
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Local terms that annihilate the entire symmetric spin multiplet}{4. Local terms that annihilate the entire symmetric spin multiplet}}
+
+We use the following lemma. Suppose $R$ is a Hermitian operator with the same locality properties and symmetries as $B,R_u$ in (5), and $R\Omega=0$. Then for every unit vector,
+\paperequation{8}{\begin{aligned}
+ |\langle R\rangle|&\le C\langle N_{\rm h}+D_0\rangle,\\
+ \big|\langle R-\mathbb E_{\rm h}R\rangle\big|
+       &\le C\sqrt{\langle N_{\rm h}\rangle
+                     \langle N_{\rm h}+D_0\rangle}.
+ \end{aligned}}
+
+The second bound contains an additional factor that singles out excitations in the dispersive bands. This factor is essential for retaining the coefficient $U/4$ in (1). See \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E5\%9F\%9F\%E6\%9C\%80\%E9\%AB\%98\%E8\%87\%AA\%E6\%97\%8B\%E4\%B8\%8E\%E7\%9B\%B8\%E5\%AF\%B9\%E7\%95\%8C.md}{Local maximal spin and relative bounds} for an independent derivation.
+
+\textbf{Proof.} For each ball $X$, let $\mathcal G_X$ be the local subspace in which the negative and positive bands have their reference occupations, each zero-band orbital is singly occupied, and the spins in these orbitals are totally symmetric. Its highest-weight vector is $\Omega_X$, its spin is $|X|/2$, and we denote its projection by $P_X^{\rm g}$.
+
+We first show that $R$ is a sum of rapidly decaying local Hermitian terms, each of which annihilates the corresponding $\mathcal G_X$ on both sides. Start with the symmetric decomposition from Section 2 and subtract the expectation in $\Omega_X$ term by term. This leaves the sum unchanged. For each term $R_X$, the vector $R_X\Omega_X$ still has $S^z$ equal to $|X|/2$. If the three band orbitals in each cell retained their reference occupations $2,1,0$, the only vector of this weight up to a scalar would be $\Omega_X$. Subtracting the expectation has removed this component. Thus in every remaining configuration some cell has band occupations different from $2,1,0$.
+
+Fix a total order and decompose the output orthogonally according to the first cell $a$ with such a deviation. The corresponding projection $D_{X,a}$ commutes with spin rotations and particle number. We obtain
+\paperequation{}{R_X P_X^{\rm g}=\sum_{a\in X} C_{X,a},
+ \qquad C_{X,a}=D_{X,a} R_X P_X^{\rm g}.}
+
+This identity holds first on the highest-weight vector and then, by symmetry, on the whole multiplet. After we subtract these terms and their adjoints, the remaining local operator already annihilates $\mathcal G_X$ on both sides. Since $R\Omega=0$, for each $a$ separately we have $\sum_X C_{X,a}\Omega=0$.
+
+Group these terms by the original ball radius $n$, writing the resulting sums as $C_{a,n}$. They are supported in $Y=B(a,2n)$ and decay rapidly in $n$. Let $v_{a,n}=\sum_{s\le n}C_{a,s}\Omega$. This is the negative of the tail vector, so its norm also decays rapidly. After factoring out the fixed state $\Omega$ outside the ball, $v_{a,n}$ has the same particle number and spin weight in $Y$ as $\Omega_Y$ and is annihilated by $S^+_Y$. Indeed, each term commutes with simultaneous spin rotations of all orbitals in $Y$. The vector also has an occupation deviation at $a$.
+
+Define $W_{a,n}$ to vanish on the orthogonal complement of $\mathcal G_Y$. On $\mathcal G_Y$, let it send $\Omega_Y$ to $v_{a,n}$ and determine the remaining images by applying the spin-lowering operator repeatedly to both vectors with the same normalization factors. The two families consist of highest-weight vectors of the same total spin and their descendants. Thus the map intertwines spin rotations, its norm is exactly $\|v_{a,n}\|$, and its adjoint annihilates $\Omega_Y$. If $v_{a,n}=0$, take the zero operator. Equivalently, inside the ball we can write $W_{a,n}=(\sum_{s\le n}C_{a,s})P_Y^{\rm g}$ directly, since the image of the highest-weight vector uniquely determines a spin intertwiner on this irreducible representation. It follows that the operator
+\paperequation{}{C_{a,n}-W_{a,n}+W_{a,n-1},\qquad W_{a,-1}=0}
+
+\noindent and its adjoint annihilate $\mathcal G_Y$ on both sides. Here we extend $W_{a,n-1}$ by the identity to the larger ball. The definition of the partial sums gives cancellation on the highest-weight vector, and rotation symmetry gives cancellation on all other weights. The correction terms telescope when summed over the radii. This proves the desired local decomposition. A rank-one vacuum correction alone would not ensure the same estimates for every spin direction in the zero band.
+
+For each new local term $B_X$, set $Q_X=I-P_X^{\rm g}$. We have
+\paperequation{9}{Q_X\le
+ \sum_{x\in X}(N_{{\rm h},x}+d_x)+C(1+\operatorname{diam}X)^p
+                         \sum_{\substack{x\sim y\\x,y\in X}}P^-_{xy} .}
+
+It suffices to prove this when all occupations agree with the reference values. The totally symmetric projection is the average over all spin permutations. Each permutation is a product of at most $|X|$ transpositions. Each transposition can be realized by at most $2|X|$ nearest-neighbor exchanges along a path in the connected ball. Telescoping and unitarity bound $\|(I-U_\pi)\phi\|^2$ by a fixed polynomial in $|X|$ times the sum of squared differences under nearest-neighbor exchanges. This sum is $4\sum\langle P^-_{xy}\rangle$. Averaging over permutations gives (9). Large balls on the torus are also connected, and their volumes grow at most quadratically.
+
+Since $B_X=Q_X B_X Q_X$, the absolute value of its expectation is at most $\|B_X\|\langle Q_X\rangle$. Rapid decay in the radius absorbs both the polynomial in (9) and the number of balls containing each site. Summation proves the first bound in (8).
+
+Let $P_X^{\rm h}$ project onto the states with no excitations in the negative or positive band inside the ball. The operator $\mathbb E_{\rm h}B_X$ still annihilates $\mathcal G_X$, and $B_X'=B_X-\mathbb E_{\rm h}B_X$ satisfies
+\paperequation{}{P_X^{\rm h}B_X'P_X^{\rm h}=0,\qquad
+ B_X'=Q_X B_X' Q_X .}
+
+Decompose the expectation into blocks with respect to $P_X^{\rm h}$ and its orthogonal complement. Every surviving term contains $1-P_X^{\rm h}$ on at least one side, and we can retain $Q_X$ on the other. Hence
+\paperequation{}{|\langle B_X'\rangle|\le C\|B_X\|
+  \sqrt{\langle1-P_X^{\rm h}\rangle\langle Q_X\rangle}.}
+
+Applying the weighted Cauchy–Schwarz inequality to the sum over $X$ and using $1-P_X^{\rm h}\le\sum_{x\in X}N_{{\rm h},x}$ and (9) gives the second bound in (8). This proves the lemma.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Operator comparison for all particle numbers}{5. Operator comparison for all particle numbers}}
+
+For an arbitrary unit vector write $a=\langle N_{\rm h}\rangle$ and $g=\langle G\rangle$. In (5), apply the second bound in (8) to $B-G$ and the first to $R_u$. With (7) this gives
+\paperequation{10}{\big|\langle\mathcal K_u-H_{\rm b}-uG\rangle\big|
+       \le C u\sqrt{a(a+g)}+C u^2(a+g).}
+
+Use $\sqrt{a(a+g)}\le a+\sqrt{ag}$, followed by $Cu\sqrt{ag}\le(\Delta/4)a+C' u^2 g$. For sufficiently small $u$, (4) now yields
+\paperequation{11}{\boxed{\qquad
+ \mathcal K_u\ge (\Delta/2)N_{\rm h}+u(1-Cu)G .
+ \qquad}}
+
+On the subspace with no excitations in the dispersive bands, (10) directly gives
+\paperequation{12}{\boxed{\quad
+ |\langle\mathcal K_u\rangle-u\langle G\rangle|
+                 \le C u^2\langle G\rangle .
+ \quad}}
+
+The compressed quadratic form estimate (12) does not require this subspace to be invariant under the full Hamiltonian. The lower bound (11) on the full space controls any additional energy lowering due to coupling to the remaining states.
+
+In the sector $N=3M+d$, the deviation in the zero band and the net deviation in the two dispersive bands sum to $d$, so
+\paperequation{}{|d|\le |N_0-M|+N_{\rm h}.}
+
+These number operators are simultaneously diagonalizable. Combining (6) and (11) with $\Delta/2\ge u(1-Cu)/4$ gives $\mathcal K_u\ge u(1-Cu)|d|/4$. Restoring $t$ and undoing the transformation yields the lower bounds in (1) and (3).
+
+To prove matching upper bounds, consider the repulsive model first. Fill the negative band with both spins and leave the positive band empty. For $d\le0$, choose any $M+d$ orthonormal zero-band orbitals and occupy each with a spin-up electron. On the subspace with no spin-down electrons in the zero band, each $T_a$ takes only the values $0,-1$, so the lower bound in (6) is attained. For $d\ge0$, fill all spin-up states in the zero band and add any $d$ spin-down electrons. Each $T_a$ now takes only the values $0,1$, and equality holds again. Both constructions give highest-weight states of total spin $(M-|d|)/2$. Spin lowering gives all weights of the multiplet, and since $G$ commutes with spin rotations, we still have $g=|d|/4$. Equation (12) then gives the upper bound in (3). These trial states are in spectral-flow coordinates. To recover the physical electron states we apply $Y_u$ to them.
+
+More explicitly, suppose that both spin populations in the repulsive model lie in $[M,2M]$. In the trial subspace above with no excitations in the dispersive bands, the required zero-band occupations are $k_\sigma=N_\sigma-M$. Since $0\le k_\sigma\le M$ and $k_\uparrow+k_\downarrow=M+d$, we have $|k_\uparrow-k_\downarrow|\le M-|d|$. Thus the required weight belongs to the multiplet just constructed. Replacing the spin-down electron number by $3M-n_\downarrow$ preserves the interval $[M,2M]$ and turns $d$ into $n_\uparrow-n_\downarrow$ in the original attractive model. This proves (2) and completes the proof of the theorem.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Implications and limitations}{6. Implications and limitations}}
+
+For an odd total electron number, every division into spin populations satisfies $|n_\uparrow-n_\downarrow|\ge1$. At the interior fillings in question we can attain equality, proving the result for the full odd-particle sector. At fixed even total electron number, suppose we require nonzero total spin. By spin-rotation symmetry, every allowed nonzero integer-spin multiplet contains weight 1, so the corresponding minimum energy is precisely the energy in the $S^z=1$ sector given above. At interior fillings, adding or removing an entire pair costs exactly zero energy because the neighboring balanced particle numbers remain in the same pseudospin multiplet.
+
+These estimates do not establish that the single-electron energy comes from an undamped quasiparticle pole or that the even–odd energy difference has a thermodynamic limit at fixed $U$. They establish a positive gap independent of volume and a weak-coupling leading term uniform in volume. For hopping that breaks the bipartite structure or at the band touching at $r=1$, the arguments based on the auxiliary gap or on spin rotations would have to be reestablished.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E6\%8B\%86\%E5\%AF\%B9\%E8\%83\%BD\%E9\%9A\%99\%E9\%80\%89\%E9\%A2\%98.md}{Formulation of the problem}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/01.md}{The three-band model and its stiffness}~\cite{ref1}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/\%E6\%8B\%86\%E5\%AF\%B9\%E8\%83\%BD\%E9\%9A\%99\%E6\%9F\%A5\%E6\%96\%B0.md}{Previous results}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/01.md}{\emph{Zero-temperature superfluid stiffness and static transverse response of the attractive Hubbard model on the dimerized Lieb lattice}}, Mathematical Physics, manuscript 009-01 (2026).
+
+\bibitem{ref2}
+Tarun Grover, \emph{Rigorous lower bound on the Mott gap in the Hubbard model on arbitrary graphs}, \href{https://arxiv.org/pdf/2612.19847\#page=1}{arXiv:2612.19847} (2026).
+
+\bibitem{ref3}
+Yukimi Goto, Tohru Koma, Hironobu Yoshida, \emph{Superconductivity and Low Energy Excitations in an Attractive Hubbard Model}, \href{https://arxiv.org/pdf/2509.19780\#page=19}{arXiv:2509.19780} (2025).
+
+\bibitem{ref4}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/009-Lieb-lattice-superconductivity/en/02.md}{\emph{A two-body effective operator that retains the higher bands}}, Mathematical Physics, manuscript 009-02 (2026).
+
+\bibitem{ref5}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/en/01.md}{\emph{Global ferromagnetism, a particle-number plateau, and the spectral gap under general weak short-range perturbations}}, Mathematical Physics, manuscript 008-01 (2026).
+\end{thebibliography}
+\end{document}

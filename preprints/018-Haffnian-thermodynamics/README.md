@@ -1,33 +1,29 @@
-# Haffnian 低能态数与自由能
+# Counting low-energy states of the Haffnian model
 
-[数学物理](../../README.md) › [专题 018](../../CONTENTS.md#family-018) · 分数量子霍尔效应 · 1 篇主文
+[Mathematical Physics](../../README.md) · [Family 018](../../CONTENTS.md#family-018) · [中文](README.zh-CN.md)
 
-1. [由局部剪切估计正能态数和自由能](低能态数与低温自由能.md)
+At filling $`1/R`$ on flat tori with the shortest period bounded away from zero, consider the Haffnian parent Hamiltonian and its many-body deformations. For every fixed positive energy cutoff per particle, the number of states below the cutoff grows exponentially in particle number even after all zero modes have been removed. This gives an upper bound on the low-temperature free energy and a lower bound on the entropy.
 
----
+## Manuscripts
 
-[主定理与证明](低能态数与低温自由能.md)　·　[选题](选题.md)　·　[文献和严格正谱计数的证明](文献核对.md)
+- 018.01  **[Low-energy state counts and low-temperature free energy in the Haffnian model](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](低能态数与低温自由能.pdf)
 
-固定磁通 $L=RN$，$R\ge2$。在任意扭角和最短周期有固定正下界的平坦环面上，对 Haffnian 亲本以及固定 $t$ 的多体变形，
-$$
- \log\#\{0<E_n\le E\}\ge c\sqrt{NE},\quad
- C/N\le E\le c_0N.
-$$
-按重数计入，已经排除全部真正的零能态。相应低温范围 $C'/N\le T\le T_0$ 内，自由能密度 $F_N(T)/N\le-c'T^2$，熵密度 $S_N(T)/N\ge c'T$。这些不等式没有确定精确的热力学幂次。
+  We use local weak shears of a Laughlin state to construct distinguishable states of the Haffnian model and its many-body deformations on a torus. Pair measurements detect the shear in each region with a fixed advantage. For $`C/N\le E\le c_0N`$, the logarithm of the number of states in $`(0,E]`$ is at least $`c\sqrt{NE}`$. In the corresponding low-temperature range, the canonical free energy and entropy satisfy $`F_N/N\le-c'T^2`$ and $`S_N/N\ge c'T`$. These one-sided bounds require no two-body Laughlin gap assumption.
 
-[Jo 的计数](https://doi.org/10.5281/zenodo.25756578)和[前文的单模、原点证明](../017-Haffnian-low-energy-spectrum/README.md)利用动量及留数层。这里从许多位置分别施加微弱剪切，同时允许其他位置也在变形。以各处的粒子对信号检测发生形变的区域，即可给出熵下界。
+## Supporting material
 
-- [二维剪切](复核/二维缓变势的单粒子剪切.md)和[细长环面剪切](复核/细长环面的单粒子剪切.md)分别控制斜率有界与允许纵向大斜率的情形。
-- [逐位测量与态数下界](复核/逐位测量与态数下界.md)说明每次只读一个区域的测量也足以约束整个空间的维数。
-- [文献核对第 4 节](文献核对.md)用磁平移将每个试探态与全部零模分离，保留同一能量范围。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-## 引用
+[Supplementary derivations](复核/)
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026018,
-  title = {Haffnian 模型的低能态数与低温热力学},
+  title = {Counting low-energy states of the Haffnian model},
   year = {2026},
   howpublished = {Mathematical Physics, 018},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/018-Haffnian-thermodynamics}

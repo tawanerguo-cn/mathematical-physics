@@ -1,0 +1,336 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={双电荷基态的可观测轮廓}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E5\%9F\%BA\%E6\%80\%81\%E7\%9A\%84\%E5\%8F\%AF\%E8\%A7\%82\%E6\%B5\%8B\%E8\%BD\%AE\%E5\%BB\%93.md}{双电荷基态的可观测轮廓}}}{双电荷基态的可观测轮廓}}
+\begin{abstract}
+在弱劈裂的双电荷近基态中，即使平均电荷密度均匀，两点关联仍能显示内部形状。一次测量向下电子和向上空穴的位置，两类粒子的归一化分布依概率趋于以同一点为中心的共同径向轮廓。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\textbf{即使原始量子态的电荷期望在球面上完全均匀，双电荷的内部形状也能从它的两点关联中读出来。} 在相应的电子空穴表象中，同时测量所有向下电子和向上空穴的位置，一次测得的两张图在允许共同平移后，也以趋于一的概率接近同一个确定的径向轮廓。与此不同，只有两个单位的净电荷是两张大图之差。对这个差，必须分清投影电荷算符及位置测量的二阶矩。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}设定和结果}{1 设定和结果}}
+
+取\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E7\%B2\%BE\%E7\%A1\%AE\%E9\%A6\%96\%E9\%A1\%B9.md}{球面上的库仑模型}~\cite{ref1}，有 $m$ 个磁通量子，$M=m+1$ 个轨道，电子数 $N=M-2$。相反电荷由粒子空穴变换及自旋翻转得到。$g=e^2/(\epsilon\ell_B)$，翻转一个自旋的代价为 $\tau g$。令
+\paperequation{}{A=\tau^{-2/3}\to\infty,\qquad T=M/A\to\infty,\qquad
+ H=\sqrt A\,\mathcal V_{m,2}+K/A,\qquad K=N_\downarrow .}
+
+任取纯态或混态 $\omega_m$，只要求
+\paperequation{1}{\omega_m(H)-\min\operatorname{spec}H\longrightarrow0 .}
+
+即能量高出相同粒子数的真实最低能量 $o(g\tau^{1/3})$。以下各式都在这个\textbf{原始态}上成立，无需事先选择一个中心，或用局部测量对该态作筛选。
+
+物理长度单位为 $\sqrt{2A}\,\ell_B$，记 $d\lambda(z)=d^2z/\pi$，
+\paperequation{2}{\begin{gathered}
+ s=0.780255970079\ldots,\qquad
+ X(z)=\frac{(2\operatorname{Re}z,2\operatorname{Im}z,1-|z|^2)}{1+|z|^2},\\
+ w_*(z)=X(s^2/\bar z^2),\qquad
+ n_*(z)=\frac{s^4}{s^4+|z|^4},\qquad
+ q_*(z)=\frac{4s^4|z|^2}{\pi(s^4+|z|^4)^2}.
+ \end{gathered}}
+
+这里 $s$ 的\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E9\%87\%8D\%E6\%9E\%81\%E7\%82\%B9\%E7\%9A\%84\%E7\%B2\%BE\%E7\%A1\%AE\%E5\%B8\%B8\%E6\%95\%B0.md}{精确值}已知。$w_*$ 为 Pauli 自旋，$n_*d\lambda$ 是翻转数除以 $A$ 后的极限测度，$q_*d^2z$ 是缺电子密度。两种测度的质量分别为
+$\kappa_*=\pi s^2/2=0.956299828043\ldots$ 和 $2$。记 $\widehat q_*(v)=\int e^{-iv\cdot z}q_*(z)d^2z$，因径向性也写成 $\widehat q_*(|v|)$。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{1.1\quad{}位置和自旋有关的两点跃迁}{1.1 位置和自旋有关的两点跃迁}}
+
+单位球面上取概率面积 $d\sigma$，$d\mu=M\,d\sigma$。$u_x$ 为相干轨道，$P_x=|u_x\rangle\langle u_x|$，$dR$ 表示旋转群的 Haar 概率。写
+\paperequation{}{\begin{gathered}
+ \mathscr D(B)=\mathrm d\Gamma(B\otimes I_2)-\operatorname{tr}(B)I,\qquad
+ E_{xx'}=|u_x\rangle\langle u_{x'}|,\qquad
+ H_m(x,x')=\omega_m(\mathscr D(E_{xx'})^\dagger\mathscr D(E_{xx'})),\\
+ F_m(y)=\int H_m(Rx,Rx')\,dR,\qquad y=|x-x'|^2/4 .
+ \end{gathered}}
+
+$\mathscr D(E_{xx'})$ 是在两个轨道间移动电子的算符，扣除了满带的迹。$Ty$ 正好是按球面弦长及所选长度单位计算的距离平方乘 $M/m$。
+
+\textbf{定理 1。} 对所有距离同时有
+\paperequation{3}{\boxed{\displaystyle
+ \sup_{0\le t\le T}|T F_m(t/T)-\mathcal F_*(t)|\longrightarrow0,\qquad
+ \mathcal F_*(t)=\frac14\int_{\mathbb C}\int_0^{2\pi}
+ |w_*(z+\sqrt t\,e^{i\theta})-w_*(z)|^2
+                      \frac{d\theta}{2\pi}\,d\lambda(z).}}
+
+极限函数满足
+$\mathcal F_*(0)=0$、$\mathcal F_*'(0+)=2$、$\mathcal F_*(+\infty)=2\kappa_*$。在已知最优形状族内，这就给出 $s=\sqrt{\mathcal F_*(+\infty)/\pi}$。不涉及一般密度的 Fourier 相位恢复。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{1.2\quad{}净电荷的结构因子}{1.2 净电荷的结构因子}}
+
+令 $Y_{\ell a}$ 为 $L^2(d\sigma)$ 下实正交归一球谐，定义
+\paperequation{}{Q(f)=-\int f(x)\mathscr D(P_x)\,d\mu(x),\qquad
+ q_{m,\ell}=\frac1{2\ell+1}\sum_a\omega_m(Q(Y_{\ell a})^2).}
+
+$q_{m,0}=4$。这里保留平均值的平方和方差，使用的是最低朗道能级内的投影电荷。
+
+\textbf{定理 2。} 令 $J_m=\lfloor A^{1/8}\sqrt T\rfloor$。有
+\paperequation{4}{\boxed{\displaystyle
+ \frac1{\sqrt T}\sum_{\ell=0}^{J_m}
+ \left|q_{m,\ell}-|\widehat q_*(2\ell/\sqrt T)|^2\right|
+ \longrightarrow0 .}}
+
+这是对一段随 $m$ 增长的波数区间取绝对误差后积分。它不要求某一个指定阶数的误差逐项趋零。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{1.3\quad{}一次位置测量中的两张图}{1.3 一次位置测量中的两张图}}
+
+以占满向上分量为真空，先测 $K=j$，再在电子空穴表象中按波函数模平方测量 $j$ 个向下电子和 $j+2$ 个向上空穴的位置。混态取相应的对角分布。每个位置赋质量 $1/A$，两种粒子的经验测度分别记为 $\xi_\downarrow,\xi_{\rm h}$。用距离
+$d_T(x,x')=\sqrt T|x-x'|/2$
+定义测度间的有界 Lipschitz 距离 $d_{\rm BL}$，测试函数的上确界范数和 Lipschitz 常数各至多为一。对 $R\in SO(3)$，令
+\paperequation{}{x_R(z)=R X(z/\sqrt T),\qquad \nu_{R,m}=(x_R)_*(n_*d\lambda).}
+
+\textbf{定理 3。} 在原始态的测量概率下，
+\paperequation{5}{\boxed{\displaystyle
+ \inf_R\left[d_{\rm BL}(\xi_\downarrow,\nu_{R,m})
+              +d_{\rm BL}(\xi_{\rm h},\nu_{R,m})\right]
+           \ \xrightarrow{\ \mathbb P\ }\ 0 .}}
+
+两种粒子必须共用一个中心。模平移后的收敛针对空间测度，允许用任何上述光滑程度的探针同时检验。式 (5) 没有把 $A(\xi_{\rm h}-\xi_\downarrow)$ 的涨落抹去，见第 6 节。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}如何保留原始态的信息}{2 如何保留原始态的信息}}
+
+证明的共同工具是\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%94\%A8\%E5\%BE\%AE\%E5\%B0\%8F\%E6\%89\%B0\%E5\%8A\%A8\%E6\%A3\%80\%E9\%AA\%8C\%E5\%8E\%9F\%E5\%A7\%8B\%E8\%BF\%91\%E6\%9E\%81\%E5\%B0\%8F\%E6\%80\%81.md}{用微小扰动检验原始近极小态}。以自伴算符 $O_m$ 表示所需观测量，考虑
+\paperequation{}{H+\epsilon\alpha_m O_m,\qquad
+ \epsilon=\pm1,\quad \alpha_m\to0,\quad
+ A^{-1}+\omega_m(H)-\min\operatorname{spec}H=o(\alpha_m).}
+
+取这个扰动问题的最低能量向量。通过局部测量选出一个有确定中心的样本，同时保证能量误差为 $o(\alpha_m)$。把原始态用作扰动问题的试探态，将所得不等式除以 $\alpha_m$，正、负两个符号就能把确定样本上的观测量极限传回原始态。这里需要的是与局部测量的双交换子小，直接以测后态的观测量代表原态可能造成偏差。
+
+具体地，\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BF\%9D\%E7\%95\%99\%E8\%A7\%82\%E6\%B5\%8B\%E9\%87\%8F\%E7\%9A\%84\%E5\%8F\%8C\%E4\%BA\%A4\%E6\%8D\%A2\%E5\%AD\%90\%E4\%BC\%B0\%E8\%AE\%A1.md}{双交换子估计}给出该方法适用的三个量，以下写 $\mathcal I_R=T\int dR$。
+
+\begin{itemize}
+\item 任意 $t_m\in[0,T]$ 对应的 $T F_m(t_m/T)$ 所测量的算符。
+\item 任意固定 $B>0$、任意 $0\le\eta_{m,\ell}\le1$ 对应的 $\sum_{\ell\le B\sqrt T}\eta_{m,\ell}q_{m,\ell}/\sqrt T$ 所测量的算符。各阶权重允许随序列变化。
+\item 对固定的非负光滑紧支撑函数 $h$，测量
+\paperequation{}{B_h=\mathcal I_R Y_R(h)^2,\qquad
+ Y_R(h)=A^{-1}\int h_R(x)n_{x\downarrow}\,d\mu(x),
+ \qquad h_R(x_R(z))=h(z).}
+
+这里 $n_{x\downarrow}$ 是轨道 $u_x$ 上的向下电子数。
+\end{itemize}
+
+据此，对这些量只须考察有确定双电荷场的近极小向量。把其确定中心旋转至北极，取 $x_I(z)=X(z/\sqrt T)$。极限场可为 $w_*$ 的平移及绕第三轴的自旋转动，不影响下文的积分。若平移量为 $a$，可把中心移到 $x_I(a)$，由第 3 节图间变换公式，紧集上坐标相差趋于这一平移。为简洁起见写成 $w_*$。记
+\paperequation{}{n_x=n_{x\downarrow},\qquad h_x=1-n_{x\uparrow},\qquad
+ D_x=\mathscr D(P_x)=n_x-h_x=p_2(x)-p_0(x).}
+
+$p_i(x)$ 表示该轨道恰有 $i$ 个电子的投影。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E7\%B2\%BE\%E7\%A1\%AE\%E9\%A6\%96\%E9\%A1\%B9.md}{多电荷首项及等号条件}~\cite{ref1}第 3、4 节，拉回北极放大图后，
+\paperequation{6}{\begin{aligned}
+ \langle n_x\rangle\,d\mu/A,\quad
+ \langle h_x\rangle\,d\mu/A &\ \rightharpoonup\ n_*(z)\,d\lambda(z),\\
+ \langle p_0(x)\rangle\,d\mu &\ \rightharpoonup\ q_*(z)\,d^2z,\qquad
+ \int\langle p_2(x)\rangle d\mu\to0 .
+ \end{aligned}}
+
+收敛包含总质量。前两种测度在局部由 $2n_x=1+D_x-s_3(x)$ 及 $\int\langle D_x^2\rangle d\mu=2+o(1)$得到，质量分别为 $\langle K\rangle/A$、$(\langle K\rangle+2)/A$，都趋于 $\kappa_*$。空位测度由确定场的次数为二及总质量趋于二得到。故三种正测度都紧。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}位置测量中的轮廓}{3 位置测量中的轮廓}}
+
+对任意上述 $h$，先证
+\paperequation{7}{\boxed{\displaystyle
+ \omega_m(B_h)\longrightarrow
+ b_h:=\int_{\mathbb C}\left|\int_{\mathbb C}
+                h(v)n_*(a+v)\,d\lambda(v)\right|^2 d\lambda(a).}}
+
+只须考虑 (6) 的确定场向量。记 $o=X(0)$，在 $Ro=x_I(a)$ 的各旋转中，还剩一个均匀的转角 $\theta$。可以取
+\paperequation{}{x_R(v)=x_I\left(\frac{a+e^{i\theta}v}
+                               {1-\bar a e^{i\theta}v/T}\right),\qquad
+ T\,dR=(1+|a|^2/T)^{-2}d\lambda(a)\,\frac{d\theta}{2\pi}.}
+
+对固定 $a,\theta$，图中测试趋于 $h(e^{-i\theta}(z-a))$，支撑留在固定紧集内。由
+$2n_x=1+D_x-s_3(x)$，$Y_R(h)$ 中的 $D_x$ 项作用在向量上的范数为 $O_h(A^{-1/2})$，这由 Cauchy–Schwarz 及 $\int\langle D_x^2\rangle d\mu=2+o(1)$ 得到。确定自旋场的矩收敛故给出
+\paperequation{}{\langle Y_R(h)^2\rangle\to
+ \left|\int h(v)n_*(a+e^{i\theta}v)\,d\lambda(v)\right|^2 .}
+
+先在固定圆盘上用有界收敛。设 $h$ 的支撑半径为 $d$，对满足 $d_T(Ro,o)>L+d$ 的中心，其整个窗口在 $d_T(x,o)>L$ 内。利用 $Y_R(h)^2\le\|h\|_{L^1(\lambda)}Y_R(h)$ 和 $\mathcal I_R h_R(x)\le\|h\|_1$，这部分积分至多为 $\|h\|_1^2\int_{d_T(x,o)>L}\langle n_x\rangle\,d\mu/A$，由 (6) 可使其任意小。最后用 $n_*$ 径向以及 $d\lambda$ 的平移、旋转不变性得到 (7)。第 2 节把该结果传回原始态。
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%80\%E6\%AC\%A1\%E4\%BD\%8D\%E7\%BD\%AE\%E6\%B5\%8B\%E9\%87\%8F\%E4\%B8\%AD\%E7\%9A\%84\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E8\%BD\%AE\%E5\%BB\%93.md}{一次位置测量的证明}由 (7) 给出定理 3。这里说明如何去掉选中心的偏差。取非负非零的 $h$，则 $b_h>0$。对一张实际测得的图给中心 $R$ 赋权
+$\xi_\downarrow(h_R)^2$。位置空间中的乘法与最低朗道能级压缩 $Y_R(h)$ 之间，其作用向量之差的平方按 $\mathcal I_R$ 积分至多为 $\|h\|_2^2\langle K\rangle/A^2$。因此加权取样可以用作用 $Y_R(h)$ 后的量子态研究。转到所选中心处，测后态仍近极小，且局部自旋律中不会再有常值样本。每个留下的样本都耗尽了 $\kappa_*$ 份缩放后的翻转数，于是带权时有 (5)。
+
+要回到原态，用每张图的总权重 $W=\mathcal I_R \xi_\downarrow(h_R)^2$。对接近模板的图，$W$ 接近 $b_h$，与中心位置无关。另一方面由 (7) 和上述压缩误差，原测量下的 $\mathbb E W$ 也趋于 $b_h$。在 $K\le C A$ 的截断下，两者相合迫使原测量下接近模板的概率趋于一。最后，(1) 允许将截断概率损失取为 $o(1)$。这样就没有要求原态先在某一处有大信号。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}两点跃迁在全部距离上的一致极限}{4 两点跃迁在全部距离上的一致极限}}
+
+先对满足 (6) 的向量考察任意 $t=t_m\in[0,T]$。总能量有界给出\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%94\%B6\%E7\%BC\%A9\%E7\%90\%83\%E5\%86\%A0\%E7\%9A\%84\%E7\%B2\%BE\%E7\%A1\%AE\%E6\%AC\%A1\%E6\%95\%B0\%E4\%B8\%8B\%E7\%95\%8C.md}{相干跃迁的路径界}式 (10)，即
+$T F_m(t/T)\le C(t+T/m)$。
+因此 $t\to0$ 时结论成立。
+
+若 $t\to t_0\in(0,\infty)$，先将第一点限在北极放大图的有界圆盘内，第二点则在以第一点为心、$d_T$ 距离等于 $\sqrt t$ 的圆周上均匀分布。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E5\%B1\%80\%E9\%83\%A8\%E6\%9E\%81\%E9\%99\%90\%E4\%B8\%8E\%E8\%B7\%83\%E8\%BF\%81\%E5\%AF\%86\%E5\%BA\%A6.md}{确定场的圆周平均}式 (15) 及其后的坐标公式，得到 (3) 中以 $\sqrt{t_0}$ 为位移长度的局部极限。那里使用的雅可比收敛和轨道重叠 $(1-t/T)^{m/2}\to0$ 对趋向任意正 $t_0$ 的序列同样成立。由
+\paperequation{}{H_m(x,x')\le 2\langle n_{x'}+h_x\rangle}
+
+和两点间距离有界，(6) 使外部的贡献随圆盘扩大一致趋零。
+
+最后设 $t\to\infty$。令 $s_x^+=c_{x\uparrow}^\dagger c_{x\downarrow}$。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B7\%B2\%E7\%9F\%A5\%E7\%BA\%B9\%E7\%90\%86\%E4\%B9\%8B\%E5\%A4\%96\%E7\%9A\%84\%E6\%B6\%A8\%E8\%90\%BD\%E6\%B6\%88\%E5\%A4\%B1.md}{横向自旋恒等式}式 (10)，
+\paperequation{}{\begin{aligned}
+ H_m(x,x')={}&
+ \|(s_x^+-s_{x'}^+)\psi_m\|^2+\langle p_0(x)+p_2(x')\rangle\\
+ &-\|c_{x\downarrow}c_{x'\downarrow}\psi_m\|^2
+  -\|c^\dagger_{x'\uparrow}c^\dagger_{x\uparrow}\psi_m\|^2 .
+ \end{aligned}}
+
+最后两项的绝对值分别不超过两点处 $\langle n\rangle$、$\langle h\rangle$ 的较小值，因为同类产生或湮灭算符可以交换次序并改变符号。两点中至少一个在 $d_T(x,o)\ge\sqrt t/2$ 的区域。故各减项乘 $T$ 的旋转平均由 (6) 趋零。横向自旋的交叉项同样趋零，按远处端点分两部分后，分别用 Cauchy–Schwarz 和 $\|s_x^+\psi_m\|^2=\langle n_x-p_2(x)\rangle$ 即可。空位与双占的贡献为 $(2+o(1))/A$，剩余两项合计趋于 $2\kappa_*$。
+
+连续函数 $\mathcal F_*$ 在无穷远也趋于 $2\kappa_*$，因为 $w_*-o$ 的 $L^2(d\lambda)$ 范数平方为 $4\kappa_*$，与其远距离平移的内积趋零。零点右导数由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E5\%B1\%80\%E9\%83\%A8\%E6\%9E\%81\%E9\%99\%90\%E4\%B8\%8E\%E8\%B7\%83\%E8\%BF\%81\%E5\%AF\%86\%E5\%BA\%A6.md}{位移积分公式}第 6 节为二。这样三种子列已覆盖所有距离。若原始态上的 (3) 不成立，取一列偏差有正下界的 $t_m$，用第 2 节的第一类观测量，就与确定场向量的结论矛盾。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}电荷结构因子的绝对误差}{5 电荷结构因子的绝对误差}}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.1\quad{}在有限波数范围内控制低估的部分}{5.1 在有限波数范围内控制低估的部分}}
+
+对确定场向量，写 $d\nu_m=\langle p_0-p_2\rangle\,d\mu$，由球谐加法定理和方差非负，
+\paperequation{8}{q_{m,\ell}\ge\iint P_\ell(x\cdot y)\,d\nu_m(x)d\nu_m(y)}
+
+其中 $P_\ell$ 为 Legendre 多项式。若 $\ell/\sqrt T\to u$ 且 $u$ 有限，在放大图中对紧集一致有
+\paperequation{}{P_\ell(x_I(z)\cdot x_I(v))\longrightarrow J_0(2u|z-v|).}
+
+确实，设两点的球面夹角为 $\gamma$，则 $\sqrt T\,\gamma\to 2|z-v|$。用
+$P_\ell(\cos\gamma)=\int_0^{2\pi}(\cos\gamma+i\sin\gamma\cos\theta)^\ell\,d\theta/(2\pi)$，
+括号的幂趋于 $\exp(2iu|z-v|\cos\theta)$，模不超过一，平均即为零阶 Bessel 函数。圆周积分恒等式也可将各阶乘以 $r^\ell$ 求和，按几何级数积分得到 Legendre 生成函数。
+
+因 (6) 及 $|P_\ell|\le1$，(8) 右端趋于
+\paperequation{}{\iint J_0(2u|z-v|)q_*(z)q_*(v)\,d^2z\,d^2v
+ =|\widehat q_*(2u)|^2=:a(u).}
+
+等式再次用了圆周平均和径向性。对固定 $B$，在 $0\le\ell\le B\sqrt T$ 各阶的这一比较误差一致趋零，否则可取 $\ell/\sqrt T$ 收敛的反例子列。
+
+在原始态中选
+$\eta_{m,\ell}=\mathbf1_{\{q_{m,\ell}<a(\ell/\sqrt T)\}}$。
+将它们作为固定权重用于第 2 节的第二类观测量。对新向量不再改变这些权重。由 (8) 的下界和正号微扰，有
+\paperequation{9}{\frac1{\sqrt T}\sum_{\ell\le B\sqrt T}
+       \big(a(\ell/\sqrt T)-q_{m,\ell}\big)_+\longrightarrow0 .}
+
+这里 $q_{m,\ell}$ 已经回到原始态中。紧区间的积分误差可控，即使原始态的平均密度谐波为零也没有影响。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.2\quad{}用总能量控制高估的部分}{5.2 用总能量控制高估的部分}}
+
+由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%88\%86\%E7\%A6\%BB\%E7\%AA\%97\%E5\%8F\%A3\%E7\%9A\%84\%E9\%9D\%99\%E7\%94\%B5\%E8\%83\%BD\%E4\%B8\%8B\%E7\%95\%8C.md}{分离窗口的静电界}式 (6) 和\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E7\%B2\%BE\%E7\%A1\%AE\%E9\%A6\%96\%E9\%A1\%B9.md}{最优能量的分配}~\cite{ref1}式 (5)，对原始态有
+\paperequation{10}{\limsup_m\frac1{\sqrt T}\sum_{\ell=0}^{J_m}q_{m,\ell}
+ \le \sqrt2\,\lim_m\sqrt A\,\omega_m(\mathcal V_{m,2})
+ =\frac12\iint\frac{q_*(z)q_*(v)}{|z-v|}\,d^2z\,d^2v
+ =\int_0^\infty a(u)\,du .}
+
+最后的归一化可由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E6\%9D\%9F\%E7\%BC\%9A\%E7\%9A\%84\%E6\%98\%BE\%E5\%BC\%8F\%E5\%85\%85\%E5\%88\%86\%E6\%9D\%A1\%E4\%BB\%B6.md}{径向投影公式}式 (7) 核对。将 $q_*$ 沿一轴投影为 $P(s)$ 后，完整库仑双积分等于 $\pi\int P(s)^2ds$，再用一维 Plancherel 公式即可。$q_*$ 光滑，任意阶偏导都可积，故 $\widehat q_*$ 在无穷远快于任意负幂衰减。因而 $\sum_{\ell=0}^{J_m}a(\ell/\sqrt T)/\sqrt T$ 趋于 (10) 右端的积分。由此也可把 (9) 放宽到 $J_m$，因为低估量不超过 $a$。再用 (10) 控制有符号误差的和，得到绝对误差 (4)。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.3\quad{}用实空间窗口检验净电荷}{5.3 用实空间窗口检验净电荷}}
+
+对任意固定光滑紧支撑 $h$，包括复值，(4) 推出
+\paperequation{11}{\boxed{\displaystyle
+ T\int \omega_m(Q(h_R)^\dagger Q(h_R))\,dR
+ \longrightarrow\int_{\mathbb C}
+       \left|\int_{\mathbb C} h(z)q_*(z-a)\,d^2z\right|^2 d\lambda(a).}}
+
+令 $\Pi_\ell$ 为球谐投影。由旋转正交性，左端为 $T\sum_\ell q_{m,\ell}\|\Pi_\ell h_I\|_2^2$。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%88\%86\%E7\%A6\%BB\%E7\%AA\%97\%E5\%8F\%A3\%E7\%9A\%84\%E9\%9D\%99\%E7\%94\%B5\%E8\%83\%BD\%E4\%B8\%8B\%E7\%95\%8C.md}{光滑窗口的估计}第 4 节，$\ell>B\sqrt T$ 的贡献随 $B\to\infty$ 一致趋零，且 $T^{3/2}\|\Pi_\ell h_I\|_2^2$ 一致有界。对 $\ell/\sqrt T\to u$ 有
+\paperequation{}{T^{3/2}\|\Pi_\ell h_I\|_2^2
+ \longrightarrow 2u\iint\overline{h(z)}h(v)J_0(2u|z-v|)
+                                \,d\lambda(z)d\lambda(v).}
+
+这是加法定理和第 5.1 节的核极限。由 (4)，左端的二阶矩和可以用 $a(u)$ 代替 $q_{m,\ell}$ 后取积分极限。把 $J_0$ 写成方向平均，令平面波数模为 $2u$，由二维 Plancherel 公式得到 (11)。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6\quad{}净位置电荷与投影电荷不同}{6 净位置电荷与投影电荷不同}}
+
+把一次位置测量直接代入球谐，取
+\paperequation{}{Q_{\rm pos}(f)=\sum_{\rm h} f(x_i)-\sum_{\downarrow} f(x_i).}
+
+它的二阶矩与定理 2 的差额有精确公式，
+\paperequation{12}{\frac1{2\ell+1}\sum_a\mathbb E\,Q_{\rm pos}(Y_{\ell a})^2
+   = q_{m,\ell}+(2\omega_m(K)+2)(1-\lambda_{m,\ell}),\qquad
+ \lambda_{m,\ell}=\prod_{r=1}^\ell\frac{M-r}{M+r}
+ \quad(0\le\ell\le m).}
+
+这与\href{https://arxiv.org/pdf/2410.00165\#page=4}{球面结构因子中的投影修正}~\cite{ref2}有同一来源。不同粒子项完全相同。同粒子项若先乘后投影，加法定理给出单位算符。若先投影后乘，旋转不变性给出标量，取迹用相干重叠核的球谐系数得到 $\lambda_{m,\ell}$。电子和空穴的电荷平方都是一，故出现粒子数之和。详见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%8F\%AF\%E8\%A7\%82\%E6\%B5\%8B\%E8\%BD\%AE\%E5\%BB\%93\%E6\%9F\%A5\%E6\%96\%B0.md}{归一化与先例}。
+
+若 $\ell/\sqrt T\to u<\infty$，则
+$A(1-\lambda_{m,\ell})\to u^2$，因为对数的主项是 $-\ell(\ell+1)/M$，余项为 $O(\ell^4/M^3)$。因此 (12) 中的附加量趋于 $2\kappa_*u^2$。它在 (5) 的尺度下消失，在净电荷的尺度下仍可见。此处的测量指定了电子空穴表象。若对所有物理电子直接作位置测量，同粒子项的粒子数会相应改变。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7\quad{}无穷平面上的内部束缚态}{7 无穷平面上的内部束缚态}}
+
+用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%B9\%B3\%E9\%9D\%A2\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E5\%92\%8C\%E4\%B8\%89\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E6\%9D\%9F\%E7\%BC\%9A\%E6\%9C\%AC\%E5\%BE\%81\%E6\%80\%81.md}{平面哈密顿量}~\cite{ref3}的直和与能量单位。在净电荷 $+2$ 的任意态 $\rho_\tau$ 中，若
+$\langle H_2(\tau)\rangle_{\rho_\tau}-\mathcal E_2(\tau)=o(\tau^{1/3})$，则以下三条结论同时成立，特别包括充分小的正 $\tau$ 下全部归一化基态及它们的混合。
+
+\begin{itemize}
+\item 把相干跃迁强度对第一点按纹理坐标面积元 $d\lambda$ 积分，对第二点的位移方向取均匀平均，所得函数在 $0\le t<\infty$ 上一致趋于 (3) 的 $\mathcal F_*(t)$。
+\item 在纹理坐标的波数 $2u$ 处，把投影净电荷的模平方对波矢方向取平均，所得 $S_A^\rho(u)$ 满足 $\int_0^{A^{1/8}}\big|S_A^\rho(u)-|\widehat q_*(2u)|^2\big|\,du\to0$。未压缩的位置电荷二阶矩多出 $(2\langle K\rangle+2)(1-e^{-u^2/A})$，一般有限能量直和态上的等式按径向波数几乎处处理解。
+\item 在同一纹理坐标中，位置经验测度 (5) 取欧氏距离，模板取 $n_*(z-a)d\lambda(z)$，两种粒子共用一个平移 $a$。整体磁平移可以任意叠加。
+\end{itemize}
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E8\%A7\%82\%E6\%B5\%8B\%E9\%87\%8F\%E7\%9A\%84\%E5\%B9\%B3\%E9\%9D\%A2\%E6\%9E\%81\%E9\%99\%90.md}{平面极限的证明}将给定平面态连同观测量一起放到大球面上。有限能量只保证平均粒子数有限，未必有有限的粒子数二阶矩。证明用投影电荷二阶矩对径向波数的积分等于库仑能乘上一个已知因子来处理直和尾部。这样无须假设基态的整体位置已经局域。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%8F\%AF\%E8\%A7\%82\%E6\%B5\%8B\%E8\%BD\%AE\%E5\%BB\%93\%E9\%80\%89\%E9\%A2\%98.md}{选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%8F\%AF\%E8\%A7\%82\%E6\%B5\%8B\%E8\%BD\%AE\%E5\%BB\%93\%E6\%9F\%A5\%E6\%96\%B0.md}{先例}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E6\%9C\%80\%E4\%BC\%98\%E5\%BD\%A2\%E7\%8A\%B6\%E4\%B8\%8E\%E7\%B2\%BE\%E7\%A1\%AE\%E7\%B3\%BB\%E6\%95\%B0.md}{最优形状}~\cite{ref4}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E7\%B2\%BE\%E7\%A1\%AE\%E9\%A6\%96\%E9\%A1\%B9.md}{微观能量}~\cite{ref1}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%A4\%9A\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E5\%BC\%B1\%E5\%8A\%88\%E8\%A3\%82\%E7\%B2\%BE\%E7\%A1\%AE\%E9\%A6\%96\%E9\%A1\%B9.md}{\emph{多电荷的弱劈裂能量与翻转数}}, 数学物理手稿集，主文 007-12 (2026).
+
+\bibitem{ref2}
+Rakesh K. Dora, Ajit C. Balram, \emph{Static structure factor and the dispersion of the Girvin-MacDonald-Platzman density mode for fractional quantum Hall fluids on the Haldane sphere}, \href{https://arxiv.org/pdf/2410.00165\#page=4}{arXiv:2410.00165} (2024).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%B9\%B3\%E9\%9D\%A2\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E5\%92\%8C\%E4\%B8\%89\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E6\%9D\%9F\%E7\%BC\%9A\%E6\%9C\%AC\%E5\%BE\%81\%E6\%80\%81.md}{\emph{无穷平面上的带电束缚本征态}}, 数学物理手稿集，主文 007-11 (2026).
+
+\bibitem{ref4}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/007-Quantum-Hall-ferromagnets/\%E5\%8F\%8C\%E7\%94\%B5\%E8\%8D\%B7\%E7\%9A\%84\%E6\%9C\%80\%E4\%BC\%98\%E5\%BD\%A2\%E7\%8A\%B6\%E4\%B8\%8E\%E7\%B2\%BE\%E7\%A1\%AE\%E7\%B3\%BB\%E6\%95\%B0.md}{\emph{双电荷的最优形状与能量系数}}, 数学物理手稿集，主文 007-13 (2026).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,161 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prd,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Endpoint distributions and all-angle series for the NNLO energy–energy correlation in massless QCD (version 20)}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/en/01.md}{Endpoint distributions and all-angle series for the NNLO energy–energy correlation in massless QCD (version 20)}}}{Endpoint distributions and all-angle series for the NNLO energy–energy correlation in massless QCD (version 20)}}
+\begin{abstract}
+We derive the singular distributions at both endpoints and the first small-angle power correction for all seven color structures of the NNLO energy–energy correlation in massless QCD. Two convergent series represent the spectrum throughout the open angular interval. In version 20, only the term of highest degree in the number of quark flavors has a sufficiently long table of exact coefficients for efficient all-angle evaluation. Numerical checks at nine angles and a direct calculation of the C-parameter moment leave an unexplained discrepancy of about 200 in the moment relative to the published value.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+December 20, 2026. This round of calculations picks up from the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/report_v19.md}{version 19 handoff} and ends at the saved checkpoint, as requested.
+
+\textbf{We obtain analytic expressions for the endpoint distributions and the first small-angle power correction in all seven color structures.} We also derive two convergent series representations of the function on the open angular interval, both free of unevaluated integrals. In practice, only the term of highest degree in the number of quark flavors has a sufficiently long table of exact coefficients for evaluation over the full angular range. For the other six color structures, we still lack an all-angle solution that allows rapid evaluation and has passed independent high-precision checks. Separate numerical checks at nine angles and for the C-parameter moment leave an unexplained discrepancy.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{Observable and distributional form}{Observable and distributional form}}
+
+We consider $e^+e^-\to\mathrm{hadrons}$ through the electromagnetic vector current in massless QCD. We use conventional dimensional regularization (CDR), normalize to the Born cross section, and set $\mu=Q$. With
+$a=\alpha_s/(2\pi),\ b=-\epsilon,\ z=(1-\cos\chi)/2,\ y=1-z$,
+we write the expansion of $d\Sigma/dz$ with C as the coefficient of $a^3$. On the entire interval $[0,1]$ we have
+\paperequation{}{C(z)=V_0\delta(z)+V_1\delta(1-z)
+ +\sum_{k=0}^2p_k[\ln^k z/z]_+
+ +\sum_{k=0}^5q_k[\ln^k y/y]_++R(z).}
+
+The two plus prescriptions subtract the value of the test function at 0 and 1, respectively. The remainder $R$ is an ordinary integrable function. We order the seven color structures as
+$C_F^3,\allowbreak C_F^2C_A,\allowbreak C_FC_A^2,\allowbreak C_F^2 f,\allowbreak C_FC_A f,\allowbreak C_F f^2,\allowbreak S$,
+where $f=T_Fn_f,\ S=(N_c^2-1)(N_c^2-4)(\sum e_q)^2/(N_c^2\sum e_q^2)$.
+All five-flavor results below use $N_c=3,n_f=5$ and include the electromagnetic singlet $S=40/99$.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Complete singular terms at both endpoints}{Complete singular terms at both endpoints}}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20closed.md}{closed forms for all seven color structures} and the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/results/v20closed.json}{machine-readable table} give two contact-term coefficients and nine plus-distribution coefficients per color structure, for a total of 77 entries including zeros. Jet matching in the forward limit uses 162,425 four-particle records and 624 one-loop three-particle families. We also provide an \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20k3ind.md}{independent check of the three-particle splitting amplitude}. The individual derivations list the known factorization and total-rate inputs for each endpoint separately. For five flavors we find
+\paperequation{}{\begin{aligned}
+ V_0&=-143.331683136757,&V_1&=-724.801477833672,\\
+ p&=(358.920023,-129.716424,5.643611),\\
+ q&=(-464.628959,-856.210584,-289.708481,-93.628120,-20.246914,-1.185185).
+\end{aligned}}
+
+Conservation laws give $\int R=765.696148712630,\ \int z R=203.888982692319$. Together with the singular terms, these two moments check the normalization of the distribution. They do not determine the shape of R.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Small-angle region}{Small-angle region}}
+
+Let $L=\ln z$ and $P(L)=\sum p_k L^k$. For the full coefficient C on the open interval we obtain
+\paperequation{}{\boxed{C(z)=\frac{P(L)}{z}+419.555577021604
+     -114.050784828357L+5.025231646946L^2+O(z(1+L^2)).}}
+
+We keep the three exponents in $z^{n+mb}$ distinct and integrate each contribution before expanding. The calculation includes all 2,418 rays of the real–virtual cut. At the first power correction, the four-particle cluster in the double-real cut contributes 1,841,364 shifted records. Of the 504 entries spanning two angular powers and seven color structures, 42 give the physical coefficients. All 462 remaining entries, corresponding to negative powers and excess logarithms, cancel exactly. We can also recover the single logarithm in two ways by omitting the simple pole of the real cuts at slope 1 or at slope 3.
+
+At the next power, the coefficient of $z L^2$ is 4.26075074399634. Its analytic expression appears in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20rlog.md}{logarithmic formulas}. Only some batches for the first three color structures of $z^2L^2$ are complete, so we cannot report a full row of coefficients at this order.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Back-to-back region}{Back-to-back region}}
+
+Writing $Q(L)=\sum q_k L^k$, we find the following first two terms for five flavors.
+\paperequation{}{\boxed{C(z)-\frac{Q(\ln y)}{y}
+ =-\frac{1327}{270}\ln^5y-\frac{6173}{81}\ln^4y+O(1+|\ln y|^3).}}
+
+Varying the auxiliary shifts changes 1,643 intermediate faces in the double-real calculation and 4,410 in the real–virtual calculation. After regrouping the contributions into the original 281 and 251 denominator families, respectively, the two choices of shifts give identical results family by family. A separate calculation based on negative powers and roots of high multiplicity at fixed angle gives the same leading logarithm.
+
+For the cubic logarithm, we have independently verified the three color structures $C_F^2 f,C_F f^2,S$. The other four still lack the G11 pentagon contribution. The candidate five-flavor result inferred from the hard region still exhibits \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20backr1s_chi.md}{two discrepancies in the overlap residues}. The results table records this candidate separately from the verified coefficients. Some integrals remain unevaluated for the quadratic and linear logarithms and the constant term.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{Scope of the all-angle analytic representations}{Scope of the all-angle analytic representations}}
+
+One construction rewrites each integral over positive parameters as an \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20analytic.md}{absolutely convergent beta-function series}. The full calculation comprises 3,501,291 simplicial cones before the further decomposition induced by derivatives with respect to the sources. This representation specifies how to sum each cut directly within a prescribed error budget.
+
+The other construction starts from the small-angle coefficients. Let $c_{n l}=[z^n\log^l z]C(z)$ and define
+\paperequation{}{d=8192,\quad w=\frac{\sqrt{(d-1)z}-\sqrt{1-z}}{\sqrt{(d-1)z}+\sqrt{1-z}},
+ \qquad \phi(u)=\frac{(1+u)^2}{d+(4-2d)u+d u^2}.}
+
+Set $P_{-1}^*=0$ and write
+\paperequation{}{P_K^*(w)=\sum_{j=0}^{K}w^j[u^j]\sum_{m=0}^{K}\phi(u)^m
+            \sum_{l=0}^2 c_{m-1,l}\log^l\phi(u).}
+
+Then for $0<z<1$ we have
+\paperequation{}{C(z)=z^{-1}\sum_{K\ge0}\big(P_K^*(w)-P_{K-1}^*(w)\big).}
+
+Each term requires only finitely many local coefficients and is constructed as described in the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20rglobal.md}{branch reduction and proof of the series representation}. The series converges absolutely and uniformly on every compact subset of the open angular interval. The constants at all orders have uniformly bounded weight. This bound alone does not place the summed function in any particular class of multiple polylogarithms. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20rad_bound.md}{columnwise small-angle bounds} and \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20backcoef.md}{columnwise back-to-back bounds} give conservative constants that can be checked in each limit.
+
+At $z=1/2$, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/results/v20rglobal_bounds.json}{explicit truncation bound} shows that order 67,812 suffices for an absolute error of $10^{-32}$ in each color-stripped coefficient. We have determined this sufficient order but have yet to generate a table of that length for all seven color structures. For the $C_F f^2$ term, a complete long table is available. Switching between the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20backff.md}{order-320 expansions at the two endpoints} at the midpoint gives an absolute truncation error below $3.1\times 10^{-84}$ throughout the open interval. Roundoff errors are separate.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{Numerical checks of the angular spectrum and moment}{Numerical checks of the angular spectrum and moment}}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/results/v20nine.csv}{nine-point table} uses the matched combination $H_3+H_4+H_5$. Its subtraction convention differs from that used to combine $VV+UV+RV+RR$ directly. The values below indicate only the scale of the result. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20nine.md}{accompanying notes} give the precision and diagnostics for each color structure.
+
+\papertable{\begin{tabular}{@{}lrrrrrrrrr@{}}
+\textbf{z} & \textbf{0.01} & \textbf{0.05} & \textbf{0.10} & \textbf{0.25} & \textbf{0.50} & \textbf{0.75} & \textbf{0.90} & \textbf{0.95} & \textbf{0.99} \\
+\noalign{\vskip .25em}
+Five-flavor C & 111859 & 16505 & 8410 & 2995 & 2018 & 2936 & 7416 & 13795 & \ensuremath{-}21807 \\
+\end{tabular}}
+
+A \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20cmjoin.md}{direct evaluation of the C-parameter moment} gives $6\int z(1-z)C(z)\,dz\simeq3324.66$, or 3324.73 with the singlet omitted. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20cmnine.md}{Separately integrating an interpolant through the nine points} gives 3389.85. Both calculations use the same physical kernels. Direct integration on three four-particle grids gives values ranging from 3306.60 to 3345.17. The sampling standard error for the first three five-particle color structures is about 21.06. These diagnostics do not cover all sources of error. \href{https://arxiv.org/pdf/2009.00281\#page=9}{Table 1 of Kardos et al.}~\cite{ref1} gives 3525(3). The discrepancy of about 200 remains unexplained. We have made no adjustments to the inputs based on external results.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{Further reading and reproduction}{Further reading and reproduction}}
+
+The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/STATUS_v20.md}{status report and continuation checklist} list the commands for reproducing this round, outstanding integrals, coverage records, and candidate results. The entry point for a quick check is \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/tests/v20_release.py}{tests/v20\_release.py}. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/report_v19.md}{previous report} records the state of the calculation at the handoff.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20rjoin.md}{Derivation and exact constants}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/results/v20rjoin.json}{Results by color structure and cut}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/results/v20rjoin_check.json}{Verification record}.
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20backsolve.md}{Results by color structure and method of combination}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20backrr.md}{Joint residues for the double-real cut}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/derivations/v20backrv.md}{Independent real–virtual integration}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/EEC-NNLO/source/eec_nnlo/results/v20backsolve.json}{Combined table}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Adam Kardos, Gábor Somogyi, Andrii Verbytskyi, \emph{Determination of $\alpha_{S}$ beyond NNLO using event shape averages}, \href{https://arxiv.org/pdf/2009.00281\#page=9}{arXiv:2009.00281} (2020).
+\end{thebibliography}
+\end{document}

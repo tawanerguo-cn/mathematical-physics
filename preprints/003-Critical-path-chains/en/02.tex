@@ -1,0 +1,95 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Low-energy states with two distinguishable unmatched steps on a periodic chain}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/003-Critical-path-chains/en/02.md}{Low-energy states with two distinguishable unmatched steps on a periodic chain}}}{Low-energy states with two distinguishable unmatched steps on a periodic chain}}
+\begin{abstract}
+We construct low-energy states on critical periodic Fredkin and Motzkin chains in the sector with two more down-steps than up-steps. Site parity distinguishes the two unmatched steps in the Fredkin chain, while distinct colors distinguish them in the multicolor Motzkin chain. An antisymmetric trial function of the two intervening balanced blocks yields a positive-energy eigenstate with energy at most $C/(N^3\log N)$ at momentum $\pi$ for Fredkin and zero for Motzkin.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+We consider only $t=1$. We remove the boundary penalties and sum all bulk terms around the ring using the same local formulas. We work in the sector with two more down-steps than up-steps. For the single-color Fredkin chain, the total spin component in this sector is $S^z=-1$. We prove that the sector contains a positive-energy eigenstate at momentum $\pi$ with energy at most $C/(N^3\log N)$. The same construction works for the Fredkin chain with any number of colors. For the Motzkin chain, we require $s\ge2$ and obtain an upper bound of the same order in the sector where the two unmatched steps have different colors.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{Cyclic matching and labeling}{Cyclic matching and labeling}}
+
+Repeatedly delete flat steps and cyclically adjacent $ud$ pairs until only two $d$'s remain. Both the matching and the positions of these two steps are unique. Indeed, any two deletable pairs of adjacent parentheses are disjoint, so deleting one leaves the other deletable. The claim follows by induction. Equivalently, starting at each $u$, proceed in the positive direction and close the pair on first returning to the height just before that step. Every $u$ has a closing step because the net height change around the ring is negative. The two remaining $d$'s separate two balanced blocks.
+
+In the Fredkin chain, both blocks between the two $d$'s have even length, so one step occupies an odd site and the other an even site. An unmatched step moves only two sites at a time. Give the two steps the same color and label the one at the even site as the first. The Motzkin chain allows flat steps, so we use distinct colors 1 and 2 and label the step of color 1 as the first. For every other pair, take the equal-amplitude superposition of all same-color assignments. Let $A,B$ be the two balanced blocks read in the positive direction around the ring, starting just after the first $d$. The position of the first $d$ and the blocks $A,B$ determine the entire word uniquely. The number of possible positions is $N/2$ for Fredkin and $N$ for Motzkin, independently of the two block lengths.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{Orthogonality}{Orthogonality}}
+
+The chosen subspace is invariant. For fixed positions of the two separating steps, the ordinary shape moves connect all shapes within each block. In the Motzkin case, each block can be reduced to a string of flat steps. In the Fredkin case, it can be reduced to a string of consecutive peaks. Transferring a peak or a flat step from one side to the other connects all admissible pairs of block lengths. Moreover, moving the same peak or flat step past both separators and back into its original block shifts both separators by two sites or one site, respectively. Within an ordinary block, the peak or flat step can be moved to either prescribed end. For sufficiently large $N$, at least one such peak or flat step is available. Thus the first $d$ can reach every admissible position, and the graph is connected.
+
+In the equal-amplitude color basis, the zero mode spans a unique direction with shape coefficients proportional to $s^{(p(A)+p(B))/2}$. The coordinates include both block shapes and the position of the first $d$. The factor arises because each ordinary arc admits $s$ valid colorings. It is constant for the Fredkin chain. Since the chosen subspace is invariant under a self-adjoint matrix, the orthogonal complement of this mode within the subspace is orthogonal to every other zero mode in the full space.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{Trial function}{Trial function}}
+
+Using the functions $G_L$ and the set of scales $\mathcal L_N$ from the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/003-Critical-path-chains/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%BF\%9B\%E4\%B8\%80\%E6\%AD\%A5\%E5\%B9\%82\%E6\%AC\%A1.md}{proof of the logarithmic improvement}, multiply the zero mode above by
+\paperequation{}{f=\frac{1}{|\mathcal L_N|}\sum_{L\in\mathcal L_N}
+ \frac{G_L(A)-G_L(B)}{1+G_L(A)+G_L(B)} .}
+
+Interchanging the two blocks reverses the sign of $f$. Symmetry of the measure therefore gives orthogonality to the zero mode. The event that one of the blocks is empty has probability bounded uniformly away from zero. The negative-moment estimate for the long block implies that the conditional mean of the absolute value on this event tends to 1, so the squared norm is bounded away from zero. A separator move transfers only a flat step or an adjacent peak at the edge of a block, leaving all $G_L$ unchanged. Equation (17) for two blocks and the fact that at most one scale contributes on each edge still control all remaining edges. The Rayleigh quotient of the trial state is $O_s(N^{-3}/\log N)$.
+
+For Fredkin, translation by one site interchanges the parity labels and reverses the sign of $f$, giving momentum $\pi$. For Motzkin with distinct color labels, translation preserves the labels, giving momentum 0.
+
+The variational problem at zero magnetization and the smallest nonzero momentum on a periodic chain is a separate question. Other magnetization sectors of multicolor periodic models may have lower energies. For example, \href{https://arxiv.org/abs/2612.18751}{Srinivasan, Kundu, and Balram}~\cite{ref1} obtained an inverse-fourth-power upper bound in a high-magnetization sector of the multicolor periodic Motzkin chain. We make no claim of optimality over the full spectrum.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Adishree Srinivasan, Ritajit Kundu, Ajit C. Balram, \emph{MacMahon necklaces meet Motzkin spin chains}, \href{https://arxiv.org/abs/2612.18751}{arXiv:2612.18751} (2026).
+\end{thebibliography}
+\end{document}

@@ -1,45 +1,34 @@
-# 分数量子霍尔模型的零温残余熵
+# Residual entropy at finite repulsion
 
-[数学物理](../../README.md) › [专题 020](../../CONTENTS.md#family-020) · 分数量子霍尔效应 · 2 篇主文
+[Mathematical Physics](../../README.md) · [Family 020](../../CONTENTS.md#family-020) · [中文](README.zh-CN.md)
 
-1. [致密填充下的低能态计数与熵密度](次广延能窗与零温熵密度.md)
-2. [有限强度 Laughlin 模型的零温熵曲线](有限硬核的完整零温熵曲线.md)
+For mixed states of vanishing energy density on closed surfaces that become locally planar, the entropy per flux quantum tends to zero at the densest filling of the Read–Rezayi series and the Haffnian model, including gapless cases. Below the densest Laughlin filling, counting all positive-energy states in a subextensive window gives the same zero-temperature entropy density as counting exact zero modes.
 
----
+## Manuscripts
 
-这里考察整个量子态的热熵，在有限排斥强度下让粒子数、磁通一起变大。能量只需除以面积后趋零。把所有这样的低能态计入，结果是否与只数精确零模一样？
+- 020.01  **[Zero-temperature entropy density in contact models of finite strength](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](次广延能窗与零温熵密度.pdf)
 
-- **致密填充。** [次广延能窗与零温熵密度](次广延能窗与零温熵密度.md)证明对 Laughlin、Moore–Read、一般 Read–Rezayi 及 Haffnian 母哈密顿量，任一低能混态的熵除以磁通后趋零。这包括无隙的 Haffnian 亲本和它的正项变形。取二维大环面、球面或一般局部趋平的闭曲面，允许可测的有界正权重。
-- **低于致密填充。** [有限硬核的完整零温熵曲线](有限硬核的完整零温熵曲线.md)证明对所有整数粒子对指数 $m\ge2$ 的 Laughlin 模型，精确零能计数、能量为 $o(L)$ 的整个能窗和任意联合低温极限给出相同的每磁通熵。达到该值的态没有大尺度密度分离。
-- **定量的特殊情形。** [文献核对第 6 节](文献核对.md#energy-descent)还由局部降能定理推出球面费米 $V_1$ 和球面、大环面费米 Moore–Read 的低温指数上界，并给出后者的亚临界熵曲线。
+  We bound the entropy of mixed states of subextensive mean energy in Read–Rezayi and Haffnian contact models on closed surfaces. Overlapping windows of local Taylor orbitals relate the global entropy to the graded dimensions of polynomial spaces satisfying the collision constraints. At the densest filling, the entropy per flux quantum vanishes and the number of states below any subextensive energy cutoff grows at most subexponentially, even when some system sizes admit no exact zero modes. If the ground-state energy is subextensive, the Gibbs entropy density vanishes at every cooling rate.
 
-Laughlin 的零温熵函数本身在上世纪九十年代已经出现。记 $\nu=N/L$，$L$ 为磁通，$s_m$ 以自然对数计。对 $0<\nu<1/m$，
-$$
- s_m(\nu)=[1-(m-1)\nu]\log[1-(m-1)\nu]
-            -\nu\log\nu-(1-m\nu)\log(1-m\nu).
-$$
-要证明有限强度下的上界，需要控制所有正能态在零温极限的贡献。[已有计算及其假设](文献核对.md)与本次证明分别列明。
+- 020.02  **[The complete zero-temperature entropy curve for the Laughlin model at finite coupling](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](有限硬核的完整零温熵曲线.pdf)
 
-## 两种计数方法
+  For the Laughlin contact model with pair exponent $`m\ge2`$ on closed surfaces, we bound the entropy density of every mixed state with subextensive mean energy by the exclusion-statistics entropy curve. At each fixed filling $`0<\nu<1/m`$, the zero-mode count, the count in any subextensive energy window starting at zero, and the canonical ensemble at any cooling rate yield the same limiting entropy density. A strict concavity estimate rules out large-scale density separation in states that attain the bound.
 
-[致密填充的选题](选题.md)只需识别出低能态的局部次数限制。按次数从低到高正交化全纯轨道，对低次多项式的累计维数用极小极大原理，再用[重叠轨道窗口的熵不等式](复核/重叠轨道窗口的熵不等式.md)还原整个系统。
+## Supporting material
 
-[完整亚临界曲线](选题-亚临界.md)需要更精确的计数。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-1. [实空间圆盘上的近零支撑](复核/实空间圆盘上的近零支撑.md)把局部态近似为两倍半径的盘上满足强制零点的函数。
-2. [随机中心与典型位置](复核/随机中心与典型位置.md)证明，只需计数在局部位置的经验分布接近均匀时可分辨的方向。允许不同大块之间有不同的密度。
-3. [典型构型的分批取样](复核/典型构型的分批取样.md)用其他粒子带来的零点降低方格的取样密度。每个格点最多用一次，从而出现式中的组合熵。
-4. [混态的实空间圆盘覆盖](复核/混态的实空间圆盘覆盖.md)把圆盘熵平均转成全局熵上界，并控制剩余小概率对应的熵。
+[Supplementary derivations](复核/)
 
-在相同模型上，对[按位置切开后产生的纠缠熵](../019-Quantum-Hall-area-laws/README.md)另有独立的双边界。
+## Compilation and citation
 
-## 引用
-
-引用具体结论时，请注明篇名和所用版本的提交号。
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026020,
-  title = {有限排斥强度下的分数量子霍尔残余熵},
+  title = {Residual entropy at finite repulsion},
   year = {2026},
   howpublished = {Mathematical Physics, 020},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/020-Quantum-Hall-residual-entropy}

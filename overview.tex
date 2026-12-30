@@ -1,0 +1,132 @@
+% !TeX program = pdflatex
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Mathematical physics manuscripts}}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=5000 \widowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+\begin{document}
+\pagestyle{plain}
+\title{Mathematical physics manuscripts}
+\begin{abstract}
+This overview describes 68 manuscripts in 22 groups. The first 21 groups concern spectral gaps, correlations and response functions in quantum many-body systems. The last collects calculations of the energy--energy correlation in massless quantum chromodynamics. We specify the regime of each result and distinguish spectral estimates, state counting and perturbative identities. The title of each entry links to the corresponding manuscripts, supplementary arguments and computational checks.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{10\baselineskip}
+\section{Spin chains and entanglement}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-001}{001.~Gaps and low-lying excitations of the deformed Fredkin chain}}
+For a Fredkin chain of length $2n$ with boundary penalties and fixed deformation $t>1$, the gap has the same asymptotic form for one color and for several colors. The half-chain entropy is bounded in the first case and extensive in the second. The lowest excitations contain two unmatched steps of the same orientation. The loss of area when a matched pair crosses these steps sets the scale of the gap.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-002}{002.~Spectral gaps of the deformed Motzkin chain}}
+Take ground-state amplitudes proportional to $t^A$, where $A$ is the path area and $t>1$ is fixed. The lowest excitation of the full chain has one unmatched step, and the leading prefactor in the gap has period four in the chain length. With zero magnetization imposed separately for each color, a superposition of endpoint colors controls the lowest excitation of the multicolored chain. Its half-chain entropy obeys a volume law.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-003}{003.~Low-energy states of critical Fredkin and Motzkin chains}}
+Near criticality, local moves rarely change the distribution of long arcs. Trial states built from arc lengths and averaged over several scales yield an upper bound $C/(N^3\log N)$ on the gaps of both open chains. The bound holds uniformly for $|\log t|=O(N^{-3/2})$ and extends to hard boundary constraints. The exact dynamical exponent remains open.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-004}{004.~Open chains with local creation of maximally entangled pairs}}
+A nearest-neighbor projector couples two vacant sites to a maximally entangled pair. For several colors the ground space has exponential dimension, yet the gap above the entire space has an inverse-polynomial lower bound. Projecting the vacuum onto the ground space gives a state whose half-chain entropy grows as the square root of the length. A uniformly sampled pure ground state typically has extensive entropy.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-005}{005.~Isospectral spin chains with different entanglement laws}}
+Two nearest-neighbor chains differ in a single allowed color direction in a local projector. At every finite length their spectra, including multiplicities, agree in each sector of the color charges. At fixed $t>1$, one chain has bounded ground-state entropy across every cut, whereas the other has extensive half-chain entropy. Each ground state is unique.
+
+\Needspace{10\baselineskip}
+\section{Flat bands, magnetism and superconductivity}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-006}{006.~Many-body gaps and flux response in projected flat bands}}
+Consider two two-dimensional attractive Hubbard models with the squared spin-density difference projected onto the lower band. On sufficiently large tori, with equal spin populations and a partially filled band, the zero-flux many-body gap equals the one-pair gap. At fixed filling the ground-state energy is comparable to the squared distance of the electronic twist from $\pi\mathbb Z$.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-007}{007.~Charge gaps and spin textures in a quantum Hall ferromagnet}}
+Consider a layer of zero thickness at filling one in the lowest Landau level on a sphere, with Coulomb scale $g$ and $m$ flux quanta. At zero Zeeman splitting the charge gap tends to $g\sqrt{\pi/8}$ and the neutral gap vanishes as $1/m$. Two charges of the same sign can bind at sufficiently small positive splitting. In the weak-splitting limit the optimal two-charge texture has an annular charge distribution.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-008}{008.~Stability and spin waves in nearly flat-band Hubbard ferromagnets}}
+The repulsive Hubbard model on a decorated square lattice is studied at one electron per cell, with all bands retained. Saturated ferromagnetism and a positive charge gap survive sufficiently weak spin-independent short-range perturbations, including disorder and band mixing. For sufficiently large finite systems the lowest excitation energy at fixed particle number equals the one-spin-flip gap in the same disorder realization.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-009}{009.~Superfluid response and low-energy states on the dimerized Lieb lattice}}
+The three-band Hubbard model on a dimerized Lieb lattice has a dispersionless band. For fixed, sufficiently weak attraction and filling in the interior of this band, the zero-temperature superfluid stiffness is positive definite and the static transverse response is positive. Single-electron excitations are gapped, while the lowest neutral excitation energy scales as the inverse square of the linear size.
+
+\Needspace{10\baselineskip}
+\section{Spectral gaps, zero modes and quasihole transport}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-010}{010.~The three-body gap on closed surfaces}}
+For the fermionic Moore--Read interaction in a uniform magnetic field, the bottom of the positive spectrum is at least $0.021973974496$ on sufficiently large closed surfaces that become locally flat in magnetic-length units. The estimate is uniform in particle number and boundary twists. It uses the planar certificate of Alexander Seidel and Xiang Tang, who also treated the sphere.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-011}{011.~Three-body zero modes and quasihole transport on the torus}}
+The fermionic Moore--Read three-body contact condition determines all zero modes on any flat torus with arbitrary boundary twists. At half filling and for at least three electrons, the degeneracy is six for even particle number and two for odd particle number. With additional flux, the manuscripts count states with pinned quasiholes and compute the mean pumped charge from the Chern character of the zero-mode bundle.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-012}{012.~Three-body zero modes and topological degeneracy at higher genus}}
+On smooth closed surfaces of genus $g\geq 2$, the degeneracy of the fermionic Moore--Read ground space depends on the genus and the parity of the electron number. For excess flux $s\geq 0$ and $N\geq 2g+\max(g,s)$ electrons, the papers give the degeneracy with all $2s$ quasiholes fixed and determine the mean Hall conductance for each handle.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-013}{013.~Local Berry holonomy of a moving quasihole}}
+On a finite flat torus, take $N\geq 3$ electrons and $2N+1$ flux quanta in the fermionic Moore--Read model. Fix the boundary twists and one of the two quasiholes. Loops of the other quasihole in any disk avoiding the fixed quasihole generate the full unitary group of the eight-dimensional zero-mode space. The worst-case path length grows as a power of the inverse disk radius.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-014}{014.~Read--Rezayi zero modes and geometric response}}
+For the stated flux and particle-number ranges on tori and higher-genus surfaces, the many-body contact conditions give the ground-state degeneracies predicted by the fusion rules, including distinct marked quasiholes. The Chern character of the zero-mode bundle determines the mean transport as the complex structure, boundary twists and marked points vary.
+
+\Needspace{10\baselineskip}
+\section{Compression energy and low-lying states}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-015}{015.~Compression energy of the fermionic three-body model}}
+On sufficiently large, locally flat closed surfaces in a uniform field, the minimum energy of the fermionic Moore--Read model is bounded above and below by positive constants times the number of electrons above the last zero mode. The bounds cover every excess from one electron to full occupancy. They imply a chemical-potential interval on which the ground-state particle number is constant.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-016}{016.~Critical filling and bulk compression energy for contact interactions}}
+For the Laughlin and Read--Rezayi interactions, a filling fraction greater than $k/(kM+2)$ by a fixed positive amount implies a strictly positive lower bound on the energy per flux quantum. The setting includes large tori and closed surfaces that become locally flat on the magnetic length scale. The argument applies to bosons and fermions and allows uniformly positive, bounded one-particle weights.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-017}{017.~Low-lying levels and long-wavelength excitations of the Haffnian model}}
+At filling $1/R$ on flat tori with the shortest period bounded away from zero, the $2(t+1)$-body deformations have positive levels approaching zero in the ground-state momentum sector. Each fixed positive level, counted with multiplicity, is $O(N^{-t})$. At small nonzero momentum, the parent and deformed models both admit a quadratic upper bound on the excitation energy.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-018}{018.~Counting low-energy states of the Haffnian model}}
+At filling $1/R$ on flat tori with the shortest period bounded away from zero, consider the Haffnian parent Hamiltonian and its many-body deformations. For every fixed positive energy cutoff per particle, the number of states below the cutoff grows exponentially in particle number even after all zero modes have been removed. This gives an upper bound on the low-temperature free energy and a lower bound on the entropy.
+
+\Needspace{10\baselineskip}
+\section{Entanglement and low-temperature thermodynamics}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-019}{019.~Real-space entanglement area laws in the fractional quantum Hall effect}}
+For densest zero modes of the Laughlin, Moore--Read, Read--Rezayi and Haffnian models, the real-space entanglement entropy of spherical caps and torus disks is bounded above and below by positive multiples of the boundary length. The bounds extend to a class of scaled piecewise smooth regions with corners, holes and noncontractible boundary components. The proofs require no spectral gap.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-020}{020.~Residual entropy at finite repulsion}}
+For mixed states of vanishing energy density on closed surfaces that become locally planar, the entropy per flux quantum tends to zero at the densest filling of the Read--Rezayi series and the Haffnian model, including gapless cases. Below the densest Laughlin filling, counting all positive-energy states in a subextensive window gives the same zero-temperature entropy density as counting exact zero modes.
+
+\Needspace{6\baselineskip}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-021}{021.~Low-temperature activation in the Laughlin and Moore--Read models}}
+The paper compares the count of positive-energy states with that of zero modes for fermionic Laughlin $V_1$ on the sphere and fermionic Moore--Read on the sphere and large tori. In fixed-number sectors with zero modes and filling bounded away from zero, the internal energy and excess entropy per flux quantum satisfy two-sided exponential bounds at low temperature. A unique activation energy has yet to be determined.
+
+\Needspace{10\baselineskip}
+\section{Perturbative quantum chromodynamics}
+\subsection*{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/CONTENTS.md\#family-022}{022.~The energy--energy correlation in electron--positron annihilation}}
+For massless vector-current QCD let $z=(1-\cos\chi)/2$, where $\chi$ is the opening angle. The small-angle NNLO distribution is known through $z^1$ in all seven color structures in the conventions of the reports. Beyond NNLO, the order-by-order bound on logarithmic degree holds to all orders at leading color. The general full-color bound remains open.
+
+For example, write $a=\alpha_s(Q)/(2\pi)$ and $L=\ln z$. For five flavors with standard charges, at $\mu=Q$ and with Born normalization, the second power correction in the coefficient of $a^3$ in the distribution per unit $z$ is
+\[
+ z\left(486.8171069151-98.1049768801\,L+4.2607507440\,L^2\right).
+\]
+The archived branch sums and virtual terms suffice to check all 21 analytic coefficients that enter this expression. This check does not repeat the underlying integrations.
+
+\section*{Scope of the collection}
+These manuscripts were prepared with AI assistance. They have not undergone a uniform process of peer review or formal verification. The individual papers identify their assumptions, external inputs and checks. The unfinished argument for the zero-temperature entropy of paired states is recorded separately and is excluded from the 68 manuscripts.
+\end{document}

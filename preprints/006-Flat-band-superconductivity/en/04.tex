@@ -1,0 +1,388 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={How the single-pair dispersion determines the first excitation at every filling}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/04.md}{How the single-pair dispersion determines the first excitation at every filling}}}{How the single-pair dispersion determines the first excitation at every filling}}
+\begin{abstract}
+For two projected attractive Hubbard models in two dimensions, we prove that the many-body gap and its multiplicity agree exactly with their single-pair values at every interior filling on sufficiently large tori. A discrete gradient estimate rules out concentration of electron pairs near collisions, and a compactness argument shows that the constructed multipair states exhaust the low-energy spectrum. After rescaling energies by $L^2/g$, the spectrum in each fixed window with a nonresonant upper endpoint converges uniformly over fillings to sums of the quadratic single-pair dispersion, with multiplicities given by Bose statistics.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\linespread{0.985}\selectfont
+\addtolength{\abovedisplayskip}{-1.5pt}
+\addtolength{\belowdisplayskip}{-1.5pt}
+\addtolength{\belowdisplayshortskip}{-1pt}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Results}{1. Results}}
+
+Consider the two projected attractive Hubbard models in two dimensions defined in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/02.md}{Eq. (1) of the preceding paper}~\cite{ref1}, with zero twist. The torus has side length $L$, the lower band has $M=L^2$ orbitals per spin, and the coupling is $g=|U|$. For model I we use the original checkerboard projector. For model II we allow any fixed real $\xi\ne0$. Let $H_k$ denote the Hamiltonian with $k$ particles of each spin and $\Delta_k(L)$ its first positive energy.
+
+\textbf{Theorem 1 (Exact equality of gaps at finite size).} There exists an $L_0$ depending only on the model such that
+\paperequation{1}{\boxed{\ \Delta_k(L)=\Delta_1(L)
+ \qquad(L\ge L_0,\quad 1\le k\le M-1).\ }}
+
+The multiplicities of the lowest positive level are also equal. The entire eigenspace at this level is obtained by raising the corresponding single-pair eigenspace to the given filling. The same conclusions hold when only the total electron number $2k$ is fixed. The compactness argument establishes the existence of $L_0$ without giving an explicit value.
+
+We now state a more comprehensive result. Write $P_{0\alpha,d\beta}$ for the kernel of the infinite-lattice band projector, where $\alpha,\beta$ label the two orbitals in a unit cell. Define
+\paperequation{2}{K_{\alpha\beta}(q)=\sum_{d\in\mathbb Z^2}
+ |P_{0\alpha,d\beta}|^2 e^{iq\cdot d},\qquad
+ \varepsilon(q)=\tfrac12-\lambda_{\max}(K(q)),\qquad
+ Q(n)=2\pi^2 n^{\mathsf T}\nabla^2\varepsilon(0)n .}
+
+Then $Q$ is a positive definite quadratic form. Setting $\omega_*=\min_{n\in\mathbb Z^2\setminus\{0\}}Q(n)$, we have $L^2\Delta_1(L)/g\to\omega_*$.
+
+\textbf{Theorem 2 (The full low-energy window).} Measure energies in units of $g/L^2$. Fix $B<\infty$ with $B>0$ and suppose that it cannot be written as a finite sum of values of $Q$ at nonzero integer momenta. In $[0,B]$, the spectrum of $H_k$, including multiplicities, converges uniformly to
+\paperequation{3}{\left\{\ \sum_{i=1}^{r}Q(n_i):
+ 0\le r\le \min(k,M-k),\
+ n_i\in\mathbb Z^2\setminus\{0\},\
+ \sum_i Q(n_i)\le B\ \right\}.}
+
+Momenta are counted as \textbf{unordered multisets with repetitions allowed}. Distinct multisets count separately even if they have the same energy. The empty multiset corresponds to the unique zero-energy state. Uniform convergence means that for every admissible $k$ the two counts agree once $L$ is sufficiently large, with a common size threshold, and the maximum discrepancy between levels paired in increasing order tends to zero uniformly over these fillings. In particular, $k$ may grow with $L$.
+
+More precisely, at fixed pseudospin $M/2-r$, only the terms of (3) with exactly $r$ nonzero momenta occur. For each fixed $r$, the minimum energy is $(r\omega_*+o(1))g/L^2$. This gives a strict ordering of the lowest energies of sectors with small pseudospin deficits. It does not assert that every many-body energy at fixed $L$ is exactly a sum of independent-particle energies.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{What remains to be proved}{What remains to be proved}}
+
+\href{https://arxiv.org/pdf/2209.00007\#page=3}{Herzog-Arbeitman et al.}~\cite{ref2} derived the effective Hamiltonians for single-pair and density excitations. The exact raising operator ensures that this branch occurs at every interior filling. By itself, this gives only $\Delta_k\le\Delta_1$. \href{https://arxiv.org/abs/1509.00907}{Nachtergaele, Spitzer, and Starr}~\cite{ref3} proved asymptotic energy-level ordering in large boxes for the spin-1/2 Heisenberg ferromagnet. Here we work directly with fermions in nonorthogonal projected orbitals, without replacing the system by an approximate spin model.
+
+The proof has two parts. First we construct approximate multipair eigenstates from single-pair matrices. We then prove that these states account for every direction of energy $O(g/L^2)$. In particular, a formal long-wavelength expansion alone cannot exclude states in which two electron pairs concentrate in the same small region. Section 5 addresses this issue.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. Matrix representation at fixed pair number}{2. Matrix representation at fixed pair number}}
+
+Let $\mathcal K=\operatorname{ran}P$ be the spin-up lower band on the finite torus. Write $f_x=P|x\rangle$, $p=\|f_x\|^2=1/2$, $u_x=f_x/\sqrt p$, and $F_x=|f_x\rangle\langle f_x|$. By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/01.md}{properties of the projectors and overlap graph}~\cite{ref4},
+\paperequation{4}{\sum_x F_x=I,\quad
+ |\langle u_x,u_y\rangle|\le C e^{-c\,d(x,y)},}
+
+\noindent where $d$ is the distance between unit cells on the torus. Moreover, a finite set of short edge types with overlap moduli uniformly bounded away from zero connects the two orbital types and generates unit translations.
+
+First fix $r\ge1$ and let $L\to\infty$. Through the identification $\bigwedge^r\mathcal K\otimes\overline{\bigwedge^r\mathcal K}\simeq\operatorname{End}(\bigwedge^r\mathcal K)$, we regard a state as a matrix $A$ with the Hilbert–Schmidt norm $\|\cdot\|_2$. We use the notation
+\paperequation{5}{\mathscr H_r A=\frac{H_r}{g}A=
+ \frac12\sum_x [\mathrm d\Gamma(F_x),[\mathrm d\Gamma(F_x),A]],
+ \qquad
+ \mathcal E(A)=\tfrac12\sum_x\|[\mathrm d\Gamma(F_x),A]\|_2^2.}
+
+Let $N_x=\mathrm d\Gamma(|u_x\rangle\langle u_x|)$ be the occupation projector and set $b_x=\|[N_x,A]\|_2$. Then $\sum_x b_x^2=2\mathcal E(A)/p^2$.
+
+We repeatedly use the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/02.md}{zero-field version of Eq. (11) in the preceding paper}~\cite{ref1}. Set
+\paperequation{}{B_{xy}(A)=[\mathrm d\Gamma(|u_x\rangle\langle u_y|),A].}
+
+For any cell displacement $d$, choose coordinate representatives of minimal absolute value. With the orbital types fixed at both endpoints, we have
+\paperequation{6}{\sum_{x\ {\rm of\ fixed\ type}}\|B_{x,x+d}(A)\|_2^2
+ \le C(1+|d|)^2\mathcal E(A).}
+
+Here $x+d$ includes the prescribed orbital type at the endpoint. To prove this estimate, choose a fixed path of short edges of length at most $C(1+|d|)$ and take its translates. Apply Cauchy–Schwarz and then count multiplicities by the number of steps. At zero field there is no twist phase, so (11) allows such paths to visit periodic images of the starting point. The endpoints of the transition need not themselves have a large overlap.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Long-wavelength single-pair eigenmatrices}{3. Long-wavelength single-pair eigenmatrices}}
+
+Since $F_x^2=p F_x$,
+\paperequation{}{\mathscr H_1 C=pC-\sum_x F_x\operatorname{tr}(F_x C)
+              =p C-TT^\dagger C,\qquad Tz=\sum_x z_x F_x.}
+
+The entries of $T^\dagger T$ are $|P_{xy}|^2$, and its row sums are $p$. A Fourier transform in the cell coordinates gives the $2\times2$ matrix $K_L(q)$. At the allowed discrete momenta $q$, we have $K_L(q)=K(q)+O(e^{-cL})$. Indeed, the finite-volume projector kernel is the periodization of the infinite-lattice kernel. On taking the squared modulus, cross terms between distinct periodic images are exponentially small, while the sum of the squares gives exactly (2).
+
+The largest eigenvalue of $K(0)$ is $p$. It is simple, with eigenvector $(1,1)^{\mathsf T}$. By (4), $K(q)$ is analytic near zero and satisfies $K(-q)=\overline{K(q)}$. The dispersion of this branch is therefore even and real analytic. To see that its quadratic term is positive definite, take any unit vector $v$ in the orbital space of a cell and write
+\paperequation{7}{v^\dagger(pI-K(q))v=
+ \frac12\sum_{\alpha,\beta,d}|P_{0\alpha,d\beta}|^2
+     |v_\alpha-e^{iq\cdot d}v_\beta|^2 .}
+
+Start at a component $v_\alpha$ of largest modulus and follow the fixed paths of Section 2 to the same orbital type in a neighboring cell. Telescoping the differences along these paths in each of the two directions bounds the right-hand side below by $c\sum_j|1-e^{iq_j}|^2$. This proves that $Q$ is positive definite and excludes zeros at other momenta. For a fixed integer vector $n$, put $q_n=2\pi n/L$. Then
+\paperequation{}{\epsilon_{n,L}=p-\lambda_{\max}(K_L(q_n)),\qquad
+ L^2\epsilon_{n,L}\longrightarrow Q(n).}
+
+Choose a normalized eigenmatrix $C_n$ satisfying $\mathscr H_1 C_n=\epsilon_{n,L} C_n$. An explicit choice is
+\paperequation{8}{C_n=M^{-1/2}\sum_x e^{iq_n\cdot r_x}v_{\alpha_x,L}(q_n)F_x,\qquad
+ v_{\alpha,L}(q_n)=1+O_n(L^{-1}).}
+
+Here $r_x,\alpha_x$ are the cell and orbital labels. To obtain the coefficients, take a unit eigenvector of $K_L$ for its largest eigenvalue, choose its phase so that it is close to $(1,1)^{\mathsf T}/\sqrt2$, and divide by $\sqrt{\lambda_{\max}(K_L)}$, using $p=1/2$. For any fixed finite set of distinct $n$ and all sufficiently large $L$, the matrices $C_n$ are pairwise orthogonal, and $C_0=I/\sqrt M$.
+
+Let $D_n$ be the diagonal operator on the physical space with entries $e^{iq_n\cdot r_x}$. By (8) and compression,
+\paperequation{9}{\|C_n\|\le C_n'/\sqrt M,\qquad
+ \|C_n-M^{-1/2}PD_nP\|_2=O_n(L^{-1}).}
+
+An unsubscripted norm denotes the operator norm. We also need a sharper bound on commutators. Write $Z_{x,n}=[F_x,C_n]$. For any complex array $a$,
+\paperequation{10}{\left\|\sum_x a_x Z_{x,n}\right\|_2
+    \le \frac{C_n'}{L\sqrt M}\|a\|_{\ell^2}.}
+
+Indeed, $(C_n-M^{-1/2}e^{iq_n\cdot r_x})f_x$ and the corresponding vector for the adjoint both have norm at most $C_n'/(L\sqrt M)$. The coefficients in (8) differ from 1 by at most $C_n'/L$, and for the remaining term we use $\|(D_n-e^{iq_n\cdot r_x})f_x\|\le C_n'/L$, which follows from (4). Write $Z_{x,n}$ as the difference of $|f_x\rangle\langle z_x|$ and $|z'_x\rangle\langle f_x|$, where both small vectors satisfy the bound just obtained. The matrix with columns $f_x$ has operator norm 1, and the other matrix has Hilbert–Schmidt norm at most $\|a\|_{\ell^2}\max_x\|z_x\|$. This proves (10).
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Realizing sums of free-boson energies}{4. Realizing sums of free-boson energies}}
+
+Let $\Pi$ be the orthogonal projection onto the antisymmetric subspace of $\mathcal K^{\otimes r}$. For an unordered multiset $\mathbf n=(n_1,\ldots,n_r)$, now allowing zero momenta, define
+\paperequation{11}{W_{\mathbf n}
+  =\left.\Pi(C_{n_1}\otimes\cdots\otimes C_{n_r})\Pi
+                    \right|_{\wedge^r\mathcal K}.}
+
+Simultaneously permuting the factors on the left and right cancels the two antisymmetry signs, so (11) depends only on the multiset. For fixed $\mathbf n,\mathbf m$,
+\paperequation{12}{\langle W_{\mathbf n},W_{\mathbf m}\rangle_{\rm HS}
+ =\mathbf1_{\{\mathbf n=\mathbf m\}}
+       \frac{\prod_b k_b!}{(r!)^2}+O_{\mathbf n,\mathbf m}(M^{-1}),}
+
+\noindent where $k_b$ is the multiplicity of the label $b$ in $\mathbf n$.
+
+To prove (12), expand both copies of $\Pi$ in the trace defining the inner product. This gives two permutations $\sigma,\tau$. If $\sigma\tau=1$, contracting the factors individually gives a product of single-pair inner products. A nonzero contribution requires the two label lists to agree after permutation, and its sign is positive. If $\sigma\tau\ne1$, decompose the product into traces along cycles. Each cycle of length $l$ contains $2l$ matrices, so (9) bounds the absolute value of its trace by $C M^{1-l}$. At least one cycle then has length greater than 1, and the total contribution is $O(M^{-1})$.
+
+Next we show that
+\paperequation{13}{\left\|\left(\mathscr H_r-\sum_{j=1}^r\epsilon_{n_j,L}\right)
+                         W_{\mathbf n}\right\|_2
+       \le C_{\mathbf n} L^{-2} M^{-1/2}.}
+
+Write $\mathrm d\Gamma(F_x)$ as a sum of one-body operators on the tensor product. This sum commutes with $\Pi$. When the two commutators act on the same factor, they give precisely the single-pair energy. When they act on distinct factors, we must bound the Hilbert–Schmidt norm of $\sum_x Z_{x,n_i}\otimes Z_{x,n_j}$. Expanding the second factor in any orthonormal basis and applying (10) column by column gives the upper bound
+\paperequation{}{\frac{C}{L\sqrt M}\Big(\sum_x\|Z_{x,n_j}\|_2^2\Big)^{1/2}
+ =\frac{C\sqrt{2\epsilon_{n_j,L}}}{L\sqrt M}.}
+
+The remaining factors have norm 1, and compression on the left and right cannot increase the norm. This proves (13).
+
+Equations (12)–(13) show that each fixed momentum multiset contributes one approximate eigendirection. These directions are asymptotically orthogonal, and the error tends to zero even after multiplication by $L^2$. We must now prove that there are no additional low-energy directions.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Low-energy states cannot concentrate near collisions}{5. Low-energy states cannot concentrate near collisions}}
+
+In what follows, $r$ is fixed, $\|A\|_2=1$, and $L^2\mathcal E(A)\le B$. Unless otherwise indicated, constants may depend on the model, $r$, and $B$.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.1. A discrete gradient estimate for two occupied orbitals}{5.1. A discrete gradient estimate for two occupied orbitals}}
+
+We first show that for $x\ne y$,
+\paperequation{14}{1-|\langle u_x,u_y\rangle|^2\ge c>0\qquad(L\ \text{sufficiently large}).}
+
+By (4), it suffices to check finitely many displacements on the infinite lattice. For orbitals of the same type in different cells, proportional columns would force a nonconstant translation phase to be constant on an open set where the corresponding diagonal entry of the projector is nonzero. This is impossible. For orbitals of different types in model I, the ratio of the two diagonal entries of the Bloch projector is nonconstant. In model II, proportionality would require $e^{i\xi(\cos q_1+\cos q_2)}$ to be a single Fourier monomial of constant modulus, contradicting $\xi\ne0$. This proves (14).
+
+For $x\ne y$, write
+\paperequation{}{v_{y|x}=\frac{u_y-\langle u_x,u_y\rangle u_x}
+                  {\sqrt{1-|\langle u_x,u_y\rangle|^2}},\qquad
+ G(x,y)=\|a(v_{y|x})a(u_x) A\|_2 .}
+
+Here $a(v)$ annihilates a particle on the output side of $A$. Define $G(x,x)$ to equal $G(x,\hat x)$, where $\hat x$ is the other orbital in the same cell. Using (14), the identity $a(u_x)^2=0$, and two applications of (4), we obtain
+\paperequation{15}{\sum_{x,y}G(x,y)^2\le C_r.}
+
+Indeed, $\sum_{x\ne y}\|a(u_y)a(u_x)A\|_2^2=r(r-1)/p^2$, and the additional diagonal terms satisfy $\sum_x G(x,x)^2\le\sum_{x\ne y}G(x,y)^2$.
+
+\textbf{Lemma 3.} In the second coordinate, let $y\sim z$ denote either a change of orbital type within a cell or a step between neighboring cells at fixed orbital type. Then
+\paperequation{16}{\sum_x\sum_{y\sim z}|G(x,y)-G(x,z)|^2
+          \le C_r\mathcal E(A).}
+
+\textbf{Proof.} If $y=x$ or $z=x$, replace that endpoint by $\hat x$. It therefore suffices to consider $y,z\ne x$ at bounded distance from each other. If the points coincide, there is nothing to estimate. Choose a unit phase $\alpha$ so that $\langle v_{y|x},\alpha v_{z|x}\rangle$ is real and nonnegative, and let $w$ be the unit vector obtained by normalizing $v_{y|x}+\alpha v_{z|x}$. This sum has norm at least $\sqrt2$. The reflection $S=I-2|w\rangle\langle w|$ fixes $u_x$ and sends $v_{y|x}$ to $-\alpha v_{z|x}$. Let $U=\exp(i\pi \mathrm d\Gamma(|w\rangle\langle w|))$ be its action on the $r$-particle space. Moving the reflection past the two annihilation operators and using unitary invariance of the norm gives
+\paperequation{17}{\begin{aligned}
+ |G(x,y)-G(x,z)|
+ &\le \|a(u_x)(UAU^\dagger-A)\|_2\\
+ &\le \pi\,\|a(u_x)[\mathrm d\Gamma(|w\rangle\langle w|),A]\|_2 .
+ \end{aligned}}
+
+The last line follows by integration along the one-parameter unitary group. Since $w\perp u_x$, the operator $a(u_x)$ in the integrand passes through the unitary on the left, which then acts on the space of $r-1$ particles without changing the norm.
+
+It is essential to retain $a(u_x)$ in (17) until we sum over $x$. By (4) and (14), we can write
+\paperequation{}{w=c_y u_y+c_z u_z+c_x u_x,\qquad
+ |c_y|+|c_z|\le C,\quad |c_x|\le C e^{-c d(x,y)}.}
+
+All coefficients in the expansion of the rank-one projector in (17) are bounded. For the four terms without an $x$ index, fix $i,j\in\{y,z\}$. Then
+\paperequation{}{\sum_x\|a(u_x)B_{ij}(A)\|_2^2
+       =\frac r p\|B_{ij}(A)\|_2^2 .}
+
+This bounds the required subsum. Applying (6) to the finitely many local displacements gives a total of at most $C_r\mathcal E(A)$. The possible endpoint pairs after substitution of $\hat x$ still involve only finitely many displacements, with bounded multiplicity for fixed $x$.
+
+For the terms with an $x$ index we can use $\|a(u_x)\|\le1$ directly. Their coefficients are exponentially small. Summing over the displacement $y-x$ and applying (6) separately to $B_{xy},B_{yx},B_{xz},B_{zx},B_{xx}$ bounds the total contribution by
+\paperequation{}{C_r\mathcal E(A)\sum_{d\in\mathbb Z^2}(1+|d|)^2 e^{-c|d|}.}
+
+Adding the two groups proves (16) and completes the proof.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.2. Excluding concentration by averaging over translations}{5.2. Excluding concentration by averaging over translations}}
+
+By (16) and telescoping along coordinate paths, for any integer translation $h$ we have
+\paperequation{}{\sum_{x,y}|G(x,y+h)-G(x,y)|^2
+             \le C_r |h|_1^2\mathcal E(A).}
+
+Take $0<\delta<a<1/4$. Bound $G(x,y)^2$ by twice the square of its translate plus twice the square of the difference. Sum over $d(x,y)\le\delta L$ and then average over $|h|_\infty\le aL$. For fixed $x$ and fixed translated endpoint, at most $C(1+\delta L)^2$ translations place the original point in this small neighborhood. By (15),
+\paperequation{}{\limsup_{L\to\infty}\sum_{d(x,y)\le\delta L} G(x,y)^2
+       \le C_{r,B}\left(a^2+\delta^2/a^2\right).}
+
+Choosing $a=\sqrt\delta$ for sufficiently small $\delta$ gives the upper bound $C_{r,B}\delta$. The same conclusion holds for $A^\dagger$ because (5) is invariant under taking adjoints.
+
+Now let $X=(x_1,\ldots,x_r)$ be an ordered tuple of orbitals and define
+\paperequation{}{w_X=f_{x_1}\wedge\cdots\wedge f_{x_r}.}
+
+We normalize the exterior product of orthonormal vectors to have norm 1. By (4),
+\paperequation{18}{\sum_X |w_X\rangle\langle w_X|=r!\,I .}
+
+If two cells in $X$ are at distance at most $\delta L$ from one another, we say that $X$ belongs to $\mathcal B_\delta$. Fix the first two points $x,y$ and sum over the remaining indices. Using the version of (18) for $r-2$ gives
+\paperequation{}{\sum_{X:\ x_1=x,x_2=y}\|A w_X\|^2
+ =(r-2)!\,\|a(f_y)a(f_x)A^\dagger\|_2^2 .}
+
+The right-hand side vanishes when $x=y$ and otherwise is at most $(r-2)!\,p^2 G_{A^\dagger}(x,y)^2$. A union bound over all pairs of indices yields
+\paperequation{19}{\limsup_{L\to\infty}
+ \sum_{X\in\mathcal B_\delta}\bigl(\|A w_X\|^2+\|A^\dagger w_X\|^2\bigr)
+       \le C_{r,B}\delta.}
+
+For $r=1$ the collision set is empty, so (19) holds trivially.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Compactness of low-energy matrices}{6. Compactness of low-energy matrices}}
+
+\textbf{Lemma 4.} Given $r,B$ and $\tau>0$, there is a finite integer $J$ such that for all sufficiently large $L$, every matrix satisfying $\|A\|_2=1$ and $L^2\mathcal E(A)\le B$ obeys
+\paperequation{20}{\operatorname{dist}_2\left(A,\operatorname{span}
+ \{W_{\mathbf n}:\max_i|n_i|_\infty\le J\}\right)<\tau .}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.1. Reduction to a scalar away from collisions}{6.1. Reduction to a scalar away from collisions}}
+
+Fix $\delta>0$ and first consider configurations outside $\mathcal B_\delta$. The Gram matrix of the vectors $u_{x_i}$ is exponentially close to the identity, so $\|w_X\|^2$ is uniformly close to $p^r$. Set
+\paperequation{}{a_X=\frac{\langle w_X,A w_X\rangle}{\|w_X\|^2},\qquad
+ e_X=A w_X-a_X w_X,\qquad
+ e'_X=A^\dagger w_X-\bar a_X w_X .}
+
+The scalar $a_X$ is symmetric under permutations of the indices.
+
+Since $N_{x_i} w_X=w_X$, we have $(I-N_{x_i})A w_X=[A,N_{x_i}]w_X$. The kernel of $\sum_{i=1}^r(I-N_{x_i})$ is exactly the line spanned by $w_X$, and the operator is bounded below by $1/2$ on its orthogonal complement. Indeed, $\sum_i N_{x_i}$ is the second quantization of the one-body matrix $\sum_i |u_{x_i}\rangle\langle u_{x_i}|$. Its $r$ nonzero one-body eigenvalues sum to $r$, and the smallest is at least $1/2$. Occupying all these modes gives energy $r$, and leaving any one of them unoccupied lowers the energy by at least $1/2$.
+
+Once we fix one index $x_i=x$, the frame operator for the remaining indices is $(r-1)!\,\mathrm d\Gamma(F_x)$ and has norm at most $(r-1)!p$. Summing separately for $A,A^\dagger$ gives
+\paperequation{21}{\sum_{X\notin\mathcal B_\delta}
+  (\,\|e_X\|^2+\|e'_X\|^2\,)\le C_r\mathcal E(A).}
+
+This estimate holds for every fixed positive $\delta$. The required size threshold may depend on $\delta$.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.2. Approximation by finitely many plane waves}{6.2. Approximation by finitely many plane waves}}
+
+Suppose that $X,Y$ differ only by moving one orbital along a selected short edge and that both lie outside $\mathcal B_\delta$. Then $|\langle w_Y,w_X\rangle|\ge c_r>0$. Indeed, the leading term in the overlap determinant is $p^{r-1}$ times the inner product of the orbitals at the two ends of the move. All other terms are exponentially small. Expanding the same matrix element $\langle w_Y,A w_X\rangle$ from the two sides gives
+\paperequation{}{|a_X-a_Y|\le C_r(\|e_X\|+\|e'_Y\|).}
+
+By (21), the sum of squared differences over such edges is therefore at most $C_r\mathcal E(A)$.
+
+Choose a symmetric cutoff $\chi$ depending on the minimum pairwise distance in a configuration. It vanishes for distances at most $2\delta L$, equals 1 for distances at least $3\delta L$, and is linear in between. For $r=1$ it is identically 1. Define $b_X=\chi(X)a_X$ and set it to zero wherever $a_X$ is undefined. By (18), the bound $\|w_X\|^2\ge p^r/2$, and (19),
+\paperequation{22}{\begin{aligned}
+ &\sum_X |b_X|^2\le C_r,\qquad
+ \limsup_{L\to\infty}\sum_X\|Aw_X-b_X w_X\|^2\le C_{r,B}\delta,\\
+ &\sum_{X\sim Y}|b_X-b_Y|^2\le C_{r,B,\delta}L^{-2}.
+ \end{aligned}}
+
+In the last line, adjacent configurations differ in one coordinate by a unit step along a cell axis or by a change of orbital type within the same cell. On the selected short edges, first combine the preceding difference estimate with the bound on the slope of $\chi$, which is at most $C/(\delta L)$. If either endpoint has a nonzero value after the cutoff, then for large $L$ both endpoints lie outside $\mathcal B_\delta$. Next decompose each unit translation and each change of orbital type into a fixed short path. The multiplicities are bounded. This proves (22).
+
+The last line shows that averaging over the orbital types within each cell incurs an $\ell^2$ error of $O_{r,B,\delta}(L^{-1})$. Take the discrete Fourier transform in the cell coordinates. If the centered representative of any frequency component exceeds $J$ in absolute value, the sum of squared moduli of the difference multipliers is at least $cJ^2/L^2$. Discarding these frequencies thus incurs an $\ell^2$ error of at most $C_{r,B,\delta}/J$. The retained part is a linear combination of finitely many functions
+\paperequation{}{M^{-r/2}\prod_{i=1}^r e^{2\pi i n_i\cdot r_{x_i}/L},
+       \quad |n_i|_\infty\le J}
+
+\noindent with a uniform bound on the sum of the squared moduli of the coefficients.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.3. Reconstruction of the original matrix}{6.3. Reconstruction of the original matrix}}
+
+Define
+\paperequation{}{\mathcal R(b)=\frac1{r!}\sum_X b_X|w_X\rangle\langle w_X|.}
+
+By (18) and the norm bound for matrix products,
+\paperequation{}{\|A-\mathcal R(b)\|_2^2\le\frac1{r!}\sum_X\|A w_X-b_Xw_X\|^2,\qquad
+ \|\mathcal R(b)\|_2^2\le\frac1{r!}\sum_X |b_X|^2\|w_X\|^2 .}
+
+For the first inequality, write the difference as the matrix with columns $A w_X-b_Xw_X$ times the frame analysis operator, divided by $r!$. Since $w_X=\sqrt{r!}\Pi(f_{x_1}\otimes\cdots\otimes f_{x_r})$, the image under $\mathcal R$ of each plane wave in the preceding subsection is precisely (11) with $C_{n_i}$ replaced by $M^{-1/2}P D_{n_i}P$. By (9), for fixed $J$ the total error in restoring $C_{n_i}$ is $o(1)$. Choosing first $\delta$ small, then $J$ large, and finally $L$ sufficiently large gives (20) from (22). This proves Lemma 4.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7. Exhaustion of the low-energy spectrum}{7. Exhaustion of the low-energy spectrum}}
+
+We first show that for fixed $r$ with $r$ particles of each spin, the limiting spectrum of $L^2\mathscr H_r$ in any fixed bounded window is
+\paperequation{23}{\sum_{i=1}^r Q(n_i),\qquad
+ n_i\in\mathbb Z^2\quad\text{with zeros allowed, counted as multisets}.}
+
+Take a bounded interval $I$ whose endpoints lie outside (23). For $[0,B]$, nonnegativity allows us to use $(-1,B]$ instead. Since $Q$ is positive definite, only finitely many multisets have energies in the interval. By (12)–(13), projecting each corresponding approximate eigenmatrix onto the range of the spectral projection $\mathbf1_I(L^2\mathscr H_r)$ changes it by only $o(1)$. This gives the required lower bound on the dimension.
+
+If the upper bound failed for infinitely many sizes, we could choose a unit state $A_L$ in this spectral subspace such that for every limiting energy in $I$ it is orthogonal to all corresponding $W_{\mathbf n}$. Apply Lemma 4 with $\tau=1/2$, taking the upper endpoint of $I$ as $B$. If the limiting energy of a retained $\mathbf n$ lies outside $I$, then by (13) and the positive distance of that energy from $I$, the spectral projection of $W_{\mathbf n}$ onto $I$ has norm $o(1)$. Thus the inner product of $A_L$ with each retained $W_{\mathbf n}$ tends to zero. By (12), the Gram matrix of this finite family indexed by distinct multisets is uniformly invertible. The distance from $A_L$ to their span therefore tends to 1, contradicting (20). Shrinking the intervals to arbitrarily small neighborhoods of the individual limiting energies proves convergence with multiplicities.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{From fixed pair number to arbitrary filling}{From fixed pair number to arbitrary filling}}
+
+Let $\mathcal P_j$ denote the subspace of the $(j,j)$ sector annihilated by $\eta^-$, where $j\le M/2$. This is the space of all lowest-weight vectors of pseudospin $M/2-j$. By \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/02.md}{Eqs. (16)–(17) of the preceding paper}~\cite{ref1} and $\eta$ symmetry, the following spectral decomposition holds with multiplicities at every finite size.
+\paperequation{24}{\operatorname{spec} H_k
+ =\biguplus_{j=0}^{\min(k,M-k)}
+       \operatorname{spec}\bigl(H_j|_{\mathcal P_j}\bigr).}
+
+Raising and lowering preserve the zero difference between the two particle numbers, and each pseudospin representation contributes exactly one direction at the specified weight. The raising map between particle-number sectors, multiplied by the normalization constant for that representation, is an energy-preserving isometry.
+
+For fixed $r\ge1$, the window count at $k=r$ minus that at $k=r-1$ gives exactly the contribution of $\mathcal P_r$. In (23), the same subtraction removes all multisets containing one or more zero momenta, since appending a zero label to a multiset of length $r-1$ gives a bijection onto this family. Thus the limiting spectrum of $\mathcal P_r$ involves only nonzero momenta, and its minimum is $r\omega_*$.
+
+Finally, \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/02.md}{Eqs. (15)–(17) of the preceding paper}~\cite{ref1} give, uniformly for all $0\le j\le M/2$,
+\paperequation{}{\left.\frac{L^2}{g}H_j\right|_{\mathcal P_j}\ge c j .}
+
+Reduce $c$ if necessary so that it is at most $\omega_*/2$. For $j>B/c$, both the exact and limiting spectra then lie above the window. Thus, for a given upper energy cutoff $B$, we need to treat only finitely many $j\le B/c$. There is no need to extrapolate convergence estimates for fixed $r$ to growing pair numbers. By (24), the same size threshold works for all fillings. This proves Theorem 2.
+
+Choose an upper energy cutoff strictly between $\omega_*$ and $2\omega_*$ that avoids (23). For all sufficiently large $L$, at every interior filling the excited subspace in this window is nonempty and consists \textbf{only} of states obtained from $\mathcal P_1$ by the exact raising operator. The first positive energy and its multiplicity therefore agree exactly at finite size. This proves Theorem 1. When only the total number $2k$ is fixed, Eq. (21) of the preceding paper gives a lower bound of $g/2$ on the energies of all imbalanced sectors. For large sizes, these sectors lie outside every fixed rescaled energy window.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Scope of the results}{Scope of the results}}
+
+Equation (1) holds for all sufficiently large sizes. The proof leaves open whether the gaps agree on every small torus. Equation (3) gives convergence in a fixed rescaled window and makes no free-boson approximation at macroscopic excitation density. For energies at finite twist, we still rely on the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/02.md}{nonperturbative upper and lower bounds in the preceding paper}~\cite{ref1}. The zero-field level ordering alone does not determine the energy curve over an entire period. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E4\%BD\%8E\%E8\%83\%BD\%E8\%B0\%B1\%E6\%9F\%A5\%E6\%96\%B0.md}{literature review on the low-energy spectrum} discusses how previous single-pair results and ordering results for related models bear on the multipair proof given here.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E4\%BD\%8E\%E8\%83\%BD\%E8\%B0\%B1\%E9\%80\%89\%E9\%A2\%98.md}{Research question}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/02.md}{Lower bound for the full spectrum}~\cite{ref1}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/03.md}{Single-pair coefficients}~\cite{ref5}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BD\%8E\%E8\%83\%BD\%E7\%B4\%A7\%E6\%80\%A7.md}{An alternative derivation of low-energy compactness}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/02.md}{\emph{The many-body gap and ground-state energy at finite twist in projected attractive Hubbard models}}, Mathematical Physics, manuscript 006-02 (2026).
+
+\bibitem{ref2}
+Jonah Herzog-Arbeitman, Aaron Chew, Kukka-Emilia Huhtinen, Päivi Törmä, B. Andrei Bernevig, \emph{Many-Body Superconductivity in Topological Flat Bands}, \href{https://arxiv.org/pdf/2209.00007\#page=3}{arXiv:2209.00007} (2022).
+
+\bibitem{ref3}
+Bruno Nachtergaele, Wolfgang Spitzer, Shannon Starr, \emph{Asymptotic Ferromagnetic Ordering of Energy Levels for the Heisenberg Model on Large Boxes}, \href{https://arxiv.org/abs/1509.00907}{arXiv:1509.00907} (2015).
+
+\bibitem{ref4}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/01.md}{\emph{Locality, overlap graphs, and boundary twists for two lower-band projectors}}, Mathematical Physics, manuscript 006-01 (2026).
+
+\bibitem{ref5}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/en/03.md}{\emph{Single-pair dispersion, the first star of momenta, and the spectral gap coefficients}}, Mathematical Physics, manuscript 006-03 (2026).
+\end{thebibliography}
+\end{document}

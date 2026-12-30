@@ -1,38 +1,34 @@
-# 环面上的费米三体零模和准空穴输运
+# Three-body zero modes and quasihole transport on the torus
 
-[数学物理](../../README.md) › [专题 011](../../CONTENTS.md#family-011) · 分数量子霍尔效应 · 2 篇主文
+[Mathematical Physics](../../README.md) · [Family 011](../../CONTENTS.md#family-011) · [中文](README.zh-CN.md)
 
-1. [环面上三体零模的构造与计数](任意环面上零模的完备性.md)
-2. [环面零模丛的陈特征与电荷泵](准空穴与扭转的陈特征.md)
+The fermionic Moore–Read three-body contact condition determines all zero modes on any flat torus with arbitrary boundary twists. At half filling and for at least three electrons, the degeneracy is six for even particle number and two for odd particle number. With additional flux, the manuscripts count states with pinned quasiholes and compute the mean pumped charge from the Chern character of the zero-mode bundle.
 
----
+## Manuscripts
 
-[选题](选题.md)　·　[文献核对](文献核对.md)　·　[相同哈密顿量的正谱下界](../010-Three-body-gaps/README.md)
+- 011.01  **[Completeness of Moore–Read zero modes on arbitrary tori](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](任意环面上零模的完备性.pdf)
 
-有三个互相关联的问题。半填充时配对态是否给出了**全部**零模？多加磁通、只钉住部分准空穴时，还剩多少态？缓慢移动一枚准空穴，平均泵过的电荷是多少？
+  We determine the kernel of the fermionic Moore–Read three-body Hamiltonian on any torus with arbitrary flat unitary twist. Successive residues at disjoint electron pairs give a filtration, and reconstruction from the residue data yields all zero modes. We count the states with no pinning, partial pinning, and full pinning, imposing derivative conditions at coincident quasiholes according to multiplicity. At half filling the degeneracy is six for even particle number and two for odd particle number. With all $`2s`$ quasiholes pinned and excess flux $`0<s<N`$, the dimension is $`2^{s+2}`$.
 
-- [任意环面上零模的完备性](任意环面上零模的完备性.md)从哈密顿量给出精确计数和构造。半填充时，偶数电子六态、奇数电子两态。结合大环面上的正谱下界，中性隙和加减电子的二阶能量差都至少为 $0.021973974496$。
-- [准空穴与扭转的陈特征](准空穴与扭转的陈特征.md)给出完整核的陈特征，包括只固定一部分位置的情形。全部 $2s$ 枚准空穴均固定、$N>s>0$ 时，零空间有 $2^{s+2}$ 维，单枚绕一周的混合第一陈数为 $2^s$。这里 $L=2N+s$，$L$ 为磁通量子数。若 $N=s=3$，维数为 $27$，归一化混合陈数改为 $2/9$。
-- [混合陈数与有限体系的绝热输运](复核/混合陈数与有限体系的绝热输运.md)从通量电流推导泵电荷。对固定位置互异的有限系统，$N>s>0$，在零空间取等权初态，移动一枚准空穴正绕相应基本周期，其余点固定。对该方向的边界扭角平均，绝热泵电荷为 $+e/4$。未证明单个扭角上的量子化、局域电荷亏损、交换矩阵或钉扎后对粒子数一致的正隙。
+- 011.02  **[The zero-mode bundle under variations of quasihole positions and boundary twists](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](准空穴与扭转的陈特征.pdf)
 
-## 证明与复核
+  We compute the Chern character of the Moore–Read zero-mode bundle on a torus as quasihole positions and boundary twists vary jointly. When the excess flux satisfies $`0<s<N`$ and all $`2s`$ quasiholes are pinned, the mixed first Chern number per ground state is $`1/4`$ for the specified orientation. In a finite system, one positive adiabatic winding of a pinned quasihole along a collision-free path pumps charge $`+e/4`$ after equal weighting of the zero modes and averaging over the corresponding boundary twist. For certain fluxes and particle numbers, allowing collisions obstructs projective flatness.
 
-| 要核对的环节 | 材料 |
-|---|---|
-| 正次数的留数空间怎样求维数、怎样被积截面张成 | [有限覆盖引理](复核/正次数余项的生成与维数.md) |
-| 无钉扎时与每四轨道至多放两个电子的图样数是否一致 | [循环计数与动量生成函数](复核/循环图样与无钉扎计数.md) · [小范围枚举](复核/count_cycles.py) |
-| 微观零空间和图样是否还有相同的平移动量重数 | [完整的磁平移表示](复核/磁平移表示和动量重数.md) |
-| 用斜环面单电子轨道直接构造微观约束，实测核维数 | [132 组计算的范围和阈值](checks/torus/README.md) · [逐例结果](checks/torus/ranks.csv) |
+## Supporting material
 
-所用简并数、分数电荷与循环计数有长期的理论先例。负余磁通无解的必要条件已由 [Liang 与 Yao](https://arxiv.org/pdf/2612.12659v1#page=43)证明。这里着重检验的是任意复模、扭转、指定钉扎位置及粒子数下，实际三体核是否恰好等于构造出来的空间，以及这个空间随参数变化的拓扑量。详细区别见[文献核对](文献核对.md)。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-## 引用
+[Supplementary derivations](复核/) · [Computational checks and data](checks/)
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026011,
-  title = {环面上的三体零模与准空穴输运},
+  title = {Three-body zero modes and quasihole transport on the torus},
   year = {2026},
   howpublished = {Mathematical Physics, 011},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/011-Torus-zero-modes}

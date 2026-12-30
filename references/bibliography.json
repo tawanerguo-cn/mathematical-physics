@@ -1,0 +1,758 @@
+{
+  "https://arxiv.org/abs/1012.4723": {
+    "authors": "Titus Neupert, Luiz Santos, Claudio Chamon, Christopher Mudry",
+    "title": "Fractional quantum Hall states at zero magnetic field",
+    "year": "2010",
+    "identifier": "arXiv:1012.4723",
+    "verified_from": "https://arxiv.org/abs/1012.4723"
+  },
+  "https://arxiv.org/abs/1403.2543": {
+    "authors": "Nilanjana Datta, Felix Leditzky",
+    "title": "Second-order asymptotics for source coding, dense coding and pure-state entanglement conversions",
+    "year": "2014",
+    "identifier": "arXiv:1403.2543",
+    "verified_from": "https://arxiv.org/abs/1403.2543"
+  },
+  "https://arxiv.org/abs/1509.00907": {
+    "authors": "Bruno Nachtergaele, Wolfgang Spitzer, Shannon Starr",
+    "title": "Asymptotic Ferromagnetic Ordering of Energy Levels for the Heisenberg Model on Large Boxes",
+    "year": "2015",
+    "identifier": "arXiv:1509.00907",
+    "verified_from": "https://arxiv.org/abs/1509.00907"
+  },
+  "https://arxiv.org/abs/2011.07110": {
+    "authors": "Khagendra Adhikari, K. S. D. Beach",
+    "title": "Slow dynamics of the Fredkin spin chain",
+    "year": "2020",
+    "identifier": "arXiv:2011.07110",
+    "verified_from": "https://arxiv.org/abs/2011.07110"
+  },
+  "https://arxiv.org/abs/2105.09322": {
+    "authors": "Johannes S. Hofmann, Debanjan Chowdhury, Steven A. Kivelson, Erez Berg",
+    "title": "Heuristic bounds on superconductivity and how to exceed them",
+    "year": "2021",
+    "identifier": "arXiv:2105.09322",
+    "verified_from": "https://arxiv.org/abs/2105.09322"
+  },
+  "https://arxiv.org/abs/2407.11110": {
+    "authors": "Catherine McCarthy, Hansveer Singh, Sarang Gopalakrishnan, Romain Vasseur",
+    "title": "Subdiffusive transport in the Fredkin dynamical universality class",
+    "year": "2024",
+    "identifier": "arXiv:2407.11110",
+    "verified_from": "https://arxiv.org/abs/2407.11110"
+  },
+  "https://arxiv.org/abs/2412.12013": {
+    "authors": "Ole Sönnerborn",
+    "title": "Isoholonomic inequality and tight implementations of holonomic quantum gates",
+    "year": "2024",
+    "identifier": "arXiv:2412.12013",
+    "verified_from": "https://arxiv.org/abs/2412.12013"
+  },
+  "https://arxiv.org/abs/2608.26245": {
+    "authors": "Zhengzhi Wu, Ming-rui Li, Hong Yao",
+    "title": "Exact pair density wave in topological moire flat bands and universal superfluid stiffness",
+    "year": "2026",
+    "identifier": "arXiv:2608.26245",
+    "verified_from": "https://arxiv.org/abs/2608.26245"
+  },
+  "https://arxiv.org/abs/2608.27446": {
+    "authors": "Jonah Herzog-Arbeitman, Eslam Khalaf, Zhaoyu Han",
+    "title": "Exact Stiffness and Dynamical Responses from Fock-Space Fragmentation",
+    "year": "2026",
+    "identifier": "arXiv:2608.27446",
+    "verified_from": "https://arxiv.org/abs/2608.27446"
+  },
+  "https://arxiv.org/abs/2612.18751": {
+    "authors": "Adishree Srinivasan, Ritajit Kundu, Ajit C. Balram",
+    "title": "MacMahon necklaces meet Motzkin spin chains",
+    "year": "2026",
+    "identifier": "arXiv:2612.18751",
+    "verified_from": "https://arxiv.org/abs/2612.18751"
+  },
+  "https://arxiv.org/abs/quant-ph/0406038": {
+    "authors": "Shogo Tanimura, Mikio Nakahara, Daisuke Hayashi",
+    "title": "Exact solutions of the isoholonomic problem and the optimal control problem in holonomic quantum computation",
+    "year": "2004",
+    "identifier": "arXiv:quant-ph/0406038",
+    "verified_from": "https://arxiv.org/abs/quant-ph/0406038"
+  },
+  "https://arxiv.org/abs/quant-ph/0610146": {
+    "authors": "Koenraad M. R. Audenaert",
+    "title": "A Sharp Fannes-type Inequality for the von Neumann Entropy",
+    "year": "2006",
+    "identifier": "arXiv:quant-ph/0610146",
+    "verified_from": "https://arxiv.org/abs/quant-ph/0610146"
+  },
+  "https://arxiv.org/html/2610.32037v1#S2.E19": {
+    "authors": "Leonard Logarić, Shane Dooley, Tsuyoshi Okubo, Nobuyuki Yoshioka",
+    "title": "Asymptotic scars arising from the remnants of quantum phase transitions",
+    "year": "2026",
+    "identifier": "arXiv:2610.32037v1",
+    "verified_from": "https://arxiv.org/abs/2610.32037v1"
+  },
+  "https://arxiv.org/html/2610.32037v1#S2.SS3": {
+    "authors": "Leonard Logarić, Shane Dooley, Tsuyoshi Okubo, Nobuyuki Yoshioka",
+    "title": "Asymptotic scars arising from the remnants of quantum phase transitions",
+    "year": "2026",
+    "identifier": "arXiv:2610.32037v1",
+    "verified_from": "https://arxiv.org/abs/2610.32037v1"
+  },
+  "https://arxiv.org/pdf/0802.0675#page=14": {
+    "authors": "Eddy Ardonne, Emil J. Bergholtz, Janik Kailasvuori, Emma Wikberg",
+    "title": "Degeneracy of non-abelian quantum Hall states on the torus: domain walls and conformal field theory",
+    "year": "2008",
+    "identifier": "arXiv:0802.0675",
+    "verified_from": "https://arxiv.org/abs/0802.0675"
+  },
+  "https://arxiv.org/pdf/0906.1854#page=4": {
+    "authors": "F. D. M. Haldane",
+    "title": "\"Hall viscosity\" and intrinsic metric of incompressible fractional Hall fluids",
+    "year": "2009",
+    "identifier": "arXiv:0906.1854",
+    "verified_from": "https://arxiv.org/abs/0906.1854"
+  },
+  "https://arxiv.org/pdf/1103.1903v2#page=10": {
+    "authors": "Alexander Seidel, Kun Yang",
+    "title": "Gapless excitations in the Haldane-Rezayi state: The thin torus limit",
+    "year": "2011",
+    "identifier": "arXiv:1103.1903v2",
+    "verified_from": "https://arxiv.org/abs/1103.1903v2"
+  },
+  "https://arxiv.org/pdf/1106.4902#page=1": {
+    "authors": "Robert J. Berman",
+    "title": "Sharp asymptotics for Toeplitz determinants, fluctuations and the gaussian free field on a Riemann surface",
+    "year": "2011",
+    "identifier": "arXiv:1106.4902",
+    "verified_from": "https://arxiv.org/abs/1106.4902"
+  },
+  "https://arxiv.org/pdf/1203.5801#page=3": {
+    "authors": "Sergey Bravyi, Libor Caha, Ramis Movassagh, Daniel Nagaj, Peter Shor",
+    "title": "Criticality without frustration for quantum spin-1 chains",
+    "year": "2012",
+    "identifier": "arXiv:1203.5801",
+    "verified_from": "https://arxiv.org/abs/1203.5801"
+  },
+  "https://arxiv.org/pdf/1203.5801#page=8": {
+    "authors": "Sergey Bravyi, Libor Caha, Ramis Movassagh, Daniel Nagaj, Peter Shor",
+    "title": "Criticality without frustration for quantum spin-1 chains",
+    "year": "2012",
+    "identifier": "arXiv:1203.5801",
+    "verified_from": "https://arxiv.org/abs/1203.5801"
+  },
+  "https://arxiv.org/pdf/1311.3028#page=13": {
+    "authors": "A. Marian, D. Oprea, R. Pandharipande, A. Pixton, D. Zvonkine",
+    "title": "The Chern character of the Verlinde bundle over the moduli space of stable curves",
+    "year": "2013",
+    "identifier": "arXiv:1311.3028",
+    "verified_from": "https://arxiv.org/abs/1311.3028"
+  },
+  "https://arxiv.org/pdf/1408.1657#page=42": {
+    "authors": "Ramis Movassagh, Peter W. Shor",
+    "title": "Power law violation of the area law in quantum spin chains",
+    "year": "2014",
+    "identifier": "arXiv:1408.1657",
+    "verified_from": "https://arxiv.org/abs/1408.1657"
+  },
+  "https://arxiv.org/pdf/1408.1657#page=5": {
+    "authors": "Ramis Movassagh, Peter W. Shor",
+    "title": "Power law violation of the area law in quantum spin chains",
+    "year": "2014",
+    "identifier": "arXiv:1408.1657",
+    "verified_from": "https://arxiv.org/abs/1408.1657"
+  },
+  "https://arxiv.org/pdf/1408.1657v3#page=41": {
+    "authors": "Ramis Movassagh, Peter W. Shor",
+    "title": "Power law violation of the area law in quantum spin chains",
+    "year": "2014",
+    "identifier": "arXiv:1408.1657v3",
+    "verified_from": "https://arxiv.org/abs/1408.1657v3"
+  },
+  "https://arxiv.org/pdf/1408.1657v3#page=5": {
+    "authors": "Ramis Movassagh, Peter W. Shor",
+    "title": "Power law violation of the area law in quantum spin chains",
+    "year": "2014",
+    "identifier": "arXiv:1408.1657v3",
+    "verified_from": "https://arxiv.org/abs/1408.1657v3"
+  },
+  "https://arxiv.org/pdf/1509.06425#page=16": {
+    "authors": "Prakash Belkale, Najmuddin Fakhruddin",
+    "title": "Triviality properties of principal bundles on singular curves",
+    "year": "2015",
+    "identifier": "arXiv:1509.06425",
+    "verified_from": "https://arxiv.org/abs/1509.06425"
+  },
+  "https://arxiv.org/pdf/1510.05236#page=5": {
+    "authors": "Giacomo Gigante, Paul Leopardi",
+    "title": "Diameter bounded equal measure partitions of Ahlfors regular metric measure spaces",
+    "year": "2015",
+    "identifier": "arXiv:1510.05236",
+    "verified_from": "https://arxiv.org/abs/1510.05236"
+  },
+  "https://arxiv.org/pdf/1603.03237#page=3": {
+    "authors": "Aleksi Julku, Sebastiano Peotta, Tuomas Vanhala, Dong-Hee Kim, Päivi Törmä",
+    "title": "Geometric origin of superfluidity in the Lieb lattice flat band",
+    "year": "2016",
+    "identifier": "arXiv:1603.03237",
+    "verified_from": "https://arxiv.org/abs/1603.03237"
+  },
+  "https://arxiv.org/pdf/1605.03842#page=15": {
+    "authors": "Olof Salberger, Vladimir Korepin",
+    "title": "Fredkin Spin Chain",
+    "year": "2016",
+    "identifier": "arXiv:1605.03842",
+    "verified_from": "https://arxiv.org/abs/1605.03842"
+  },
+  "https://arxiv.org/pdf/1606.07795#page=6": {
+    "authors": "Zhao Zhang, Amr Ahmadain, Israel Klich",
+    "title": "Quantum phase transition from bounded to extensive entanglement entropy in a frustration-free spin chain",
+    "year": "2016",
+    "identifier": "arXiv:1606.07795",
+    "verified_from": "https://arxiv.org/abs/1606.07795"
+  },
+  "https://arxiv.org/pdf/1611.03147#page=13": {
+    "authors": "Lionel Levine, Ramis Movassagh",
+    "title": "The gap of the area-weighted Motzkin spin chain is exponentially small",
+    "year": "2016",
+    "identifier": "arXiv:1611.03147",
+    "verified_from": "https://arxiv.org/abs/1611.03147"
+  },
+  "https://arxiv.org/pdf/1701.00346": {
+    "authors": "Takuma Udagawa, Hosho Katsura",
+    "title": "Finite-size Gap, Magnetization, and Entanglement of Deformed Fredkin Spin Chain",
+    "year": "2017",
+    "identifier": "arXiv:1701.00346",
+    "verified_from": "https://arxiv.org/abs/1701.00346"
+  },
+  "https://arxiv.org/pdf/1702.03581": {
+    "authors": "Zhao Zhang, Israel Klich",
+    "title": "Entropy, gap and a multi-parameter deformation of the Fredkin spin chain",
+    "year": "2017",
+    "identifier": "arXiv:1702.03581",
+    "verified_from": "https://arxiv.org/abs/1702.03581"
+  },
+  "https://arxiv.org/pdf/1702.06142": {
+    "authors": "Jordan S. Cotler, Geoffrey R. Penington, Daniel H. Ranard",
+    "title": "Locality from the Spectrum",
+    "year": "2017",
+    "identifier": "arXiv:1702.06142",
+    "verified_from": "https://arxiv.org/abs/1702.06142"
+  },
+  "https://arxiv.org/pdf/1705.08553#page=5": {
+    "authors": "Bruno Nachtergaele, Robert Sims, Amanda Young",
+    "title": "Lieb-Robinson bounds, the spectral flow, and stability of the spectral gap for lattice fermion systems",
+    "year": "2017",
+    "identifier": "arXiv:1705.08553",
+    "verified_from": "https://arxiv.org/abs/1705.08553"
+  },
+  "https://arxiv.org/pdf/1901.02617#page=6": {
+    "authors": "Hal Tasaki",
+    "title": "Stability of Ferromagnetism in Hubbard Models with Nearly-Flat Bands",
+    "year": "2019",
+    "identifier": "arXiv:1901.02617",
+    "verified_from": "https://arxiv.org/abs/1901.02617"
+  },
+  "https://arxiv.org/pdf/1902.03366#page=3": {
+    "authors": "Shuqing Chen, Michelle Effros, Victoria Kostina",
+    "title": "Lossless Source Coding in the Point-to-Point, Multiple Access, and Random Access Scenarios",
+    "year": "2019",
+    "identifier": "arXiv:1902.03366",
+    "verified_from": "https://arxiv.org/abs/1902.03366"
+  },
+  "https://arxiv.org/pdf/1905.01310#page=3": {
+    "authors": "Lance J. Dixon, Ian Moult, Hua Xing Zhu",
+    "title": "The Collinear Limit of the Energy-Energy Correlator",
+    "year": "2019",
+    "identifier": "arXiv:1905.01310",
+    "verified_from": "https://arxiv.org/abs/1905.01310"
+  },
+  "https://arxiv.org/pdf/1905.01444#page=19": {
+    "authors": "G. P. Korchemsky",
+    "title": "Energy correlations in the end-point region",
+    "year": "2019",
+    "identifier": "arXiv:1905.01444",
+    "verified_from": "https://arxiv.org/abs/1905.01444"
+  },
+  "https://arxiv.org/pdf/1909.10530v1#page=5": {
+    "authors": "Rufus Boyack, Pedro L. S. Lopes",
+    "title": "Electromagnetic response of superconductors in the presence of multiple collective modes",
+    "year": "2019",
+    "identifier": "arXiv:1909.10530v1",
+    "verified_from": "https://arxiv.org/abs/1909.10530v1"
+  },
+  "https://arxiv.org/pdf/1912.08848#page=2": {
+    "authors": "Johannes S. Hofmann, Erez Berg, Debanjan Chowdhury",
+    "title": "Superconductivity, pseudogap, and phase separation in topological flat bands: a quantum Monte Carlo study",
+    "year": "2019",
+    "identifier": "arXiv:1912.08848",
+    "verified_from": "https://arxiv.org/abs/1912.08848"
+  },
+  "https://arxiv.org/pdf/1912.08848#page=8": {
+    "authors": "Johannes S. Hofmann, Erez Berg, Debanjan Chowdhury",
+    "title": "Superconductivity, pseudogap, and phase separation in topological flat bands: a quantum Monte Carlo study",
+    "year": "2019",
+    "identifier": "arXiv:1912.08848",
+    "verified_from": "https://arxiv.org/abs/1912.08848"
+  },
+  "https://arxiv.org/pdf/2009.00281#page=9": {
+    "authors": "Adam Kardos, Gábor Somogyi, Andrii Verbytskyi",
+    "title": "Determination of $\\alpha_{S}$ beyond NNLO using event shape averages",
+    "year": "2020",
+    "identifier": "arXiv:2009.00281",
+    "verified_from": "https://arxiv.org/abs/2009.00281"
+  },
+  "https://arxiv.org/pdf/2204.02994#page=2": {
+    "authors": "Johannes S. Hofmann, Erez Berg, Debanjan Chowdhury",
+    "title": "Superconductivity, charge density wave, and supersolidity in flat bands with tunable quantum metric",
+    "year": "2022",
+    "identifier": "arXiv:2204.02994",
+    "verified_from": "https://arxiv.org/abs/2204.02994"
+  },
+  "https://arxiv.org/pdf/2209.00007#page=2": {
+    "authors": "Jonah Herzog-Arbeitman, Aaron Chew, Kukka-Emilia Huhtinen, Päivi Törmä, B. Andrei Bernevig",
+    "title": "Many-Body Superconductivity in Topological Flat Bands",
+    "year": "2022",
+    "identifier": "arXiv:2209.00007",
+    "verified_from": "https://arxiv.org/abs/2209.00007"
+  },
+  "https://arxiv.org/pdf/2209.00007#page=3": {
+    "authors": "Jonah Herzog-Arbeitman, Aaron Chew, Kukka-Emilia Huhtinen, Päivi Törmä, B. Andrei Bernevig",
+    "title": "Many-Body Superconductivity in Topological Flat Bands",
+    "year": "2022",
+    "identifier": "arXiv:2209.00007",
+    "verified_from": "https://arxiv.org/abs/2209.00007"
+  },
+  "https://arxiv.org/pdf/2209.00007#page=40": {
+    "authors": "Jonah Herzog-Arbeitman, Aaron Chew, Kukka-Emilia Huhtinen, Päivi Törmä, B. Andrei Bernevig",
+    "title": "Many-Body Superconductivity in Topological Flat Bands",
+    "year": "2022",
+    "identifier": "arXiv:2209.00007",
+    "verified_from": "https://arxiv.org/abs/2209.00007"
+  },
+  "https://arxiv.org/pdf/2210.03038#page=9": {
+    "authors": "Zhao Zhang, Israel Klich",
+    "title": "Coupled Fredkin and Motzkin chains from quantum six- and nineteen-vertex models",
+    "year": "2022",
+    "identifier": "arXiv:2210.03038",
+    "verified_from": "https://arxiv.org/abs/2210.03038"
+  },
+  "https://arxiv.org/pdf/2304.14991#page=5": {
+    "authors": "Prashant Kumar, F. D. M. Haldane",
+    "title": "A numerical study of bounds in the correlations of fractional quantum Hall states",
+    "year": "2023",
+    "identifier": "arXiv:2304.14991",
+    "verified_from": "https://arxiv.org/abs/2304.14991"
+  },
+  "https://arxiv.org/pdf/2311.00350#page=8": {
+    "authors": "Hao Chen",
+    "title": "QCD Factorization from Light-ray OPE",
+    "year": "2023",
+    "identifier": "arXiv:2311.00350",
+    "verified_from": "https://arxiv.org/abs/2311.00350"
+  },
+  "https://arxiv.org/pdf/2410.00165#page=4": {
+    "authors": "Rakesh K. Dora, Ajit C. Balram",
+    "title": "Static structure factor and the dispersion of the Girvin-MacDonald-Platzman density mode for fractional quantum Hall fluids on the Haldane sphere",
+    "year": "2024",
+    "identifier": "arXiv:2410.00165",
+    "verified_from": "https://arxiv.org/abs/2410.00165"
+  },
+  "https://arxiv.org/pdf/2411.03065v3#page=7": {
+    "authors": "William Fleurat",
+    "title": "Growing conditioned BGW trees with log-concave offspring distributions",
+    "year": "2024",
+    "identifier": "arXiv:2411.03065v3",
+    "verified_from": "https://arxiv.org/abs/2411.03065v3"
+  },
+  "https://arxiv.org/pdf/2506.18969#page=10": {
+    "authors": "Qiang Gao, Zhaoyu Han, Eslam Khalaf",
+    "title": "Bootstrapping Flat-band Superconductors: Rigorous Lower Bounds on Superfluid Stiffness",
+    "year": "2025",
+    "identifier": "arXiv:2506.18969",
+    "verified_from": "https://arxiv.org/abs/2506.18969"
+  },
+  "https://arxiv.org/pdf/2506.18969v4#page=10": {
+    "authors": "Qiang Gao, Zhaoyu Han, Eslam Khalaf",
+    "title": "Bootstrapping Flat-band Superconductors: Rigorous Lower Bounds on Superfluid Stiffness",
+    "year": "2025",
+    "identifier": "arXiv:2506.18969v4",
+    "verified_from": "https://arxiv.org/abs/2506.18969v4"
+  },
+  "https://arxiv.org/pdf/2506.18969v4#page=4": {
+    "authors": "Qiang Gao, Zhaoyu Han, Eslam Khalaf",
+    "title": "Bootstrapping Flat-band Superconductors: Rigorous Lower Bounds on Superfluid Stiffness",
+    "year": "2025",
+    "identifier": "arXiv:2506.18969v4",
+    "verified_from": "https://arxiv.org/abs/2506.18969v4"
+  },
+  "https://arxiv.org/pdf/2509.19780#page=1": {
+    "authors": "Yukimi Goto, Tohru Koma, Hironobu Yoshida",
+    "title": "Superconductivity and Low Energy Excitations in an Attractive Hubbard Model",
+    "year": "2025",
+    "identifier": "arXiv:2509.19780",
+    "verified_from": "https://arxiv.org/abs/2509.19780"
+  },
+  "https://arxiv.org/pdf/2509.19780#page=19": {
+    "authors": "Yukimi Goto, Tohru Koma, Hironobu Yoshida",
+    "title": "Superconductivity and Low Energy Excitations in an Attractive Hubbard Model",
+    "year": "2025",
+    "identifier": "arXiv:2509.19780",
+    "verified_from": "https://arxiv.org/abs/2509.19780"
+  },
+  "https://arxiv.org/pdf/2608.25506#page=1": {
+    "authors": "Andreas Klippel",
+    "title": "Free-Energy Asymptotics of the Two-Dimensional Quantum Heisenberg Ferromagnet",
+    "year": "2026",
+    "identifier": "arXiv:2608.25506",
+    "verified_from": "https://arxiv.org/abs/2608.25506"
+  },
+  "https://arxiv.org/pdf/2608.26245v2#page=26": {
+    "authors": "Zhengzhi Wu, Ming-rui Li, Hong Yao",
+    "title": "Exact pair density wave in topological moire flat bands and universal superfluid stiffness",
+    "year": "2026",
+    "identifier": "arXiv:2608.26245v2",
+    "verified_from": "https://arxiv.org/abs/2608.26245v2"
+  },
+  "https://arxiv.org/pdf/2608.27446#page=5": {
+    "authors": "Jonah Herzog-Arbeitman, Eslam Khalaf, Zhaoyu Han",
+    "title": "Exact Stiffness and Dynamical Responses from Fock-Space Fragmentation",
+    "year": "2026",
+    "identifier": "arXiv:2608.27446",
+    "verified_from": "https://arxiv.org/abs/2608.27446"
+  },
+  "https://arxiv.org/pdf/2608.27446#page=6": {
+    "authors": "Jonah Herzog-Arbeitman, Eslam Khalaf, Zhaoyu Han",
+    "title": "Exact Stiffness and Dynamical Responses from Fock-Space Fragmentation",
+    "year": "2026",
+    "identifier": "arXiv:2608.27446",
+    "verified_from": "https://arxiv.org/abs/2608.27446"
+  },
+  "https://arxiv.org/pdf/2608.27446v1#page=5": {
+    "authors": "Jonah Herzog-Arbeitman, Eslam Khalaf, Zhaoyu Han",
+    "title": "Exact Stiffness and Dynamical Responses from Fock-Space Fragmentation",
+    "year": "2026",
+    "identifier": "arXiv:2608.27446v1",
+    "verified_from": "https://arxiv.org/abs/2608.27446v1"
+  },
+  "https://arxiv.org/pdf/2610.24877#page=16": {
+    "authors": "Zhi-Wei Wang, Samuel L. Braunstein, Yanchao Wang",
+    "title": "Vortexability and superfluid stiffness trade off in flat Chern bands",
+    "year": "2026",
+    "identifier": "arXiv:2610.24877",
+    "verified_from": "https://arxiv.org/abs/2610.24877"
+  },
+  "https://arxiv.org/pdf/2612.12659#page=15": {
+    "authors": "Bokai Liang, Hong Yao",
+    "title": "Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects",
+    "year": "2026",
+    "identifier": "arXiv:2612.12659",
+    "verified_from": "https://arxiv.org/abs/2612.12659"
+  },
+  "https://arxiv.org/pdf/2612.12659#page=40": {
+    "authors": "Bokai Liang, Hong Yao",
+    "title": "Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects",
+    "year": "2026",
+    "identifier": "arXiv:2612.12659",
+    "verified_from": "https://arxiv.org/abs/2612.12659"
+  },
+  "https://arxiv.org/pdf/2612.12659v1#page=43": {
+    "authors": "Bokai Liang, Hong Yao",
+    "title": "Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects",
+    "year": "2026",
+    "identifier": "arXiv:2612.12659v1",
+    "verified_from": "https://arxiv.org/abs/2612.12659v1"
+  },
+  "https://arxiv.org/pdf/2612.19847#page=1": {
+    "authors": "Tarun Grover",
+    "title": "Rigorous lower bound on the Mott gap in the Hubbard model on arbitrary graphs",
+    "year": "2026",
+    "identifier": "arXiv:2612.19847",
+    "verified_from": "https://arxiv.org/abs/2612.19847"
+  },
+  "https://arxiv.org/pdf/2612.22648#page=3": {
+    "authors": "P. Virtanen, K. Kolář, P. Törmä, T. T. Heikkilä",
+    "title": "Subgap optical absorption via collective modes in flat-band superconductors",
+    "year": "2026",
+    "identifier": "arXiv:2612.22648",
+    "verified_from": "https://arxiv.org/abs/2612.22648"
+  },
+  "https://arxiv.org/pdf/2612.36700": {
+    "authors": "Pramod Padmanabhan, Debi Prasad Mohapatra, Vladimir Korepin",
+    "title": "Nonlocal unitary symmetries and spectral multiplicities of the open colorless Motzkin chain",
+    "year": "2026",
+    "identifier": "arXiv:2612.36700",
+    "verified_from": "https://arxiv.org/abs/2612.36700"
+  },
+  "https://arxiv.org/pdf/alg-geom/9507002#page=2": {
+    "authors": "Yves Laszlo, Christoph Sorger",
+    "title": "The line bundles on the stack of parabolic $G$-bundles over curves and their sections",
+    "year": "1995",
+    "identifier": "arXiv:alg-geom/9507002",
+    "verified_from": "https://arxiv.org/abs/alg-geom/9507002"
+  },
+  "https://arxiv.org/pdf/cond-mat/0001312#page=2": {
+    "authors": "A. B. Dzyubenko",
+    "title": "Two-dimensional charged electron-hole complexes in magnetic fields: Keeping magnetic translations preserved",
+    "year": "2000",
+    "identifier": "arXiv:cond-mat/0001312",
+    "verified_from": "https://arxiv.org/abs/cond-mat/0001312"
+  },
+  "https://arxiv.org/pdf/cond-mat/0003224#page=4": {
+    "authors": "Vladimir I. Fal'ko, S. V. Iordanski",
+    "title": "Electron - hole asymmetry and activation energy in quantum Hall ferromagnets",
+    "year": "2000",
+    "identifier": "arXiv:cond-mat/0003224",
+    "verified_from": "https://arxiv.org/abs/cond-mat/0003224"
+  },
+  "https://arxiv.org/pdf/cond-mat/0109548#page=3": {
+    "authors": "Arkadiusz Wojs, John J. Quinn",
+    "title": "Spin excitation spectra of integral and fractional quantum Hall systems",
+    "year": "2001",
+    "identifier": "arXiv:cond-mat/0109548",
+    "verified_from": "https://arxiv.org/abs/cond-mat/0109548"
+  },
+  "https://arxiv.org/pdf/cond-mat/0301071#page=10": {
+    "authors": "Hal Tasaki",
+    "title": "Ferromagnetism in the Hubbard model: A constructive approach",
+    "year": "2003",
+    "identifier": "arXiv:cond-mat/0301071",
+    "verified_from": "https://arxiv.org/abs/cond-mat/0301071"
+  },
+  "https://arxiv.org/pdf/cond-mat/9407031#page=25": {
+    "authors": "K. Moon, H. Mori, Kun Yang, S. M. Girvin, A. H. MacDonald, L. Zheng, D. Yoshioka, Shou-Cheng Zhang",
+    "title": "Spontaneous Inter-layer Coherence in Double-Layer Quantum-Hall Systems I: Charged Vortices and Kosterlitz-Thouless Phase Transitions",
+    "year": "1994",
+    "identifier": "arXiv:cond-mat/9407031",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9407031"
+  },
+  "https://arxiv.org/pdf/cond-mat/9407031#page=29": {
+    "authors": "K. Moon, H. Mori, Kun Yang, S. M. Girvin, A. H. MacDonald, L. Zheng, D. Yoshioka, Shou-Cheng Zhang",
+    "title": "Spontaneous Inter-layer Coherence in Double-Layer Quantum-Hall Systems I: Charged Vortices and Kosterlitz-Thouless Phase Transitions",
+    "year": "1994",
+    "identifier": "arXiv:cond-mat/9407031",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9407031"
+  },
+  "https://arxiv.org/pdf/cond-mat/9408004#page=4": {
+    "authors": "T. Nakajima, H. Aoki",
+    "title": "Composite-Fermion Picture for the Spin-Wave Excitation in the fractional quantum Hall system",
+    "year": "1994",
+    "identifier": "arXiv:cond-mat/9408004",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9408004"
+  },
+  "https://arxiv.org/pdf/cond-mat/9507054#page=2": {
+    "authors": "X. C. Xie, Song He",
+    "title": "Skyrmion Excitations in Quantum Hall Systems",
+    "year": "1995",
+    "identifier": "arXiv:cond-mat/9507054",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9507054"
+  },
+  "https://arxiv.org/pdf/cond-mat/9510080#page=3": {
+    "authors": "A. H. MacDonald, H. A. Fertig, Luis Brey",
+    "title": "Skyrmions without Sigma Models in Quantum Hall Ferromagnets",
+    "year": "1995",
+    "identifier": "arXiv:cond-mat/9510080",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9510080"
+  },
+  "https://arxiv.org/pdf/cond-mat/9612210#page=20": {
+    "authors": "H. A. Fertig, L. Brey, R. Cote, A. H. MacDonald, A. Karlhede, S. L. Sondhi",
+    "title": "Hartree-Fock Theory of Skyrmions in Quantum Hall Ferromagnets",
+    "year": "1996",
+    "identifier": "arXiv:cond-mat/9612210",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9612210"
+  },
+  "https://arxiv.org/pdf/cond-mat/9612210#page=21": {
+    "authors": "H. A. Fertig, L. Brey, R. Cote, A. H. MacDonald, A. Karlhede, S. L. Sondhi",
+    "title": "Hartree-Fock Theory of Skyrmions in Quantum Hall Ferromagnets",
+    "year": "1996",
+    "identifier": "arXiv:cond-mat/9612210",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9612210"
+  },
+  "https://arxiv.org/pdf/cond-mat/9701178#page=3": {
+    "authors": "Kahren Tevosyan, A. H. MacDonald",
+    "title": "Virial Expansions, Exclusion Statistics, and the Fractional Quantum Hall Effect",
+    "year": "1997",
+    "identifier": "arXiv:cond-mat/9701178",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9701178"
+  },
+  "https://arxiv.org/pdf/cond-mat/9703159#page=2": {
+    "authors": "Yuli V. Nazarov, A. V. Khaetskii",
+    "title": "Quantum Phase Transition in Skyrmion Lattices",
+    "year": "1997",
+    "identifier": "arXiv:cond-mat/9703159",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9703159"
+  },
+  "https://arxiv.org/pdf/cond-mat/9704121#page=2": {
+    "authors": "D. Lilliehook, K. Lejnell, A. Karlhede, S. L. Sondhi",
+    "title": "Quantum Hall Skyrmions with Higher Topological Charge",
+    "year": "1997",
+    "identifier": "arXiv:cond-mat/9704121",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9704121"
+  },
+  "https://arxiv.org/pdf/cond-mat/9705125#page=2": {
+    "authors": "M. Abolfath, J. J. Palacios, H. A. Fertig, S. M. Girvin, A. H. MacDonald",
+    "title": "A critical comparison of classical field theory and microscopic wavefunctions for skyrmions in quantum Hall ferromagnets",
+    "year": "1997",
+    "identifier": "arXiv:cond-mat/9705125",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9705125"
+  },
+  "https://arxiv.org/pdf/cond-mat/9705224#page=2": {
+    "authors": "M. Abolfath, M. R. Ejtehadi",
+    "title": "The field theory of Skyrme lattices in quantum Hall ferromagnets",
+    "year": "1997",
+    "identifier": "arXiv:cond-mat/9705224",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9705224"
+  },
+  "https://arxiv.org/pdf/cond-mat/9806363#page=3": {
+    "authors": "Daijiro Yoshioka",
+    "title": "Wave Function of the Largest Skyrmion on a Sphere",
+    "year": "1998",
+    "identifier": "arXiv:cond-mat/9806363",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9806363"
+  },
+  "https://arxiv.org/pdf/cond-mat/9809267#page=4": {
+    "authors": "K. Lejnell, A. Karlhede, S. L. Sondhi",
+    "title": "Effective Action Studies of Quantum Hall Spin Textures",
+    "year": "1998",
+    "identifier": "arXiv:cond-mat/9809267",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9809267"
+  },
+  "https://arxiv.org/pdf/cond-mat/9809267#page=5": {
+    "authors": "K. Lejnell, A. Karlhede, S. L. Sondhi",
+    "title": "Effective Action Studies of Quantum Hall Spin Textures",
+    "year": "1998",
+    "identifier": "arXiv:cond-mat/9809267",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9809267"
+  },
+  "https://arxiv.org/pdf/cond-mat/9809267#page=8": {
+    "authors": "K. Lejnell, A. Karlhede, S. L. Sondhi",
+    "title": "Effective Action Studies of Quantum Hall Spin Textures",
+    "year": "1998",
+    "identifier": "arXiv:cond-mat/9809267",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9809267"
+  },
+  "https://dlmf.nist.gov/20.2": {
+    "authors": "W. P. Reinhardt, P. L. Walker",
+    "title": "Theta Functions, §20.2. Definitions and Periodic Properties",
+    "year": "2026",
+    "identifier": "NIST DLMF 1.2.9, §20.2",
+    "verified_from": "https://dlmf.nist.gov/20"
+  },
+  "https://doi.org/10.5281/zenodo.25621111": {
+    "authors": "Alexander Seidel, Xiang Tang",
+    "title": "The fermionic Moore–Read spectral gap",
+    "year": "2026",
+    "identifier": "doi:10.5281/zenodo.25621111",
+    "verified_from": "https://zenodo.org/api/records/25621111"
+  },
+  "https://doi.org/10.5281/zenodo.25756578": {
+    "authors": "Myunglae Jo",
+    "title": "Neutral Gap Closure for the Haffnian Parent and Its Four-Body Deformation",
+    "year": "2026",
+    "identifier": "doi:10.5281/zenodo.25756578",
+    "verified_from": "https://zenodo.org/api/records/25756578"
+  },
+  "https://era.ed.ac.uk/server/api/core/bitstreams/ffb07c14-0c70-4ba4-acd6-befbb1490624/content#page=95": {
+    "authors": "Graham Freifeld",
+    "title": "New sampling algorithms for acceleration, derandomization, and non-crossing structures",
+    "year": "2026",
+    "identifier": "doi:10.7488/era/7764",
+    "verified_from": "https://era.ed.ac.uk/items/dfe7cbb4-dd2d-42b6-8890-18bcf63e3cc8"
+  },
+  "https://github.com/CraneBW/fredkin-gap/blob/main/paper/main.tex#L73-L100": {
+    "authors": "CraneBW Research Notes",
+    "title": "Subdiffusive Gap Bounds for the Open Dyck–Fredkin Chain and Sharp $z = 5/2$ Variational Barriers for Periodic Fredkin and Motzkin Chains",
+    "year": "2026",
+    "identifier": "",
+    "verified_from": "https://github.com/CraneBW/fredkin-gap/blob/main/paper/main.tex#L32-L39"
+  },
+  "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex#L295-L350": {
+    "authors": "OpenAI",
+    "title": "Uniform Stability of the Spherical Laughlin Gap",
+    "year": "2026",
+    "identifier": "",
+    "verified_from": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/paper.tex"
+  },
+  "https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex": {
+    "authors": "OpenAI",
+    "title": "Uniform Stability of the Spherical Laughlin Gap",
+    "year": "2026",
+    "identifier": "",
+    "verified_from": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/paper.tex"
+  },
+  "https://hexagonmath.org/pdf/2612.06287v1#page=2": {
+    "authors": "Yan Ru Pei",
+    "title": "The deformed Fredkin chain is gapped for every area weight below one",
+    "year": "2026",
+    "identifier": "hexagon:2612.06287v1",
+    "verified_from": "https://hexagonmath.org/2612.06287v1"
+  },
+  "https://hexagonmath.org/pdf/2612.06458v1#page=5": {
+    "authors": "Dave Goel",
+    "title": "Laughlin's One-Third Electron Charge and Anyon Braiding Proven Across Closed Surfaces",
+    "year": "2026",
+    "identifier": "hexagon:2612.06458v1",
+    "verified_from": "https://hexagonmath.org/2612.06458v1"
+  },
+  "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.62.1201": {
+    "authors": "Elliott H. Lieb",
+    "title": "Two theorems on the Hubbard model",
+    "year": "1989",
+    "identifier": "doi:10.1103/PhysRevLett.62.1201",
+    "verified_from": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.62.1201"
+  },
+  "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.71.4238": {
+    "authors": "Shun-Qing Shen, Zhao-Ming Qiu",
+    "title": "Exact demonstration of off-diagonal long-range order in the ground state of a Hubbard model",
+    "year": "1993",
+    "identifier": "doi:10.1103/PhysRevLett.71.4238",
+    "verified_from": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.71.4238"
+  },
+  "https://m.mathnet.ru/php/getFT.phtml?jrnid=faa&option_lang=eng&paperid=667&what=fullt#page=22": {
+    "authors": "A. V. Stoyanovskii, B. L. Feigin",
+    "title": "A Realization of the Modular Functor in the Space of Differentials and the Geometric Approximation of the Moduli Space of $G$-Bundles",
+    "year": "1994",
+    "identifier": "doi:10.1007/BF01076110",
+    "verified_from": "https://www.mathnet.ru/eng/faa667"
+  },
+  "https://m.mathnet.ru/php/getFT.phtml?jrnid=faa&option_lang=eng&paperid=667&what=fullt#page=7": {
+    "authors": "A. V. Stoyanovskii, B. L. Feigin",
+    "title": "A Realization of the Modular Functor in the Space of Differentials and the Geometric Approximation of the Moduli Space of $G$-Bundles",
+    "year": "1994",
+    "identifier": "doi:10.1007/BF01076110",
+    "verified_from": "https://www.mathnet.ru/eng/faa667"
+  },
+  "https://math.caltech.edu/SimonPapers/90.pdf#page=16": {
+    "authors": "J. E. Avron, I. W. Herbst, B. Simon",
+    "title": "Separation of center of mass in homogeneous magnetic fields",
+    "year": "1978",
+    "identifier": "doi:10.1016/0003-4916(78)90276-2",
+    "verified_from": "https://cris.technion.ac.il/en/publications/separation-of-center-of-mass-in-homogeneous-magnetic-fields/"
+  },
+  "https://math.stanford.edu/~conrad/249CS15Page/handouts/abvarnotes.pdf#page=25": {
+    "authors": "Brian Conrad (lecture notes by Tony Feng)",
+    "title": "Abelian Varieties",
+    "year": "2015",
+    "identifier": "",
+    "verified_from": "https://math.stanford.edu/~conrad/249CS15Page/handouts/abvarnotes.pdf"
+  },
+  "https://people.math.harvard.edu/~salter/research/AKmonodromy.pdf#page=6": {
+    "authors": "Nick Salter, Bena Tshishiku",
+    "title": "Arithmeticity of the monodromy of some Kodaira fibrations",
+    "year": "2018",
+    "identifier": "arXiv:1805.06789v1",
+    "verified_from": "https://arxiv.org/abs/1805.06789v1"
+  },
+  "https://stacks.math.columbia.edu/tag/0BEC": {
+    "authors": "The Stacks project authors",
+    "title": "Künneth formula, I",
+    "year": "2026",
+    "identifier": "The Stacks project, Tag 0BEC",
+    "verified_from": "https://stacks.math.columbia.edu/tag/0BEC/cite"
+  },
+  "https://www.math.uci.edu/~rvershyn/papers/berry-esseen.pdf": {
+    "authors": "Roman Vershynin",
+    "title": "A friendly proof of the Berry-Esseen theorem",
+    "year": "2026",
+    "identifier": "arXiv:2602.06234v1",
+    "verified_from": "https://arxiv.org/abs/2602.06234v1"
+  }
+}

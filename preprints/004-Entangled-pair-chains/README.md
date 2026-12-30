@@ -1,37 +1,34 @@
-# 直接产生最大纠缠对的开链
+# Open chains with local creation of maximally entangled pairs
 
-[数学物理](../../README.md) › [专题 004](../../CONTENTS.md#family-004) · 自旋链与纠缠 · 2 篇主文
+[Mathematical Physics](../../README.md) · [Family 004](../../CONTENTS.md#family-004) · [中文](README.zh-CN.md)
 
-1. [完整零空间上方的能隙](全谱隙证明.md)
-2. [零能态的计数与纠缠分布](零模与纠缠.md)
+A nearest-neighbor projector couples two vacant sites to a maximally entangled pair. For several colors the ground space has exponential dimension, yet the gap above the entire space has an inverse-polynomial lower bound. Projecting the vacuum onto the ground space gives a state whose half-chain entropy grows as the square root of the length. A uniformly sampled pure ground state typically has extensive entropy.
 
----
+## Manuscripts
 
-[Movassagh 与 Shor 补充材料第四节第 2 条](https://arxiv.org/pdf/1408.1657v3#page=41)询问，若把两格空态与一个最大纠缠对直接耦合，能否证明逆多项式能隙。对保留原交换、端点和异色峰罚，只替换成对投影的模型，答案是肯定的。记 $N$ 为总格点数，$\Delta_+$ 为**完整零空间上方**的第一正能量。本文证明
-$$
- \boxed{cN^{-15/2}\le\Delta_+\le \frac{C}{N^3\log N}.}
-$$
+- 004.01  **[The spectral gap above the full kernel of a chain that creates entangled pairs with a single projector](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](全谱隙证明.pdf)
 
-多色时，[原文的单个投影](选题.md)会留下指数多重简并。两色时零模数恰为 $(3^N+3-2N)/4$。若按重数取最低两个特征值之差，该差为零。全空态投影选出的零模具有 $\sqrt N$ 阶半链熵，整个零空间还容得下切口熵为零的态和体积律的态。从零空间均匀抽取的纯态典型地服从体积律。
+  We bound the first positive energy of an open chain in which a single local projector creates an entangled pair. Choosing a color eigenbasis on each matching arc decomposes the Hamiltonian into graph Laplacians on nonnegative paths with diagonal penalties. A randomized shortening rule preserves the uniform law on Motzkin words and yields a lower bound of order $`N^{-15/2}`$ for fixed penalty strengths, independent of the number of colors. A sector with one unmatched step gives an upper bound of order $`1/(N^3\log N)`$. We also characterize ground-state uniqueness.
 
-去掉异色峰罚，能隙界保持不变，零模数改变。若对全部正交方向加固定正罚，则全空态投影选出的态成为唯一基态，能隙界仍成立。量词、零能态和修改局域项的区别见[原文与模型](文献与模型.md)。
+- 004.02  **[Which ground states of an entangled-pair chain exhibit square-root entanglement scaling?](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](零模与纠缠.pdf)
 
-## 推导与核验
+  We classify the zero modes of an open entangled-pair chain by reducing labeled words and derive exact generating functions for the ground-state degeneracy with and without boundary penalties. For multiple colors, the normalized projection of the vacuum has half-chain entropy of order $`\sqrt N`$. The same ground space contains states with bounded entropy across every cut and states with extensive half-chain entropy. We determine the common leading term of the maximal and Haar-typical half-chain entropies and locate the two finite-chain level crossings in a field coupled to the step imbalance.
 
-1. [全谱隙证明](全谱隙证明.md)先在每条匹配弧上换颜色基，把全空间分为固定末高的无色路径图。每个带罚块都有一个常数概率的受罚事件。图的比较用到一个保持均匀分布的逐格缩短规则，给出显式下界。上界直接使用[临界链的试探函数](../003-Critical-path-chains/复核/进一步幂次.md)。
-2. [零模与纠缠](零模与纠缠.md)给出完整计数、全空态投影的熵常数、典型纯态的熵和外场下的能级交叉。
-3. [另一条比较证明](复核/独立比较.md)从无色平衡块的已有逆多项式定理出发，绕开逐格缩短引理。它没有单独确定 $15/2$ 这一指数。
-4. [全空间核验](checks/README.md)及[原始表](checks/spectrum.csv)覆盖 28 组小链，逐键整数恒等式、零模数和第一正能量区间均已复算。另一项只读枚举检查到长度 10，包括 3,561 个缩短输入词、221,079 次逐边恢复和 19,835 个谷底。所有样本均通过。承载第一正能量的块在大尺寸时是否始终相同，仍未证明。
+## Supporting material
 
-以上为内部证明与交叉复核。上下界之间仍有幂次差距。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-## 引用
+[Supplementary derivations](复核/) · [Computational checks and data](checks/)
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026004,
-  title = {直接产生最大纠缠对的开链},
+  title = {Open chains with local creation of maximally entangled pairs},
   year = {2026},
   howpublished = {Mathematical Physics, 004},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/004-Entangled-pair-chains}

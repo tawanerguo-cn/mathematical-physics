@@ -1,0 +1,359 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={任意小短程扰动下的全局铁磁性、粒子数平台与全谱隙}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E5\%85\%A8\%E5\%B1\%80\%E7\%A8\%B3\%E5\%AE\%9A\%E6\%80\%A7\%E4\%B8\%8E\%E8\%83\%BD\%E9\%9A\%99.md}{任意小短程扰动下的全局铁磁性、粒子数平台与全谱隙}}}{任意小短程扰动下的全局铁磁性、粒子数平台与全谱隙}}
+\begin{abstract}
+对轨道重叠图连通且每个格点均有非零投影的孤立最低平带，用单占据偏差控制扰动带来的动能收益。证明弱扰动下的铁磁基态有正电荷隙，固定粒子数的激发能隙为 $L^{-2}$ 阶。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}结论}{1 结论}}
+
+每个晶胞有 $b$ 个物理位置。记 $\Lambda_L=(\mathbb Z/L\mathbb Z)^d\times\{1,\ldots,b\}$，$a=(x,\alpha)$，$d(a,a')$ 表示两点晶胞坐标的环面 $\ell^1$ 距离。用 $\mathcal N$ 表示总粒子数算符，$\mathrm d\Gamma(A)$ 表示对两个自旋作相同作用的二次量子化。考虑整个费米 Fock 空间上的算符
+\paperequation{1}{H=\mathrm d\Gamma(h)+U D,\qquad
+ D=\sum_{a\in\Lambda_L}n_{a\uparrow}n_{a\downarrow},\qquad
+ h=h_0+W,\quad U>0.}
+
+$h_0$ 是固定无限格周期跃迁在环面上的周期化。最低单粒子能量平移到零。作如下假设。
+
+\begin{enumerate}[start=1]
+\item $h_0$ 的矩阵元指数衰减。每个 Bloch 矩阵都有 $r_0\ge1$ 个零本征值，其余本征值至少为 $t>0$。
+\item 无限格零带投影 $P^0$ 的每个对角元都为正。在物理位置之间以 $P^0_{aa'}\ne0$ 连边，所得的\textbf{无限图}连通。
+\end{enumerate}
+
+$W$ 可随 $L$ 改变，只要求厄米、自旋无关，而且对某个固定 $\lambda>0$ 满足
+\paperequation{2}{\sup_a\sum_{a'}e^{\lambda d(a,a')}|W_{aa'}|\le\varepsilon .}
+
+取 $M=r_0L^d$，$\tau=\min(t,U)$。$P$ 是 $h$ 的最低 $M$ 维谱投影，$Q=1-P$，$E_{\rm F}=\operatorname{Tr}(Ph)$ 用单自旋的迹。把 $\operatorname{ran}P$ 的每个轨道占据一个向上自旋，得到归一化态 $|{\rm F}\rangle$。由于没有双占据，它是 (1) 的精确本征态。
+
+\textbf{定理。} 存在 $L_0$ 及正数 $c_0,c_1,c_2$，只依赖 $h_0/t$、$\lambda$ 和格子结构。若 $L\ge L_0$ 且 $\varepsilon\le c_0\tau$，则下列结论对每个 $W$ 同时成立。
+
+\begin{itemize}
+\item 在 $\mathcal N=M$ 时，基态正好是从 $|{\rm F}\rangle$ 降自旋得到的 $M+1$ 维空间。设 $\Delta_L$ 为整个该空间的正交补上的最低能量减去 $E_{\rm F}$。有
+\paperequation{3}{c_1\tau L^{-2}\le\Delta_L\le c_2\tau L^{-2}.}
+
+给定总自旋 $S=M/2-j$、$j\ge1$ 时，更有 $H-E_{\rm F}\ge c_1\tau j/L^2$。最大总自旋中的正交补有与尺寸无关的正隙。
+\item 有与 $W,L$ 无关的 $\mu\asymp\tau$，在所有粒子数 $N$ 上，记 $E_L(N)=\min\operatorname{spec} H|_{\mathcal N=N}$，则
+\paperequation{4}{E_L(N)-E_{\rm F}-\mu(N-M)\ge\tfrac{\mu}{2}|N-M|.}
+
+因而对化学势 $\mu'\in(\mu/2,3\mu/2)$，$H-\mu'\mathcal N$ 的基态全都恰有 $M$ 个电子。电荷隙 $E_L(M+1)+E_L(M-1)-2E_L(M)$ 至少为 $\mu$。
+\end{itemize}
+
+第 7 节验证，任意固定 $\nu>0$ 的装饰方格 Tasaki 模型满足两个假设。作用距离固定为 $R$ 时，(2) 左边至多为通常的最大绝对行和乘 $e^{\lambda R}$，因此得到\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E9\%80\%89\%E9\%A2\%98.md}{选题}要求的正窗口。这里允许复跃迁、逐样本完全破坏平移对称性的无序以及改变低能带波函数的微扰。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{关键困难}{关键困难}}
+
+\href{https://arxiv.org/pdf/1901.02617\#page=6}{Tasaki 对一般小扰动的论文}~\cite{ref1}说明了一个尺度矛盾。单自旋波的能量可低到 $L^{-2}$，扰动的多体算子范数却可达 $\varepsilon L^d$。直接比较这两个数会使稳定窗口随尺寸消失。另一方面，\href{https://arxiv.org/pdf/cond-mat/0301071\#page=10}{特殊跃迁下的全局铁磁性}~\cite{ref2}本身也不能控制任意局部无序。
+
+下面从扰动后最低带的波函数出发。把物理位置投进该带，并将所得轨道归一化。完全极化、填满该带时，每个这样的轨道都恰好单占据。我们将证明，无论多体态含有多少个翻转自旋，\textbf{电子从带内色散能取得的净能量收益，至多是局部单占据偏差平方和的 $O(\varepsilon)$ 倍}。相互作用和到高带的激发能足以支付这一代价。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}扰动后的轨道与连通图}{2 扰动后的轨道与连通图}}
+
+以下常数可以依赖定理所列的固定数据。先限制 $\varepsilon\le t/4$。用 $P^0_L$ 表示未扰动的有限环面投影，令 $B=PhP$。有
+\paperequation{5}{QhQ\ge(3t/4)Q,\qquad
+ |P_{aa'}|\le C e^{-\kappa d(a,a')},\qquad
+ t|(P-P^0_L)_{aa'}|+|B_{aa'}|\le C\varepsilon e^{-\kappa d(a,a')}.}
+
+第一式是单粒子极小极大原理。为说明其余两式，沿 $|z|=t/2$ 积分预解算子。固定 $a'$，用对角阵 $G_{aa}=e^{\kappa d(a,a')}$ 共轭 $h$ 和 $h_0$。因为 $|d(a,a')-d(c,a')|\le d(a,c)$，共轭改变量的绝对行和与列和均至多为 $C\kappa t$。取 $\kappa>0$ 充分小，共轭后预解算子的范数仍至多为 $8/t$。由预解恒等式，共轭后两个预解算子的差至多为 $C\varepsilon/t^2$。积分取投影，或多乘一个 $z$ 再积分取 $B$，即得 (5)，其中用到 $P_L^0 h_0=0$。
+
+令
+\paperequation{}{f_a=P|a\rangle,\qquad p_a=P_{aa},\quad
+ u_a=f_a/\sqrt{p_a},\qquad F_a=|u_a\rangle\langle u_a|.}
+
+有 $\sum_a p_a F_a=P$ 和 $\sum_a p_a=M$。对充分小的 $\varepsilon/t$ 和充分大的 $L$，
+\paperequation{6}{p_a\ge p_*>0,\qquad
+ |\langle u_a,u_{a'}\rangle|\ge\zeta>0
+       \quad\text{在一组固定的短边上}.}
+
+确实，在无限图上固定一个胞内类型。取有限条路径将原点的该类型连到同一胞内的其余类型，以及每个单位平移后的同一类型。保留这些路径的所有边及其平移。未扰动时，$P^0_L$ 在每种保留边上趋向相应的无限格矩阵元，这是连续 Bloch 投影的 Riemann 和收敛。保留边只有有限种类型且相应矩阵元都非零，再用 (5) 即得 (6)。
+
+给定两种类型及一个环面位移 $z$，固定最短坐标代表。由上述路径拼接，可以在 $C(1+|z|_1)$ 步内连接每对相应的点。对不同起点取同一路径的晶胞平移。\textbf{路径的选择具有平移对称性}，实际投影矩阵元的数值无需具有此对称性。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}带内动能的相对估计}{3 带内动能的相对估计}}
+
+把作用在 $\operatorname{ran}P$ 上的矩阵按零延拓到整个单粒子空间。对这些矩阵定义
+\paperequation{7}{\rho(A)=\mathrm d\Gamma(A)-\operatorname{Tr}A,\quad
+ T_a=\rho(F_a),\qquad \mathcal D=\sum_a p_a T_a^2 .}
+
+在整个 Fock 空间上，$\rho(A)^\dagger=\rho(A^\dagger)$ 且 $[\rho(A),\rho(C)]=\rho([A,C])$。秩一矩阵 $|v\rangle\langle w|$ 在单位向量 $v,w$ 时有 $\|\rho(|v\rangle\langle w|)\|\le3$，因为每个自旋只产生一对范数至多为 1 的产生湮灭算符，迹的绝对值也至多为 1。$T_a=n_\uparrow(u_a)+n_\downarrow(u_a)-1$ 的谱包含在 $\{-1,0,1\}$，特别地
+\paperequation{8}{|T_a|=T_a^2.}
+
+我们要证明如下二次型不等式，左右两边都作用在整个 Fock 空间上，
+\paperequation{9}{\boxed{\qquad -C_B\varepsilon\mathcal D
+        \ \le\ \rho(B)\ \le\ C_B\varepsilon\mathcal D.\qquad}}
+
+(9) 控制的是期望值的绝对值。将 $\rho(B)$ 先取谱绝对值再求期望一般不成立，见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%85\%A8\%E7\%A9\%BA\%E9\%97\%B4\%E4\%BC\%B0\%E8\%AE\%A1.md}{独立推导第 6 节}。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1\quad{}沿重叠图传递跃迁算符}{3.1 沿重叠图传递跃迁算符}}
+
+固定单位态 $\psi$，写 $E_{ij}=|u_i\rangle\langle u_j|$，$A_{ij}=\rho(E_{ij})$，$b_i=\|T_i\psi\|$。沿上一节选定的任一路径 $\gamma:a\to a'$ 有
+\paperequation{10}{\|A_{aa'}\psi\|\le C\sum_{i\in\gamma}b_i .}
+
+这是\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{投影吸引模型路径比较}~\cite{ref3}的单投影版本。下面给出在当前表示中所需的完整证明。
+
+对一条短边 $ij$，记 $z=\langle u_i,u_j\rangle$。有
+\paperequation{}{[F_i,F_j]=zE_{ij}-\bar zE_{ji},\qquad
+ [F_i,[F_i,F_j]]=zE_{ij}+\bar zE_{ji}-2|z|^2 F_i .}
+
+施加 $\rho$ 后，左边作用在 $\psi$ 上的范数均至多为 $C(b_i+b_j)$，因为 $\|T_i\|,\|T_j\|\le1$。两式相加或相减并用 $|z|\ge\zeta$，得到 $\|A_{ij}\psi\|+\|A_{ji}\psi\|\le C(b_i+b_j)$。
+
+为了避免在长路径上逐步乘上大于 1 的因子，取
+\paperequation{}{\alpha=\bar z/|z|,\quad
+ w=(u_i+\alpha u_j)/\sqrt{2+2|z|},\qquad
+ S=I-2|w\rangle\langle w|,\quad
+ \mathcal U=\exp(i\pi\rho(|w\rangle\langle w|)).}
+
+则 $S u_i=-\alpha u_j$，且 $\|(\mathcal U^\dagger-I)\psi\|\le\pi\|\rho(|w\rangle\langle w|)\psi\|\le C(b_i+b_j)$，最后一步用短边估计。由共轭关系，
+\paperequation{}{\mathcal U A_{ai}\mathcal U^\dagger
+ =\rho(S E_{ai}S)
+ =-\bar\alpha A_{aj}
+   +2\bar\alpha\langle w,u_a\rangle\rho(|w\rangle\langle u_j|).}
+
+末项只涉及 $i,j$，作用在 $\psi$ 上的范数也至多为 $C(b_i+b_j)$。酉性及 $\|A_{ai}\|\le3$ 因而给出
+$\|A_{aj}\psi\|\le\|A_{ai}\psi\|+C(b_i+b_j)$。
+从 $i=a$ 开始迭代即得 (10)，不要求路径经过的轨道彼此线性独立。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2\quad{}把一次跃迁的期望变成两个小量的乘积}{3.2 把一次跃迁的期望变成两个小量的乘积}}
+
+在固定的类型对及位移 $z$ 下，记 $\sum^{(z)}$ 为对所有起点求和。由 (10)、Cauchy–Schwarz 及路径的平移选取，
+\paperequation{11}{\sum_{a,a'}^{(z)}\|A_{aa'}\psi\|^2\le
+ C(1+|z|_1)^2\langle\mathcal D\rangle_\psi .}
+
+这里一个路径长度来自 Cauchy–Schwarz，另一个来自每个位置可在路径中出现的次数。反向算符 $A_{a'a}$ 满足相同的和式估计。
+
+直接对 (11) 开方只能得到关于 $\mathcal D$ 的平方根。为获得线性界，使用
+\paperequation{}{A_{aa'}=[T_a,A_{aa'}]+\langle u_{a'},u_a\rangle T_a.}
+
+由 (8) 及对易子两端分别作用到态上，
+\paperequation{}{|\langle A_{aa'}\rangle_\psi|
+ \le b_a\big(\|A_{aa'}\psi\|+\|A_{a'a}\psi\|\big)+b_a^2 .}
+
+因此 $\sum^{(z)}|\langle A_{aa'}\rangle_\psi|\le C(1+|z|_1)\langle\mathcal D\rangle_\psi$。最后用
+\paperequation{}{B=PBP=\sum_{a,a'} B_{aa'}\sqrt{p_a p_{a'}}E_{aa'}}
+
+和 (5)，按位移求和。$\sum_{z\in\mathbb Z^d}(1+|z|_1)e^{-\kappa|z|_1}<\infty$，证明了 (9)。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}把真实的双占据和上带激发纳入下界}{4 把真实的双占据和上带激发纳入下界}}
+
+写 $N_Q=\mathrm d\Gamma(Q)$，$\bar c_{a\sigma}=c_\sigma(f_a)$，$\bar n_{a\sigma}=\bar c_{a\sigma}^\dagger\bar c_{a\sigma}$，以及
+\paperequation{}{A_{\rm d}=\sum_a p_a^{-1}\bar n_{a\uparrow}\bar n_{a\downarrow}.}
+
+展开 $T_a^2$，利用每个自旋在单位轨道上的占据数是投影，得到全空间恒等式
+\paperequation{12}{\mathcal D=M-\mathcal N+N_Q+2 A_{\rm d},\qquad
+ \mathcal D\ge\pm(\mathcal N-M-N_Q).}
+
+后两个不等式直接由 $T_a^2\ge\pm T_a$ 求和。
+
+真实相互作用 $D$ 和 $N_Q$ 足以控制 $A_{\rm d}$，即使 $\psi$ 含有任意多个上带电子。记 $d_{a\sigma}=c_\sigma(Q|a\rangle)$，则
+\paperequation{}{\bar c_{a\downarrow}\bar c_{a\uparrow}
+ =c_{a\downarrow}c_{a\uparrow}
+   +c_{a\uparrow}d_{a\downarrow}-\bar c_{a\downarrow}d_{a\uparrow}.}
+
+将右边作用在态上，取范数平方，使用三项 Cauchy–Schwarz 和湮灭算符的范数界，求和即得
+\paperequation{13}{A_{\rm d}\le K(D+N_Q),\qquad K=3/p_* .}
+
+把 $\mathcal N-M=N_Q+2A_{\rm d}-\mathcal D$ 代入化学势项。令
+\paperequation{}{\mu=\frac{\tau}{4(1+2K)},\qquad
+ C_B\varepsilon\le\mu/2 .}
+
+由 (5)、(9)、(13)，
+\paperequation{14}{\begin{aligned}
+ H-E_{\rm F}-\mu(\mathcal N-M)
+ &=\rho(B)+\mathrm d\Gamma(QhQ)+UD
+       +\mu\mathcal D-\mu N_Q-2\mu A_{\rm d}\\
+ &\ge \tfrac{\mu}{2}\mathcal D+\tfrac t2 N_Q+\tfrac U2D .
+ \end{aligned}}
+
+这里同时要求 $\varepsilon/t$ 足够小以满足 (5) 和 (6)。所有要求都能由 $\varepsilon\le c_0\tau$ 保证。由 (12) 在每个固定粒子数空间中有 $\mathcal D+N_Q\ge|N-M|$，故 (4) 成立。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}全自旋空间的中性下界}{5 全自旋空间的中性下界}}
+
+以下令 $\mathcal N=M$。带内选任一正交基，写 $e_{ij}$ 为矩阵单位，$n=\mathcal N-N_Q$，$\mathbf S_P$ 为带内总自旋。由 $\sum_a p_a F_a=P$ 和 (11) 的全部位移求和，
+\paperequation{15}{\begin{aligned}
+ \mathcal C
+ &:=\sum_{i,j=1}^M\rho(e_{ij})^\dagger\rho(e_{ij})
+ =\sum_{a,a'}p_ap_{a'} A_{aa'}^\dagger A_{aa'}\\
+ &\le C L^{d+2}\mathcal D .
+ \end{aligned}}
+
+第一个等号之后的换基可在任意态上先展开 $\rho(|f_a\rangle\langle f_{a'}|)$，再将 $a,a'$ 分别求和。
+
+这个平方和有简单的自旋表达式，
+\paperequation{16}{\mathcal C=M n+M-n^2/2-2\mathbf S_P^2 .}
+
+为验证它，写 $E_{ij}^{\rm n}=\sum_\sigma c_{i\sigma}^\dagger c_{j\sigma}$ 和 $J_{\sigma\tau}=\sum_i c_{i\sigma}^\dagger c_{i\tau}$，这里 $c_{i\sigma}$ 对应所选正交基。反对易关系给出
+\paperequation{}{\sum_{ij}E_{ij}^{\rm n} E_{ji}^{\rm n}
+  +\sum_{\sigma,\tau}J_{\sigma\tau}J_{\tau\sigma}
+ =(M+2)n .}
+
+在这个等式中，两组乘积的四费米项交换一次湮灭算符后恰好相消。又 $\sum J_{\sigma\tau}J_{\tau\sigma}=n^2/2+2\mathbf S_P^2$，而迹平移使第一项增加 $M-2n$，即得 (16)。
+
+令 $h'=M-n=N_Q$，$S_P=n/2-j_P$，$S=M/2-j$。此处 $h',n,S_P,S$ 表示共同本征值，$S_P$ 和 $S$ 用自旋量子数表示。则
+\paperequation{17}{\mathcal C=h'(n+1)+2j_P(n+1-j_P),\qquad j\le h'+j_P .}
+
+不等式来自自旋相加，因上带的自旋至多为 $h'/2$。当 $n\ge M/2$ 时，$j_P\le n/2$，故 $\mathcal C\ge Mj/2$。当 $n<M/2$ 时，$N_Q\ge M/2\ge j$。由此
+\paperequation{}{N_Q+\mathcal C/(C L^{d+2})\ge c j/L^2.}
+
+上述分解只用于 (14) 右侧先经 (15) 放小后的算符，不要求 $N_Q$ 和 $\mathbf S_P^2$ 与 $H$ 对易。运用 (14) 就得到所有 $j\ge1$ 的下界。
+
+总自旋最大且无上带电子时，最高权向量必为 $|{\rm F}\rangle$ 的常数倍，因为在 $M$ 维空间中 $M$ 个同向电子的外积空间是一维的。该多重态全部具有能量 $E_{\rm F}$，它在最大自旋空间中的正交补满足 $N_Q\ge1$。由 (14) 知正交补上的隙至少为 $t/2$。这同时证明了基态唯一性（除自旋简并外）及 (3) 的下界。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6\quad{}两个长波试探态}{6 两个长波试探态}}
+
+上界应同时对 $U\ll t$ 和 $U\gg t$ 有效。令 $Z$ 为对角酉矩阵，$Z_a=e^{2\pi i x_1/L}$ 对应 $a=(x,\alpha)$，并记 $z_0=M^{-1}\sum_a p_a Z_a$。用 $S^-_Z=\sum_a Z_a c^\dagger_{a\downarrow}c_{a\uparrow}$ 作一次自旋翻转。$S^-_Z|{\rm F}\rangle$ 在基态空间的分量为 $z_0 S^-|{\rm F}\rangle$，扣除后范数平方为
+\paperequation{}{\sum_a p_a |Z_a-z_0|^2\ge p_* b L^d ,}
+
+最后一步用 $\sum_a Z_a=0$。扣除基态分量不改变能量分子。
+
+先在物理格点翻转。$S^-_Z$ 与 $D$ 对易且 $D|{\rm F}\rangle=0$，能量分子为
+\paperequation{}{\langle{\rm F}|(S^-_Z)^\dagger(H-E_{\rm F})S^-_Z|{\rm F}\rangle
+ =\operatorname{Tr}\big[P(Z^\dagger h Z-h)\big].}
+
+这是把一个向上电子从已占据轨道移到其乘 $Z$ 后的向下轨道所得到的粒子与空穴能量差，亦可直接用 $[H,S^-_Z]$ 验证。将 $Z$ 和 $Z^\dagger$ 的分子相加，得到
+\paperequation{}{-\sum_{a,a'}h_{aa'}P_{a'a}|Z_a-Z_{a'}|^2
+ \le C t M/L^2}
+
+因为 $|Z_a-Z_{a'}|\le 2\pi d(a,a')/L$ 且跃迁指数衰减。两分子均非负，故 $\Delta_L\le Ct/L^2$。
+
+为得到小 $U$ 的界，改用纯带内翻转。带内单翻转态与 $M\times M$ 矩阵等距对应，
+\paperequation{}{\Phi(A)=\sum_{ij} A_{ij}c_{i\downarrow}^\dagger c_{j\uparrow}|{\rm F}\rangle,\qquad
+ \|\Phi(A)\|^2=\|A\|_{\rm HS}^2 .}
+
+取 $A=P(Z-z_0)P$ 限制到下带。它无迹，故态与基态正交。由 (5)，
+\paperequation{}{\begin{aligned}
+ \|A\|_{\rm HS}^2
+ &=\sum_a p_a|Z_a-z_0|^2-\|Q ZP\|_{\rm HS}^2,\\
+ \|Q ZP\|_{\rm HS}^2
+ &\le\|[Z,P]\|_{\rm HS}^2
+ =\sum_{a,a'}|Z_a-Z_{a'}|^2|P_{aa'}|^2\le CM/L^2 .
+ \end{aligned}}
+
+因此对充分大的 $L$ 有 $\|A\|_{\rm HS}^2\ge cM$。$T_a\Phi(A)=\Phi([F_a,A])$，且
+\paperequation{}{\|[F_a,A]\|_{\rm HS}
+ \le\| (Z-Z_a)u_a\|+\|(Z^\dagger-\bar Z_a)u_a\|
+ \le C/L .}
+
+最后用 (5) 的局域性及 (6)。由此 $\langle\Phi(A),\mathcal D\Phi(A)\rangle\le CM/L^2$。在没有上带电子的 $M$ 粒子态上，$D$ 的期望等于 $\sum_a\bar n_{a\uparrow}\bar n_{a\downarrow}$ 的期望，至多为 $A_{\rm d}$ 的期望。由 (12) 它也至多为 $\mathcal D$ 期望的一半。再用 (9)，得到 $\Delta_L\le C(U+\varepsilon)/L^2$。合并两个试探态即证 (3)。实际上两个上界都可限制在 $j=1$ 上。纯带内试探态无迹，已在此扇区。第一个去掉基态分量后的试探态 $\Psi=(S_Z^- -z_0 S^-)|{\rm F}\rangle$ 满足 $S^z=M/2-1$。它在最大自旋扇区的分量范数平方为 $\|S^+\Psi\|^2/M=\|QZP\|_{\rm HS}^2/M$，这是因为 $S^+\Psi$ 只剩一个上带粒子和一个下带空穴。去掉这部分只损失 $O(L^{-2})$ 的范数平方，能量分子不会增大。
+
+电荷隙也有同阶的上界。少一个电子可从已填的下带去掉最高能轨道，多一个电子可添入最低能的反向自旋下带轨道，二者的动能差之和非正，新增双占据期望至多为 1。也可添入最低的同向自旋上带轨道，完全没有双占据。故电荷隙至多为 $\min\{U,\|h_0\|+2\varepsilon\}\le C\tau$。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7\quad{}装饰方格的直接验证}{7 装饰方格的直接验证}}
+
+对\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E9\%80\%89\%E9\%A2\%98.md}{固定问题}中的方格，令 $J$ 为顶点与无向边的无符号关联矩阵，$J_{xe}=1$ 当且仅当 $x\in e$。先写顶点，后写边中点，置
+\paperequation{}{X=\begin{pmatrix}\nu J\\I\end{pmatrix},\qquad
+ Y=\begin{pmatrix}I\\-\nu J^\dagger\end{pmatrix},\qquad
+ h_0=t X X^\dagger .}
+
+$X^\dagger Y=0$，$X^\dagger X\ge I$，故低带维数为 $|V|=L^2$ 且其余谱都至少为 $t$。令 $K_0=(I+\nu^2 JJ^\dagger)^{-1}$，则
+\paperequation{}{P^0_L=Y K_0Y^\dagger,\qquad
+ (1+8\nu^2)^{-1}I\le K_0\le I ,}
+
+因为 $JJ^\dagger$ 是 $4I$ 加方格邻接矩阵。置 $a_0=(1+8\nu^2)^{-1}$，顶点对角元至少为 $a_0$，中点对角元至少为 $2\nu^2 a_0$。每个端点 $x$ 与关联边 $e=\{x,y\}$ 的矩阵元满足
+\paperequation{}{|(P^0_L)_{xe}|=\nu |(K_0)_{xx}+(K_0)_{xy}|
+ =\frac{\nu}2\langle x+y|K_0|x+y\rangle\ge\nu a_0 .}
+
+这里 $|x+y\rangle$ 表示 $|x\rangle+|y\rangle$。等号用到两端点的对角元相同以及 $K_0$ 实对称。上述计算在无限格上同样成立。这组端点与中点间的边已经连通整个无限图，故任意 $\nu>0$ 均满足定理。用 $2d$ 代替 4、$4d$ 代替 8，同样验证任意固定维数的装饰超立方格。
+
+对二维方格还有更具体的电荷界。因 $J$ 有 $M$ 行、$2M$ 列，$X^\dagger X$ 至少有 $M$ 个本征值等于 1。对 $1\le k\le M$，分别去掉最高的 $k$ 个下带电子，或向满极化态添加 $k$ 个电子。添加时可选择反自旋最低的 $k$ 个下带轨道，或同自旋最低的 $k$ 个上带轨道。由 (4) 和这两种试探态，
+\paperequation{18}{\boxed{\quad k\mu\le E_L(M+k)+E_L(M-k)-2E_{\rm F}
+ \le k\min\{U,t+2\varepsilon\} .\quad}}
+
+反自旋试探态中每个新电子至多贡献 $U$，因为每个物理位置的向上占据至多为 1。这里没有对稀释程度作任何限制。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{一个可直接代入的充分条件}{一个可直接代入的充分条件}}
+
+为展示常数如何落到具体模型，这里按\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%98\%BE\%E5\%BC\%8F\%E5\%8D\%95\%E7\%B2\%92\%E5\%AD\%90\%E5\%B8\%B8\%E6\%95\%B0.md}{单粒子估计}的约定，令 $\varepsilon_0$ 为普通最大绝对行和，顶点至边中点的距离为 1。作用距离至多为 2，$L\ge3$。在两种参数下，以下保守窗口足以推出 (14)、(18) 和铁磁基态唯一性，且给出 (3) 对大 $L$ 的结论，
+\paperequation{}{\nu=\tfrac14:\quad \varepsilon_0\le\tau/(4\cdot10^9),
+ \qquad
+ \nu=1:\quad \varepsilon_0\le\tau/(2\cdot10^{10}).}
+
+这只是可手验的充分界，并未估计相变位置。具体地，设 $\eta$ 为相邻归一化重叠模的下界，$S_0,S_1$ 为单粒子估计中的位移矩。对每种类型和晶胞位移 $z$，沿本胞顶点、相邻顶点与终点构造路径，至多含 $2|z|_1+3$ 个点。用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%85\%A8\%E7\%A9\%BA\%E9\%97\%B4\%E4\%BC\%B0\%E8\%AE\%A1.md}{全空间估计式 (4)、(6)}，按路径访问次数求和，每一步的 $\sum_x b_x b_{i(x)}$ 均至多为 $\sum_a b_a^2$，故 (9) 中 $C_B\varepsilon$ 可换成
+\paperequation{}{\beta=\frac9{p_*}\left(S_0+\frac{246}{\eta}S_1\right).}
+
+因有 9 种有序类型对而出现因子 9。分别代入 $(p_*,\eta,S_0/\varepsilon_0,S_1/\varepsilon_0)$ 的保守数据 $(1/12,5/8,37,144)$ 与 $(3/16,3/8,234,2121)$。所列两个窗口均使 $\beta\le\tau/[8(1+6/p_*)]=\mu/2$，且满足单粒子估计所需的 $\varepsilon_0\le t/400$。若 $\varepsilon_0=0$，直接取 $\beta=0$。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{8\quad{}结论的范围}{8 结论的范围}}
+
+证明在固定粒子数的真实电子 Hilbert 空间内排除了所有较低自旋的竞争基态。除了用来定义下带的单粒子间隔外，论证不需要任何关于多体激发谱的预设。它不能直接处理与上带相接的平带、磁性无序、任意远程跃迁或没有统一下界的连通边。(3) 给出量级，尚未用它区分第一正能级处究竟有多少个翻转自旋。
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%98\%BE\%E5\%BC\%8F\%E5\%8D\%95\%E7\%B2\%92\%E5\%AD\%90\%E5\%B8\%B8\%E6\%95\%B0.md}{显式单粒子估计}给出一个不依赖尺寸的常数选择。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/checks/README.md}{小环核验}从未投影的格点算符核对 (12)、(16) 和不同总自旋的能量。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E9\%80\%89\%E9\%A2\%98.md}{具体选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%85\%A8\%E7\%A9\%BA\%E9\%97\%B4\%E4\%BC\%B0\%E8\%AE\%A1.md}{全空间估计的独立推导}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/008-Nearly-flat-band-ferromagnetism/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{先前结果}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Hal Tasaki, \emph{Stability of Ferromagnetism in Hubbard Models with Nearly-Flat Bands}, \href{https://arxiv.org/pdf/1901.02617\#page=6}{arXiv:1901.02617} (2019).
+
+\bibitem{ref2}
+Hal Tasaki, \emph{Ferromagnetism in the Hubbard model: A constructive approach}, \href{https://arxiv.org/pdf/cond-mat/0301071\#page=10}{arXiv:cond-mat/0301071} (2003).
+
+\bibitem{ref3}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{\emph{多体能隙与有限扭角下的基态能量}}, 数学物理手稿集，主文 006-02 (2026).
+\end{thebibliography}
+\end{document}

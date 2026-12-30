@@ -1,0 +1,278 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Many-body compression energy on large tori and closed surfaces}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/en/01.md}{Many-body compression energy on large tori and closed surfaces}}}{Many-body compression energy on large tori and closed surfaces}}
+\begin{abstract}
+We prove a strictly positive lower bound on the minimum energy per flux quantum for local contact models in the Laughlin and Read–Rezayi families when the filling stays a fixed amount above $k/(kM+2)$. The result holds on large tori and locally asymptotically flat closed surfaces, for bosons and fermions with bounded, uniformly positive weights. Orders of vanishing at particle coincidences constrain local orbital occupations. Averaging over disk centers yields global and local inequalities and bounds the mean filling of zero-energy states in balls of diverging radius.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+Consider a two-dimensional torus with $L$ flux quanta. Above a certain filling, every state in the lowest Landau level incurs an energy cost from penalized particle collisions. Even if zero-energy states are excluded in every finite system, the energy per unit area could still tend to zero. We prove that for local positive contact models in the Laughlin and Read–Rezayi families, \textbf{the minimum energy per flux quantum has a strictly positive lower bound whenever the filling stays a fixed positive amount above the critical filling.} The result covers bosons and fermions and allows bounded positive weights to modulate the one-particle wave functions.
+
+For example, penalizing pair relative angular momenta $1$ and $3$ gives a critical filling of $1/5$. Penalizing only the lowest antisymmetric degree at a coincidence of four spin-polarized electrons gives a critical filling of $3/5$. Penalizing only the coincidence of four bosons gives a critical filling of $3/2$. The proof requires no translation symmetry of the state.
+
+\href{https://arxiv.org/pdf/2612.12659\#page=15}{Liang and Yao, pp. 15 and 21}~\cite{ref1}, introduced a finite orbital window method for fermionic contact interactions of minimal degree and proved related results on the uniform plane, on spheres of increasing radius, and on the plane with a periodic weight. We address the large-torus and multichannel cases of their \href{https://arxiv.org/pdf/2612.12659\#page=40}{Question 1 on p. 40}~\cite{ref1} and also give proofs for weighted surfaces and for bosons. We use their local degree constraint and triangular change of basis. Bosons require an additional estimate to control unbounded occupation numbers. Varying weights require an operator norm comparison for the average of the projections onto the full local subspaces.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Model and results}{1. Model and results}}
+
+We follow \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{Section 1 on local geometry and the holomorphic projection kernel}. Let $X$ be a connected closed surface, treating disconnected surfaces one component at a time. Let $d\mu$ be the area element divided by $\pi$ and set $L=\int b\,d\mu$. On the scale of the magnetic length, disks of any fixed radius converge to planar disks uniformly in the center, $b\to1$, and all derivatives of positive order tend to zero. We allow arbitrary flat unitary twists. For tori, the only geometric requirement is that the shortest nonzero period tend to infinity. Take
+\paperequation{}{U_w=H^0(X,\mathcal L),\qquad
+ \|v\|_w^2=\int_X |v(z)|_{\mathcal L}^2 w(z)\,d\mu(z),
+ \qquad 0<a\le w(z)\le A<\infty .}
+
+The weight need only be measurable and may vary with the surface. Holomorphic wave functions carry this inner product, so the physical particle density includes the factor $w$. All derivatives act on the holomorphic part.
+
+Fix integers $k\ge1,\ M\ge0$ and take the particle exchange character to be $\operatorname{sgn}^M$. For $s$ particles, use the standard centered holomorphic chart and frame at each $z$, with $|e_z(z)|=1$. Split the $s$ local variables orthogonally into the common center $u=(z_1+\cdots+z_s)/\sqrt s$ and $s-1$ relative variables $v$. Let $A_{s,\alpha}(z)$ denote the annihilation operator that sets $u=0$ and extracts the coefficient of $v^\alpha$. One may use the normalized monomials $v^\alpha/\sqrt{\alpha!}$. Specifically, perform this operation on the first $s$ variables of an $N$-particle wave function, multiply by $\sqrt{N!/(N-s)!}$, and retain the remaining variables. Set the result to zero for $N<s$. Switching to the convention of summing over unordered subsets changes the normalization by the fixed factor $s!$.
+
+Use the two choices of $(s,T)$ given by
+\paperequation{}{(2,M),\qquad \left(k+1,M\binom{k+1}{2}+1\right).}
+
+Define the local energy and the total Hamiltonian by
+\paperequation{1}{h(z)=\sum_{(s,T)}\sum_{|\alpha|<T} A_{s,\alpha}(z)^* A_{s,\alpha}(z),
+ \qquad H=\int_X h(z)\,d\mu(z).}
+
+Rows that vanish identically by exchange symmetry may be omitted. For $k=1$, take the union of the two sets of rows. The threshold is then $M+1$, equivalent to requiring pair zeros of order $M+2$. In each group, the squared norm of the rows may be replaced by a uniformly positive definite quadratic form with measurable coefficients integrable on each surface. As shown in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8D\%95\%E4\%B8\%80\%E6\%88\%90\%E5\%9B\%A2\%E9\%80\%9A\%E9\%81\%93.md}{A single clustering channel}, if the two-body terms are retained, it suffices to keep only the direction of the normalized $\Delta_{k+1}^M$ in the clustering term. The holomorphic charts above must satisfy uniform bounds at each fixed order on changes of coordinates and frames. See \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{Lemma 1 on local geometry}. Different choices may yield different operators. The following result holds for each such choice.
+
+\textbf{Theorem 1.} Let $\nu_0=k/(kM+2)$. For any $\epsilon>0$ there exists a constant $C_\epsilon<\infty$ such that, sufficiently far along the sequence, the following inequality holds in all particle-number sectors,
+\paperequation{2}{\boxed{\ \mathcal N\preceq(\nu_0+\epsilon)L I+C_\epsilon H.\ }}
+
+The constant may depend on $k,M,a,A$ and the uniform lower bound on the contact strengths. It is independent of the particle number, the twist angles, and the detailed form of the weight. Thus if $N/L\ge\nu_0+\delta$, taking $\epsilon=\delta/2$ gives $E_0(N)/L\ge \delta/(2C_{\delta/2})>0$. We make no claim that $C_\epsilon$ remains bounded as $\epsilon\downarrow0$.
+
+There is also a local version. Denote the expected particle-number measure in a normalized state $\psi$ by $\varrho_\psi(z)d\mu(z)$ and set $e_\psi(z)=\langle h(z)\rangle_\psi$. There exists $\tau_\epsilon>0$ such that every test function satisfying
+\paperequation{}{F>0,\qquad |\log F(x)-\log F(y)|\le\tau_\epsilon d(x,y)}
+
+\noindent obeys
+\paperequation{3}{\boxed{\ \int_X F\varrho_\psi\,d\mu
+ \le(\nu_0+\epsilon)\int_X F b\,d\mu+
+ C_\epsilon\int_X F e_\psi\,d\mu .\ }}
+
+In particular, we may take $F=e^{-\tau_\epsilon d(\,\cdot\,,\Omega)}$ to probe a given region. Equation (2) is the case $F=1$. The comparison with sums of orthogonal projections requires only (2). See \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B5\%9D\%E5\%8A\%BF\%E9\%80\%9A\%E9\%81\%93\%E4\%B8\%8E\%E5\%B1\%80\%E9\%83\%A8\%E5\%85\%A8\%E7\%BA\%AF\%E8\%A1\%8C.md}{Pseudopotential channels and local holomorphic rows}.
+
+The constant $\nu_0$ cannot be lowered uniformly. On an unweighted flat torus take $N$ to be a multiple of $k$ and set $L=(M+2/k)N$. For $k\ge2$, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/en/01.md}{full zero-mode theorem}~\cite{ref2} gives a nontrivial kernel. For $k=1$, take the Slater determinant of a basis of $N$ sections of any line bundle of degree $N$. Raising it to the power $M+2$ gives a nonzero state at the required flux. A prescribed magnetic line bundle admits a root of order $M+2$ because the multiplication map on degree-zero line bundles on a torus is surjective. Changing the weight leaves these vanishing conditions unchanged.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. From orders of vanishing to local occupation constraints}{2. From orders of vanishing to local occupation constraints}}
+
+In a standard centered chart write the holomorphic field before orthogonalization as
+\paperequation{}{\mathfrak a_x(z)=\sum_{i\ge0} a_i(x) z^i/\sqrt{i!}.}
+
+If $f_\ell$ are the local coefficients of any orthonormal basis for the weighted inner product, the field is $\sum_\ell f_\ell(z)c_\ell$. Orthonormalize the representing vectors of the first $r$ Taylor functionals in increasing order of degree. Denote the corresponding annihilation operators by $d_0,\ldots,d_{r-1}$ and their number operators by $n_i=d_i^*d_i$. Set
+\paperequation{4}{n_r^{\rm in}=\sum_{i<r} n_i,\qquad
+ J_r=\sum_{i<r} i n_i,\qquad
+ Y_r=r n_r^{\rm in}-J_r .}
+
+Each center has its own operators.
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Lemma 2. Penalized rows generate the monomials of low total degree}{Lemma 2. Penalized rows generate the monomials of low total degree}}
+
+Set
+\paperequation{5}{D(n)=M\binom n2+2\sum_{i=0}^{n-1}\left\lfloor i/k\right\rfloor
+ =\frac{n^2}{2\nu_0}-\gamma n+\frac{b_n(k-b_n)}{k},
+ \qquad \gamma=M/2+1,\quad b_n=n\bmod k .}
+
+Any product $d_{i_1}\cdots d_{i_n}$ of $n$ local annihilation operators with $J=\sum i_\ell<D(n)$ can be written as a finite sum
+\paperequation{6}{\sum C\,d_{j_1}\cdots d_{j_{n-s}} B_{s,\alpha,t}(x),
+ \qquad |\alpha|<T,\quad t+|\alpha|\le J.}
+
+Here $B_{s,\alpha,t}(x)$ extracts the coefficient of $u^t v^\alpha$ after the orthogonal change of variables in $\prod_{a=1}^s\mathfrak a_x(z_a)$ to $(u,v)$. The order of the variables affects only a fixed sign. All indices used are at most $J$. If necessary, continue the orthonormalization through degree $J$ on sufficiently large surfaces. For fixed ranges of $n,J$, the coefficients are uniformly bounded in $x,w$ and over all sufficiently large surfaces.
+
+\textbf{Proof.} First consider a homogeneous polynomial in $n$ particle coordinates with the prescribed exchange symmetry. Suppose that no group of particles has any penalized relative terms, for arbitrary common center and spectator variables. The polynomial is divisible by $\Delta_n^M=\prod_{i<j}(z_i-z_j)^M$. The quotient $G$ is symmetric and vanishes whenever any $k+1$ particles coincide. To see the latter assertion, first take the spectators distinct and away from the coincidence point, then use the polynomial identity principle. For $k=1$ the same assertion follows from the penalized coefficient of degree $M$.
+
+If $G\ne0$, let $l$ be the largest integer for which the restriction obtained by setting the first $l$ variables equal is still nonzero. Then $1\le l\le\min(n,k)$. Denote the common position by $z$. As each remaining variable tends to $z$, the restriction vanishes to at least second order. Indeed, the value at a coincidence of $l+1$ particles vanishes identically. Differentiating along the common coordinate shows that the sum of the $l+1$ equal partial derivatives vanishes. Divide out all the factors $(z_j-z)^2$ and fix a value of $z$ for which the quotient is nonzero. The remaining $n-l$ particles still satisfy the same clustering condition. Induction now gives
+\paperequation{}{\deg G\ge 2(n-l)+2\sum_{i=0}^{n-l-1}\lfloor i/k\rfloor
+ \ge2\sum_{i=0}^{n-1}\lfloor i/k\rfloor .}
+
+The last inequality uses $\sum_{i=n-l}^{n-1}\lfloor i/k\rfloor\le\sum_{i=n-l}^{n-1}\lfloor i/l\rfloor=n-l$. This proves the required degree bound.
+
+Now fix $J'<D(n)$. On the finite-dimensional space of homogeneous polynomials of degree exactly $J'$ with the prescribed exchange symmetry, expand all penalized relative coefficients in the common center and spectator variables. The argument above shows that the resulting linear functionals have trivial common kernel, so they span the dual space. Apply this identity to the homogeneous part of $\prod_{a=1}^n\mathfrak a_x(z_a)$. Every product of the $a_i$ with total index $J'$ is then a linear combination of the rows on the right of (6) multiplied by spectator operators $a_j$. The argument applies to operator-valued polynomials one matrix element at a time.
+
+By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{planar limit of the local holomorphic kernel}, the Gram matrix of any fixed number of unweighted Taylor functionals tends to the identity. The squared weighted dual norm lies between $1/A$ and $1/a$ times the squared unweighted dual norm. Thus in a fixed window the lower triangular transformation between $a_i$ and $d_i$ is uniformly bounded in both directions. First replace $d$ by $a$ on the left, which cannot increase the total degree. Apply the preceding argument to each resulting $J'\le J$, then change the spectator operators from $a$ back to $d$. This gives (6). $\square$
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{Lemma 3. The energy controls every fixed order in the common center}{Lemma 3. The energy controls every fixed order in the common center}}
+
+For every fixed $J$,
+\paperequation{7}{\sum_{s,\alpha,t:\ |\alpha|<T,\ t+|\alpha|\le J}
+ \|B_{s,\alpha,t}(x)\psi\|^2
+ \le C_J\int_{B(x,2)} e_\psi(y)\,d\mu(y) .}
+
+Here and below we first take $\psi$ in a single sector of finite particle number. We do not require $\psi$ to be an eigenstate.
+
+\textbf{Proof.} In the unit coordinate disk about $x$, expand the product of the first $s$ fields in relative variables at the common point $\xi$. Let $b_\alpha(\xi)$ be the vector obtained by applying the relative coefficient to $\psi$. It is holomorphic in $\xi$. Its derivative of order $t$ at zero, multiplied by a fixed factor, gives one row in (7).
+
+Change to the chart centered at $y$ itself, where $\xi=z_x(y)$. In terms of the new relative variables $v'$, the old relative variables equal a nonzero scalar times $v'$ plus terms of order two and higher, and the old common position is $\xi+O(|v'|^2)$. The change of frame contributes a nonvanishing holomorphic factor. Thus the new relative coefficients of order $m$ are an invertible linear transformation of the old coefficients of order $m$, plus linear combinations of $b_\beta$ with $|\beta|<m$ and their derivatives of order at most $m$ in the common position. By the change-of-charts lemma, at each fixed order these coefficients and the inverses of the diagonal blocks are uniformly bounded.
+
+Proceed by induction from $m=0$. The energy controls the integral of the squared norm at order zero. At each step shrink the preceding coordinate disk slightly, use vector-valued Cauchy estimates to control the necessary derivatives, and solve for a bound on the integral of the squared norm at the current order. The threshold is fixed, so we can retain a disk of radius $1/2$ at the last step. Another Cauchy estimate at the origin gives (7). Coordinate area is uniformly comparable to $d\mu$, and the original unit disk lies inside the disk of physical radius two. $\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Controlling high bosonic occupation numbers}{3. Controlling high bosonic occupation numbers}}
+
+Set $n_{[K]}=\sum_{i<K}n_i$. For fermions, $n_{[K]}\le K$. For bosons, take $p=2$ if $M\ge2$ and $p=k+1$ otherwise. In this case (1) always contains a row proportional to $p$ annihilations at the same point.
+
+\textbf{Lemma 4.} In the bosonic case, for fixed $K$,
+\paperequation{8}{\langle n_{[K]}^p\rangle_\psi
+ \le C_K\left(1+\int_{B(x,2)}e_\psi\,d\mu\right).}
+
+The constant is independent of $N$.
+
+\textbf{Proof.} Use normalized bosonic coherent states over the finite-dimensional space $U_w$,
+\paperequation{}{|z\rangle=e^{-\|z\|_w^2/2}\bigoplus_{n\ge0}z^{\otimes n}/\sqrt{n!},
+ \qquad d\mathbb P_\psi(z)=|\langle z|\psi\rangle|^2\,d^{2D}z/\pi^D,
+ \quad D=\dim U_w .}
+
+Here $z$ is also a holomorphic section in the one-particle space. For a unit vector $v$, Gaussian integration in each coordinate gives
+\paperequation{9}{\mathbb E_\psi|\langle v,z\rangle_w|^{2p}
+ =\langle(n_v+1)\cdots(n_v+p)\rangle_\psi .}
+
+Indeed, take $v$ as the first coordinate vector. Angular integration in each coordinate eliminates cross terms between distinct occupation numbers, and radial integration gives the ratio of factorials. Taking $p=0$ also verifies the normalization of the probability measure. For general $v$ include a further factor of $\|v\|_w^{2p}$.
+
+The representing vectors of point-evaluation functionals have uniformly bounded norms. For integers $m\ge0$,
+$(m+1)\cdots(m+p)\le C_p(1+m(m-1)\cdots(m-p+1))$.
+Thus the penalized row at coincidence gives, for every $y$,
+\paperequation{10}{\mathbb E_\psi |z(y)|_{\mathcal L}^{2p}\le C_p'(1+e_\psi(y)).}
+
+The first $K$ orthonormalized functionals are linear combinations of the first $K$ Taylor functionals with bounded coefficients. Apply the Cauchy estimates and the submean inequality on the unit disk to each holomorphic section. The absolute value of each such functional raised to the power $2p$ is at most $C_K\int_{B(x,2)}|z(y)|_{\mathcal L}^{2p}d\mu(y)$. Taking expectations and using (9), (10), and $n_{[K]}^p\le K^{p-1}\sum_{i<K} n_i^p$ gives (8). $\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Estimate on a single window}{4. Estimate on a single window}}
+
+Fix $r$. Call an occupation configuration a violation of the degree constraint if $J_r<D(n_r^{\rm in})$. For configurations satisfying the constraint, (5) gives
+\paperequation{11}{Y_r\le(r+\gamma)n_r^{\rm in}-(n_r^{\rm in})^2/(2\nu_0)
+ \le \tfrac{\nu_0}{2}(r+\gamma)^2.}
+
+We bound the contribution from violations by a small constant plus a multiple of the nearby energy.
+
+First fix $n_0$ such that $D(n_0)>(r-1)n_0$, then take
+$K\ge\max(r,1+(r-1)n_0)$.
+Every violating configuration contains a witness, a collection of at most $n_0$ particles in the inner window whose indices sum to less than the corresponding value of $D$. If the inner window contains fewer than $n_0$ particles, take them all. If it contains at least $n_0$, take any $n_0$ of them. Repeated indices are allowed for bosons. There are only finitely many possible witnesses. For each witness $I$ write $D_I=\prod_{i\in I}d_i$. On every occupation basis vector containing that witness, $D_I^*D_I$ has eigenvalue at least one.
+
+Let $P_B=\mathbf1_{\{n_{[K]}\le B\}}$. Every term in the expansion of a witness given by Lemma 2 uses only the first $K$ modes, and the row $B_{s,\alpha,t}$ lowers the occupation of these modes by exactly $s$. Hence
+\paperequation{}{\|B_{s,\alpha,t}P_B\psi\|
+ =\|\mathbf1_{\{n_{[K]}\le B-s\}}B_{s,\alpha,t}\psi\|
+ \le\|B_{s,\alpha,t}\psi\|.}
+
+Each subsequent spectator annihilation operator has norm at most $\sqrt B$ on the relevant subspace. Equations (6) and (7) give
+\paperequation{12}{\sum_I\|D_I P_B\psi\|^2\le C_{r,B}\int_{B(x,2)}e_\psi\,d\mu .}
+
+On the range of $P_B$, use $Y_r\le rB$ to bound the contribution of violations by multiplying (12) by this upper bound. On its orthogonal complement use $Y_r\le r n_{[K]}$. For fermions take $B=K$, so the complement is trivial. For bosons, Lemma 4 bounds the contribution from the complement by
+$r C_K B^{1-p}(1+\int_{B(x,2)}e_\psi\,d\mu)$.
+Recall that $K$ is already fixed independently of $B$. Choose $B$ large enough that the constant term is at most one. Combining this with (11) gives, for every state and every center,
+\paperequation{13}{\boxed{\ \langle Y_r(x)\rangle_\psi
+ \le \tfrac{\nu_0}{2}(r+\gamma)^2+1+
+ C_r\int_{B(x,2)}e_\psi\,d\mu .\ }}
+
+The constant $C_r$ may grow rapidly with the window size. It suffices to fix $r$ before taking the limit of large surfaces.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Recovering the physical particle number by averaging local orbitals}{5. Recovering the physical particle number by averaging local orbitals}}
+
+Let $Q_j(x)$ be the orthogonal projection in $U_w$ onto the span of the representing vectors of the first $j$ Taylor functionals. Then $Y_r(x)$ is the sum over particles of the one-particle operator $S_r(x)=\sum_{j=1}^r Q_j(x)$. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%8A\%A0\%E6\%9D\%83\%E5\%9C\%86\%E7\%9B\%98\%E6\%8A\%95\%E5\%BD\%B1\%E7\%9A\%84\%E5\%B9\%B3\%E5\%9D\%87.md}{averaging estimate for weighted disk projections} gives
+\paperequation{14}{\limsup_{X\to\infty}
+ \left\|j^{-1}\int_X Q_j(x)d\mu(x)-I\right\|_{\rm op}
+ \le C A/(a\sqrt j).}
+
+Here we hold $j$ fixed first. This operator norm estimate allows arbitrarily many bosons to occupy the same one-particle state. Summing over $j\le r$, we obtain, for any small $\eta>0$, first fixing $r$ sufficiently large and then taking the surface sufficiently large,
+\paperequation{15}{\int_X\langle v,S_r(x)v\rangle_w\,d\mu(x)
+ \ge (1-\eta)\tfrac{r(r+1)}2\|v\|_w^2 .}
+
+To prove (3), we also need to weight the left-hand side of (15) by $F(x)$ at the center and the right-hand side by $F$ at the particle position. Write $g=\sqrt F$. We show that once $r$ is fixed, it suffices to replace $\eta$ by $2\eta$ and take $\tau_\epsilon$ sufficiently small.
+
+Let $P$ denote the unweighted holomorphic projection, let $G=P w P+I-P$ act on the full unweighted $L^2$ space, and let $P_w=G^{-1}P w$ be the weighted holomorphic projection. For every real 1-Lipschitz function $\chi$, exponential decay of $P$, the volume bound for balls, and the Schur test give
+\paperequation{}{\|e^{t\chi}P e^{-t\chi}-P\|\le C|t|\qquad(|t|\le t_0).}
+
+Indeed, the difference of the kernels is bounded by $C|t|d(y,z)e^{-(\beta-|t|)d(y,z)}$. Since $G\succeq\min(a,1)I$, expanding the conjugated expression for $G$ and taking inverses gives the same estimate for $G^{-1}$ and $P_w$, after decreasing $t_0$ if necessary. The weighted and unweighted operator norms are uniformly comparable. Taking $\chi=\tau_\epsilon^{-1}\log F$ and $t=\tau_\epsilon/2$, we obtain for holomorphic $v$
+\paperequation{16}{\|P_w(gv)-gv\|_w\le C\tau_\epsilon\|gv\|_w.}
+
+Extend $Q_j(x)$ to the full weighted $L^2$ space by setting it to zero on the orthogonal complement of the holomorphic subspace. The first $j$ weighted representing vectors are the images of the unweighted ones under $G^{-1}$. Apply the preceding estimate with $\chi=d(x,\cdot)$ and use the exponential tails of the unweighted representing vectors. For fixed $j\le r$, each vector $u$ obtained after orthonormalization satisfies
+$\|e^{t_0 d(x,\cdot)}u\|_w\le C_r$.
+It follows that
+\paperequation{17}{\int_X\|Q_j(x)((g-g(x))v)\|_w^2d\mu(x)
+ \le C_r\tau_\epsilon^2\|gv\|_w^2.}
+
+Indeed, apply Cauchy–Schwarz to each $u$, placing the growing exponential weight on the side containing $u$ and using on the other side the estimate
+$|1-g(x)/g(y)|\le(\tau_\epsilon/2)d(x,y)e^{\tau_\epsilon d(x,y)/2}$.
+Only an integrable exponential kernel remains in the integral over $x$.
+
+Apply (15) to $P_w(gv)$. Using $Q_j(x)P_w=Q_j(x)$, equations (16) and (17), and the triangle inequality for the joint square norm in $(j,x)$, we can arrange that
+\paperequation{}{\int_X F(x)\langle v,S_r(x)v\rangle_w\,d\mu(x)
+ \ge (1-2\eta)\tfrac{r(r+1)}2\int_X F|v|_{\mathcal L}^2w\,d\mu .}
+
+Sum over particles, then multiply (13) by $F(x)$ and integrate. Since $F(x)\le e^{2\tau_\epsilon}F(y)$ for $d(x,y)\le2$, we obtain
+\paperequation{}{(1-2\eta)\tfrac{r(r+1)}2\int F\varrho_\psi\,d\mu
+ \le\left(\tfrac{\nu_0}2(r+\gamma)^2+1\right)\int Fd\mu+
+ C'_r\int F e_\psi\,d\mu .}
+
+First choose $\eta$ small, then $r$ large and $\tau_\epsilon$ small, and finally use $b\to1$. This gives (3) and proves the theorem. $\square$
+
+\textbf{Local corollary.} For zero-energy states, the limsup of the expected particle number in a physical ball divided by its enclosed flux is at most $\nu_0$, for arbitrary centers and any radii $R\to\infty$. The balls need not embed in the plane. Indeed, suppose the Gaussian curvature is bounded below by $-\kappa^2$ with $\kappa\to0$. In geodesic polar coordinates, the ratio of the radial area density $J(s)$ to $\sinh(\kappa s)/\kappa$ is nonincreasing along each ray, with the density set to zero beyond the cut point. This follows by Wronskian comparison for the Jacobi equation in \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/010-Three-body-gaps/\%E5\%A4\%8D\%E6\%A0\%B8/\%E5\%B1\%80\%E9\%83\%A8\%E5\%87\%A0\%E4\%BD\%95\%E4\%B8\%8E\%E5\%85\%A8\%E7\%BA\%AF\%E6\%8A\%95\%E5\%BD\%B1\%E6\%A0\%B8.md}{Section 1 on local geometry}. Taking the ratio of the radial integrals then gives
+\paperequation{}{\frac{\mu(B(x,R+t))}{\mu(B(x,R))}
+ \le\frac{\sinh^2(\kappa(R+t)/2)}{\sinh^2(\kappa R/2)}
+ \le(1+t/R)^2 e^{\kappa t}.}
+
+Interpret the case $\kappa=0$ by continuity. For each fixed $\epsilon$, take $\Omega=B(x,R)$ in (3). Write $F$ as the integral of the indicators $\mathbf1_{B(x,R+t)}$ against $\tau_\epsilon e^{-\tau_\epsilon t}dt$. The preceding bound and dominated convergence imply $\int F\,d\mu/\mu(B(x,R))\to1$. Now use $b\to1$ and let $\epsilon$ tend to zero.
+
+\section*{Supplemental material}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E9\%80\%89\%E9\%A2\%98.md}{Problem statement}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{Relation to the literature}. \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/016-Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B5\%9D\%E5\%8A\%BF\%E9\%80\%9A\%E9\%81\%93\%E4\%B8\%8E\%E5\%B1\%80\%E9\%83\%A8\%E5\%85\%A8\%E7\%BA\%AF\%E8\%A1\%8C.md}{Contact interactions and pseudopotentials}.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Bokai Liang, Hong Yao, \emph{Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects}, \href{https://arxiv.org/pdf/2612.12659\#page=15}{arXiv:2612.12659} (2026).
+
+\bibitem{ref2}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/en/01.md}{\emph{Derivation of the full Read–Rezayi degeneracy from the contact Hamiltonian}}, Mathematical Physics, manuscript 014-01 (2026).
+\end{thebibliography}
+\end{document}

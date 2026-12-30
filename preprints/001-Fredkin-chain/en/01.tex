@@ -1,0 +1,227 @@
+% !TeX program = pdflatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\frenchspacing
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={The spectral gap of the deformed Fredkin chain in the high-area phase}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/en/01.md}{The spectral gap of the deformed Fredkin chain in the high-area phase}}}{The spectral gap of the deformed Fredkin chain in the high-area phase}}
+\begin{abstract}
+We bound the smallest positive eigenvalue $\Delta_{n,s}(t)$ of the deformed Fredkin chain of length $2n$ on the full Hilbert space, including both boundary penalties. For fixed $t>1$, we prove $-\log_t\Delta_{n,s}(t)=n^2/2+n+O_t(1)$ uniformly in the number of colors $s$. The lower bound follows by controlling the area lost as matched pairs move past defects or change color. A trial state with two unmatched down-steps gives the matching upper bound.
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1. Main result}{1. Main result}}
+
+Consider the Zhang–Klich deformed Fredkin chain of length $2n$ with both boundary penalties included. Let $s$ be the number of colors and $t$ the amplitude ratio in the three-site projectors. Write $\Delta_{n,s}(t)$ for the smallest positive eigenvalue on the full Hilbert space.
+
+\textbf{Theorem.} For each $t>1$ there exist constants $0<c_t\le C_t<\infty$ such that for all integers $n\ge2,\ s\ge1$,
+\paperequation{1}{c_t\,t^{-B_n}\le\Delta_{n,s}(t)\le C_t\,t^{-B_n},
+\qquad B_n=\left\lfloor\frac{(n+1)^2}{2}\right\rfloor-2 .}
+
+Thus $-\log_t\Delta_{n,s}=n^2/2+n+O_t(1)$. Even the multiplicative constants can be chosen independently of the number of colors. We do not require uniformity as $t$ approaches 1. The floor and the subtraction of 2 record the exact area difference attained by the paths below. Equation (1) itself determines the logarithm only up to a bounded remainder.
+
+The dominant scale already appears in the uncolored chain. Suppose that two unmatched down-steps lie at the right end, preceded by $n-1$ nested pairs of parentheses. To expose the first unmatched step to the left boundary penalty, we must move the pairs past it one at a time. At some point the two sides hold nearly equal numbers of pairs, and the pair crossing the separator must contract to two adjacent sites. This accounts for both the quadratic and the linear terms. For the lower bound, we must also show that we can eliminate every other defect and suppress fluctuations within the correctly matched subspace at no greater cost.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2. Model and quadratic form}{2. Model and quadratic form}}
+
+We take the uniform parameters of \href{https://arxiv.org/pdf/1702.03581}{Zhang and Klich, Eqs. (2.1)–(2.7)}~\cite{ref1} and follow the explicit conventions for site indices and color sums in \href{https://hexagonmath.org/pdf/2612.06287v1\#page=2}{Pei, Eq. (1.1)}~\cite{ref2}. The single-site basis consists of $u^c,d^c$ for $1\le c\le s$. Write $[v]=|v\rangle\langle v|$, with no normalization factor in the brackets, and set $p_c=u^cd^c$. On each triple of consecutive sites, sum over $a,b,c$ and include the term
+\paperequation{2}{\frac{[u^a u^b d^c-t u^b d^c u^a]+[u^b d^c d^a-t d^a u^b d^c]}{1+t^2}.}
+
+On each pair of adjacent sites, add $\sum_{b\ne c}[u^b d^c]+\frac12\sum_{b,c}[p_b-p_c]$. Add $\sum_c[d^c]$ at the leftmost site and $\sum_c[u^c]$ at the rightmost site. The sum of all these terms is $H$. Equation (2) allows an adjacent pair $ud$ to move past a single letter, carrying both colors with it. If two three-site terms connect the same pair of words, we count both.
+
+Ignoring colors, read $u,d$ as $+1,-1$, respectively, starting at height 0. Let $h_i$ be the height after step $i$ and define the signed area by $A(w)=\sum_{i=1}^{2n}h_i$. At fixed net height this differs from the trapezoidal area by a constant. Set
+\paperequation{}{\mu(w)=t^{A(w)},\qquad \psi(w)=\sqrt{\mu(w)}f(w),\qquad
+\mathcal E(f)=\langle\psi,H\psi\rangle .}
+
+The higher- and lower-area endpoints $x,y$ in (2) satisfy $A(x)-A(y)=2$. The corresponding contribution to the energy is
+\paperequation{3}{c(x,y)|f(x)-f(y)|^2,\qquad
+c(x,y)=\frac{\mu(x)}{1+t^2}=\frac{t^2}{1+t^2}\mu(y).}
+
+Each undirected edge that recolors an adjacent peak of matching colors contributes $\mu(x)|f(x)-f(y)|^2$. Each occurrence of an adjacent peak of mismatched colors, an initial $d$, or a final $u$ contributes $\mu(w)|f(w)|^2$. Below, $C_t$ may increase from line to line.
+
+Match parentheses in last-in, first-out order, marking a down-step as unmatched whenever the stack is empty. Call a word a \textbf{good block} if it starts at its own baseline, never falls below it, returns to it at the end, and has matching colors at the two ends of every pair. The empty block qualifies. Let $G$ be the set of good words of full length. Each move in (2) preserves the transported pair and the original matching among all other letters. Recoloring also preserves whether a word is good or bad. Thus no edge joins $G$ to its complement. The operator $H$ annihilates $\sqrt{\mu}\,\mathbf1_G$. It suffices to prove
+\paperequation{4}{\inf_{z\in\mathbb C}\sum_{w\in G}\mu(w)|f(w)-z|^2+
+\sum_{w\notin G}\mu(w)|f(w)|^2\le C_t\,t^{B_n}\mathcal E(f).}
+
+This inequality also proves uniqueness of the zero mode.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3. Rearranging a good block into a mountain}{3. Rearranging a good block into a mountain}}
+
+Call $M_a=u^a d^a$ a mountain of $a$ pairs. Here powers indicate repeated letters, and we temporarily suppress the colors of the pairs. Set $q=t^{-2}$ and $P_t=\prod_{j\ge1}(1-q^j)^{-1}<\infty$. For uncolored Dyck shapes $D$ with $a$ pairs, we have
+\paperequation{5}{A(D)=a^2-2I(D),\qquad \sum_D t^{A(D)-a^2}\le P_t ,}
+
+Here $I(D)$ counts inversions. Each $u$ forms an inversion with every $d$ to the left of that $u$. For each $u$ in turn, record the number of letters $d$ to its left. The resulting nondecreasing integer sequence sums to $I$ and determines the shape uniquely. Removing the leading zeros and reversing the sequence gives an integer partition, proving (5). When we put the good block back into the original word, neither the baseline nor the exterior letters affect relative areas.
+
+Fix the position and length of the good block. The following rearrangement gives a path from any shape $D$ to $M_a$. Denote the final word by $\widehat w$. Each step simply transports the colors. For a fixed initial shape, the correspondence between initial and current colorings is bijective at every fixed step.
+
+\begin{itemize}
+\item An irreducible nonempty Dyck word has the form $uD'd$. Recursively rearrange its interior. For a reducible word, split it at the first return to the baseline and rearrange the two parts separately.
+\item To merge two adjacent mountains, remove the adjacent peak $ud$ at the summit of the smaller mountain and move it along the slopes to the summit of the other. If the mountains have $x\ge y\ge1$ pairs, one transfer changes the area by $(x+1)^2+(y-1)^2-x^2-y^2\ge2$. The loss during the transfer is at most $2(y-1)$. Repeat until the smaller mountain disappears. In a tie, always take the peak from the right mountain.
+\end{itemize}
+
+No completed stage of the recursion decreases the area, so $A\ge A(w)-2a$ throughout the path. The procedure returns immediately on an empty block. For $a\ge1$, each merge takes at most $a^2$ steps, and there are at most $a-1$ merges. The total path length is at most $a^3$.
+
+For any fixed position and length, allow arbitrary letters outside the block. Let $\mathcal W_a$ consist of words with a good block at the specified position and $\mathcal M_a$ of words with a correctly colored mountain there. Equations (3)–(5) give
+\paperequation{6}{\begin{aligned}
+\sum_{\mathcal W_a}\mu(w)|f(w)-f(\widehat w)|^2
+  &\le R_a\mathcal E(f),\qquad R_a=C_t(1+a)^6(4t^2)^a,\\
+\sum_{\mathcal W_a}\mu(w)|g(\widehat w)|^2
+  &\le P_t\sum_{\mathcal M_a}\mu(v)|g(v)|^2 .
+\end{aligned}}
+
+For the first line, fix the shape and apply Cauchy–Schwarz along the path. The cost is at most the square of the path length times $C_t t^{2a}$. At each step, the current word uniquely determines both the initial coloring and the exterior letters. Summing over these data therefore costs at most one copy of the total energy. Finally, there are at most $4^a$ shapes. For the second line, fix the exterior and the final coloring. Each initial shape admits exactly one initial coloring, so (5) applies. If we impose a further restriction on the exterior, both lines hold under the same restriction. We use the crude exponential cost in the first line only for the rearrangement. The constant in the second line is essential to the final scale.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4. Moving past a down-step}{4. Moving past a down-step}}
+
+Consider $M_a d$ at a specified position, with arbitrary color on the separating step. Repeatedly transfer the peak of the left mountain to the summit of the right mountain until the word becomes $dM_a$. Leave all exterior letters unchanged. Suppose we have transferred $k$ pairs, where $0\le k<a$. The next pair first crosses $a-k-1$ letters $d$, then the separator $d$, and finally $k$ letters $u$. Each step in the first part decreases the area by 2, and each in the second part increases it by 2. Relative to the initial area, the loss is greatest just after the pair crosses the separator and equals
+\paperequation{7}{L_a(k)=a^2-(a-k-1)^2-k^2+2k+1
+       =\frac{a^2}{2}+2a-2(k-a/2)^2 .}
+
+Indeed, the mountains then have sizes $a-k-1$ and $k$, and the right mountain and the moving peak sit on a baseline one unit lower. The moving peak contributes $1-2=-1$, and the contribution of the separator cancels in the difference. Define
+\paperequation{}{D_a=\lfloor a^2/2\rfloor+2a=B_{a+1}.}
+
+For $a\ge1$, the maximum of (7) over integers $0\le k<a$ is $D_a$. The final loss is $2a\le D_a$. For each edge $e$, let $\ell_e$ be the initial area minus the smaller of the areas at its endpoints. Summing a geometric series within each transfer and a Gaussian sum over transfers gives
+\paperequation{8}{\sum_e t^{\ell_e/2}+t^a\le C_t\,t^{D_a/2}.}
+
+More explicitly, the sum over edges in a single transfer is at most $2t^{L_a(k)/2}/(1-t^{-1})$, and $\sum_{k=0}^{a-1}t^{(L_a(k)-D_a)/2}$ is uniformly bounded in $a$. For $a=0$ only the endpoint remains, so (8) still holds.
+
+Suppose each starting word leads to an endpoint that incurs a specified penalty. Take the $\ell^2$ norm over all starting words with their initial weights. At every step, the map from the coloring and exterior letters to the current word is injective. By (3), the norm of the difference at that step is at most $\sqrt{1+t^{-2}}\,t^{\ell_e/2}\sqrt{\mathcal E(f)}$. The norm of the final function values is at most $t^a\sqrt{\mathcal E(f)}$. Applying the $\ell^2$ triangle inequality along the path, using (8), and squaring gives
+\paperequation{9}{\sum_{\text{specified starts }v}\mu(v)|f(v)|^2
+\le C_t\,t^{D_a}\mathcal E(f).}
+
+We need no assumption that edges used at different times are disjoint. The transformation $\sigma$ that reverses the word and interchanges $u,d$ satisfies $A(\sigma w)=A(w)-(2n+1)h_{2n}(w)$. Each path has fixed net height. We may therefore reflect the paths separately for each net height and sum the resulting bounds, or apply the same estimate directly to the reflected paths with the original word weights. Thus the estimate also holds for $uM_a\to M_a u$.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5. Covering the entire subspace of bad words}{5. Covering the entire subspace of bad words}}
+
+Every bad word belongs to at least one of the following classes.
+
+\begin{enumerate}[start=1]
+\item If a matched pair has different colors at its ends, choose such a pair containing no other mismatch. It has the form $u^i W d^j$, where $i\ne j$ and $W$ is a good block. Rearrange $W$ and use (9) to move the mountain past $d^j$, bringing $u^i d^j$ together. Here $i,j$ denote colors.
+\item If every matched pair has matching colors and there is an unmatched $d$, the prefix preceding the first such $d$ is a good block $W$. Rearrange it and move it past $d$ to incur the left boundary penalty.
+\item Each remaining bad word has an unmatched $u$. The suffix following the last such $u$ is a good block. Use the reflected path to incur the right boundary penalty.
+\end{enumerate}
+
+For a fixed class, position, and $a=|W|/2$, apply $|f(w)|^2\le2|f(w)-f(\widehat w)|^2+2|f(\widehat w)|^2$ followed by (6) and (9). The cost is at most $(2R_a+C_t t^{D_a})\mathcal E(f)$. We have already summed over all colors together, so summation over $i,j$ introduces no further color factor. There are at most $2(n-a)-1$ possible positions for a mismatch and two choices of boundary, with $0\le a\le n-1$. Thus
+\paperequation{10}{\sum_{w\notin G}\mu(w)|f(w)|^2
+\le \sum_{a=0}^{n-1}(2(n-a)+1)(2R_a+C_t t^{D_a})\mathcal E(f)
+\le C_t t^{B_n}\mathcal E(f).}
+
+The last step uses the uniform boundedness of $R_a/t^{D_a}$ and the inequality $D_{a+1}-D_a\ge2$. Counting a bad word more than once can only increase the right-hand side.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6. Fluctuations in the correctly matched subspace}{6. Fluctuations in the correctly matched subspace}}
+
+First apply (6) to good words of full length. It remains to control the variance over colorings of the mountain. Let $z$ be the mean of $f$ over the $s^n$ mountain colorings. Start with a mountain of $n$ pairs and successively transfer peaks from the left mountain to the summit of the right mountain, this time with no separator between them. As each pair passes through the baseline between the mountains, resample its color independently and uniformly. Reserve a recoloring step for each transfer and count the difference as zero if the color stays the same. The transfers end with a single mountain again. Every pair has been recolored exactly once, so the final coloring is uniform and independent of the initial one.
+
+After $k$ transfers, the loss when the next pair reaches the baseline is
+\paperequation{11}{J_n(k)=n^2-(n-k-1)^2-k^2-1
+       =\frac{n^2}{2}+n-\frac32-2(k-(n-1)/2)^2 .}
+
+Thus $\max_k J_n(k)=B_n$. Each transfer adds at most one recoloring at the baseline. As in (8), we obtain $\sum_e t^{\ell_e/2}\le C_t t^{B_n/2}$, using the common area of the two endpoints for each recoloring edge.
+
+Let $X,Y$ be the independent uniform initial and final mountain colorings. At any fixed step the intermediate word is uniform over the good colorings of its current shape, since the pairs still draw their colors from distinct independent uniform variables. Equation (3) controls the moves. At a recoloring step, conditional on all other colors, the old and new colors are independent and uniform. Thus $s^n$ times the mean squared difference is the sum over all other colors of $\frac1s\sum_{i,j}|f_i-f_j|^2$. This is at most twice the sum of squared differences over the corresponding undirected recoloring edges. Consequently,
+\paperequation{12}{\begin{aligned}
+\left(\sum_{v\in\mathcal M_n}\mu(v)|f(v)-z|^2\right)^{1/2}
+&=\left(\tfrac12 s^n t^{n^2}\,\mathbb E|f(X)-f(Y)|^2\right)^{1/2}\\
+&\le C_t\sum_e t^{\ell_e/2}\sqrt{\mathcal E(f)}
+\le C_t t^{B_n/2}\sqrt{\mathcal E(f)} .
+\end{aligned}}
+
+Taking $g=f-z$ in the second line of (6) and combining the first line with (12) and $R_n\le C_t t^{B_n}$ gives the good-word term in (4). Together with (10), this proves the lower bound on the full spectral gap.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7. Matching upper bound}{7. Matching upper bound}}
+
+Consider words with exactly two unmatched letters $d$, no unmatched $u$, and matching colors on all paired parentheses. Fix each unmatched step to have color 1. The matching rule gives the unique decomposition
+\paperequation{}{w=A\,d\,B\,d\,C,\qquad |A|/2=k,\quad |B|/2=h,\quad |C|/2=l,\quad k+h+l=m=n-1 .}
+
+This set is closed under all moves and recolorings. Choose $K$ to be a positive integer nearest to $m/2$. Take $f=\mathbf1_{\{k\ge K\}}$ on this set and zero elsewhere. Its support is orthogonal to the zero mode. Every word in the support begins with $u$, ends with $d$, and incurs no diagonal penalty. Only a swap of the first separator with a peak can change $k$. The higher-area endpoint of an edge leaving the support must have the form
+\paperequation{13}{A'\,(ud)\,d\,B\,d\,C,\qquad |A'|/2=K-1,\quad h+l=b=m-K .}
+
+The two ends of the peak have the same color. The first separator is exactly at site $2K+1$, and each higher-area endpoint has exactly one projector crossing the boundary of the support. The pattern $uudd$ that could give a multiple edge would require a $u$ immediately to the left of the peak, whereas $A'$ is either empty or ends in $d$. Let $\mu_*$ be the weight of any $M_m d d$. Then $\|\psi\|^2\ge s^m\mu_*$. For fixed $h,l$, the maximum area in (13) relative to $M_m d d$ is
+\paperequation{14}{(K-1)^2+1+h^2-2h+l^2-4l-m^2
+=-D_m+2-2l(h+1).}
+
+This is the higher-area endpoint in (7) at $k=b$, with the last segment two levels lower. Each shape admits exactly $s^m$ colorings. By (3), (5), and (14),
+\paperequation{15}{\frac{\mathcal E(f)}{\|\psi\|^2}
+\le \frac{P_t^3}{1+t^2} t^{-D_m+2}
+       \sum_{l=0}^{b}t^{-2l(b-l+1)}
+\le \frac{P_t^3}{(1+t^{-2})(1-t^{-2})}\,t^{-B_n}.}
+
+This gives the other inequality in (1) and completes the proof.
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{8. Relation to known bounds}{8. Relation to known bounds}}
+
+\href{https://arxiv.org/pdf/1702.03581}{Zhang and Klich, Theorems 3 and 4}~\cite{ref1} give an upper bound of order $t^{-n^2/2}$ with a factor of $(4s)^n$ in the colored case and an upper bound of $t^{-n+1}$ in the uncolored case. The direction of the inequality in the uncolored theorem follows directly from their Eq. (4.10). \href{https://arxiv.org/pdf/1701.00346}{Udagawa and Katsura, Section 3}~\cite{ref3} give a variational upper bound of $O_t(t^{-2n})$. On page 9, in connection with Fig. 4, they conjecture that the negative logarithm of the gap grows linearly with the length of the uncolored chain. Equation (1) gives quadratic growth, consistent with their variational inequality. Our trial state retains the idea of a net imbalance of two steps. We impose a cutoff on the length of the first segment and remove the moving peak when counting shapes that cross the cutoff. The main task in the lower bound is to control both the removal of arbitrary defects and recoloring within the good words at this same scale.
+
+Equation (1) alone does not determine the multiplicative constant. We derive the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%B8\%8A\%E7\%95\%8C\%E7\%8B\%AC\%E7\%AB\%8B\%E6\%8E\%A8\%E5\%AF\%BC.md}{parity-dependent coefficients} and the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/en/02.md}{lowest group of energy levels}~\cite{ref4} separately. The result concerns the full spectrum of the finite chain with boundary terms and does not give the dynamical critical exponent at $t=1$. For the uncolored chain restricted to the correctly matched Dyck subspace, Section 3 alone gives the larger lower bound $1/R_n$ on the gap. The spectrum of this subspace therefore cannot stand in for the full physical spectrum.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Zhao Zhang, Israel Klich, \emph{Entropy, gap and a multi-parameter deformation of the Fredkin spin chain}, \href{https://arxiv.org/pdf/1702.03581}{arXiv:1702.03581} (2017).
+
+\bibitem{ref2}
+Yan Ru Pei, \emph{The deformed Fredkin chain is gapped for every area weight below one}, \href{https://hexagonmath.org/pdf/2612.06287v1\#page=2}{hexagon:2612.06287v1} (2026).
+
+\bibitem{ref3}
+Takuma Udagawa, Hosho Katsura, \emph{Finite-size Gap, Magnetization, and Entanglement of Deformed Fredkin Spin Chain}, \href{https://arxiv.org/pdf/1701.00346}{arXiv:1701.00346} (2017).
+
+\bibitem{ref4}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/001-Fredkin-chain/en/02.md}{\emph{The lowest energy levels of the deformed Fredkin chain}}, Mathematical Physics, manuscript 001-02 (2026).
+\end{thebibliography}
+\end{document}

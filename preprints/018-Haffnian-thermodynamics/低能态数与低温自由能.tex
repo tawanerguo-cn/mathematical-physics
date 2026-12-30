@@ -1,0 +1,240 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={Haffnian 模型的低能态数与低温自由能}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/018-Haffnian-thermodynamics/\%E4\%BD\%8E\%E8\%83\%BD\%E6\%80\%81\%E6\%95\%B0\%E4\%B8\%8E\%E4\%BD\%8E\%E6\%B8\%A9\%E8\%87\%AA\%E7\%94\%B1\%E8\%83\%BD.md}{Haffnian 模型的低能态数与低温自由能}}}{Haffnian 模型的低能态数与低温自由能}}
+\begin{abstract}
+用粒子对测量检测局部弱剪切。当 $C/N\le E\le c_0N$ 时，$(0,E]$ 内态数的对数至少为 $c\sqrt{NE}$。相应低温区内有 $F_N/N\le-c'T^2$ 和 $S_N/N\ge c'T$。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\addtolength{\abovedisplayskip}{-1.5pt}
+\addtolength{\belowdisplayskip}{-1.5pt}
+\addtolength{\belowdisplayshortskip}{-1pt}
+
+在许多动量扇区各找到一个低能态，仍不足以估计低温自由能。若总共只构造出粒子数的某个幂次那么多状态，它们对每个粒子的熵贡献仍会趋零。本篇在同一固定粒子数扇区构造可以区分的许多态。\textbf{能量上限若与粒子数成正比，比例再小，只要固定为正，窗口内的状态数就随粒子数指数增长。}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}模型和定理}{1 模型和定理}}
+
+取\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/\%E5\%8E\%9F\%E7\%82\%B9\%E6\%89\%87\%E5\%8C\%BA\%E7\%9A\%84\%E4\%BD\%8E\%E8\%83\%BD\%E7\%BA\%A7.md}{前文的环面模型}~\cite{ref1}。振子坐标为 $z=(x_{\rm phys}+iy_{\rm phys})/\sqrt2$，$d\mu=d^2z/\pi$，总磁通 $L=RN$，$R\ge2$ 固定，$N$ 为粒子数。允许任意平坦酉扭转，最短周期 $a\ge a_0>0$。$R$ 偶取玻色子，奇取费米子。令 $D_s=R\binom s2$。$H_R$ 惩罚两人相对次数 $d<R-2$ 及三人 $d<3R-2$ 的所有通道。$K_t$ 在此基础上另惩罚 $b=2(t+1)$ 人的 $d\le D_b-b$，$t\ge1$ 固定。各组相对行取固定正定权重。
+
+\textbf{定理 1。} 取 $H=H_R$ 或 $K_t$。所有迹、谱投影与态数均限于这 $N$ 人的最低朗道能级。对足够大的 $N$，存在仅依赖固定模型和 $a_0$ 的正常数，使
+\paperequation{1}{\boxed{\displaystyle
+ \log\operatorname{rank}\mathbf1_{[0,E]}(H)\ \ge\ c\sqrt{NE},
+ \qquad C/N\le E\le c_0 N .}}
+
+两种模型都可把式 (1) 的窗口换成 $(0,E]$，即完全扣除真正的零能态，能量范围不变，正常数可以调整。
+
+令温度为 $T$，取玻尔兹曼常数为一。正则系综的自由能与熵满足
+\paperequation{2}{\boxed{\displaystyle
+ F_N(T)=-T\log\operatorname{Tr} e^{-H/T}\le-c_1 N T^2,
+ \qquad S_N(T)\ge c_1NT,\qquad C_1/N\le T\le T_0 .}}
+
+这给出自由能的单侧界。未证明低温主项恰好二次，也不能对该不等式连续求导来断言比热的幂次。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{证明思路}{证明思路}}
+
+从任一归一化 Laughlin 态 $\psi$ 出发。选 $m$ 个互不相交的区域，每个面积约为 $r^2$，$m$ 与 $N/r^2$ 同阶。每区可以独立决定是否施加弱剪切。一次剪切使原来不出现的两体 $R-2$ 阶振幅在检测区内的均方根达到 $1/r$ 量级，故在该区能以固定概率测到这种粒子对。可是模型惩罚的所有振幅都至多为 $C/r^2$，因为它们与 Laughlin 的允许次数至少差三。所有区域一起操作，能量代价至多为 $CN/r^4$。
+
+我们对每组选择构造一个真正的 $N$ 人态，证明每一位都能被某个测量以固定优势读出。测量之间不要求对易。信息量下界将迫使相应低能子空间的维数至少为 $\exp(cm)$。整个证明不使用 Laughlin 两体正隙或远距离关联的因子化。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}如何施加剪切}{2 如何施加剪切}}
+
+记 $P$ 为单粒子全纯投影，$u_n(p)$ 为以 $p$ 为中心的第 $n$ 个归一化 Taylor 泛函代表向量。取实函数 $f$，定义
+\paperequation{}{U_f=\exp(iP f P|_{\operatorname{Ran}P}),\qquad
+ \psi_f=\Gamma(U_f)\psi .}
+
+$\Gamma(U_f)$ 是对每名粒子同时作用同一单粒子酉变换。它保范数、粒子数和磁边界条件。把作用于 $\psi_f$ 的场移回 $\psi$ 时，湮灭算符 $c(u)$ 中的向量变为 $U_f^*u$，这里 $c$ 对向量反线性。
+
+有两类函数要用。它们的二阶导数一致为 $O(1/r)$，三阶导数为 $O(1/r^2)$。第一类的一阶导数一致有界。第二类只依赖沿长轴的坐标，允许一阶导数很大。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/018-Haffnian-thermodynamics/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BA\%8C\%E7\%BB\%B4\%E7\%BC\%93\%E5\%8F\%98\%E5\%8A\%BF\%E7\%9A\%84\%E5\%8D\%95\%E7\%B2\%92\%E5\%AD\%90\%E5\%89\%AA\%E5\%88\%87.md}{二维剪切引理}和\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/018-Haffnian-thermodynamics/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%BB\%86\%E9\%95\%BF\%E7\%8E\%AF\%E9\%9D\%A2\%E7\%9A\%84\%E5\%8D\%95\%E7\%B2\%92\%E5\%AD\%90\%E5\%89\%AA\%E5\%88\%87.md}{细长环面剪切引理}，两者都满足
+\paperequation{3}{\begin{aligned}
+ U_f^*u_n(p)&=e^{i\theta(p)}\left(\mathcal P D_{p'}(e_n-i T_{q_p}e_n)+R_n(p)\right),\\
+ \|R_n(p)\|_{L^1(d\mu)}&\le C_n/r^2,\qquad q_p(w)=\tfrac12D^2 f(p)[w,w].
+ \end{aligned}}
+
+$e_n(w)=w^n/\sqrt{n!}$ 是平面全纯振子态，$D$ 为磁平移，$\mathcal P$ 为带扭转的周期化，$T_{q_p}$ 是平面 Toeplitz 算符。纤维范数含高斯。$p\mapsto p'$ 为 $\dot p_s=i\partial_{\bar z} f(p_s)$ 的单位时间流，保持面积。相位和中心均与 $n$ 无关。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.1\quad{}对玻色子也能逐项控制余项}{2.1 对玻色子也能逐项控制余项}}
+
+在任意纯湮灭得到的 Laughlin 后代 $\xi$ 上，同一点的两次湮灭为零。因此无论玻色或费米，点值场满足 $\|c(u_0(p))\xi\|\le C\|\xi\|$。由点值的恒等分解，对任意最低朗道轨道 $v$，
+\paperequation{4}{\|c(v)\xi\|\le C\|v\|_{L^1(d\mu)}\|\xi\| .}
+
+固定阶的 $u_n(p)$ 有一致的 $L^1$ 界，这是周期化高斯展开的直接结果。任意这样的湮灭后仍可用式 (4)。故任何固定长度的乘积只要含式 (3) 的一个余项，且其余因子均为有界的固定阶行或另一个余项，作用在 $\psi$ 上的代价至多为 $C/r^2$。这个推导没有把玻色湮灭算符当作全空间上的有界算符。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{2.2\quad{}哪些相对次数先出现}{2.2 哪些相对次数先出现}}
+
+记 $C_{s,d,\gamma}(p)$ 为有序 $s$ 人场在 $p$ 处沿相对次数 $d$、单位多项式方向 $\gamma$ 的系数，质心取真空。记 $\widehat C$ 为经 $\Gamma(U_f)$ 拉回的算符。其行向量由固定阶 $u_n(p)$ 的张量积线性组合构成。将式 (3) 同时代入每一腿，先保留零阶和一阶。除去整体相位，平面相对测试向量 $v$ 变成
+\paperequation{}{v-i\sum_{i=1}^s T_{q_p}^{(i)}v .}
+
+这一有限多项式等式发生在周期化之前，不要求环面轨道正交。用 $Z$ 表示乘以振子变量，
+\paperequation{}{T_{q_p}=\tfrac12 f_{zz}(p) Z^2+
+ f_{z\bar z}(p)(Z\partial+1)+
+ \tfrac12 f_{\bar z\bar z}(p)\partial^2 .}
+
+从单人变量到质心及相对变量的变换是实正交的，故二次项的和在新变量中仍是同样的和。于是相对次数至多增加二。Laughlin 态 $\psi$ 的相对次数至少为 $D_s$，即使再取任意固定的质心导数也不变，任意纯湮灭后代同样如此。故对 $d\le D_s-3$，零阶和一阶均消失。由式 (4)，其余含两个一阶修正或至少一个余项的部分给出
+\paperequation{}{\|\widehat C_{s,d,\gamma}(p)\psi\|\le C/r^2 .}
+
+$H_R$ 与 $K_t$ 的受罚次数全部在此范围内，因而
+\paperequation{5}{\langle\psi_f,H\psi_f\rangle\le C N/r^4 .}
+
+另一方面，记 $B_m$ 为两人相对行，$A=B_{R-2}$。相对变量平方乘上 $e_{R-2}$ 产生 $\sqrt{R(R-1)}e_R$。用湮灭算符的反线性得
+\paperequation{6}{\widehat A(p)\xi=
+ e^{-2i\theta(p)}\,\frac{i\sqrt{R(R-1)}}2
+ f_{\bar z\bar z}(p)\, B_R(p')\xi+\mathcal E_p\xi,\qquad
+ \|\mathcal E_p\xi\|\le C r^{-2}\|\xi\| .}
+
+式 (6) 对每个上述后代 $\xi$ 成立，$\widehat A(q)\psi$ 本身也是这样的后代。因此
+\paperequation{7}{\|\widehat A(p)\psi\|\le C/r,\qquad
+ \|\widehat A(p)\widehat A(q)\psi\|\le C/r^2 .}
+
+这两条用于判断微弱的剪切是否真的可以测到。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}在哪里编码}{3 在哪里编码}}
+
+令 $b(p)=\|B_R(p)\psi\|^2$，此处用 $b(p)$ 专指粒子对通道的强度。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/\%E5\%8E\%9F\%E7\%82\%B9\%E6\%89\%87\%E5\%8C\%BA\%E7\%9A\%84\%E4\%BD\%8E\%E8\%83\%BD\%E7\%BA\%A7.md}{粒子对的广延下界}~\cite{ref1}式 (4) 取 $j=0$，以及点值场估计，
+\paperequation{8}{0\le b(p)\le C,\qquad \int_X b(p)d\mu(p)\ge c N.}
+
+取 $r_*\le r\le c_*\sqrt N$，$r_*$ 充分大，$c_*>0$ 充分小。下面选出 $m\ge cN/r^2$ 个检测区 $D_i$，面积与 $r^2$ 同阶，另有支撑两两不交的实函数 $f_i$。指定任意比特串 $\sigma\in\{0,1\}^m$，令
+\paperequation{}{f=\sum_i\sigma_i f_i .}
+
+每个未开启的 $D_i$ 上 $f=0$。每个开启的 $D_i$ 上，要求同时有
+\paperequation{9}{|f_{\bar z\bar z}|=1/r,\qquad
+ \int_{D_i} b(p')d\mu(p)\ge c r^2 .}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.1\quad{}短周期 $a\ge8r$ 时}{3.1 短周期 a\ensuremath{\ge}8r 时}}
+
+对所有中心 $z_0$ 考察内盘 $B(z_0,r/2)$ 中 $b$ 的积分。按中心平均，由式 (8) 其均值至少为 $c r^2$，且每个值至多为 $C r^2$。所以有固定正比例的中心满足积分下界，常数可减半。在这些中心中选取一组极大的距离至少 $4r$ 的点。其半径 $4r$ 的盘覆盖全部合格中心，故个数至少为 $cN/r^2$。
+
+检测区取 $D_i=B(z_i,r)$。用 $w=z-z_i$ 表示局部坐标，取一个固定光滑截断 $\chi$，在单位盘内等于一，支撑在半径二以内。令
+\paperequation{}{f_i(z)=\frac{\operatorname{Re}(w^2)}r\,\chi(w/r).}
+
+支撑两两不交，所有比特串都满足二维剪切引理。流在单位时间内的位移至多为固定常数，故每个 $D_i$ 的像包含同心半径 $r/2$ 的盘。由保面积性和内盘选择，式 (9) 成立。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{3.2\quad{}短周期 $a<8r$ 时}{3.2 短周期 a<8r 时}}
+
+旋转后以 $a$ 和 $\beta+i h$ 为基周期，$a h=\pi RN$。取纵向坐标 $y=\operatorname{Im}z$ 模 $h$，令 $w=r^2/a>r/8$。取 $c_*$ 足够小，使 $8w<h$。检测区改为绕短周期一整圈、纵向满足 $|y-y_i|<w$ 的条带。其面积为 $2r^2/\pi$。对 $y_i$ 平均式 (8)，再选纵向距离至少 $4w$ 的极大合格中心集，如前即得至少 $cN/r^2$ 个检测区，每区的 $b$ 积分至少为 $c r^2$。
+
+用实轴上的同类截断 $\chi$，取
+\paperequation{}{f_i(z)=2(y-y_i)^2\chi((y-y_i)/w)/r .}
+
+支撑区域内用 $y-y_i$ 最短的提升。二阶导数为 $O(1/r)$，三阶为 $O(1/(rw))=O(1/r^2)$。虽然一阶导数可很大，但此时流只改变横向坐标，各整圈条带保持不变。细长环面剪切引理适用，且 $|f_{\bar z\bar z}|=1/r$ 在开启的检测区内成立。由此式 (9) 同样成立。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}单个区域内信号的概率下界}{4 单个区域内信号的概率下界}}
+
+每区使用同一个正算符
+\paperequation{}{X_i=\int_{D_i} A(p)^*A(p)d\mu(p) .}
+
+这是按粒子对共同位置截取的两体接触。记 $\langle\cdot\rangle_\sigma$ 为态 $\psi_f$ 上的期望。若 $\sigma_i=0$，由式 (6) 仅剩余项。若 $\sigma_i=1$，由式 (6)、(9) 在 $L^2(D_i)$ 中用三角不等式，主项范数至少为正常数，余项范数至多为 $C/r$。所以 $r_*$ 足够大后有
+\paperequation{10}{\langle X_i\rangle_\sigma\le C/r^2\quad(\sigma_i=0),\qquad
+ \langle X_i\rangle_\sigma\ge c_2>0\quad(\sigma_i=1).}
+
+两者均对其他位的一切选择一致。
+
+还有二阶矩的一致界。按产生算符在前的次序展开 $X_i^2$。不含收缩的项给出
+\paperequation{}{\int_{D_i^2}\|A(q)A(p)\psi_f\|^2d\mu(p)d\mu(q)
+ \le C\mu(D_i)^2/r^4\le C ,}
+
+其中用了式 (7)。剩下的项是
+\paperequation{}{\int_{D_i^2}\langle A(p)\psi_f,[A(p),A(q)^*]A(q)\psi_f\rangle\,
+ d\mu(p)d\mu(q).}
+
+由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{局部场收缩公式}第 2、3 节，每一项包含一个或两个受
+$C G(p-q)=C\sum_{\lambda\in\Lambda} e^{-|p-q+\lambda|^2/4}$
+控制的收缩核，余下至多各有一个固定阶湮灭算符作用在两侧。把这些算符也拉回 $\psi$。由式 (3)、(4) 它们作用在 $\widehat A(p)\psi$ 等后代上的代价至多为固定倍数。
+
+由式 (7)，被积式的模至多为 $C G(p-q)/r^2$，这里还用了 $\sup G\le C(a_0)$。一个核的积分是四，故收缩部分至多为 $C\mu(D_i)/r^2\le C$。合起来有 $\langle X_i^2\rangle_\sigma\le C_2$。
+
+取二值测量 $M_i=\mathbf1_{[c_2/2,\infty)}(X_i)$。若 $\sigma_i=1$，由 Cauchy–Schwarz，
+\paperequation{}{c_2\le\langle X_i\rangle_\sigma
+ \le c_2/2+\sqrt{C_2\langle M_i\rangle_\sigma}.}
+
+故 $\langle M_i\rangle_\sigma\ge p_*=c_2^2/(4C_2)>0$。若 $\sigma_i=0$，由 Markov 不等式，$\langle M_i\rangle_\sigma\le 2C/(c_2 r^2)\le p_*/2$，最后只需再增大固定的 $r_*$。这样得到与 $N,r$ 无关的测量优势。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}熵、能级数和自由能}{5 熵、能级数和自由能}}
+
+对全部比特串取均匀混合，得到 $\bar\omega$。将第 4 节末的 $M_i$ 作为\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/018-Haffnian-thermodynamics/\%E5\%A4\%8D\%E6\%A0\%B8/\%E9\%80\%90\%E4\%BD\%8D\%E6\%B5\%8B\%E9\%87\%8F\%E4\%B8\%8E\%E6\%80\%81\%E6\%95\%B0\%E4\%B8\%8B\%E7\%95\%8C.md}{逐位测量引理}中的效应，取 $p=p_*$，结合式 (5)，有
+\paperequation{}{\begin{aligned}
+ \operatorname{Tr}(H\bar\omega)&\le C N/r^4,\qquad
+ S(\bar\omega)\ge p_*^2m/8\ge c' N/r^2,\\
+ \log\operatorname{rank}\mathbf1_{[0,C'N/r^4]}(H)&\ge p_*^2m/32\ge c'' N/r^2 .
+ \end{aligned}}
+
+该引理先按测量得到的互信息估计熵。要估计态数，还需把态投到能量不高于期望上界某个固定倍数的子空间。期望能量给出投影后损失的概率上界，因而测量优势只损失固定比例。仅凭熵下界不能跳过这一步。
+
+置 $r=(C'N/E)^{1/4}$。要求 $r_*\le r\le c_*\sqrt N$ 恰好给出式 (1) 的能量范围，常数作相应选择。要排除所有零模，把各个开启区域限制在环面纵向的四分之一区间，并固定其中一位始终开启。将每个试探态减去平移接近半周期的副本，校正整体相位，即可与所有零模正交。由于平移后的检测区不与任何开启区相交，固定开启的一位保证差分向量的范数有正下界，其余位依旧可读。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/018-Haffnian-thermodynamics/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{磁平移差分的完整证明}在第 4 节。由此在 $(\ker H)^\perp$ 内再次应用上述计数，即得严格正谱的结论。
+
+最后，按 Gibbs 变分原理，
+\paperequation{}{F_N(T)\le C N/r^4-c'T N/r^2 .}
+
+取 $r^2=2C/(c'T)$，在式 (2) 所列温区内可保证 $r$ 在允许范围，得到所需的自由能界。热态能量非负，$TS_N(T)=\langle H\rangle_T-F_N(T)\ge-F_N(T)$。定理得证。$\square$
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/018-Haffnian-thermodynamics/\%E9\%80\%89\%E9\%A2\%98.md}{选题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/018-Haffnian-thermodynamics/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{已有结论}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/README.md}{单模激发和原点能级}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/017-Haffnian-low-energy-spectrum/\%E5\%8E\%9F\%E7\%82\%B9\%E6\%89\%87\%E5\%8C\%BA\%E7\%9A\%84\%E4\%BD\%8E\%E8\%83\%BD\%E7\%BA\%A7.md}{\emph{多体变形在原点动量扇区的正能级}}, 数学物理手稿集，主文 017-01 (2026).
+\end{thebibliography}
+\end{document}

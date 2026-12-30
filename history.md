@@ -1,25 +1,25 @@
-# 版本记录
+# Version history
 
-[首页](README.md) · [手稿目录](CONTENTS.md)
+[Home](README.md) · [Manuscript catalogue](CONTENTS.md) · [中文](history.zh-CN.md)
 
-## 2026-12-30　数学物理手稿集首版
+## December 30, 2026
 
-首次合并量子多体和能量关联两个方向。专题编号用于定位材料，版本由 Git 提交号标识。
+The first bilingual edition comprises 68 manuscripts in 22 families. Each manuscript has an English edition and a Chinese source text with a corresponding PDF and a self-contained REVTeX file. References and code are linked from the individual papers. The two editions share identifiers of the form `007.16`, where the first part is the family and the second is the manuscript within that family.
 
-- [001–005　自旋链与纠缠](CONTENTS.md#spin-chains)收录 9 篇主文，包括形变链的谱隙、临界慢模和等谱链的纠缠差异。
-- [006–009　平带、磁性与超导](CONTENTS.md#electrons)收录 34 篇主文，涉及投影平带模型、量子霍尔铁磁体、近乎平带的 Hubbard 模型与三带 Lieb 格子。
-- [010–021　分数量子霍尔效应](CONTENTS.md#quantum-hall)收录 22 篇主文，研究闭曲面上的能隙、零模、输运、压缩能、纠缠与低温行为。球面正隙的外部证明和用于曲面推广的平面证书均注明了原作者。
-- [022　微扰量子色动力学](CONTENTS.md#qcd)收录 EEC 的 3 份主文及原项目的全部 12,508 个跟踪文件。[导入提交](https://github.com/tawanerguo-cn/mathematical-physics/commit/b789f86)保留原提交历史。原 v20 的 30 个数据分卷在本仓库以 [eec-v20](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20) 发布。
+- [001–005. Spin chains and entanglement](CONTENTS.md#spin-chains) includes nine manuscripts on gaps, critical dynamics and isospectral chains.
+- [006–009. Flat bands, magnetism and superconductivity](CONTENTS.md#electrons) includes 34 manuscripts on projected models, quantum Hall ferromagnets, nearly flat bands and the three-band Lieb lattice.
+- [010–021. The fractional quantum Hall effect](CONTENTS.md#quantum-hall) includes 22 manuscripts on closed surfaces, spectral gaps, zero modes, transport, compression, entanglement and thermodynamics.
+- [022. Perturbative quantum chromodynamics](CONTENTS.md#qcd) brings together three reports and the full [EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) source tree. The [merge](https://github.com/tawanerguo-cn/mathematical-physics/commit/b789f86) preserves all four commits and the original 12,508 files. The [30 v20 data archives](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20) are byte-identical to the original release.
 
-[配对态的零温熵](drafts/Paired-state-entropy/)尚有未证步骤，单列为草稿。
+The [draft on paired-state entropy](drafts/Paired-state-entropy/README.en.md) remains open and is excluded from this edition.
 
-## EEC 项目的早期版本
+## Earlier EEC releases
 
-下列链接指向合并前的文件布局。最新入口见[专题 022](preprints/EEC-NNLO/)。
+The links below lead to the original directory layout. Use [family 022](preprints/EEC-NNLO/) for current paths and reproduction instructions.
 
-| 日期 | 版本 | 收录内容 |
+| Date | Revision | Contents |
 | :--- | :--- | :--- |
-| 2026-12-27 | [c78d590](https://github.com/tawanerguo-cn/mathematical-physics/commit/c78d590bbea529acb19878022f325fb7df381eff) | NNLO 之后的逐幂小角对数上界、推导索引和复算程序 |
-| 2026-12-26 | [v22](https://github.com/tawanerguo-cn/mathematical-physics/commit/cdbd788) | 小角展开第二个幂修正的 21 个解析系数与合表检查 |
-| 2026-12-20 | [v20](https://github.com/tawanerguo-cn/mathematical-physics/tree/eec-v20) | NNLO 研究快照、分卷校验清单和恢复程序 |
-| 2026-12-20 | [03927b0](https://github.com/tawanerguo-cn/mathematical-physics/commit/03927b0) | MITNC-1.0 与原有 GPL 许可声明 |
+| 2026-12-27 | [c78d590](https://github.com/tawanerguo-cn/mathematical-physics/commit/c78d590bbea529acb19878022f325fb7df381eff) | Bounds on post-NNLO small-angle logarithms and cut checks |
+| 2026-12-26 | [v22](https://github.com/tawanerguo-cn/mathematical-physics/commit/cdbd788) | All 21 coefficients of the second small-angle power correction at NNLO |
+| 2026-12-20 | [v20](https://github.com/tawanerguo-cn/mathematical-physics/tree/eec-v20) | NNLO research snapshot, checksums and data loader |
+| 2026-12-20 | [03927b0](https://github.com/tawanerguo-cn/mathematical-physics/commit/03927b0) | MITNC-1.0 and the original GPL notices |

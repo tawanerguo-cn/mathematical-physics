@@ -1,46 +1,39 @@
-# 分数量子霍尔基态的纠缠面积律
+# Real-space entanglement area laws in the fractional quantum Hall effect
 
-[数学物理](../../README.md) › [专题 019](../../CONTENTS.md#family-019) · 分数量子霍尔效应 · 3 篇主文
+[Mathematical Physics](../../README.md) · [Family 019](../../CONTENTS.md#family-019) · [中文](README.zh-CN.md)
 
-1. [球冠纠缠熵的上下界](球冠纠缠的微观双边界.md)
-2. [环面上任意纯基态的圆盘纠缠](环面圆盘的面积律.md)
-3. [带角点、孔洞和非收缩边界的切口](一般切口的面积律.md)
+For densest zero modes of the Laughlin, Moore–Read, Read–Rezayi and Haffnian models, the real-space entanglement entropy of spherical caps and torus disks is bounded above and below by positive multiples of the boundary length. The bounds extend to a class of scaled piecewise smooth regions with corners, holes and noncontractible boundary components. The proofs require no spectral gap.
 
----
+## Manuscripts
 
-在最低朗道能级取 Laughlin、Moore–Read、一般 Read–Rezayi 和 Haffnian 接触模型的致密零能态。把粒子按真实位置分为两侧。用磁长量边界长度 $P$，用自然对数算一侧的冯诺依曼熵 $S$，包括该侧粒子数涨落的熵。对下述越来越长的切口，证明
-$$
- cP\le S\le CP .
-$$
-不假设谱隙、等离子体屏蔽、边界热谱或自由粒子近似。玻色和费米两种统计都包括在内。这里没有确定 $S/P$ 的极限，也没有提取拓扑常数项。
+- 019.01  **[A real-space entanglement area law for fractional quantum Hall ground states](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](球冠纠缠的微观双边界.pdf)
 
-| 几何与取态 | 所证范围 | 证明 |
-|---|---|---|
-| 球面上的唯一致密态 | 所有圆形切割，允许球冠占比趋于零或一。另有前缀轨道切割的熵上界。 | [球面](球冠纠缠的微观双边界.md) |
-| 平坦环面完整零空间中的任意纯态 | 任意位置、半径不超过最短周期一半的圆盘。允许扭角、偏斜环面及不同动量的叠加。 | [环面](环面圆盘的面积律.md) |
-| 同一批球面或环面态 | 放大的固定分片 $C^{1,\alpha}$ Lipschitz 区域，允许角点、孔洞、非收缩边界。另有形状可变的平面凸切口统一上界。 | [一般切口](一般切口的面积律.md) |
+  We prove upper and lower bounds proportional to the boundary length for the real-space von Neumann entropy of spherical caps in the Laughlin, Moore–Read, general Read–Rezayi, and Haffnian states. The constants are uniform in particle number and latitude for sufficiently long boundaries. Zeros at particle coincidences control the dimension at fixed particle number and degree, and rotational symmetry determines the mean excess degree. Local entanglement across the cut gives the lower bound. The upper bound also holds for consecutive angular momentum orbitals starting at a pole.
 
-例如费米 Moore–Read 球面态，$N$ 为偶数，磁通 $2N-3$。对面积占比为 $p$ 的球冠，任意尺寸均有
-$$
- S_{\rm real}(p)\le\pi\sqrt{\tfrac32Np(1-p)}.
-$$
-若保留最靠近球极的 $r$ 个完整轨道，取 $p=r/(2N-2)$，则 $S_{\rm orb}\le\pi\sqrt{Np(1-p)}$。实空间的下界不能直接转给轨道切割。
+- 019.02  **[Entanglement of a disk in an arbitrary pure ground state on the torus](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](环面圆盘的面积律.pdf)
 
-## 证明中最关键的三步
+  We prove a real-space entanglement area law for disks in arbitrary pure states of the full zero-energy subspace of the Laughlin, Moore–Read, Read–Rezayi, and Haffnian models on a flat torus. The disk radius must be sufficiently large and its diameter at most the shortest nonzero period. Common magnetic translation periods control the particle density uniformly over superpositions of zero modes with different momenta. A local degree expansion gives the entropy upper bound, while entanglement of modes near the boundary gives the lower bound.
 
-1. [球面的零模](复核/球面致密磁通的唯一零能态.md)有旋转对称性，环面上则要先证[共同平移和点值密度](复核/环面零空间的共同平移周期.md)。由此精确计算局部总次数的期望，扣掉粒子相遇时必须留下的最低次数后，剩余量的期望只与区域面积同阶。再做[分次数计数](复核/分次数的多项式维数.md)和 [Read–Rezayi 仿射特征标估计](复核/仿射特征标与熵的上界.md)，把熵控制在剩余量平方根的尺度。
-2. 下界沿边界取许多对小盘。费米子用占据测量和负条件熵，见[环面第 3 至 5 节](环面圆盘的面积律.md)。玻色子从同点占据上限推出一对物理模式间的可检出纠缠，再将条件互信息逐对相加，详见[球面双模证明](复核/玻色子的跨界局部纠缠.md)和[环面版本](复核/环面上的玻色下界.md)。
-3. 一般切口用[等高线平均](复核/层集熵和圆盘平均.md)把圆盘熵传到局部图像，最后用[微小碎片的熵](复核/任意微小区域的熵.md)处理离散平移误差。
+- 019.03  **[A real-space area law for regions with corners, holes, and noncontractible boundaries](en/03.pdf)**<br>
+  [PDF](en/03.pdf) · [TeX](en/03.tex) · [Markdown](en/03.md) · [中文 PDF](一般切口的面积律.pdf)
 
-[已有工作与证据范围](文献核对.md)　·　[从圆盘到一般形状的先例](复核/从圆盘到一般区域的先例.md)　·　选题记录 [球面](选题.md)、[环面](选题-环面.md)、[一般切口](选题-一般切口.md)
+  We extend the real-space entropy bounds for disks in fractional quantum Hall ground states to dilations of fixed Lipschitz domains with piecewise $`C^{1,\alpha}`$ boundaries on the sphere and flat torus. Disk averaging and local translations yield a perimeter upper bound, while a single regular boundary arc supplies the lower bound. The result allows corners, holes, and noncontractible boundary components. For planar convex bodies satisfying a torus embedding condition, the upper bound is uniform in the shape.
 
-## 引用
+## Supporting material
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
+
+[Supplementary derivations](复核/)
+
+## Compilation and citation
+
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026019,
-  title = {分数量子霍尔基态的实空间纠缠面积律},
+  title = {Real-space entanglement area laws in the fractional quantum Hall effect},
   year = {2026},
   howpublished = {Mathematical Physics, 019},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/019-Quantum-Hall-area-laws}

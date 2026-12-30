@@ -1,0 +1,340 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={从接触哈密顿量证明 Read–Rezayi 系列的完整简并}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E4\%BB\%8E\%E5\%A4\%9A\%E4\%BD\%93\%E6\%8E\%A5\%E8\%A7\%A6\%E6\%A0\%B8\%E8\%AF\%81\%E6\%98\%8E\%E8\%9E\%8D\%E5\%90\%88\%E7\%AE\%80\%E5\%B9\%B6.md}{从接触哈密顿量证明 Read–Rezayi 系列的完整简并}}}{从接触哈密顿量证明 Read–Rezayi 系列的完整简并}}
+\begin{abstract}
+比较粒子数分别为 $N-kg$、$N$ 和 $N+kg$ 的零空间，证明乘上质心波函数后能得到全部零模。给出融合计数成立和低磁通下排除零模的粒子数条件，无标记环面在临界磁通下覆盖全部尺寸。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+填充 $3/5$ 的费米四体模型，粒子数取三的倍数，磁通含相应的曲率修正。在环面上有十个基态。换成两个把手的曲面，粒子数充分大时，基态数变成 125。放入指定位置的准空穴，还会出现另一套随位置数目和标记变化的简并。这些数目有长期使用的融合规则预言。本题要弄清楚，有限粒子数下直接取微观哈密顿量的整个核，何时的确得到这些数目。
+
+这里的主要困难来自每对电子都必须带有的零点。在高亏格曲面上，除去这些零点以后，剩下的函数还带着一个依赖全部粒子坐标之和的因子。我们在这个和的有限覆盖上，将消去质心依赖的截面与质心波函数相乘。\textbf{为证明这样乘出来的态没有遗漏，需要比较粒子数相差 $kg$ 的体系。} 比较使用任意非零态都不能同时通过的额外消失条件，不需要预先假设真实基态由共形块穷尽。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}哈密顿量与微观条件}{1 哈密顿量与微观条件}}
+
+取亏格 $g\ge1$ 的连通光滑紧致 Riemann 曲线 $X$。单粒子最低朗道能级是次数为 $L$ 的全纯线丛 $\mathcal L$ 的截面空间。任取整数 $k\ge2$、$M\ge0$，$N$ 个粒子没有内部自由度，按 $\operatorname{sgn}^M$ 交换。$M$ 奇时为费米子，偶时为玻色子。
+
+写哈密顿量为
+\paperequation{1}{H=\sum_{\lvert I\rvert=2}H_{2,I}
+     +\sum_{\lvert I\rvert=k+1}H_{k+1,I}
+     +\sum_{\alpha=1}^r\sum_{\lvert I\rvert=k-m_\alpha+1}H_{\alpha,I}.}
+
+$I$ 为无序粒子子集。标记点 $p_1,\ldots,p_r$ 互异，$1\le m_\alpha\le k$。允许没有标记。以下逐项给出正算符的定义。
+
+\begin{enumerate}[start=1]
+\item $H_{2,I}$ 惩罚两人相对坐标中低于 $M$ 阶的全部系数，因而零态沿每条两人对角线至少有 $M$ 阶零点。
+\item 对 $h=k+1$，将该组粒子在共同位置展开。$H_{k+1,I}$ 要求在上述每对条件下，除去组内 $\prod_{i<j\in I}(z_i-z_j)^M$ 后的常数项为零，对所有共同位置成立。
+\item 对 $h=k-m_\alpha+1$，$H_{\alpha,I}$ 用同样的条件，只在 $p_\alpha$ 检验。基本准空穴 $m_\alpha=1$ 检验 $k$ 人，$m_\alpha=k$ 只需检验单粒子取值。
+\end{enumerate}
+
+具体地，后两项可以取到总阶数 $M\binom h2$ 为止的全部法向 Taylor 系数的联合范数平方。对固定点用相同阶数的全部局部 Taylor 系数。对组内所有已满足第 1 项的态，低阶均为零，最高一阶恰是以上差积乘剩余常数，故这是在\textbf{完整} Hilbert 空间上实施这些核条件的一种正算符选择。其余粒子按原内积求范数，活动的共同位置在曲面上积分。取任意正定的系数范数及严格正的各项权重，得到相同的核。置换相同类型的项时可取相同的权重与范数。本文只研究核。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}结论与粒子数范围}{2 结论与粒子数范围}}
+
+写
+\paperequation{}{\begin{gathered}
+ A=\sum_{\alpha=1}^r m_\alpha,\qquad
+ W=kr-A,\qquad d=\frac{2N+A}{k},\\
+ L_* = M(N+g-1)+2g-2+d,\qquad
+ S_{ij}=\sqrt{\frac{2}{k+2}}\,
+     \sin\frac{\pi(i+1)(j+1)}{k+2},\quad 0\le i,j\le k .
+ \end{gathered}}
+
+\textbf{定理 1。} 设 $d$ 为整数、$L=L_*$。若
+\paperequation{2}{\boxed{\quad
+ d\ge4g+\max(0,2r-1),\qquad
+ N-\frac W2>(3g-1)k-g ,
+ \quad}}
+
+则在任意上述曲线、磁线丛及互异标记点上，
+\paperequation{3}{\boxed{\displaystyle
+ \dim\ker H
+ =\left(\frac{kM+2}{2}\right)^g
+       \sum_{j=0}^k(-1)^{dj} S_{0j}^{\,2-2g}
+              \prod_{\alpha=1}^r\frac{S_{m_\alpha j}}{S_{0j}}
+ >0 .}}
+
+两个条件都是充分界。式 (3) 中粒子数只通过 $d$ 的奇偶性出现。$M=0$ 时只需 $d\ge 2g+\max(0,2r-1)$。若 $g=1$ 且无标记，式 (3) 对任意 $N\ge1$、整数 $d=2N/k$ 都成立。
+
+\textbf{定理 2。} 若 $L<L_*$ 且
+\paperequation{4}{N-W/2\ge g(2k-1),}
+
+则核为零。这里 $d$ 无须为整数。特别地，无标记且 $N\ge g(2k-1)$ 时不能在比 $L_*$ 更小的磁通找到同一母哈密顿量的零能态。无标记的环面只需 $N>k$ 就有该结论。
+
+若所有 $m_\alpha=1$，每个标记贡献 $2\cos((j+1)\pi/(k+2))$，式 (3) 正好是 \href{https://arxiv.org/pdf/0802.0675\#page=14}{Ardonne 等附录 D 的 (D1)}~\cite{ref1}在没有准电子时的答案。$m_\alpha>1$ 表示\textbf{指定较高的融合标签}，未把不同融合通道相加。若让多个基本针合并并要求保留各通道，还须规定相撞时的额外条件。
+
+以 $k=3,M=1$ 为例，$N$ 为三的倍数。下表中的数字是由 (3) 得到的完整简并，含质心自由度。
+
+\papertable{\begin{tabular}{@{}llrrr@{}}
+\textbf{曲面} & \textbf{标记} & \textbf{$L$} & \textbf{维数} & \textbf{由定理保证的 $N$} \\
+\noalign{\vskip .25em}
+环面 & 无 & $5N/3$ & 10 & $N\ge3$ \\
+两个把手 & 无 & $5N/3+3$ & 125 & $N\ge15$ \\
+环面 & 三个基本标记 & $5N/3+1$ & 20 & $N\ge12$ \\
+环面 & 一处标签 2 与一处标签 1 & $5N/3+1$ & 15 & $N\ge9$ \\
+环面 & 一处标签 3 & $5N/3+1$ & 10 & $N\ge6$ \\
+\end{tabular}}
+
+小于这些充分界时，公式有时提前成立，有时确实失效。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/checks/torus/README.md}{有限尺寸算例}中 $N=4,L=9$ 且七个基本标记，(3) 的外推值为 145，已超过整个四电子空间的 $\binom94=126$。还有一个更能区分预测与实际的例子。$N=4,L=8$ 时，四枚基本针的外推值 35 小于总空间维数 70，但\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/checks/small/README.md}{对任意复模和互异针位直接计算}，核都只有 26 维。因此粒子数条件不能全部删除。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}去掉粒子对零点及处理低磁通}{3 去掉粒子对零点及处理低磁通}}
+
+固定 $o\in X$，记 $J=\operatorname{Pic}^0 X$，$a(z)=[z-o]$，$T_N=\sum_i a(z_i)$。取 $J$ 的典范主极化的对称代表 $\Theta$，以 $P_c$ 表示沿 $a$ 拉回为 $c\in J$ 的平坦线丛。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{对角线恒等式及奇次幂的交换符号}，除去全部粒子对的 $M$ 阶零点，物理零空间同构于
+\paperequation{5}{\begin{aligned}
+ \mathcal F_{N,M}(B)
+   &\subset H^0(X^N,B^{\boxtimes N}\otimes T_N^*\Theta^M)^{S_N},\\
+ B&=\mathcal L(-M(N-1)o)\otimes a^*\Theta^{-M},\\
+ b&=\deg B=L-M(N+g-1).
+ \end{aligned}}
+
+这里和下文的子空间符号要求\textbf{全部}两类剩余消失条件，分别是 $k+1$ 人重合以及标记点 $p_\alpha$ 的 $k-m_\alpha+1$ 人重合。先在其余位置互异并与所考察位置分离时提出差积，再全纯延拓，就得这些条件在更高重合处也成立。反向乘回差积即为原来的物理态。
+
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%A2\%B0\%E6\%92\%9E\%E9\%98\%B6\%E6\%95\%B0\%E4\%B8\%8E\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E7\%9A\%84\%E5\%8D\%95\%E5\%B0\%84\%E6\%80\%A7.md}{碰撞阶数与单射性引理}直接证明定理 2。具体地，选仍可使截面非零的字典序最大分拆，将最大的 $g+1$ 组粒子同时移动。先除去组间碰撞与标记的强制零点，再与雅可比簇上一个点的拉回相交。质心线丛对交数的贡献为零。若 $b<2g-2+d$ 且 (4) 成立，剩余交数严格为负，与存在非零截面矛盾。这个论证也覆盖 (4) 取等号的情形。若分拆中已有 $g+1$ 个满团，\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{成团限制式 (10)}还给出沿 Abel 纤维的负次数证明。环面改进见同一单射性引理。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}无额外质心线丛的计数}{4 无额外质心线丛的计数}}
+
+以下 $b=2g-2+d$。先把 $M$ 置为零。此时 $B=K_X\Lambda$，$\deg\Lambda=d$。用
+\paperequation{}{V_{g,k}(d;\mathbf m)=
+ \sum_{j=0}^k(-1)^{dj} S_{0j}^{\,2-2g}
+              \prod_\alpha\frac{S_{m_\alpha j}}{S_{0j}}}
+
+表示 (3) 的求和部分。两个引理给出
+\paperequation{6}{\dim\mathcal F_{N,0}(B)=V_{g,k}(d;\mathbf m)
+ \qquad\left(d\ge 2g+\max(0,2r-1)\right).}
+
+这里的等号对所有 $\Lambda$ 成立。
+
+\href{https://m.mathnet.ru/php/getFT.phtml?jrnid=faa\&option_lang=eng\&paperid=667\&what=fullt\#page=7}{Stoyanovsky 与 Feigin 的定理 3\ensuremath{\prime}，俄文原刊第 48 页}~\cite{ref2}早已明确写出这两种碰撞条件与带标记对称空间的对应。\href{https://m.mathnet.ru/php/getFT.phtml?jrnid=faa\&option_lang=eng\&paperid=667\&what=fullt\#page=22}{同文第 63–64 页}~\cite{ref2}把相应的抛物丛几何结果归于 Bertram。下文给出含显式范围、任意行列式线丛以及所需常值线的直接论证。
+
+第一步，\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BB\%8E\%E7\%A2\%B0\%E6\%92\%9E\%E5\%A4\%9A\%E9\%A1\%B9\%E5\%BC\%8F\%E5\%88\%B0\%E5\%B8\%A6\%E6\%A0\%87\%E8\%AE\%B0\%E6\%88\%AA\%E9\%9D\%A2.md}{碰撞多项式引理}把 $\mathcal F_{N,0}(B)$ 表示成固定行列式 $\Lambda$ 的秩二丛栈上的截面空间，带有一条常值线。其理由是，波函数给出 $H^1(X,\Lambda^{-1})$ 上的 $N$ 次齐次多项式 $P$。在任一点的评价方向上，多项式次数至多为 $k$，在标记点则至多为 $k-m_\alpha$。一个处处非零的秩二丛截面 $s$ 给出扩张类 $e(s)$。当 $s$ 长出一个简单零点时，$e(s)$ 恰沿评价方向产生一阶极点。用相应行列式截面的 $k$ 次幂消去极点，在 $s(p_\alpha)=0$ 处还会剩下至少 $m_\alpha$ 阶零点。总的齐次次数为 $kd-2N=A$，恰好用尽。引理给出了两个方向的证明，包括这些多项式在特殊丛上的延拓。
+
+第二步，\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%8A\%9B\%E7\%89\%A9\%E6\%88\%AA\%E9\%9D\%A2\%E4\%B8\%8E\%E8\%9E\%8D\%E5\%90\%88\%E7\%BB\%B4\%E6\%95\%B0.md}{抛物截面引理}把这些截面的维数按 \href{https://arxiv.org/pdf/alg-geom/9507002\#page=2}{Laszlo–Sorger 的对应}~\cite{ref3}和 Verlinde 公式计算。$d$ 为奇数时，一次秩一修改给出附加标签 $k$，它在第 $j$ 项恰贡献 $(-1)^j$。由 $kd=2N+A$，所需的奇偶条件自动成立，因而 $V_{g,k}(d;\mathbf m)>0$。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}有限覆盖上的乘法和限制}{5 有限覆盖上的乘法和限制}}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.1\quad{}分开两种依赖}{5.1 分开两种依赖}}
+
+把 $T_N$ 的一个 $k$ 等分点 $v$ 也作为变量，
+\paperequation{}{Y_N=\{(\mathbf z,v)\in X^N\times J:[k]v=T_N(\mathbf z)\},
+ \qquad \pi:Y_N\to X^N .}
+
+这是 $k^{2g}$ 重的无分歧覆盖，覆盖变换群为 $J[k]$。记 $Z=\sum_\alpha m_\alpha[p_\alpha]$。因致密磁通等式，存在唯一的 $c\in J$ 满足
+\paperequation{}{a^*P_c\simeq (B K_X^{-1})^k(-2No-Z).}
+
+定义
+\paperequation{7}{\begin{aligned}
+ \mathcal A_N&=\pi^*B^{\boxtimes N}\otimes v^*(\Theta^{-2k}\otimes P_{-c}),\\
+ H_M&=\Theta^{k(kM+2)}\otimes P_c,\qquad U_M=H^0(J,H_M).
+ \end{aligned}}
+
+$\mathcal W_N(B)$ 表示 $\mathcal A_N$ 上满足第 3 节消失条件的对称截面。它称为中性空间，因为下文将看到，提去强制零点以后，移动一个完整的 $k$ 人团不再改变这个截面。$\widetilde{\mathcal F}_{N,M}(B)$ 则指 (5) 拉回 $Y_N$ 后的对称截面，仍要求同样的消失，不要求在覆盖变换下不变。
+
+由 $[k]^*\Theta=\Theta^{k^2}$，乘法得到
+\paperequation{8}{\mu_{N,M}:\mathcal W_N(B)\otimes U_M
+   \longrightarrow\widetilde{\mathcal F}_{N,M}(B),\qquad
+ q\otimes f\longmapsto q(\mathbf z,v)f(v).}
+
+这只定义了映射，尚需检验核与像。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.2\quad{}同时限制 $g$ 团}{5.2 同时限制 g 团}}
+
+令 $n=N-kg$，$B'=B(-2g\,o)$，则 $d'=d-2g$，$c$ 不变。令 $g$ 组各 $k$ 人分别在 $x_1,\ldots,x_g$ 重合，余下各人在 $y_1,\ldots,y_n$。以 $u=\sum a(x_i)$，$v'=v-u$ 为坐标，则 $[k]v'=T_n(\mathbf y)$。提出以下零点，
+\paperequation{9}{2k\sum_{i<j}\{x_i=x_j\}
+    +2\sum_{i,j}\{x_i=y_j\}
+    +\sum_i Z(x_i).}
+
+阶数可以直接检验。当第 $k+1$ 人遇到整团，各一阶导数相等且和为零，故有二阶零点。对另一整团的 $k$ 人分别使用，得到 $2k$ 阶。在针位只要 $k-m_\alpha+1$ 人取值在那里就必须消失，每个泰勒单项式至少涉及 $m_\alpha$ 个不同的团内坐标，故得标记阶数。
+
+由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{成团限制式 (6) 和 (9)}，分别得到
+\paperequation{10}{\begin{aligned}
+ r_N:\mathcal W_N(B)&\longrightarrow\mathcal W_n(B'),\\
+ R_{N,M}:\widetilde{\mathcal F}_{N,M}(B)
+    &\longrightarrow\mathcal W_n(B')\otimes U_M .
+ \end{aligned}}
+
+第一行的余项与所有 $x_i$ 无关。第二行的余项唯一地写成 $\sum_j q_j(\mathbf y,v') f_j(u+v')$，其中 $f_j$ 是 $U_M$ 的一组基。这是因为 $X^{(g)}\to J$ 是满射，纤维为连通射影空间，推下去的结构层就是 $\mathcal O_J$。对固定的 $(\mathbf y,v')$ 让 $u$ 取遍 $J$，就能逐系数读出所有剩余粒子的消失条件。
+
+以上两个限制与乘法相容，
+\paperequation{11}{R_{N,M}\mu_{N,M}=r_N\otimes 1 .}
+
+\textbf{带质心限制的单射性。} $[k]_*\mathcal O_J$ 按 $J[k]$ 的全部特征分成 $k^{2g}$ 条线。每条特征线在 $[k]$ 下平凡，因而是阶整除 $k$ 的挠平坦线丛。拉回 $X^N$ 时，$T_N^*P_\gamma=(a^*P_\gamma)^{\boxtimes N}$。故
+\paperequation{12}{\widetilde{\mathcal F}_{N,M}(B)
+ \simeq\bigoplus_{\gamma\in J[k]}
+       \mathcal F_{N,M}(B\otimes a^*P_\gamma).}
+
+例如可在覆盖的局部平凡化上用有限 Fourier 变换逐分量检验消失条件。各特征对应不同的线丛，因为平凡特征之外没有全局常数本征函数，而且特征线之间按特征相乘。对应的挠平坦线丛正好有 $k^{2g}$ 条。
+
+若 $N-W/2\ge g(2k-1)$，由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%A2\%B0\%E6\%92\%9E\%E9\%98\%B6\%E6\%95\%B0\%E4\%B8\%8E\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E7\%9A\%84\%E5\%8D\%95\%E5\%B0\%84\%E6\%80\%A7.md}{成团限制的单射性}，每个特征分量都由 $g$ 团限制决定。因此 $R_{N,M}$ 是单射。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.3\quad{}中性限制只需更少粒子}{5.3 中性限制只需更少粒子}}
+
+下文需要在较小的 $n$ 粒子体系上用到 $r_n$。为此证明
+\paperequation{13}{s-W/2>(2g-1)k-g
+ \quad\Longrightarrow\quad
+ r_s\text{ 是单射}.}
+
+这里 $s$ 临时表示粒子数，输入的曲线线丛按 $s$ 的致密次数选取。先证明只取一个满团的限制在 $s-W/2>g(k-1)$ 时是单射。
+
+若某非零中性截面在 $k$ 人重合时恒为零，取仍允许非零限制的最大人数 $i<k$。将这 $i$ 人放在 $x$，其余 $s-i$ 人取一般互异的固定位置。因 $i+1$ 人重合时恒为零，$x$ 与每个固定粒子相遇给出二阶零点，另有 $\phi_i=\sum_\alpha (i-k+m_\alpha)_+$ 阶标记零点。
+
+在 $x$ 的有限覆盖上取截面不恒为零的一个连通分支。把次数除以它到 $X$ 的覆盖度。此时 $v^*\Theta$ 的次数为 $i^2g/k^2$，因为 $[k]v=i a(x)+\mathrm{const}$ 且 $\deg a^*\Theta=g$。平坦因子的次数为零，故
+\paperequation{}{\begin{aligned}
+ 0&\le i\left(2g-2+\frac{2s+A}{k}\right)
+               -\frac{2gi^2}{k}-2(s-i)-\phi_i\\
+  &=\frac{k-i}{k}(2gi-2s)+\frac{iA}{k}-\phi_i\\
+  &\le\frac{k-i}{k}(2gi-2s+W).
+ \end{aligned}}
+
+最后一步对每个标记用 $i m_\alpha-k(i-k+m_\alpha)_+\le(k-i)(k-m_\alpha)$。这与 $s-W/2>g(k-1)$ 矛盾。
+
+每取一个满团后，按\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{成团限制式 (6)}，仍得到同型的中性截面，粒子数减少 $k$，标记不动。依次取 $g$ 团。最后一次所需的不等式是 $s-(g-1)k-W/2>g(k-1)$，正好是 (13)。因此由 (11)，在 (13) 的范围内所有 $\mu_{s,M}$ 都是单射。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6\quad{}比较三个粒子数，证明乘法满射}{6 比较三个粒子数，证明乘法满射}}
+
+对 $n=N-kg,N,N+kg$ 三个粒子数，同时取曲线线丛 $B(-2g\,o),B,B(2g\,o)$。相应的 $d$ 分别减去 $2g$、不变、加上 $2g$，奇偶性相同。由 (2)，最小的 $d-2g$ 也达到 (6) 的范围。写 $V=V_{g,k}(d;\mathbf m)$。在这三个粒子数下，由 (6) 与 (12) 都有
+\paperequation{14}{\dim\widetilde{\mathcal F}_{s,0}=k^{2g} V .}
+
+雅可比簇上主极化线丛的正整数次幂，任取平坦扭转，截面维数为该幂次的 $g$ 次方。这由正线丛的高次上同调消失及 Riemann–Roch 立即得到，故
+\paperequation{}{\dim U_M=[k(kM+2)]^g,\qquad \dim U_0=(2k)^g .}
+
+取 $s=n$ 或 $N$。条件 (2) 保证 $s$ 满足 (13)，从而 $\mu_{s,0}$ 单射。更大的粒子数 $s+kg$ 满足 $(s+kg)-W/2\ge g(2k-1)$，故 $R_{s+kg,0}$ 也单射。两次单射把同一个未知空间夹在两个已知等维空间中，
+\paperequation{}{\widetilde{\mathcal F}_{s+kg,0}
+   \ \hookrightarrow\
+ \mathcal W_s\otimes U_0
+   \ \hookrightarrow\
+ \widetilde{\mathcal F}_{s,0}.}
+
+于是
+\paperequation{15}{\dim\mathcal W_n=\dim\mathcal W_N
+        =\frac{k^{2g}}{(2k)^g}\,V .}
+
+最后恢复任意的 $M$。由 (2)、(11)、(13) 与 $R_{N,M}$ 的单射性，
+\paperequation{}{\mathcal W_N\otimes U_M
+    \ \hookrightarrow\ \widetilde{\mathcal F}_{N,M}
+    \ \hookrightarrow\ \mathcal W_n\otimes U_M .}
+
+两端由 (15) 等维，故两个映射都是同构。特别地，(8) 的乘法\textbf{给出全部零模，且在覆盖上对应的张量唯一，固定质心基后各系数唯一}。整个论证没有把对角线上给出的任意数据直接延拓到原粒子坐标。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7\quad{}降回实际电子空间}{7 降回实际电子空间}}
+
+计算物理态数还须取 $J[k]$ 不变量。在 (8) 的两个因子上，$v\mapsto v+\eta$ 分别有提升，合起来为真正的覆盖变换作用，详见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%88\%90\%E5\%9B\%A2\%E9\%99\%90\%E5\%88\%B6\%E4\%B8\%8E\%E9\%9B\%85\%E5\%8F\%AF\%E6\%AF\%94\%E8\%A6\%86\%E7\%9B\%96.md}{提升的标量与相容性}。单个因子的提升可以差一个常数，二者相乘没有歧义。
+
+对每个 $0\ne\eta\in J[k]$，它在 $U_M$ 上的任意提升的迹为零。设 $\eta$ 的阶为 $h$，将提升乘以常数使其 $h$ 次方为一。于是 $H_M$ 下降为 $J/\langle\eta\rangle$ 上的一个正线丛，各特征分量是该线丛和各条平坦特征线的张量积的截面。它们由 Riemann–Roch 和高次上同调消失等维，所有 $h$ 次单位根相加为零。重新乘常数不改变零迹。
+
+因此在覆盖变换群上平均求不变量维数，只有单位元贡献，
+\paperequation{}{\begin{aligned}
+ \dim\ker H
+ &=\dim(\mathcal W_N\otimes U_M)^{J[k]}\\
+ &=k^{-2g}\frac{k^{2g} V}{(2k)^g}[k(kM+2)]^g
+ =\left(\frac{kM+2}{2}\right)^g V .
+ \end{aligned}}
+
+这证明了定理 1 的一般部分。$\square$
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{8\quad{}无标记环面的全部尺寸}{8 无标记环面的全部尺寸}}
+
+取 $X=J$ 为椭圆曲线，无标记。下面的比较对任意次数 $b=\deg B>0$ 都成立，不限致密磁通。把位置和 $T_N$ 沿乘 $N$ 覆盖拉回。新坐标为
+\paperequation{}{z_i=y_i+t,\qquad \sum_i y_i=0,\qquad [N]t=\sum_i z_i .}
+
+因此覆盖空间是 $X\times X_0^N$，其中 $X_0^N=\{(\mathbf y):\sum y_i=0\}$。加法公式给出
+\paperequation{}{\bigotimes_i B(y_i+t)\simeq
+       B(t)^{N}\otimes\bigotimes_i B(y_i)}
+
+（省略原点常值因子）。确实，$B$ 是 $\Theta^b$ 与一条平坦线的张量积，全部混合项相乘为 $\mathcal P(t,\sum y_i)^{-b}$，即平凡因子。
+
+所有碰撞条件只看 $\mathbf y$。设 $D_0$ 是 $X_0^N$ 上满足这些条件的对称截面的维数。整个拉回空间是该相对部分与 $H^0(X,B^N\otimes[N]^*\Theta^M)$ 的张量积，后者的维数为 $N(b+NM)$。覆盖群 $X[N]$ 在两个变量上作方向相反的平移，质心线丛的次数是 $N$ 的倍数，故每个平移都有提升。另一个因子的提升可由两者的乘积作用获得。也可先固定 $t$ 将覆盖作用限制到一个相对纤维，再用紧致连通空间上的可逆函数是常数来分离两种作用。由第 7 节同一个零迹论证，
+\paperequation{16}{\dim\mathcal F_{N,M}(B)
+ =D_0\frac{b+NM}{N}
+ =\frac{b+NM}{b}\dim\mathcal F_{N,0}(B).}
+
+取 $b=d=2N/k$。若 $d\ge2$，对称部分正满足第 4 节的范围。若 $d=1$，$k$ 偶且 $N=k/2$，只有一条单粒子轨道，没有 $k+1$ 人同时重合的条件，对称部分维数为一，也等于 $V_{1,k}(1;\varnothing)$。将其代入 (16) 就得到任意 $N$ 的式 (3)，即
+\paperequation{}{\boxed{
+ \dim\ker H=
+ \begin{cases}
+ (k+1)(kM+2)/2,& N\equiv0\pmod k,\\
+ (kM+2)/2,& k\ \text{偶},\ N\equiv k/2\pmod k .
+ \end{cases}}}
+
+两个同余类正好是 $2N/k$ 取整数的全部可能性。$\square$
+
+这里以及第 6 节中的张量分解是全纯截面空间的同构。它们不要求不同的融合基在物理内积下正交。定理本身没有给出正谱底、准空穴的实际 Berry 编织矩阵，或一般曲面上未钉扎的全部高磁通轨道计数。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E9\%80\%89\%E9\%A2\%98.md}{选题记录}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/\%E6\%96\%87\%E7\%8C\%AE\%E6\%A0\%B8\%E5\%AF\%B9.md}{文献与已有结果}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/014-Read-Rezayi-zero-modes/checks/torus/README.md}{四体算例}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Eddy Ardonne, Emil J. Bergholtz, Janik Kailasvuori, Emma Wikberg, \emph{Degeneracy of non-abelian quantum Hall states on the torus: domain walls and conformal field theory}, \href{https://arxiv.org/pdf/0802.0675\#page=14}{arXiv:0802.0675} (2008).
+
+\bibitem{ref2}
+A. V. Stoyanovskii, B. L. Feigin, \emph{A Realization of the Modular Functor in the Space of Differentials and the Geometric Approximation of the Moduli Space of $G$-Bundles}, \href{https://m.mathnet.ru/php/getFT.phtml?jrnid=faa\&option_lang=eng\&paperid=667\&what=fullt\#page=7}{doi:10.1007/BF01076110} (1994).
+
+\bibitem{ref3}
+Yves Laszlo, Christoph Sorger, \emph{The line bundles on the stack of parabolic $G$-bundles over curves and their sections}, \href{https://arxiv.org/pdf/alg-geom/9507002\#page=2}{arXiv:alg-geom/9507002} (1995).
+\end{thebibliography}
+\end{document}

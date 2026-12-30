@@ -1,0 +1,96 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={周期链上具有两个可区分未配对步的低能态}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/003-Critical-path-chains/\%E5\%91\%A8\%E6\%9C\%9F\%E9\%93\%BE\%E7\%9A\%84\%E4\%B8\%A4\%E4\%B8\%AA\%E6\%9C\%AA\%E9\%85\%8D\%E5\%AF\%B9\%E6\%AD\%A5.md}{周期链上具有两个可区分未配对步的低能态}}}{周期链上具有两个可区分未配对步的低能态}}
+\begin{abstract}
+在临界环上，按格点奇偶或颜色区分两个未配对下降步。Fredkin 链在动量 $\pi$、多色 Motzkin 链在动量零处，均有能量至多为 $C/(N^3\log N)$ 的正能态。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+以下只讨论 $t=1$。去掉端罚，把全部体项按同一公式绕环求和。取下降步比上升步多两个的扇区。单色 Fredkin 的这一扇区有总 $S^z=-1$。本节证明它在动量 $\pi$ 有能量至多 $C/(N^3\log N)$ 的正能量本征态。所有颜色数的 Fredkin 链均可用同一构造。对 Motzkin 链，本节要求 $s\ge2$，在两个未配对步颜色不同的扇区给出同阶的上界。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{环形匹配与标号}{环形匹配与标号}}
+
+反复删去平步以及循环相邻的 $ud$ 对，最终留下两个 $d$。匹配及这两个位置唯一。确实，任意两对可删的相邻括号不共享字母，删去其中一对不会妨碍删去另一对，归纳即可。等价地，从每个 $u$ 出发沿正向走，第一次回到此步之前的高度时闭合。每个 $u$ 都能找到闭合位置，因为绕一圈净高度为负。两个剩余 $d$ 之间是两个配平块。
+
+Fredkin 链中，这两个 $d$ 之间的块长都是偶数，故它们所在格点一奇一偶。未配对步移动时一次只移两格。取两者颜色相同，以偶数格那个为第一个。Motzkin 链允许平步，改取不同颜色 1、2，以颜色 1 的为第一个。所有其他配对取同色等幅向量。以 $A,B$ 为从第一个 $d$ 后开始的两个配平块，按环的正方向读。给定第一个 $d$ 的位置和 $A,B$，整词唯一。位置有 $N/2$ 种（Fredkin）或 $N$ 种（Motzkin），与两段长度无关。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{正交性}{正交性}}
+
+所取子空间不变。在给定两个分隔步的位置时，块内的普通形状移动连通，Motzkin 可把每个块化为全平步，Fredkin 可把块化为相邻峰的串。把一个峰或一个平步从一侧移到另一侧，便连通所有允许的块长。进一步，让同一峰或平步越过两个分隔步并回到原先的块，可同时移动两个分隔步两格或一格。普通块内可把这枚峰或平步送到指定端。充分大 $N$ 时至少有一枚可搬运。于是可在允许的全部位置中移动第一个 $d$，图连通。
+
+在等幅颜色基下，零模是形状系数正比于 $s^{(p(A)+p(B))/2}$ 的唯一方向。形状坐标与第一个 $d$ 的位置都包含在内。因子来自一条普通弧可以有 $s$ 种正确配色，在 Fredkin 链上为常数。其正交补与全空间任何其他零模正交，因为该子空间是自伴矩阵的不变空间。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{试探函数}{试探函数}}
+
+取\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/003-Critical-path-chains/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%BF\%9B\%E4\%B8\%80\%E6\%AD\%A5\%E5\%B9\%82\%E6\%AC\%A1.md}{对数改进证明}的 $G_L$ 与尺度集合 $\mathcal L_N$，在上述零模上乘
+\paperequation{}{f=\frac{1}{|\mathcal L_N|}\sum_{L\in\mathcal L_N}
+ \frac{G_L(A)-G_L(B)}{1+G_L(A)+G_L(B)} .}
+
+交换两块使 $f$ 反号，测度对称，所以与零模正交。取其中一块为空的事件，其概率有一致正下界。长块的负矩估计保证该事件上的绝对值均值趋于 1，故平方范数有正下界。分隔步的移动只转移边缘平步或相邻峰，所有 $G_L$ 不变。其余各边仍由两块情形的式 (17) 和不同尺度的逐边互斥性控制。试探态的 Rayleigh 商为 $O_s(N^{-3}/\log N)$。
+
+对 Fredkin，平移一个格点交换奇偶标号，使 $f$ 反号，故动量为 $\pi$。对不同颜色作标记的 Motzkin，平移不换标号，动量为 0。
+
+这个结论与周期零磁化、最小非零动量的试探问题不同。对多色周期模型，其他磁化扇区可有更小的能量。例如 \href{https://arxiv.org/abs/2612.18751}{Srinivasan、Kundu 与 Balram}~\cite{ref1} 在多色周期 Motzkin 链的高磁化扇区给出了四次幂上界。本节不声称其全谱最优。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Adishree Srinivasan, Ritajit Kundu, Ajit C. Balram, \emph{MacMahon necklaces meet Motzkin spin chains}, \href{https://arxiv.org/abs/2612.18751}{arXiv:2612.18751} (2026).
+\end{thebibliography}
+\end{document}

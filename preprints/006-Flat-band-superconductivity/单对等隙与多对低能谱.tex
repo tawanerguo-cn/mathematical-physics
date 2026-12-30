@@ -1,0 +1,388 @@
+% !TeX program = xelatex
+% This file is self-contained. Compile twice for PDF bookmarks.
+\documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=FandolSong-Bold.otf]{FandolSong-Regular.otf}
+\setCJKmonofont{FandolFang-Regular.otf}
+\renewcommand{\abstractname}{摘要}
+\linespread{1.16}
+\usepackage{mathrsfs,graphicx,array,enumitem,needspace}
+\usepackage[unicode,hidelinks,bookmarksopen=true]{hyperref}
+\hypersetup{pdftitle={为什么一对电子的色散决定所有填充的第一激发}}
+\setlength\emergencystretch{3em}
+\setlist{leftmargin=1.85em,topsep=.15em,itemsep=.15em,parsep=.16em}
+\clubpenalty=5000 \widowpenalty=5000 \displaywidowpenalty=5000
+\raggedbottom
+\makeatletter
+\AtBeginDocument{\def\frontmatter@abstractwidth{.91\textwidth}}
+% Use the article spacing before the native abstract. The preprint
+% branch otherwise inserts a forced break opportunity after the title.
+\let\paperabstractblock\frontmatter@abstract@produce
+\def\frontmatter@abstract@produce{%
+ \begingroup\let\preprintsty@sw\@secondoftwo\paperabstractblock\endgroup}
+\makeatother
+% Use esint's mean integral without changing the other integral signs.
+\DeclareSymbolFont{meanintegrals}{U}{esint}{m}{n}
+\DeclareMathSymbol{\meanintegral}{\mathop}{meanintegrals}{'037}
+\newcommand{\fint}{\meanintegral\nolimits}
+\newsavebox{\paperbox}
+\newdimen\paperwidthlimit
+% Constrain only multiline titles, leaving REVTeX's font and spacing intact.
+\newcommand{\balancedtitle}[1]{%
+ \sbox{\paperbox}{#1}%
+ \ifdim\wd\paperbox>\linewidth
+  \paperwidthlimit=.56\wd\paperbox
+  \ifdim\wd\paperbox>1.90\linewidth\paperwidthlimit=.385\wd\paperbox\fi
+  \ifdim\paperwidthlimit>\linewidth\paperwidthlimit=\linewidth\fi
+  \parbox{\paperwidthlimit}{\centering\hyphenpenalty=10000\exhyphenpenalty=10000 #1\par}%
+ \else #1\fi}
+\newcommand{\fitpaperbox}{%
+ \ifdim\wd\paperbox>\paperwidthlimit
+   \typeout{PAPERFIT line=\the\inputlineno\space width=\the\wd\paperbox\space limit=\the\paperwidthlimit}%
+   \resizebox{\paperwidthlimit}{!}{\usebox{\paperbox}}%
+ \else\usebox{\paperbox}\fi}
+\newcommand{\paperequation}[2]{%
+ \[\sbox{\paperbox}{$\displaystyle #2$}%
+ \paperwidthlimit=\linewidth
+ \if\relax\detokenize{#1}\relax\else\advance\paperwidthlimit by -4.5em\fi
+ \hbox to \linewidth{\hss\fitpaperbox\hss
+ \if\relax\detokenize{#1}\relax\else\llap{\normalfont(#1)}\fi}\]}
+\newcommand{\papertable}[1]{%
+ \par\smallskip\begingroup\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.18}%
+ \sbox{\paperbox}{#1}\paperwidthlimit=\linewidth
+ \noindent\makebox[\linewidth][c]{\fitpaperbox}\par\endgroup\smallskip}
+\begin{document}
+\pagestyle{plain}
+\title{\texorpdfstring{\balancedtitle{\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%8D\%95\%E5\%AF\%B9\%E7\%AD\%89\%E9\%9A\%99\%E4\%B8\%8E\%E5\%A4\%9A\%E5\%AF\%B9\%E4\%BD\%8E\%E8\%83\%BD\%E8\%B0\%B1.md}{为什么一对电子的色散决定所有填充的第一激发}}}{为什么一对电子的色散决定所有填充的第一激发}}
+\begin{abstract}
+排除电子对聚集形成更低能态的可能，证明环面充分大时各内部填充的多体隙及重数与单对相同。按 $L^2$ 放大后，多对低能谱连同重数趋于按玻色统计计数的二次色散之和。
+\end{abstract}
+\maketitle
+\thispagestyle{plain}
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{1\quad{}结论}{1 结论}}
+
+取\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{前文式 (1)}~\cite{ref1}在零扭角下的两个二维投影吸引 Hubbard 模型。边长 $L$，每个自旋有 $M=L^2$ 个下带轨道，耦合 $g=|U|$。模型 I 取原文棋盘格投影，模型 II 可取任一固定实 $\xi\ne0$。记 $H_k$ 为上下自旋各 $k$ 粒子时的哈密顿量，$\Delta_k(L)$ 为其第一正能量。
+
+\textbf{定理 1（有限尺寸精确等隙）。} 存在只依赖模型的 $L_0$，使得
+\paperequation{1}{\boxed{\ \Delta_k(L)=\Delta_1(L)
+ \qquad(L\ge L_0,\quad 1\le k\le M-1).\ }}
+
+最低正能级的重数也相等。整个最低正能空间由一对电子的最低正能空间升到该填充得到。只固定总电子数 $2k$ 也成立。这里的 $L_0$ 来自紧性论证，未计算其具体数值。
+
+给出更完整的结论。记无限格带投影核为 $P_{0\alpha,d\beta}$，$\alpha,\beta$ 为两个胞内轨道。定义
+\paperequation{2}{K_{\alpha\beta}(q)=\sum_{d\in\mathbb Z^2}
+ |P_{0\alpha,d\beta}|^2 e^{iq\cdot d},\qquad
+ \varepsilon(q)=\tfrac12-\lambda_{\max}(K(q)),\qquad
+ Q(n)=2\pi^2 n^{\mathsf T}\nabla^2\varepsilon(0)n .}
+
+$Q$ 是正定二次型。置 $\omega_*=\min_{n\in\mathbb Z^2\setminus\{0\}}Q(n)$，则 $L^2\Delta_1(L)/g\to\omega_*$。
+
+\textbf{定理 2（整个低能窗口）。} 用 $g/L^2$ 作为能量单位。给定 $B<\infty$，假设 $B>0$ 不等于任意有限个非零整数动量对应的 $Q$ 之和。在 $[0,B]$ 内，$H_k$ 的谱连同重数一致趋于
+\paperequation{3}{\left\{\ \sum_{i=1}^{r}Q(n_i):
+ 0\le r\le \min(k,M-k),\
+ n_i\in\mathbb Z^2\setminus\{0\},\
+ \sum_i Q(n_i)\le B\ \right\}.}
+
+计数按\textbf{无序且允许重复}的动量多重集。不同多重集即使能量相同也分别计数。空集对应唯一零能态。“一致”指在所有允许的 $k$ 中，充分大 $L$ 后两边计数相同，排序配对的最大误差趋于零。取 $k$ 随 $L$ 增长亦可。
+
+更细地，规定赝自旋为 $M/2-r$ 时，(3) 中只取恰有 $r$ 个非零动量的那一行。每个固定 $r$ 的最低能量为 $(r\omega_*+o(1))g/L^2$。这给出低阶赝自旋分量的严格排序。它没有断言在固定 $L$ 下所有多体能量都是独立粒子能量的精确和。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{此处需要证明的部分}{此处需要证明的部分}}
+
+\href{https://arxiv.org/pdf/2209.00007\#page=3}{Herzog-Arbeitman 等}~\cite{ref2}已求出单个配对和密度激发的有效哈密顿量。精确升算符保证这支谱在任意内部填充出现，单凭这一点只能判定 $\Delta_k\le\Delta_1$。\href{https://arxiv.org/abs/1509.00907}{Nachtergaele、Spitzer 与 Starr}~\cite{ref3}在自旋 1/2 海森堡铁磁体上证明了大盒子中的渐近能级排序。这里直接处理非正交投影轨道上的费米子，不把系统替换成近似自旋模型。
+
+证明分两路。第一路从单对矩阵做出多对近似本征态。第二路证明这组态没有漏掉任何能量为 $O(g/L^2)$ 的方向。特别是，两对电子集中在同一小区域的态不能只靠形式上的长波展开排除，第 5 节专门处理这个问题。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{2\quad{}固定对数的矩阵形式}{2 固定对数的矩阵形式}}
+
+记 $\mathcal K=\operatorname{ran}P$ 为有限环面的上自旋下带，$f_x=P|x\rangle$，$p=\|f_x\|^2=1/2$，$u_x=f_x/\sqrt p$，$F_x=|f_x\rangle\langle f_x|$。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%8A\%95\%E5\%BD\%B1\%E4\%B8\%8E\%E9\%87\%8D\%E5\%8F\%A0\%E5\%9B\%BE.md}{投影与重叠图}~\cite{ref4}，
+\paperequation{4}{\sum_x F_x=I,\quad
+ |\langle u_x,u_y\rangle|\le C e^{-c\,d(x,y)},}
+
+其中 $d$ 是环面上晶胞的距离。另有有限种重叠模统一大于零的短边，可以连通两种轨道并生成单位平移。
+
+先固定 $r\ge1$，令 $L\to\infty$。通过 $\bigwedge^r\mathcal K\otimes\overline{\bigwedge^r\mathcal K}\simeq\operatorname{End}(\bigwedge^r\mathcal K)$ 将一个态视为矩阵 $A$，其范数是 Hilbert–Schmidt 范数 $\|\cdot\|_2$。下文记
+\paperequation{5}{\mathscr H_r A=\frac{H_r}{g}A=
+ \frac12\sum_x [\mathrm d\Gamma(F_x),[\mathrm d\Gamma(F_x),A]],
+ \qquad
+ \mathcal E(A)=\tfrac12\sum_x\|[\mathrm d\Gamma(F_x),A]\|_2^2.}
+
+令 $N_x=\mathrm d\Gamma(|u_x\rangle\langle u_x|)$ 为占据投影，$b_x=\|[N_x,A]\|_2$，故 $\sum_x b_x^2=2\mathcal E(A)/p^2$。
+
+我们反复使用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{前文 (11) 的零场版}~\cite{ref1}。令
+\paperequation{}{B_{xy}(A)=[\mathrm d\Gamma(|u_x\rangle\langle u_y|),A].}
+
+对任何晶胞位移 $d$，取绝对值最小的坐标代表。固定两端轨道类型，有
+\paperequation{6}{\sum_{x\ {\rm of\ fixed\ type}}\|B_{x,x+d}(A)\|_2^2
+ \le C(1+|d|)^2\mathcal E(A).}
+
+$x+d$ 在此包括指定的终点轨道类型。证明是选用长度至多 $C(1+|d|)$ 的固定短边路径并平移，先用 Cauchy–Schwarz，再按步数计重。零场没有扭转相位，(11) 对这类路径不需要避开起点的周期像。这里的跃迁端点本身不必有大的重叠。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{3\quad{}单对的长波本征矩阵}{3 单对的长波本征矩阵}}
+
+因 $F_x^2=p F_x$，
+\paperequation{}{\mathscr H_1 C=pC-\sum_x F_x\operatorname{tr}(F_x C)
+              =p C-TT^\dagger C,\qquad Tz=\sum_x z_x F_x.}
+
+$T^\dagger T$ 的矩阵元是 $|P_{xy}|^2$，行和为 $p$。将其按晶胞作 Fourier 变换得到 $2\times2$ 的 $K_L(q)$。对允许的离散 $q$，$K_L(q)=K(q)+O(e^{-cL})$。事实上，有限投影核是无限格核的周期化，取模平方后，周期像之间的交叉项指数小，平方项的和正好给 (2)。
+
+$K(0)$ 的最大本征值 $p$ 单重，本征向量为 $(1,1)^{\mathsf T}$。由 (4)，$K(q)$ 在零附近解析，且 $K(-q)=\overline{K(q)}$。故该支色散为偶实解析函数。为看出二次项正定，对任一单位胞内向量 $v$ 写
+\paperequation{7}{v^\dagger(pI-K(q))v=
+ \frac12\sum_{\alpha,\beta,d}|P_{0\alpha,d\beta}|^2
+     |v_\alpha-e^{iq\cdot d}v_\beta|^2 .}
+
+沿第 2 节的固定边路，从模最大的 $v_\alpha$ 出发，走到同类型相邻晶胞，在两个方向分别用差分望远镜求和，右边至少为 $c\sum_j|1-e^{iq_j}|^2$。因此 $Q$ 正定，也排除了其他动量零点。对固定整数向量 $n$，记 $q_n=2\pi n/L$，有
+\paperequation{}{\epsilon_{n,L}=p-\lambda_{\max}(K_L(q_n)),\qquad
+ L^2\epsilon_{n,L}\longrightarrow Q(n).}
+
+取单位本征矩阵 $C_n$，使 $\mathscr H_1 C_n=\epsilon_{n,L} C_n$。它可明确选为
+\paperequation{8}{C_n=M^{-1/2}\sum_x e^{iq_n\cdot r_x}v_{\alpha_x,L}(q_n)F_x,\qquad
+ v_{\alpha,L}(q_n)=1+O_n(L^{-1}).}
+
+这里 $r_x,\alpha_x$ 是晶胞和轨道。取 $K_L$ 的单位顶本征向量，选相位使它接近 $(1,1)^{\mathsf T}/\sqrt2$，再除以 $\sqrt{\lambda_{\max}(K_L)}$ 即得，因 $p=1/2$。对任意固定有限组不同的 $n$，大 $L$ 时各 $C_n$ 两两正交，$C_0=I/\sqrt M$。
+
+令 $D_n$ 为物理空间上对角的 $e^{iq_n\cdot r_x}$。由 (8) 和压缩，
+\paperequation{9}{\|C_n\|\le C_n'/\sqrt M,\qquad
+ \|C_n-M^{-1/2}PD_nP\|_2=O_n(L^{-1}).}
+
+没有下标的范数为算子范数。还需要一个更小的交换子界。记 $Z_{x,n}=[F_x,C_n]$。对任意复数组 $a$，
+\paperequation{10}{\left\|\sum_x a_x Z_{x,n}\right\|_2
+    \le \frac{C_n'}{L\sqrt M}\|a\|_{\ell^2}.}
+
+的确，$(C_n-M^{-1/2}e^{iq_n\cdot r_x})f_x$ 和伴随的对应向量，长度均至多 $C_n'/(L\sqrt M)$。这是因为 (8) 系数偏差至多 $C_n'/L$，对其余部分用
+$\|(D_n-e^{iq_n\cdot r_x})f_x\|\le C_n'/L$，后式由 (4) 得出。将 $Z_{x,n}$ 拆成 $|f_x\rangle\langle z_x|$ 与 $|z'_x\rangle\langle f_x|$ 之差，两个小向量满足刚才的界。列向量为 $f_x$ 的矩阵算子范数等于 1，另一矩阵的 Hilbert–Schmidt 范数至多为 $\|a\|_{\ell^2}\max_x\|z_x\|$，这就证明了 (10)。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{4\quad{}自由玻色子能量之和确实出现}{4 自由玻色子能量之和确实出现}}
+
+设 $\Pi$ 为 $\mathcal K^{\otimes r}$ 上的反对称正交投影。对无序多重集 $\mathbf n=(n_1,\ldots,n_r)$，允许零动量，定义
+\paperequation{11}{W_{\mathbf n}
+  =\left.\Pi(C_{n_1}\otimes\cdots\otimes C_{n_r})\Pi
+                    \right|_{\wedge^r\mathcal K}.}
+
+同时置换左右两边的因子，两个反对称符号相消，因此 (11) 只依赖于多重集。对固定的 $\mathbf n,\mathbf m$，
+\paperequation{12}{\langle W_{\mathbf n},W_{\mathbf m}\rangle_{\rm HS}
+ =\mathbf1_{\{\mathbf n=\mathbf m\}}
+       \frac{\prod_b k_b!}{(r!)^2}+O_{\mathbf n,\mathbf m}(M^{-1}),}
+
+$k_b$ 是标号 $b$ 在 $\mathbf n$ 中的次数。
+
+为证 (12)，在内积的迹中展开两个 $\Pi$，得到两个置换 $\sigma,\tau$。若 $\sigma\tau=1$，逐个收缩得到单对内积之积，非零时两个标号列表经置换后相同，且符号为正。若 $\sigma\tau\ne1$，将乘积按循环分成迹，每个长度 $l$ 的循环含 $2l$ 个矩阵，故由 (9) 绝对值至多为 $C M^{1-l}$。此时至少一个循环长度大于 1，总贡献为 $O(M^{-1})$。
+
+其次，
+\paperequation{13}{\left\|\left(\mathscr H_r-\sum_{j=1}^r\epsilon_{n_j,L}\right)
+                         W_{\mathbf n}\right\|_2
+       \le C_{\mathbf n} L^{-2} M^{-1/2}.}
+
+将 $\mathrm d\Gamma(F_x)$ 写成张量积上单体算符之和，它与 $\Pi$ 对易。两次交换落在同一因子上时，正好给出单对能量。落在不同因子上时，需要控制
+$\sum_x Z_{x,n_i}\otimes Z_{x,n_j}$ 的 Hilbert–Schmidt 范数。由 (10) 对第二因子的任意正交展开逐列使用，得到至多
+\paperequation{}{\frac{C}{L\sqrt M}\Big(\sum_x\|Z_{x,n_j}\|_2^2\Big)^{1/2}
+ =\frac{C\sqrt{2\epsilon_{n_j,L}}}{L\sqrt M}.}
+
+其余因子范数为 1，左右压缩不会使范数变大，故 (13) 成立。
+
+(12)–(13) 说明每个固定动量多重集都贡献一个渐近正交的近似本征方向，乘以 $L^2$ 后误差仍趋于零。现在需要证明不存在额外的低能方向。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{5\quad{}低能态不能集中在碰撞区}{5 低能态不能集中在碰撞区}}
+
+以下 $r$ 固定，$\|A\|_2=1$ 且 $L^2\mathcal E(A)\le B$。除注明外，常数可以依赖模型、$r$ 和 $B$。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.1\quad{}两个占据轨道的离散梯度}{5.1 两个占据轨道的离散梯度}}
+
+先说明当 $x\ne y$ 时，
+\paperequation{14}{1-|\langle u_x,u_y\rangle|^2\ge c>0\qquad(L\ \text{充分大}).}
+
+由 (4) 只须核对无限格上的有限个位移。相同轨道类型不同晶胞，若两列成比例，则一个非常数平移相位在投影对角元非零的开集上为常数，不可能。跨类型时，模型 I 的两个 Bloch 对角元之比不是常数。模型 II 若成比例，则 $e^{i\xi(\cos q_1+\cos q_2)}$ 必为常数模的单个 Fourier 单项式，这与 $\xi\ne0$ 矛盾。故 (14) 成立。
+
+对 $x\ne y$，写
+\paperequation{}{v_{y|x}=\frac{u_y-\langle u_x,u_y\rangle u_x}
+                  {\sqrt{1-|\langle u_x,u_y\rangle|^2}},\qquad
+ G(x,y)=\|a(v_{y|x})a(u_x) A\|_2 .}
+
+这里 $a(v)$ 在 $A$ 的输出侧湮灭一个粒子。令 $G(x,x)$ 等于 $G(x,\hat x)$，$\hat x$ 是同胞的另一个轨道。用 (14)、$a(u_x)^2=0$ 和两次 (4)，得到
+\paperequation{15}{\sum_{x,y}G(x,y)^2\le C_r.}
+
+事实上，$\sum_{x\ne y}\|a(u_y)a(u_x)A\|_2^2=r(r-1)/p^2$，补入的对角线另有 $\sum_x G(x,x)^2\le\sum_{x\ne y}G(x,y)^2$。
+
+\textbf{引理 3。} 在第二坐标上，令 $y\sim z$ 包括同胞换型和同类型相邻晶胞。则
+\paperequation{16}{\sum_x\sum_{y\sim z}|G(x,y)-G(x,z)|^2
+          \le C_r\mathcal E(A).}
+
+\textbf{证明。} 当 $y=x$ 或 $z=x$ 时，将该点替换成 $\hat x$。所以只须处理 $y,z\ne x$ 且两点间距有界的情形。若两点相同则无需估计。取单位相位 $\alpha$ 使 $\langle v_{y|x},\alpha v_{z|x}\rangle$ 非负实，令 $w$ 为 $v_{y|x}+\alpha v_{z|x}$ 的归一化向量。该和的模至少为 $\sqrt2$。反射 $S=I-2|w\rangle\langle w|$ 固定 $u_x$ 并把 $v_{y|x}$ 送到 $-\alpha v_{z|x}$。令 $U=\exp(i\pi \mathrm d\Gamma(|w\rangle\langle w|))$ 为其在 $r$ 粒子上的作用。把反射搬过两个湮灭算符，利用范数不变性，得到
+\paperequation{17}{\begin{aligned}
+ |G(x,y)-G(x,z)|
+ &\le \|a(u_x)(UAU^\dagger-A)\|_2\\
+ &\le \pi\,\|a(u_x)[\mathrm d\Gamma(|w\rangle\langle w|),A]\|_2 .
+ \end{aligned}}
+
+末行沿酉群积分。因 $w\perp u_x$，积分中的 $a(u_x)$ 可以越过左侧酉算子到达 $r-1$ 粒子空间，范数不变。
+
+关键是保留 (17) 中的 $a(u_x)$ 直至对 $x$ 求和。由 (4)、(14)，可写
+\paperequation{}{w=c_y u_y+c_z u_z+c_x u_x,\qquad
+ |c_y|+|c_z|\le C,\quad |c_x|\le C e^{-c d(x,y)}.}
+
+展开 (17) 的秩一投影，所有系数均有界。对不含 $x$ 的四项，固定 $i,j\in\{y,z\}$，
+\paperequation{}{\sum_x\|a(u_x)B_{ij}(A)\|_2^2
+       =\frac r p\|B_{ij}(A)\|_2^2 .}
+
+所需子和小于等于此式。再对有限种局部位移使用 (6)，合计至多 $C_r\mathcal E(A)$。替换 $\hat x$ 后的端点组合也只是有限种位移，固定 $x$ 时重数有界。
+
+对含 $x$ 的项可以直接用 $\|a(u_x)\|\le1$。其系数指数小，按 $y-x$ 的位移求和，用 (6) 分别控制 $B_{xy},B_{yx},B_{xz},B_{zx},B_{xx}$，总贡献至多为
+\paperequation{}{C_r\mathcal E(A)\sum_{d\in\mathbb Z^2}(1+|d|)^2 e^{-c|d|}.}
+
+两组相加即得 (16)。证毕。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{5.2\quad{}平移平均排除集聚}{5.2 平移平均排除集聚}}
+
+由 (16) 和沿坐标路径的望远镜求和，对任意整数平移 $h$，
+\paperequation{}{\sum_{x,y}|G(x,y+h)-G(x,y)|^2
+             \le C_r |h|_1^2\mathcal E(A).}
+
+取 $0<\delta<a<1/4$，将 $G(x,y)^2$ 用移位后平方和差的平方各两倍来控制。在 $d(x,y)\le\delta L$ 上求和，再对 $|h|_\infty\le aL$ 求平均。固定 $x$ 和移位后的终点，至多 $C(1+\delta L)^2$ 个平移能使原点落在该小邻域内。由 (15)，
+\paperequation{}{\limsup_{L\to\infty}\sum_{d(x,y)\le\delta L} G(x,y)^2
+       \le C_{r,B}\left(a^2+\delta^2/a^2\right).}
+
+取 $a=\sqrt\delta$（$\delta$ 足够小），得到上界 $C_{r,B}\delta$。同样的结论对 $A^\dagger$ 成立，因为 (5) 在取伴随后不变。
+
+现在令 $X=(x_1,\ldots,x_r)$ 为有序轨道组，定义
+\paperequation{}{w_X=f_{x_1}\wedge\cdots\wedge f_{x_r}.}
+
+约定正交单位向量的外积范数为 1。由 (4)，
+\paperequation{18}{\sum_X |w_X\rangle\langle w_X|=r!\,I .}
+
+若 $X$ 中有两个晶胞距离不超过 $\delta L$，称 $X$ 属于 $\mathcal B_\delta$。固定前两个点 $x,y$ 对其余指标求和，利用 (18) 的 $r-2$ 版本，有
+\paperequation{}{\sum_{X:\ x_1=x,x_2=y}\|A w_X\|^2
+ =(r-2)!\,\|a(f_y)a(f_x)A^\dagger\|_2^2 .}
+
+当 $x=y$ 时右边为零，否则它不超过 $(r-2)!\,p^2 G_{A^\dagger}(x,y)^2$。对所有指标对作并集上界，得到
+\paperequation{19}{\limsup_{L\to\infty}
+ \sum_{X\in\mathcal B_\delta}\bigl(\|A w_X\|^2+\|A^\dagger w_X\|^2\bigr)
+       \le C_{r,B}\delta.}
+
+$r=1$ 时碰撞集为空，直接使用 (19)。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{6\quad{}低能矩阵的紧性}{6 低能矩阵的紧性}}
+
+\textbf{引理 4。} 给定 $r,B$ 以及 $\tau>0$，存在有限整数 $J$，使得当 $L$ 充分大时，对每个满足 $\|A\|_2=1$ 和 $L^2\mathcal E(A)\le B$ 的矩阵，
+\paperequation{20}{\operatorname{dist}_2\left(A,\operatorname{span}
+ \{W_{\mathbf n}:\max_i|n_i|_\infty\le J\}\right)<\tau .}
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.1\quad{}远离碰撞处只剩一个标量}{6.1 远离碰撞处只剩一个标量}}
+
+固定 $\delta>0$，先看 $\mathcal B_\delta$ 之外。此时 $u_{x_i}$ 的 Gram 矩阵指数接近恒等，故 $\|w_X\|^2$ 一致接近 $p^r$。令
+\paperequation{}{a_X=\frac{\langle w_X,A w_X\rangle}{\|w_X\|^2},\qquad
+ e_X=A w_X-a_X w_X,\qquad
+ e'_X=A^\dagger w_X-\bar a_X w_X .}
+
+$a_X$ 关于指标置换对称。
+
+因 $N_{x_i} w_X=w_X$，有
+$(I-N_{x_i})A w_X=[A,N_{x_i}]w_X$。
+矩阵 $\sum_{i=1}^r(I-N_{x_i})$ 的核恰为 $w_X$ 张成的直线，核外至少为 $1/2$。的确，$\sum_i N_{x_i}$ 是单体矩阵 $\sum_i |u_{x_i}\rangle\langle u_{x_i}|$ 的二次量子化。其 $r$ 个非零单体本征值之和为 $r$，最小值至少为 $1/2$。全占据时能量为 $r$，漏掉任一个就至少降低 $1/2$。
+
+固定一个 $x_i=x$ 后，余下指标的标架算子为 $(r-1)!\,\mathrm d\Gamma(F_x)$，范数至多 $(r-1)!p$。对 $A,A^\dagger$ 分别求和，得到
+\paperequation{21}{\sum_{X\notin\mathcal B_\delta}
+  (\,\|e_X\|^2+\|e'_X\|^2\,)\le C_r\mathcal E(A).}
+
+此处对任意固定的正 $\delta$ 都成立，所需尺寸阈值可依赖 $\delta$。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.2\quad{}用有限个平面波逼近}{6.2 用有限个平面波逼近}}
+
+若 $X,Y$ 仅有一个轨道沿选定的短边移动，且都不属于 $\mathcal B_\delta$，则 $|\langle w_Y,w_X\rangle|\ge c_r>0$。这是因为重叠行列式的主项是 $p^{r-1}$ 乘被移动的两轨道的内积，其余项指数小。对同一矩阵元 $\langle w_Y,A w_X\rangle$ 从两边展开，得
+\paperequation{}{|a_X-a_Y|\le C_r(\|e_X\|+\|e'_Y\|).}
+
+所以由 (21)，这种边上的差平方和至多为 $C_r\mathcal E(A)$。
+
+取关于构型最小两点距离的对称截断 $\chi$，在距离不超过 $2\delta L$ 时为零，不小于 $3\delta L$ 时为 1，中间线性。$r=1$ 时恒为 1。定义 $b_X=\chi(X)a_X$，在未定义 $a_X$ 的区域直接置零。由 (18)、$\|w_X\|^2\ge p^r/2$ 和 (19)，
+\paperequation{22}{\begin{aligned}
+ &\sum_X |b_X|^2\le C_r,\qquad
+ \limsup_{L\to\infty}\sum_X\|Aw_X-b_X w_X\|^2\le C_{r,B}\delta,\\
+ &\sum_{X\sim Y}|b_X-b_Y|^2\le C_{r,B,\delta}L^{-2}.
+ \end{aligned}}
+
+末行的邻接指任一坐标沿晶胞轴移动一格或在同胞换型。先对选定短边用上面的差分界以及 $\chi$ 的 $C/(\delta L)$ 斜率。若截断后任一端非零，则两端在大 $L$ 时都不属于 $\mathcal B_\delta$。再把单位平移和换型各分解成固定短路径，重数有界。这就证明了 (22)。
+
+由末行，先对每个胞内类型求平均的 $\ell^2$ 误差为 $O_{r,B,\delta}(L^{-1})$。对晶胞坐标作离散 Fourier 变换。某个频率分量的居中代表绝对值超过 $J$ 时，平方差分乘子之和至少为 $cJ^2/L^2$。故舍弃这些频率的 $\ell^2$ 误差至多 $C_{r,B,\delta}/J$。保留部分是有限个函数
+\paperequation{}{M^{-r/2}\prod_{i=1}^r e^{2\pi i n_i\cdot r_{x_i}/L},
+       \quad |n_i|_\infty\le J}
+
+的线性组合，系数的平方和一致有界。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{6.3\quad{}重建原矩阵}{6.3 重建原矩阵}}
+
+定义
+\paperequation{}{\mathcal R(b)=\frac1{r!}\sum_X b_X|w_X\rangle\langle w_X|.}
+
+由 (18) 和矩阵乘积的范数界，
+\paperequation{}{\|A-\mathcal R(b)\|_2^2\le\frac1{r!}\sum_X\|A w_X-b_Xw_X\|^2,\qquad
+ \|\mathcal R(b)\|_2^2\le\frac1{r!}\sum_X |b_X|^2\|w_X\|^2 .}
+
+第一式只需将差写成以 $A w_X-b_Xw_X$ 为列的矩阵乘以标架分析算子再除以 $r!$。由于 $w_X=\sqrt{r!}\Pi(f_{x_1}\otimes\cdots\otimes f_{x_r})$，对上节任意一个平面波，$\mathcal R$ 的像恰是将 (11) 中的 $C_{n_i}$ 换成 $M^{-1/2}P D_{n_i}P$。由 (9)，固定 $J$ 时换回 $C_{n_i}$ 的总误差为 $o(1)$。先取 $\delta$ 小，再取 $J$ 大，最后取 $L$ 足够大，即由 (22) 得 (20)。引理 4 证毕。
+
+\Needspace{4\baselineskip}
+\section*{\texorpdfstring{7\quad{}没有其他低能级}{7 没有其他低能级}}
+
+先证明 $r$ 固定、两自旋各 $r$ 个粒子时，$L^2\mathscr H_r$ 在任意固定有界窗口内的极限谱为
+\paperequation{23}{\sum_{i=1}^r Q(n_i),\qquad
+ n_i\in\mathbb Z^2\quad\text{允许为零，按多重集计数}.}
+
+取端点不在 (23) 中的有界区间 $I$。处理 $[0,B]$ 时，由非负性可改用 $(-1,B]$。由 $Q$ 正定，落在其中的多重集只有有限个。按 (12)–(13)，它们的近似本征矩阵投影到真正的谱子空间 $\mathbf1_I(L^2\mathscr H_r)$ 后各只改变 $o(1)$，因而给出所需的维数下界。
+
+若上界沿无穷多个尺寸失效，可在该谱子空间内取单位态 $A_L$，使它与所有目标值在 $I$ 中的 $W_{\mathbf n}$ 正交。对引理 4 取 $\tau=1/2$，用 $I$ 的能量上端作为 $B$。若一个保留的 $\mathbf n$ 的目标值在 $I$ 外，由 (13) 以及它到 $I$ 的正距离，$W_{\mathbf n}$ 投影到 $I$ 的范数为 $o(1)$。故 $A_L$ 与所保留的每个 $W_{\mathbf n}$ 的内积趋于零。由 (12)，这组有限个不同多重集的 Gram 矩阵一致可逆，所以 $A_L$ 到它们的张成空间的距离趋于 1。这与 (20) 矛盾。把区间分别缩到每个目标能量的任意小邻域，即得包含重数的收敛。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{由固定对数返回任意填充}{由固定对数返回任意填充}}
+
+令 $\mathcal P_j$ 为 $(j,j)$ 空间中 $\eta^-$ 的核，$j\le M/2$。这是赝自旋 $M/2-j$ 的所有最低权向量。由\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{前文式 (16)–(17)}~\cite{ref1}和 $\eta$ 对称性，在任何有限尺寸都有按重数的谱分解
+\paperequation{24}{\operatorname{spec} H_k
+ =\biguplus_{j=0}^{\min(k,M-k)}
+       \operatorname{spec}\bigl(H_j|_{\mathcal P_j}\bigr).}
+
+升降时粒子数差保持为零，每个赝自旋表示在指定的权上恰有一个方向。不同粒子数间的升算符乘上该表示所需的归一化常数即为等距映射，并且保持能量。
+
+对固定 $r\ge1$，将 $k=r$ 和 $k=r-1$ 的窗口计数相减，恰好只剩 $\mathcal P_r$。在 (23) 中，同一相减就是删去所有含一个或更多零动量的多重集，因为给一个长度 $r-1$ 的多重集添加一个零标号是一一对应。故 $\mathcal P_r$ 的极限谱只取非零动量，其最低值为 $r\omega_*$。
+
+最后，\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{前文 (15)–(17)}~\cite{ref1}对所有 $0\le j\le M/2$ 一致给出
+\paperequation{}{\left.\frac{L^2}{g}H_j\right|_{\mathcal P_j}\ge c j .}
+
+将 $c$ 缩小至不超过 $\omega_*/2$，真谱与极限谱在 $j>B/c$ 时都超出窗口。所以给定能量上端 $B$，只需处理有限多个 $j\le B/c$，无须将固定 $r$ 的收敛估计外推到增长的对数。由 (24)，所有填充共用同一尺寸阈值。定理 2 得证。
+
+取严格位于 $\omega_*$ 与 $2\omega_*$ 之间、避开 (23) 的能量上端。在充分大 $L$ 后，每个内部填充在该窗口内除基态外都\textbf{只}含 $\mathcal P_1$ 的精确升算符像，而且非空。因此第一正能量与重数在有限尺寸上完全相同。这证明定理 1。在只固定总数 $2k$ 时，所有不平衡扇区由前文 (21) 至少有 $g/2$ 的能量，大尺寸下不进入任一固定的缩放能窗。
+
+\Needspace{4\baselineskip}
+\subsection*{\texorpdfstring{证据的边界}{证据的边界}}
+
+(1) 的量词是充分大尺寸，并未证明每个小环面都等隙。(3) 是固定缩放窗口内的收敛，不是宏观激发密度时的自由玻色近似。对有限扭角的能量仍使用\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{前文的非微扰上下界}~\cite{ref1}，这里的零场能级排序本身推不出全周期的曲线。单对已有结果、相近模型的排序与这里多对证明的关系见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E4\%BD\%8E\%E8\%83\%BD\%E8\%B0\%B1\%E6\%9F\%A5\%E6\%96\%B0.md}{低能谱查新}。
+
+\section*{补充材料}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E4\%BD\%8E\%E8\%83\%BD\%E8\%B0\%B1\%E9\%80\%89\%E9\%A2\%98.md}{研究问题}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{前置的全谱下界}~\cite{ref1}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%8D\%95\%E5\%AF\%B9\%E8\%89\%B2\%E6\%95\%A3\%E4\%B8\%8E\%E5\%B8\%B8\%E6\%95\%B0.md}{单对系数}~\cite{ref5}。\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BD\%8E\%E8\%83\%BD\%E7\%B4\%A7\%E6\%80\%A7.md}{低能紧性的另一份推导}。
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%85\%A8\%E8\%B0\%B1\%E4\%B8\%8E\%E6\%9C\%89\%E9\%99\%90\%E7\%A3\%81\%E9\%80\%9A.md}{\emph{多体能隙与有限扭角下的基态能量}}, 数学物理手稿集，主文 006-02 (2026).
+
+\bibitem{ref2}
+Jonah Herzog-Arbeitman, Aaron Chew, Kukka-Emilia Huhtinen, Päivi Törmä, B. Andrei Bernevig, \emph{Many-Body Superconductivity in Topological Flat Bands}, \href{https://arxiv.org/pdf/2209.00007\#page=3}{arXiv:2209.00007} (2022).
+
+\bibitem{ref3}
+Bruno Nachtergaele, Wolfgang Spitzer, Shannon Starr, \emph{Asymptotic Ferromagnetic Ordering of Energy Levels for the Heisenberg Model on Large Boxes}, \href{https://arxiv.org/abs/1509.00907}{arXiv:1509.00907} (2015).
+
+\bibitem{ref4}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E6\%8A\%95\%E5\%BD\%B1\%E4\%B8\%8E\%E9\%87\%8D\%E5\%8F\%A0\%E5\%9B\%BE.md}{\emph{下带投影的局域性与轨道重叠}}, 数学物理手稿集，主文 006-01 (2026).
+
+\bibitem{ref5}
+\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/006-Flat-band-superconductivity/\%E5\%8D\%95\%E5\%AF\%B9\%E8\%89\%B2\%E6\%95\%A3\%E4\%B8\%8E\%E5\%B8\%B8\%E6\%95\%B0.md}{\emph{单对色散与能隙的有限尺寸展开}}, 数学物理手稿集，主文 006-03 (2026).
+\end{thebibliography}
+\end{document}

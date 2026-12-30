@@ -1,53 +1,44 @@
-# 二维平带超导体的多体激发和穿磁通代价
+# Many-body gaps and flux response in projected flat bands
 
-[数学物理](../../README.md) › [专题 006](../../CONTENTS.md#family-006) · 平带、磁性与超导 · 4 篇主文
+[Mathematical Physics](../../README.md) · [Family 006](../../CONTENTS.md#family-006) · [中文](README.zh-CN.md)
 
-1. [下带投影的局域性与轨道重叠](投影与重叠图.md)
-2. [多体能隙与有限扭角下的基态能量](全谱与有限磁通.md)
-3. [单对色散与能隙的有限尺寸展开](单对色散与常数.md)
-4. [从单对能隙到任意填充的低能谱](单对等隙与多对低能谱.md)
+Consider two two-dimensional attractive Hubbard models with the squared spin-density difference projected onto the lower band. On sufficiently large tori, with equal spin populations and a partially filled band, the zero-flux many-body gap equals the one-pair gap. At fixed filling the ground-state energy is comparable to the squared distance of the electronic twist from $`\pi\mathbb Z`$.
 
----
+## Manuscripts
 
-研究 [Gao、Han、Khalaf 附录 B 式 (B1)–(B3)](https://arxiv.org/pdf/2506.18969#page=10) 的两个模型。模型 I 是拓扑棋盘格下带投影，模型 II 是可调量子几何的平带，表中取 $\xi=1$。只保留下带投影的相互作用，舍去带内色散。每个自旋有 $M=L^2$ 个态，各放 $k$ 个电子，$1\le k<M$，取 $g=|U|$。所有结论均为零温结果。
+- 006.01  **[Locality, overlap graphs, and boundary twists for two lower-band projectors](en/01.pdf)**<br>
+  [PDF](en/01.pdf) · [TeX](en/01.tex) · [Markdown](en/01.md) · [中文 PDF](投影与重叠图.pdf)
 
-## 一对电子的能量，为什么能决定任意填充的最低激发？
+  For two flat-band models on a square torus, we prove exponential decay of the lower-band projectors and construct connected graphs of projected orbitals using three types of short edges. For sufficiently large systems the normalized overlaps on these edges stay uniformly away from zero and one at every electronic twist. We control the phase difference between paths of distinct winding numbers. In the checkerboard model with odd side length, flux induces an exponentially small orbital potential that changes the ground-state energy of the directly projected four-fermion interaction at $`\theta=\pi`$.
 
-**对充分大的每个有限 $L$，整个多体第一正能量与单对第一正能量精确相等，重数均为四。** 尺寸阈值对所有内部填充一致，尚未算出具体数值。只固定总电子数 $2k$ 也成立。定理使用有限环面，能隙随边长增长而趋于零。
+- 006.02  **[The many-body gap and ground-state energy at finite twist in projected attractive Hubbard models](en/02.pdf)**<br>
+  [PDF](en/02.pdf) · [TeX](en/02.tex) · [Markdown](en/02.md) · [中文 PDF](全谱与有限磁通.pdf)
 
-| 模型 | 多体隙 $\Delta_k/g$ 在大 $L$ 时的展开，余项 $O(L^{-6})$ |
-|---|---|
-| I | $1.693723428884\ldots L^{-2}-4.736683719207\ldots L^{-4}$ |
-| II，$\xi=1$ | $\pi^2/(4L^2)-7\pi^4/(48L^4)$ |
+  For two projected attractive Hubbard models on a square torus, we prove uniqueness of the zero-flux ground state and a many-body gap of order $`gL^{-2}`$ at each nontrivial even particle number. Comparing hopping operators along paths with different winding numbers gives two-sided bounds on the ground-state energy of the sum of squared density differences. At every electronic twist $`\theta`$, this energy is comparable to $`g\nu(1-\nu)\operatorname{dist}(\theta,\pi\mathbb Z)^2`$, uniformly in filling and system size above the model-dependent threshold. We identify the limitation of this result for the directly projected four-fermion interaction at odd side length.
 
-表中小数代表精确系数的近似值，见[单对色散与常数](单对色散与常数.md)。此外，将能量乘上 $L^2/g$ 后，任意固定有界窗口的完整多体谱都收敛到按玻色多重集计数的二次色散之和，允许的非零动量个数不超过 $\min(k,M-k)$。
+- 006.03  **[Single-pair dispersion, the first star of momenta, and the spectral gap coefficients](en/03.pdf)**<br>
+  [PDF](en/03.pdf) · [TeX](en/03.tex) · [Markdown](en/03.md) · [中文 PDF](单对色散与常数.pdf)
 
-1. [全谱与有限磁通](全谱与有限磁通.md)先将投影密度的平方和与全部单粒子轨道之间的跃迁平方和比较。由此得到全空间的下界，赝自旋比最大值少 $r$ 时至少需要 $cgr/L^2$ 的能量。
-2. [单对等隙与多对低能谱](单对等隙与多对低能谱.md)再排除更低的多对激发。关键是证明低能波函数不能集中在粒子相互靠近的区域。[另一份紧性证明](复核/低能紧性.md)还给出截断频率和逼近误差的定量关系。
+  We determine the first positive single-pair energy on a square torus in a checkerboard model and a tunable flat-band model at $`\xi=1`$. For every $`L\ge3`$, exactly four states attain this energy, one at each of the four shortest nonzero momenta. We derive the $`L^{-2}`$ and $`L^{-4}`$ terms of the gap from the long-wavelength dispersion, compute the coefficients in both models, and relate the leading term to the minimal quantum metric, the inverse pair mass, and the response to an infinitesimal twist.
 
-## 穿入有限磁通的能量
+- 006.04  **[How the single-pair dispersion determines the first excitation at every filling](en/04.pdf)**<br>
+  [PDF](en/04.pdf) · [TeX](en/04.tex) · [Markdown](en/04.md) · [中文 PDF](单对等隙与多对低能谱.pdf)
 
-对两个自旋施加同一电子扭角 $\theta$，记 $\nu=k/M$。按原文 (B3) 的投影密度差平方定义哈密顿量，则
-$$
- E_k(\theta)\asymp g\nu(1-\nu)\operatorname{dist}(\theta,\pi\mathbb Z)^2 .
-$$
-上下界对所有扭角同时成立。模型 I 可取 $L\ge2$，模型 II 在 $\xi=1$ 时可取 $L\ge3$。见[主证明第 7–9 节](全谱与有限磁通.md)和[独立绕环比较](复核/绕环比较.md)。这比只知零扭角处的二阶导数多控制了有限角度下多体态重新优化后的能量。零能点相隔 $\pi$ 并不意味着整条能量曲线严格有 $\pi$ 周期。
+  For two projected attractive Hubbard models in two dimensions, we prove that the many-body gap and its multiplicity agree exactly with their single-pair values at every interior filling on sufficiently large tori. A discrete gradient estimate rules out concentration of electron pairs near collisions, and a compactness argument shows that the constructed multipair states exhaust the low-energy spectrum. After rescaling energies by $`L^2/g`$, the spectrum in each fixed window with a nonresonant upper endpoint converges uniformly over fillings to sums of the quadratic single-pair dispersion, with multiplicities given by Bose statistics.
 
-两个例外都可解析验证。模型 II 的 $L=2$ 在任何扭角都保持零能。模型 I 在奇数 $L$ 时，直接投影的吸引四费米项与原文的平方项相差轨道势，前者在 $\theta=\pi$ 的基态能量反而低于零场。详见[带投影、重叠图与两种哈密顿量的区别](投影与重叠图.md)。偶数 $L$ 的模型 I 和所有尺寸的模型 II 在固定粒子数下只有常数平移。
+## Supporting material
 
-## 哪些结果已有先例，如何复算
+The [original research notes](README.zh-CN.md) explain how the proofs and supporting arguments fit together. They include links to the literature and specify which steps have been checked.
 
-- [第一阶段选题](选题.md)与[文献核对](文献核对.md)说明精确配对态、单对分支和无穷小刚度的已有证明。全周期界不涉及非零温度，也不将投影近似自动推广到有带间散射的体系。
-- [第二阶段选题](低能谱选题.md)与[查新](低能谱查新.md)区分单对计算、海森堡铁磁体的渐近排序和本题的全费米子低能谱。在所核对的材料中未找到覆盖这些加强结论的先前证明。
-- [小环面全谱与扭角](checks/README.md)、[单对色散](checks/dispersion/verify.py)及[两对近似本征态](checks/multimode/README.md)给出脚本和数据。数值核对不能给出等隙定理中的统一尺寸阈值。
+[Supplementary derivations](复核/) · [Computational checks and data](checks/)
 
-## 引用
+## Compilation and citation
 
-引用具体结论时，请注明篇名和所用版本的提交号。
+Each TeX file compiles independently. Run pdfLaTeX twice for English or XeLaTeX twice for Chinese. See the [build notes](../../BUILD.md) for the required packages. When citing a specific result, include its manuscript number, title and Git revision.
 
 ```bibtex
 @misc{mathphys2026006,
-  title = {二维平带超导体的多体能隙与磁通响应},
+  title = {Many-body gaps and flux response in projected flat bands},
   year = {2026},
   howpublished = {Mathematical Physics, 006},
   url = {https://github.com/tawanerguo-cn/mathematical-physics/tree/main/preprints/006-Flat-band-superconductivity}

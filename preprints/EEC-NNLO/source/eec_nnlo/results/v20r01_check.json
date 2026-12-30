@@ -1,0 +1,85 @@
+{
+ "one_scale": {
+  "groups": [
+   6,
+   27,
+   72,
+   82,
+   86,
+   171,
+   324,
+   375
+  ],
+  "nonzero_coefficients": 23,
+  "mismatches": 0
+ },
+ "algebra": {
+  "negative_power_groups": 2,
+  "negative_power_identities": 2
+ },
+ "lanes": 240,
+ "mixed_loop": {
+  "points": 100,
+  "shapes": 9,
+  "max_scaled_error": 1.2657649317983891e-12
+ },
+ "energy": [
+  {
+   "n": 28,
+   "b": "19/8",
+   "components": 16,
+   "max_scaled_error": 5.7730197069483244e-11,
+   "worst": [
+    1,
+    0
+   ],
+   "max_absolute_value": 0.010863219204615429
+  },
+  {
+   "n": 48,
+   "b": "19/8",
+   "components": 16,
+   "max_scaled_error": 6.367348087254764e-13,
+   "worst": [
+    1,
+    0
+   ],
+   "max_absolute_value": 0.010863219202360875
+  }
+ ],
+ "raw_circle": [
+  {
+   "group": 91,
+   "nodes": 32,
+   "radius": 0.2,
+   "max_scaled_error": 5.783846340112347e-14,
+   "colors": 2
+  },
+  {
+   "group": 92,
+   "nodes": 32,
+   "radius": 0.2,
+   "max_scaled_error": 3.2213309696058184e-12,
+   "colors": 1
+  },
+  {
+   "group": 244,
+   "nodes": 32,
+   "radius": 0.2,
+   "max_scaled_error": 2.5412726748851332e-14,
+   "colors": 2
+  },
+  {
+   "group": 701,
+   "nodes": 32,
+   "radius": 0.2,
+   "max_scaled_error": 2.784047575885713e-14,
+   "colors": 2
+  }
+ ],
+ "coverage": {
+  "groups": 240,
+  "source_terms": 4106898,
+  "files": 508
+ }
+}

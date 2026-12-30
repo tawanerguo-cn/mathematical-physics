@@ -1,0 +1,175 @@
+
+ **************************************************************
+ *     ________________  ___    ____ _____                    *
+ *    / ____/ ____/ __ \/   |  / __ \__  /                    *
+ *   / __/ / __/ / /_/ / /| | / / / //_ <                     *
+ *  / /___/ /___/ _, _/ ___ |/ /_/ /__/ /                     *
+ * /_____/_____/_/ |_/_/  |_/_____/____/  v2.0.0              *
+ *                                                            *
+ * Authors:                                                   *
+ * B. Campillo, A. Gehrmann-De Ridder, T. Gehrmann,           *
+ * N. Glover, G. Heinrich, C.T. Preuss                        *
+ *                                                            *
+ * Please cite:                                               *
+ * arXiv:2503.20610 [hep-ph]                                  *
+ *                                                            *
+ * EERAD3 is released under the GNU General Public License    *
+ * version 3. It comes with ABSOLUTELY NO WARRANTY.           *
+ *                                                            *
+ * Please report bugs to                                      *
+ * gitlab.com/eerad-team/releases/issues                      *
+ *                                                            *
+ **************************************************************
+ 
+ **************************************************************
+ *                                                            *
+ * Process:                                                   *
+ *                                                            *
+ *  Z -> 3j [V]                                               *
+ *  icol                 =           3                        *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Input technical parameters:                                *
+ *                                                            *
+ *  y0                   =   1.0000000000000000E-008          *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Phase-space weighting:                                     *
+ *                                                            *
+ *  weighted by variable:  0                                  *
+ *  moment:                1                                  *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * VEGAS settings:                                            *
+ *                                                            *
+ *  warmup steps:          4                                  *
+ *  production steps:     20                                  *
+ *  nshot3               =      750000                        *
+ *                                                            *
+ **************************************************************
+ *                                                            *
+ * Output filenames:  Zqq.3j.1201.V.3.                        *
+ *                                                            *
+ **************************************************************
+
+ ****************************************************************************************
+ *                                                                                      *
+ * Histograms:                                                                          *
+ *                                                                                      *
+ * eec                                       min =  0.0E+00  max =  1.0E+00  bins =  50 *
+ * moms                                      min =  0.0E+00  max =  5.0E+00  bins =   5 *
+ *                                                                                      *
+ ****************************************************************************************
+
+ >> Starting warmup run...
+
+ Iteration  1
+ Writing vegas grid to Zqq.3j.V.3.v3a.A   
+ Sweep 3 parton          -26.2443     +-   0.574985    
+ Total result            -26.2443     +-   0.574985    
+
+ Iteration  2
+ Writing vegas grid to Zqq.3j.V.3.v3a.A   
+ Sweep 3 parton          -26.1645     +-   0.131295    
+ Total result            -26.1645     +-   0.131295    
+
+ Iteration  3
+ Writing vegas grid to Zqq.3j.V.3.v3a.A   
+ Sweep 3 parton          -26.1554     +-   0.801633E-01
+ Total result            -26.1554     +-   0.801633E-01
+
+ Iteration  4
+ Writing vegas grid to Zqq.3j.V.3.v3a.A   
+ Sweep 3 parton          -26.1547     +-   0.468594E-01
+ Total result            -26.1547     +-   0.468594E-01
+
+ >> Starting production run...
+
+ Iteration  1
+ Sweep 3 parton          -26.1546     +-   0.268562E-01
+ Total result            -26.1546     +-   0.268562E-01
+
+ Iteration  2
+ Sweep 3 parton          -26.1546     +-   0.189903E-01
+ Total result            -26.1546     +-   0.189903E-01
+
+ Iteration  3
+ Sweep 3 parton          -26.1546     +-   0.155058E-01
+ Total result            -26.1546     +-   0.155058E-01
+
+ Iteration  4
+ Sweep 3 parton          -26.1546     +-   0.134283E-01
+ Total result            -26.1546     +-   0.134283E-01
+
+ Iteration  5
+ Sweep 3 parton          -26.1545     +-   0.120106E-01
+ Total result            -26.1545     +-   0.120106E-01
+
+ Iteration  6
+ Sweep 3 parton          -26.1545     +-   0.109641E-01
+ Total result            -26.1545     +-   0.109641E-01
+
+ Iteration  7
+ Sweep 3 parton          -26.1546     +-   0.101508E-01
+ Total result            -26.1546     +-   0.101508E-01
+
+ Iteration  8
+ Sweep 3 parton          -26.1546     +-   0.949546E-02
+ Total result            -26.1546     +-   0.949546E-02
+
+ Iteration  9
+ Sweep 3 parton          -26.1546     +-   0.895235E-02
+ Total result            -26.1546     +-   0.895235E-02
+
+ Iteration 10
+ Sweep 3 parton          -26.1546     +-   0.849291E-02
+ Total result            -26.1546     +-   0.849291E-02
+
+ Iteration 11
+ Sweep 3 parton          -26.1546     +-   0.809765E-02
+ Total result            -26.1546     +-   0.809765E-02
+
+ Iteration 12
+ Sweep 3 parton          -26.1545     +-   0.775289E-02
+ Total result            -26.1545     +-   0.775289E-02
+
+ Iteration 13
+ Sweep 3 parton          -26.1545     +-   0.744873E-02
+ Total result            -26.1545     +-   0.744873E-02
+
+ Iteration 14
+ Sweep 3 parton          -26.1546     +-   0.717796E-02
+ Total result            -26.1546     +-   0.717796E-02
+
+ Iteration 15
+ Sweep 3 parton          -26.1546     +-   0.693457E-02
+ Total result            -26.1546     +-   0.693457E-02
+
+ Iteration 16
+ Sweep 3 parton          -26.1546     +-   0.671434E-02
+ Total result            -26.1546     +-   0.671434E-02
+
+ Iteration 17
+ Sweep 3 parton          -26.1546     +-   0.651386E-02
+ Total result            -26.1546     +-   0.651386E-02
+
+ Iteration 18
+ Sweep 3 parton          -26.1546     +-   0.633032E-02
+ Total result            -26.1546     +-   0.633032E-02
+
+ Iteration 19
+ Sweep 3 parton          -26.1546     +-   0.616147E-02
+ Total result            -26.1546     +-   0.616147E-02
+
+ Iteration 20
+ Final sweep 3 parton    -26.1546     +-   0.600545E-02
+ Final total result      -26.1546     +-   0.600545E-02
+
+ [V]                     -26.1546     +-   0.600545E-02
+
+
+ CPU time:  3.138 s
+

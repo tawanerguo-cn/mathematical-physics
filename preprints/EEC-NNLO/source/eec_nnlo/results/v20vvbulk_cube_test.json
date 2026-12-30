@@ -1,0 +1,38 @@
+{
+  "D": 8,
+  "phase_points": [
+    [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    [
+      1,
+      3,
+      5,
+      4,
+      2,
+      7
+    ]
+  ],
+  "source_rows": 22,
+  "colors": [
+    "FFF",
+    "FFA"
+  ],
+  "all_zero_residual": true,
+  "value": {
+    "FFF": [
+      "-7223650283519/3053450400",
+      "-8810537256259/3459456000"
+    ],
+    "FFA": [
+      "-1820207269421/3454761024",
+      "-3904773509837/9123840000"
+    ]
+  },
+  "normalization": "-1/Gamma(-b) times scalar loop (formal cancellation), 24 labelings /4"
+}

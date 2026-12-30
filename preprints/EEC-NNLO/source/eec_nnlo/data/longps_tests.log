@@ -1,0 +1,10 @@
+test_lambda (__main__.LongitudinalPS.test_lambda) ... ok
+test_limits (__main__.LongitudinalPS.test_limits) ... ok
+test_moments (__main__.LongitudinalPS.test_moments) ... ok
+test_trace (__main__.LongitudinalPS.test_trace) ... ok
+test_values (__main__.LongitudinalPS.test_values) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 11.691s
+
+OK

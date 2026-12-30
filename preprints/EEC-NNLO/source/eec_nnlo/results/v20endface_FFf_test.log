@@ -1,0 +1,8 @@
+test_exchange_symmetry (__main__.TestFFfClosure.test_exchange_symmetry) ... ok
+test_full (__main__.TestFFfClosure.test_full) ... ok
+test_independent_projections (__main__.TestFFfClosure.test_independent_projections) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.646s
+
+OK

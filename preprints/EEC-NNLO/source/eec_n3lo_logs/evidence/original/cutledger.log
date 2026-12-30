@@ -1,0 +1,6 @@
+parity 0 0 sum 0
+parity 0 1 sum 0
+parity 1 0 sum 0
+parity 1 1 sum 0
+generator 7 sign shifts hold on generators, hence arbitrary products
+Dirichlet and reflection arguments: 6 label permutations verified

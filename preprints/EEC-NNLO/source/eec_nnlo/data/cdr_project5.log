@@ -1,0 +1,66 @@
+sample q 1 [13, 13] 0.448
+sample q 2 [13, 13] 0.491
+sample q 3 [13, 13] 0.525
+sample q 4 [13, 13] 0.557
+sample q 5 [13, 13] 0.593
+sample q 6 [13, 13] 0.627
+sample q 7 [13, 13] 0.661
+sample q 8 [13, 13] 0.701
+sample q 9 [13, 13] 0.738
+sample q 10 [13, 13] 0.774
+sample q 11 [13, 13] 0.807
+sample q 12 [13, 13] 0.841
+sample q 13 [13, 13] 0.899
+sample q 14 [13, 13] 0.934
+sample q 15 [13, 13] 0.971
+sample q 16 [13, 13] 1.008
+sample q 17 [13, 13] 1.049
+sample q 18 [13, 13] 1.116
+sample q 19 [13, 13] 1.149
+sample q 5/4 [13, 13] 1.183
+sample q 11/9 [13, 13] 1.22
+sample q 21 [13, 13] 1.255
+sample i 1 [13, 13, 13] 2.274
+sample i 2 [13, 11, 12] 2.335
+sample i 3 [13, 13, 13] 2.397
+sample i 4 [13, 13, 13] 2.465
+sample i 5 [13, 13, 13] 2.528
+sample i 6 [13, 13, 13] 2.586
+sample i 7 [13, 13, 13] 2.646
+sample i 8 [13, 13, 13] 2.711
+sample i 9 [13, 13, 13] 2.769
+sample i 10 [13, 13, 13] 2.828
+sample i 11 [13, 13, 13] 2.89
+sample i 12 [13, 13, 13] 2.953
+sample i 13 [13, 13, 13] 3.014
+sample i 14 [13, 13, 13] 3.075
+sample i 15 [13, 13, 13] 3.135
+sample i 16 [13, 13, 13] 3.196
+sample i 17 [13, 13, 13] 3.257
+sample i 18 [13, 13, 13] 3.318
+sample i 19 [13, 13, 13] 3.381
+sample i 5/4 [13, 13, 13] 3.445
+sample i 11/9 [13, 13, 13] 3.51
+sample i 21 [13, 13, 13] 3.568
+sample s 1 [13] 1.57
+sample s 2 [13] 3.072
+sample s 3 [13] 4.578
+sample s 4 [13] 4.596
+sample s 5 [13] 4.614
+sample s 6 [13] 4.631
+sample s 7 [13] 4.649
+sample s 8 [13] 4.666
+sample s 9 [13] 4.684
+sample s 10 [13] 4.701
+sample s 11 [13] 4.719
+sample s 12 [13] 4.736
+sample s 13 [13] 4.756
+sample s 14 [13] 4.774
+sample s 15 [13] 4.793
+sample s 16 [13] 4.811
+sample s 17 [13] 4.828
+sample s 18 [13] 4.845
+sample s 19 [13] 4.863
+sample s 5/4 [13] 4.881
+sample s 11/9 [13] 4.898
+sample s 21 [13] 4.915

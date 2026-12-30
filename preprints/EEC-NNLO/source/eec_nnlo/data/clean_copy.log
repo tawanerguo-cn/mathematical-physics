@@ -1,0 +1,23 @@
+LO passed 3.68276e-61
+Symbolic LO, RG and nf2 pole identities OK
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 1.609s
+
+OK
+{'quadrature': [{'n': 24, 'abs_error': [9.7533796e-16, 2.0775289e-8, 4.3323854e-7]}, {'n': 40, 'abs_error': [2.4662036e-17, 2.3367478e-10, 6.0961190e-9]}, {'n': 64, 'abs_error': [2.4662036e-17, 2.7467767e-12, 8.7048981e-11]}, {'n': 96, 'abs_error': [2.4662036e-17, 5.2776712e-14, 1.9489810e-12]}, {'n': 128, 'abs_error': [2.4662036e-17, 2.7767125e-15, 1.2898101e-13]}], 'angular_max_rel': 3.892286e-17, 'SU3_nf5_Cff': 1136.787182829995324841761}
+{'expr': z*(1 - z)*(2*z - 1)*(7*(2*z - 1)**2 - 3), 'projections': [0, 0, 0], 'unused_z3': 1/630}
+moments passed
+{'tree_projection': np.float64(1.7763568394002505e-14), 'rotation': np.float64(1.5987211554602254e-14), 'permutation': np.float64(7.105427357601002e-15), 'V_pole': np.float64(2.220446049250313e-15), 'scalar_triangle': np.float64(1.0658141036401503e-14), 'unchanged': np.float64(0.0), 'conservation': np.float64(1.1102230246251565e-16), 'mass_shell': np.float64(7.28583859910259e-17), 'collinear_dot': np.float64(5.551115123125783e-17), 'soft_0.001': np.float64(0.1122358966412429), 'soft_1e-05': np.float64(0.0011324861841230938), 'soft_1e-07': np.float64(1.1325880845403091e-05)}
+all nine nf2 samples and missing-channel guard passed
+A 4.851440592218
+B 101.9718411508447
+C (nf2 only) 556.2389939855281
+C (ggg only) 0.02500258625090373
+singlet_qqg only (machine precision) -0.076703456009672718225
+NS_VV_antenna only (machine precision) 1370.2567316772360441
+OK: exact EERAD3-G20 comparison, seven dlog systems, fixed-angle GPL, color and detector exchange.
+diagrams 52 dots 106 lines 1679
+{'z': 0.5, 'ggg': 0.06188140097098673, 'qqg': -0.18984105362393996, 'qqgg': -0.02556623976094673, 'qqgg_se': 0.00585041627598462, 'qqQQ_matched': 0.1036765604193216, 'qqQQ_se': 0.001732423419183642, 'qqQQg_subtracted': -0.032169882563667596, 'qqQQg_se': 0.009696892311405738, 'S': -0.08201921455824596, 'se': 0.011456805052222954, 'SU3_nf5': -0.03313907658919028, 'SU3_nf5_se': 0.004629012142312304}
+closed forms, nine angles, singlet MC and missing channels verified
+Clean copy verified

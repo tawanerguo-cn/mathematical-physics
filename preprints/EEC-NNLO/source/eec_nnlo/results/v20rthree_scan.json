@@ -1,0 +1,11014 @@
+{
+ "scope": "RR masks containing 3; m=1, w=1, s=2; independent of series order",
+ "summary": {
+  "groups": 166,
+  "classes": 107,
+  "records": 301896,
+  "k": {
+   "2": 26,
+   "1": 140
+  },
+  "a_min": {
+   "1": 17,
+   "2": 149
+  },
+  "method": {
+   "direct": 160,
+   "fold": 6
+  },
+  "folded": [
+   23,
+   105,
+   107,
+   113,
+   155,
+   159
+  ],
+  "branches": 186,
+  "gauges": {
+   "4": 186
+  }
+ },
+ "rows": {
+  "0": {
+   "masks": [
+    3,
+    3,
+    7,
+    7,
+    15,
+    15
+   ],
+   "reduced": [
+    7,
+    7,
+    15,
+    15
+   ],
+   "k": 2,
+   "ray": 8,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1409,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 581,
+    "1": 589,
+    "2": 216,
+    "3": 23
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 8
+     }
+    }
+   ]
+  },
+  "1": {
+   "masks": [
+    3,
+    3,
+    7,
+    7,
+    15,
+    23
+   ],
+   "reduced": [
+    7,
+    7,
+    15,
+    23
+   ],
+   "k": 2,
+   "ray": 15,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1105,
+   "colors": [
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 512,
+    "1": 480,
+    "2": 107,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "2": {
+   "masks": [
+    3,
+    3,
+    7,
+    7,
+    15,
+    24
+   ],
+   "reduced": [
+    7,
+    7,
+    15,
+    24
+   ],
+   "k": 2,
+   "ray": 11,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 785,
+   "colors": [
+    0,
+    1,
+    3
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 259,
+    "1": 378,
+    "2": 144,
+    "3": 4
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "3": {
+   "masks": [
+    3,
+    3,
+    7,
+    7,
+    24,
+    24
+   ],
+   "reduced": [
+    7,
+    7,
+    24,
+    24
+   ],
+   "k": 2,
+   "ray": 9,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 117,
+   "colors": [
+    0,
+    1,
+    3
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 43,
+    "1": 57,
+    "2": 17
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 5
+     }
+    }
+   ]
+  },
+  "4": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    15,
+    15
+   ],
+   "reduced": [
+    7,
+    11,
+    15,
+    15
+   ],
+   "k": 2,
+   "ray": 9,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1272,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 404,
+    "1": 571,
+    "2": 255,
+    "3": 42
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 8
+     }
+    }
+   ]
+  },
+  "5": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    15,
+    20
+   ],
+   "reduced": [
+    7,
+    11,
+    15,
+    20
+   ],
+   "k": 2,
+   "ray": 14,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1637,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 628,
+    "1": 808,
+    "2": 191,
+    "3": 10
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      1,
+      0,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "6": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    15,
+    23
+   ],
+   "reduced": [
+    7,
+    11,
+    15,
+    23
+   ],
+   "k": 2,
+   "ray": 16,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1443,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 570,
+    "1": 717,
+    "2": 150,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "7": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    20,
+    23
+   ],
+   "reduced": [
+    7,
+    11,
+    20,
+    23
+   ],
+   "k": 2,
+   "ray": 14,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2020,
+   "colors": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 954,
+    "1": 901,
+    "2": 165
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 1
+     }
+    }
+   ]
+  },
+  "8": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    20,
+    24
+   ],
+   "reduced": [
+    7,
+    11,
+    20,
+    24
+   ],
+   "k": 2,
+   "ray": 18,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1439,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 468,
+    "1": 855,
+    "2": 116
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      1,
+      0,
+      3
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 30
+     }
+    }
+   ]
+  },
+  "9": {
+   "masks": [
+    3,
+    3,
+    7,
+    11,
+    23,
+    27
+   ],
+   "reduced": [
+    7,
+    11,
+    23,
+    27
+   ],
+   "k": 2,
+   "ray": 21,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2327,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 988,
+    "1": 1091,
+    "2": 232,
+    "3": 16
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      1,
+      0,
+      3
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "10": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    15,
+    15
+   ],
+   "reduced": [
+    7,
+    12,
+    15,
+    15
+   ],
+   "k": 2,
+   "ray": 10,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2064,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 943,
+    "1": 903,
+    "2": 210,
+    "3": 8
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 30,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "11": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    15,
+    23
+   ],
+   "reduced": [
+    7,
+    12,
+    15,
+    23
+   ],
+   "k": 2,
+   "ray": 17,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1653,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 819,
+    "1": 721,
+    "2": 113
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      3,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 43,
+      "roots": 7
+     }
+    }
+   ]
+  },
+  "12": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    15,
+    24
+   ],
+   "reduced": [
+    7,
+    12,
+    15,
+    24
+   ],
+   "k": 2,
+   "ray": 13,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1536,
+   "colors": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 704,
+    "1": 740,
+    "2": 92
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 68,
+      "roots": 19
+     }
+    }
+   ]
+  },
+  "13": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    15,
+    28
+   ],
+   "reduced": [
+    7,
+    12,
+    15,
+    28
+   ],
+   "k": 2,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 449,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 369,
+    "2": 80
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 52,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "14": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    23,
+    28
+   ],
+   "reduced": [
+    7,
+    12,
+    23,
+    28
+   ],
+   "k": 2,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 540,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 446,
+    "2": 94
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 96,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "15": {
+   "masks": [
+    3,
+    3,
+    7,
+    12,
+    24,
+    28
+   ],
+   "reduced": [
+    7,
+    12,
+    24,
+    28
+   ],
+   "k": 2,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 357,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 316,
+    "2": 41
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 81,
+      "roots": 12
+     }
+    }
+   ]
+  },
+  "16": {
+   "masks": [
+    3,
+    3,
+    7,
+    15,
+    24,
+    27
+   ],
+   "reduced": [
+    7,
+    15,
+    24,
+    27
+   ],
+   "k": 2,
+   "ray": 19,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1146,
+   "colors": [
+    1,
+    3
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 621,
+    "1": 449,
+    "2": 76
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      5,
+      4,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 46,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "17": {
+   "masks": [
+    3,
+    3,
+    7,
+    15,
+    24,
+    28
+   ],
+   "reduced": [
+    7,
+    15,
+    24,
+    28
+   ],
+   "k": 2,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 292,
+   "colors": [
+    0
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 236,
+    "2": 56
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      5,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 65,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "18": {
+   "masks": [
+    3,
+    3,
+    7,
+    24,
+    24,
+    27
+   ],
+   "reduced": [
+    7,
+    24,
+    24,
+    27
+   ],
+   "k": 2,
+   "ray": 13,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 276,
+   "colors": [
+    1,
+    3
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 171,
+    "1": 98,
+    "2": 7
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 1
+     }
+    }
+   ]
+  },
+  "19": {
+   "masks": [
+    3,
+    3,
+    7,
+    24,
+    24,
+    28
+   ],
+   "reduced": [
+    7,
+    24,
+    24,
+    28
+   ],
+   "k": 2,
+   "ray": 11,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 63,
+   "colors": [
+    0
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 55,
+    "2": 8
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      0,
+      1,
+      3
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 9
+     }
+    }
+   ]
+  },
+  "20": {
+   "masks": [
+    3,
+    3,
+    12,
+    12,
+    15,
+    15
+   ],
+   "reduced": [
+    12,
+    12,
+    15,
+    15
+   ],
+   "k": 2,
+   "ray": 9,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 430,
+   "colors": [
+    1,
+    3
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 152,
+    "1": 242,
+    "2": 36
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 4
+     }
+    }
+   ]
+  },
+  "21": {
+   "masks": [
+    3,
+    3,
+    12,
+    12,
+    15,
+    28
+   ],
+   "reduced": [
+    12,
+    12,
+    15,
+    28
+   ],
+   "k": 2,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 276,
+   "colors": [
+    1,
+    3
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 247,
+    "2": 29
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16
+     }
+    }
+   ]
+  },
+  "22": {
+   "masks": [
+    3,
+    3,
+    12,
+    12,
+    28,
+    28
+   ],
+   "reduced": [
+    12,
+    12,
+    28,
+    28
+   ],
+   "k": 2,
+   "ray": 8,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 117,
+   "colors": [
+    0,
+    1,
+    3
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 117
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {}
+    }
+   ]
+  },
+  "23": {
+   "masks": [
+    3,
+    3,
+    12,
+    15,
+    20,
+    23
+   ],
+   "reduced": [
+    12,
+    15,
+    20,
+    23
+   ],
+   "k": 2,
+   "ray": 19,
+   "a_min": 1,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2052,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1108,
+    "1": 854,
+    "2": 90
+   },
+   "kind": "fold",
+   "paths": [
+    {
+     "knots": [
+      12,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 28
+     }
+    },
+    {
+     "knots": [
+      15,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 3,
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "24": {
+   "masks": [
+    3,
+    3,
+    12,
+    15,
+    20,
+    28
+   ],
+   "reduced": [
+    12,
+    15,
+    20,
+    28
+   ],
+   "k": 2,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 319,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 294,
+    "2": 25
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 71,
+      "roots": 4
+     }
+    }
+   ]
+  },
+  "25": {
+   "masks": [
+    3,
+    3,
+    12,
+    20,
+    28,
+    28
+   ],
+   "reduced": [
+    12,
+    20,
+    28,
+    28
+   ],
+   "k": 2,
+   "ray": 11,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 84,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 1,
+   "m0_counts": {
+    "1": 84
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 27
+     }
+    }
+   ]
+  },
+  "26": {
+   "masks": [
+    3,
+    5,
+    7,
+    7,
+    15,
+    15
+   ],
+   "reduced": [
+    5,
+    7,
+    7,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 10,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1561,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 781,
+    "1": 554,
+    "2": 197,
+    "3": 29
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 8
+     }
+    }
+   ]
+  },
+  "27": {
+   "masks": [
+    3,
+    5,
+    7,
+    7,
+    15,
+    23
+   ],
+   "reduced": [
+    5,
+    7,
+    7,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1470,
+   "colors": [
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 845,
+    "1": 517,
+    "2": 103,
+    "3": 5
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "28": {
+   "masks": [
+    3,
+    5,
+    7,
+    7,
+    15,
+    24
+   ],
+   "reduced": [
+    5,
+    7,
+    7,
+    15,
+    24
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 662,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 296,
+    "1": 228,
+    "2": 132,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "29": {
+   "masks": [
+    3,
+    5,
+    7,
+    7,
+    24,
+    24
+   ],
+   "reduced": [
+    5,
+    7,
+    7,
+    24,
+    24
+   ],
+   "k": 1,
+   "ray": 11,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 104,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 48,
+    "1": 36,
+    "2": 20
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 5
+     }
+    }
+   ]
+  },
+  "30": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    15
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2014,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1073,
+    "1": 703,
+    "2": 214,
+    "3": 24
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 8
+     }
+    }
+   ]
+  },
+  "31": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    21
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    15,
+    21
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2543,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1443,
+    "1": 872,
+    "2": 213,
+    "3": 15
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      1,
+      0,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 7,
+      "sign": 13
+     }
+    }
+   ]
+  },
+  "32": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    23
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 20,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2450,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1467,
+    "1": 825,
+    "2": 151,
+    "3": 7
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "33": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    24
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    15,
+    24
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2115,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1195,
+    "1": 766,
+    "2": 148,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "34": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    15,
+    26
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    15,
+    26
+   ],
+   "k": 1,
+   "ray": 19,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2210,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1217,
+    "1": 779,
+    "2": 200,
+    "3": 14
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 7,
+      "sign": 13
+     }
+    }
+   ]
+  },
+  "35": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    21,
+    23
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    21,
+    23
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2759,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1496,
+    "1": 992,
+    "2": 249,
+    "3": 22
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 5,
+      "sign": 10
+     }
+    }
+   ]
+  },
+  "36": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    21,
+    24
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    21,
+    24
+   ],
+   "k": 1,
+   "ray": 29,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2505,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1393,
+    "1": 916,
+    "2": 190,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 6,
+      "sign": 25
+     }
+    }
+   ]
+  },
+  "37": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    23,
+    26
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    23,
+    26
+   ],
+   "k": 1,
+   "ray": 27,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2740,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1511,
+    "1": 964,
+    "2": 245,
+    "3": 20
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 10,
+      "sign": 15
+     }
+    }
+   ]
+  },
+  "38": {
+   "masks": [
+    3,
+    5,
+    7,
+    10,
+    24,
+    26
+   ],
+   "reduced": [
+    5,
+    7,
+    10,
+    24,
+    26
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1698,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 943,
+    "1": 638,
+    "2": 117
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 15,
+      "roots": 4
+     }
+    }
+   ]
+  },
+  "39": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    15
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2440,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1271,
+    "1": 861,
+    "2": 264,
+    "3": 44
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 8
+     }
+    }
+   ]
+  },
+  "40": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    20
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    15,
+    20
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2759,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1551,
+    "1": 983,
+    "2": 217,
+    "3": 8
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      1,
+      0,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "41": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    23
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2491,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1462,
+    "1": 860,
+    "2": 163,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "42": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    24
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    15,
+    24
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2390,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1327,
+    "1": 866,
+    "2": 189,
+    "3": 8
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "43": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    15,
+    27
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    15,
+    27
+   ],
+   "k": 1,
+   "ray": 20,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2166,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1220,
+    "1": 778,
+    "2": 161,
+    "3": 7
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "44": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    20,
+    23
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    20,
+    23
+   ],
+   "k": 1,
+   "ray": 19,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2543,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1517,
+    "1": 880,
+    "2": 146
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 1
+     }
+    }
+   ]
+  },
+  "45": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    20,
+    24
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    20,
+    24
+   ],
+   "k": 1,
+   "ray": 24,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2505,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1423,
+    "1": 944,
+    "2": 138
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      1,
+      0,
+      3
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 30
+     }
+    }
+   ]
+  },
+  "46": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    23,
+    27
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    23,
+    27
+   ],
+   "k": 1,
+   "ray": 28,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2918,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1699,
+    "1": 998,
+    "2": 207,
+    "3": 14
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      1,
+      0,
+      3
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "47": {
+   "masks": [
+    3,
+    5,
+    7,
+    11,
+    24,
+    27
+   ],
+   "reduced": [
+    5,
+    7,
+    11,
+    24,
+    27
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2337,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1315,
+    "1": 874,
+    "2": 148
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 1
+     }
+    }
+   ]
+  },
+  "48": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    15,
+    15
+   ],
+   "reduced": [
+    5,
+    7,
+    12,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2014,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1205,
+    "1": 637,
+    "2": 160,
+    "3": 12
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 30,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "49": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    15,
+    23
+   ],
+   "reduced": [
+    5,
+    7,
+    12,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 20,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2450,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1534,
+    "1": 795,
+    "2": 121
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      3,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 43,
+      "roots": 7
+     }
+    }
+   ]
+  },
+  "50": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    15,
+    24
+   ],
+   "reduced": [
+    5,
+    7,
+    12,
+    15,
+    24
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2115,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1203,
+    "1": 793,
+    "2": 119
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 68,
+      "roots": 19
+     }
+    }
+   ]
+  },
+  "51": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    15,
+    28
+   ],
+   "reduced": [
+    5,
+    7,
+    12,
+    15,
+    28
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2210,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1251,
+    "1": 837,
+    "2": 122
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 52,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "52": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    23,
+    28
+   ],
+   "reduced": [
+    5,
+    7,
+    12,
+    23,
+    28
+   ],
+   "k": 1,
+   "ray": 20,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2740,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1549,
+    "1": 1036,
+    "2": 155
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 96,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "53": {
+   "masks": [
+    3,
+    5,
+    7,
+    12,
+    24,
+    28
+   ],
+   "reduced": [
+    5,
+    7,
+    12,
+    24,
+    28
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1698,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1006,
+    "1": 644,
+    "2": 48
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 81,
+      "roots": 12
+     }
+    }
+   ]
+  },
+  "54": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    15,
+    15
+   ],
+   "reduced": [
+    5,
+    7,
+    13,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2440,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1367,
+    "1": 788,
+    "2": 252,
+    "3": 33
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      2,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "55": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    15,
+    23
+   ],
+   "reduced": [
+    5,
+    7,
+    13,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 20,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2491,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1555,
+    "1": 782,
+    "2": 147,
+    "3": 7
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 24,
+      "sign": 23
+     }
+    }
+   ]
+  },
+  "56": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    15,
+    24
+   ],
+   "reduced": [
+    5,
+    7,
+    13,
+    15,
+    24
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2390,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1286,
+    "1": 884,
+    "2": 211,
+    "3": 9
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      5,
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 16,
+      "sign": 39
+     }
+    }
+   ]
+  },
+  "57": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    15,
+    29
+   ],
+   "reduced": [
+    5,
+    7,
+    13,
+    15,
+    29
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2166,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1178,
+    "1": 776,
+    "2": 192,
+    "3": 20
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 49,
+      "roots": 18
+     }
+    }
+   ]
+  },
+  "58": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    23,
+    29
+   ],
+   "reduced": [
+    5,
+    7,
+    13,
+    23,
+    29
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2918,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1576,
+    "1": 1063,
+    "2": 257,
+    "3": 22
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 32,
+      "sign": 12
+     }
+    }
+   ]
+  },
+  "59": {
+   "masks": [
+    3,
+    5,
+    7,
+    13,
+    24,
+    29
+   ],
+   "reduced": [
+    5,
+    7,
+    13,
+    24,
+    29
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2337,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1296,
+    "1": 858,
+    "2": 178,
+    "3": 5
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 33,
+      "sign": 79
+     }
+    }
+   ]
+  },
+  "60": {
+   "masks": [
+    3,
+    5,
+    7,
+    15,
+    24,
+    26
+   ],
+   "reduced": [
+    5,
+    7,
+    15,
+    24,
+    26
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1640,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 907,
+    "1": 607,
+    "2": 124,
+    "3": 2
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 17,
+      "sign": 38
+     }
+    }
+   ]
+  },
+  "61": {
+   "masks": [
+    3,
+    5,
+    7,
+    15,
+    24,
+    27
+   ],
+   "reduced": [
+    5,
+    7,
+    15,
+    24,
+    27
+   ],
+   "k": 1,
+   "ray": 23,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1471,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 867,
+    "1": 525,
+    "2": 79
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      5,
+      4,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 46,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "62": {
+   "masks": [
+    3,
+    5,
+    7,
+    15,
+    24,
+    28
+   ],
+   "reduced": [
+    5,
+    7,
+    15,
+    24,
+    28
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1640,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 913,
+    "1": 631,
+    "2": 96
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      5,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 65,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "63": {
+   "masks": [
+    3,
+    5,
+    7,
+    15,
+    24,
+    29
+   ],
+   "reduced": [
+    5,
+    7,
+    15,
+    24,
+    29
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1471,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 789,
+    "1": 569,
+    "2": 111,
+    "3": 2
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 9,
+      "sign": 69
+     }
+    }
+   ]
+  },
+  "64": {
+   "masks": [
+    3,
+    5,
+    7,
+    24,
+    24,
+    26
+   ],
+   "reduced": [
+    5,
+    7,
+    24,
+    24,
+    26
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 357,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 211,
+    "1": 127,
+    "2": 19
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 15,
+      "roots": 4
+     }
+    }
+   ]
+  },
+  "65": {
+   "masks": [
+    3,
+    5,
+    7,
+    24,
+    24,
+    27
+   ],
+   "reduced": [
+    5,
+    7,
+    24,
+    24,
+    27
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 319,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 202,
+    "1": 108,
+    "2": 9
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 1
+     }
+    }
+   ]
+  },
+  "66": {
+   "masks": [
+    3,
+    5,
+    7,
+    24,
+    24,
+    28
+   ],
+   "reduced": [
+    5,
+    7,
+    24,
+    24,
+    28
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 357,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 195,
+    "1": 146,
+    "2": 16
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      0,
+      1,
+      3
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 9
+     }
+    }
+   ]
+  },
+  "67": {
+   "masks": [
+    3,
+    5,
+    7,
+    24,
+    24,
+    29
+   ],
+   "reduced": [
+    5,
+    7,
+    24,
+    24,
+    29
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 319,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 175,
+    "1": 126,
+    "2": 18
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 14,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "68": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    15,
+    15
+   ],
+   "reduced": [
+    5,
+    10,
+    12,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1677,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 972,
+    "1": 612,
+    "2": 93
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 4
+     }
+    }
+   ]
+  },
+  "69": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    15,
+    19
+   ],
+   "reduced": [
+    5,
+    10,
+    12,
+    15,
+    19
+   ],
+   "k": 1,
+   "ray": 26,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1560,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 849,
+    "1": 609,
+    "2": 102
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 30,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "70": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    15,
+    21
+   ],
+   "reduced": [
+    5,
+    10,
+    12,
+    15,
+    21
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1560,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1077,
+    "1": 432,
+    "2": 51
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 12,
+     "roots": [
+      1,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 9,
+      "sign": 11
+     }
+    }
+   ]
+  },
+  "71": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    15,
+    28
+   ],
+   "reduced": [
+    5,
+    10,
+    12,
+    15,
+    28
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1266,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 720,
+    "1": 519,
+    "2": 27
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16
+     }
+    }
+   ]
+  },
+  "72": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    19,
+    21
+   ],
+   "reduced": [
+    5,
+    10,
+    12,
+    19,
+    21
+   ],
+   "k": 1,
+   "ray": 32,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2730,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1713,
+    "1": 861,
+    "2": 150,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 11,
+      "sign": 26
+     }
+    }
+   ]
+  },
+  "73": {
+   "masks": [
+    3,
+    5,
+    10,
+    12,
+    21,
+    28
+   ],
+   "reduced": [
+    5,
+    10,
+    12,
+    21,
+    28
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2730,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1812,
+    "1": 843,
+    "2": 75
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 29
+     }
+    }
+   ]
+  },
+  "74": {
+   "masks": [
+    3,
+    5,
+    10,
+    15,
+    19,
+    23
+   ],
+   "reduced": [
+    5,
+    10,
+    15,
+    19,
+    23
+   ],
+   "k": 1,
+   "ray": 29,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2628,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1596,
+    "1": 864,
+    "2": 159,
+    "3": 9
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "75": {
+   "masks": [
+    3,
+    5,
+    10,
+    15,
+    20,
+    23
+   ],
+   "reduced": [
+    5,
+    10,
+    15,
+    20,
+    23
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2838,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1841,
+    "1": 885,
+    "2": 112
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      1,
+      0,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 1,
+      "nonlinear": 4,
+      "sign": 15
+     }
+    }
+   ]
+  },
+  "76": {
+   "masks": [
+    3,
+    5,
+    10,
+    15,
+    20,
+    28
+   ],
+   "reduced": [
+    5,
+    10,
+    15,
+    20,
+    28
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3157,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2030,
+    "1": 1024,
+    "2": 103
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 26
+     }
+    }
+   ]
+  },
+  "77": {
+   "masks": [
+    3,
+    5,
+    10,
+    19,
+    21,
+    23
+   ],
+   "reduced": [
+    5,
+    10,
+    19,
+    21,
+    23
+   ],
+   "k": 1,
+   "ray": 23,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2250,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1125,
+    "1": 882,
+    "2": 228,
+    "3": 15
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 5,
+      "sign": 10
+     }
+    }
+   ]
+  },
+  "78": {
+   "masks": [
+    3,
+    5,
+    10,
+    19,
+    21,
+    27
+   ],
+   "reduced": [
+    5,
+    10,
+    19,
+    21,
+    27
+   ],
+   "k": 1,
+   "ray": 34,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2883,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1731,
+    "1": 927,
+    "2": 213,
+    "3": 12
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      1,
+      0,
+      3
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 10,
+      "sign": 15
+     }
+    }
+   ]
+  },
+  "79": {
+   "masks": [
+    3,
+    5,
+    10,
+    20,
+    21,
+    23
+   ],
+   "reduced": [
+    5,
+    10,
+    20,
+    21,
+    23
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2115,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1404,
+    "1": 629,
+    "2": 82
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 20,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "80": {
+   "masks": [
+    3,
+    5,
+    10,
+    20,
+    21,
+    28
+   ],
+   "reduced": [
+    5,
+    10,
+    20,
+    21,
+    28
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2505,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1618,
+    "1": 806,
+    "2": 81
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      1,
+      0,
+      4
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 14
+     }
+    }
+   ]
+  },
+  "81": {
+   "masks": [
+    3,
+    5,
+    10,
+    20,
+    23,
+    26
+   ],
+   "reduced": [
+    5,
+    10,
+    20,
+    23,
+    26
+   ],
+   "k": 1,
+   "ray": 31,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3157,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2049,
+    "1": 929,
+    "2": 171,
+    "3": 8
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 12,
+     "roots": [
+      1,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 7,
+      "sign": 16
+     }
+    }
+   ]
+  },
+  "82": {
+   "masks": [
+    3,
+    5,
+    10,
+    20,
+    26,
+    28
+   ],
+   "reduced": [
+    5,
+    10,
+    20,
+    26,
+    28
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3220,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2069,
+    "1": 1026,
+    "2": 125
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 27
+     }
+    }
+   ]
+  },
+  "83": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    15,
+    15
+   ],
+   "reduced": [
+    5,
+    11,
+    13,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2172,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1224,
+    "1": 708,
+    "2": 213,
+    "3": 27
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      2,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "84": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    15,
+    20
+   ],
+   "reduced": [
+    5,
+    11,
+    13,
+    15,
+    20
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2250,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1365,
+    "1": 735,
+    "2": 141,
+    "3": 9
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      5,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 16,
+      "sign": 39
+     }
+    }
+   ]
+  },
+  "85": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    15,
+    27
+   ],
+   "reduced": [
+    5,
+    11,
+    13,
+    15,
+    27
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2103,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1350,
+    "1": 651,
+    "2": 102
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 24,
+      "sign": 23
+     }
+    }
+   ]
+  },
+  "86": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    15,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    13,
+    15,
+    29
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2103,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1257,
+    "1": 690,
+    "2": 144,
+    "3": 12
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 49,
+      "roots": 18
+     }
+    }
+   ]
+  },
+  "87": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    20,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    13,
+    20,
+    29
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2883,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1653,
+    "1": 1041,
+    "2": 183,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 33,
+      "sign": 79
+     }
+    }
+   ]
+  },
+  "88": {
+   "masks": [
+    3,
+    5,
+    11,
+    13,
+    27,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    13,
+    27,
+    29
+   ],
+   "k": 1,
+   "ray": 22,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3384,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1920,
+    "1": 1176,
+    "2": 267,
+    "3": 21
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 32,
+      "sign": 12
+     }
+    }
+   ]
+  },
+  "89": {
+   "masks": [
+    3,
+    5,
+    11,
+    15,
+    21,
+    23
+   ],
+   "reduced": [
+    5,
+    11,
+    15,
+    21,
+    23
+   ],
+   "k": 1,
+   "ray": 24,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3123,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1987,
+    "1": 939,
+    "2": 187,
+    "3": 10
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      1,
+      0,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 16,
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "90": {
+   "masks": [
+    3,
+    5,
+    11,
+    15,
+    21,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    15,
+    21,
+    29
+   ],
+   "k": 1,
+   "ray": 19,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3391,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1964,
+    "1": 1127,
+    "2": 275,
+    "3": 25
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 25,
+      "sign": 12
+     }
+    }
+   ]
+  },
+  "91": {
+   "masks": [
+    3,
+    5,
+    11,
+    15,
+    24,
+    26
+   ],
+   "reduced": [
+    5,
+    11,
+    15,
+    24,
+    26
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3496,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2250,
+    "1": 1049,
+    "2": 194,
+    "3": 3
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 17,
+      "sign": 38
+     }
+    }
+   ]
+  },
+  "92": {
+   "masks": [
+    3,
+    5,
+    11,
+    15,
+    24,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    15,
+    24,
+    29
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3206,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1961,
+    "1": 1051,
+    "2": 190,
+    "3": 4
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 9,
+      "sign": 69
+     }
+    }
+   ]
+  },
+  "93": {
+   "masks": [
+    3,
+    5,
+    11,
+    20,
+    21,
+    23
+   ],
+   "reduced": [
+    5,
+    11,
+    20,
+    21,
+    23
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2210,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1504,
+    "1": 628,
+    "2": 78
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 16,
+      "sign": 18
+     }
+    }
+   ]
+  },
+  "94": {
+   "masks": [
+    3,
+    5,
+    11,
+    20,
+    21,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    20,
+    21,
+    29
+   ],
+   "k": 1,
+   "ray": 19,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2740,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1577,
+    "1": 994,
+    "2": 161,
+    "3": 8
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 12,
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "95": {
+   "masks": [
+    3,
+    5,
+    11,
+    20,
+    24,
+    26
+   ],
+   "reduced": [
+    5,
+    11,
+    20,
+    24,
+    26
+   ],
+   "k": 1,
+   "ray": 30,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3220,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2140,
+    "1": 964,
+    "2": 116
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 20,
+      "sign": 81
+     }
+    }
+   ]
+  },
+  "96": {
+   "masks": [
+    3,
+    5,
+    11,
+    20,
+    24,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    20,
+    24,
+    29
+   ],
+   "k": 1,
+   "ray": 25,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3157,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1964,
+    "1": 1070,
+    "2": 123
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      1,
+      0,
+      3
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 6,
+      "sign": 116
+     }
+    }
+   ]
+  },
+  "97": {
+   "masks": [
+    3,
+    5,
+    11,
+    21,
+    23,
+    27
+   ],
+   "reduced": [
+    5,
+    11,
+    21,
+    23,
+    27
+   ],
+   "k": 1,
+   "ray": 34,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3391,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2262,
+    "1": 961,
+    "2": 162,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      1,
+      0,
+      4
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 25,
+      "sign": 36
+     }
+    }
+   ]
+  },
+  "98": {
+   "masks": [
+    3,
+    5,
+    11,
+    21,
+    27,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    21,
+    27,
+    29
+   ],
+   "k": 1,
+   "ray": 28,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3870,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2250,
+    "1": 1305,
+    "2": 295,
+    "3": 20
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      2,
+      2,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 43,
+      "sign": 15
+     }
+    }
+   ]
+  },
+  "99": {
+   "masks": [
+    3,
+    5,
+    11,
+    24,
+    26,
+    27
+   ],
+   "reduced": [
+    5,
+    11,
+    24,
+    26,
+    27
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2712,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1712,
+    "1": 838,
+    "2": 154,
+    "3": 8
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 16,
+      "sign": 18
+     }
+    }
+   ]
+  },
+  "100": {
+   "masks": [
+    3,
+    5,
+    11,
+    24,
+    27,
+    29
+   ],
+   "reduced": [
+    5,
+    11,
+    24,
+    27,
+    29
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2986,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1779,
+    "1": 1012,
+    "2": 187,
+    "3": 8
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 32,
+      "roots": 6
+     }
+    }
+   ]
+  },
+  "101": {
+   "masks": [
+    3,
+    5,
+    12,
+    13,
+    15,
+    15
+   ],
+   "reduced": [
+    5,
+    12,
+    13,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2014,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1222,
+    "1": 648,
+    "2": 139,
+    "3": 5
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 4
+     }
+    }
+   ]
+  },
+  "102": {
+   "masks": [
+    3,
+    5,
+    12,
+    13,
+    15,
+    28
+   ],
+   "reduced": [
+    5,
+    12,
+    13,
+    15,
+    28
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2543,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1708,
+    "1": 757,
+    "2": 78
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22,
+      "roots": 10
+     }
+    }
+   ]
+  },
+  "103": {
+   "masks": [
+    3,
+    5,
+    12,
+    13,
+    15,
+    29
+   ],
+   "reduced": [
+    5,
+    12,
+    13,
+    15,
+    29
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2450,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1509,
+    "1": 827,
+    "2": 112,
+    "3": 2
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 26,
+      "roots": 6
+     }
+    }
+   ]
+  },
+  "104": {
+   "masks": [
+    3,
+    5,
+    12,
+    13,
+    28,
+    29
+   ],
+   "reduced": [
+    5,
+    12,
+    13,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2759,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1732,
+    "1": 942,
+    "2": 85
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22
+     }
+    }
+   ]
+  },
+  "105": {
+   "masks": [
+    3,
+    5,
+    12,
+    15,
+    21,
+    23
+   ],
+   "reduced": [
+    5,
+    12,
+    15,
+    21,
+    23
+   ],
+   "k": 1,
+   "ray": 22,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2628,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1791,
+    "1": 735,
+    "2": 102
+   },
+   "kind": "fold",
+   "paths": [
+    {
+     "knots": [
+      12,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 24
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 28
+     }
+    },
+    {
+     "knots": [
+      15,
+      21
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 19
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 3,
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "106": {
+   "masks": [
+    3,
+    5,
+    12,
+    15,
+    21,
+    29
+   ],
+   "reduced": [
+    5,
+    12,
+    15,
+    21,
+    29
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2628,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1713,
+    "1": 825,
+    "2": 90
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 24,
+     "roots": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      3,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 19,
+      "sign": 36
+     }
+    }
+   ]
+  },
+  "107": {
+   "masks": [
+    3,
+    5,
+    12,
+    15,
+    24,
+    26
+   ],
+   "reduced": [
+    5,
+    12,
+    15,
+    24,
+    26
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3157,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2175,
+    "1": 877,
+    "2": 105
+   },
+   "kind": "fold",
+   "paths": [
+    {
+     "knots": [
+      12,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 30
+     }
+    },
+    {
+     "knots": [
+      12,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 24,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 29
+     }
+    },
+    {
+     "knots": [
+      15,
+      26
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 19,
+      "roots": 5
+     }
+    }
+   ]
+  },
+  "108": {
+   "masks": [
+    3,
+    5,
+    12,
+    15,
+    24,
+    29
+   ],
+   "reduced": [
+    5,
+    12,
+    15,
+    24,
+    29
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2838,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1864,
+    "1": 894,
+    "2": 80
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 10,
+      "sign": 63
+     }
+    }
+   ]
+  },
+  "109": {
+   "masks": [
+    3,
+    5,
+    12,
+    21,
+    23,
+    28
+   ],
+   "reduced": [
+    5,
+    12,
+    21,
+    23,
+    28
+   ],
+   "k": 1,
+   "ray": 22,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2883,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1950,
+    "1": 855,
+    "2": 78
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      1,
+      0,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 12,
+      "sign": 59
+     }
+    }
+   ]
+  },
+  "110": {
+   "masks": [
+    3,
+    5,
+    12,
+    21,
+    28,
+    29
+   ],
+   "reduced": [
+    5,
+    12,
+    21,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2250,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1395,
+    "1": 792,
+    "2": 63
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 94
+     }
+    }
+   ]
+  },
+  "111": {
+   "masks": [
+    3,
+    5,
+    12,
+    24,
+    26,
+    28
+   ],
+   "reduced": [
+    5,
+    12,
+    24,
+    26,
+    28
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2505,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1719,
+    "1": 756,
+    "2": 30
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 105,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "112": {
+   "masks": [
+    3,
+    5,
+    12,
+    24,
+    28,
+    29
+   ],
+   "reduced": [
+    5,
+    12,
+    24,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2115,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1405,
+    "1": 672,
+    "2": 38
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 98
+     }
+    }
+   ]
+  },
+  "113": {
+   "masks": [
+    3,
+    5,
+    13,
+    15,
+    24,
+    27
+   ],
+   "reduced": [
+    5,
+    13,
+    15,
+    24,
+    27
+   ],
+   "k": 1,
+   "ray": 24,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3206,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2188,
+    "1": 902,
+    "2": 116
+   },
+   "kind": "fold",
+   "paths": [
+    {
+     "knots": [
+      13,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 17,
+      "roots": 2
+     }
+    },
+    {
+     "knots": [
+      13,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 24,
+      "roots": 5
+     }
+    },
+    {
+     "knots": [
+      15,
+      24
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 29
+     }
+    },
+    {
+     "knots": [
+      15,
+      27
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 27,
+      "roots": 3
+     }
+    }
+   ]
+  },
+  "114": {
+   "masks": [
+    3,
+    5,
+    13,
+    15,
+    24,
+    28
+   ],
+   "reduced": [
+    5,
+    13,
+    15,
+    24,
+    28
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3496,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2361,
+    "1": 1022,
+    "2": 113
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 11,
+      "sign": 30
+     }
+    }
+   ]
+  },
+  "115": {
+   "masks": [
+    3,
+    5,
+    13,
+    24,
+    27,
+    29
+   ],
+   "reduced": [
+    5,
+    13,
+    24,
+    27,
+    29
+   ],
+   "k": 1,
+   "ray": 23,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2986,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1910,
+    "1": 965,
+    "2": 111
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 24,
+     "roots": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      5,
+      4,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 17,
+      "sign": 43
+     }
+    }
+   ]
+  },
+  "116": {
+   "masks": [
+    3,
+    5,
+    13,
+    24,
+    28,
+    29
+   ],
+   "reduced": [
+    5,
+    13,
+    24,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2712,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1783,
+    "1": 861,
+    "2": 68
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 76
+     }
+    }
+   ]
+  },
+  "117": {
+   "masks": [
+    3,
+    5,
+    24,
+    24,
+    26,
+    27
+   ],
+   "reduced": [
+    5,
+    24,
+    24,
+    26,
+    27
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1536,
+   "colors": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 954,
+    "1": 525,
+    "2": 57
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 12,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "118": {
+   "masks": [
+    3,
+    5,
+    24,
+    24,
+    26,
+    28
+   ],
+   "reduced": [
+    5,
+    24,
+    24,
+    26,
+    28
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1439,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 954,
+    "1": 459,
+    "2": 26
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1,
+      4
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 12
+     }
+    }
+   ]
+  },
+  "119": {
+   "masks": [
+    3,
+    5,
+    24,
+    24,
+    27,
+    29
+   ],
+   "reduced": [
+    5,
+    24,
+    24,
+    27,
+    29
+   ],
+   "k": 1,
+   "ray": 19,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2052,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1246,
+    "1": 723,
+    "2": 83
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1,
+      4
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 11,
+      "roots": 1
+     }
+    }
+   ]
+  },
+  "120": {
+   "masks": [
+    3,
+    5,
+    24,
+    24,
+    28,
+    29
+   ],
+   "reduced": [
+    5,
+    24,
+    24,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1536,
+   "colors": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 989,
+    "1": 525,
+    "2": 22
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      0,
+      1,
+      3,
+      4
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {}
+    }
+   ]
+  },
+  "121": {
+   "masks": [
+    3,
+    7,
+    7,
+    15,
+    15
+   ],
+   "reduced": [
+    7,
+    7,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 8,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 163,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 118,
+    "1": 42,
+    "2": 3
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 8
+     }
+    }
+   ]
+  },
+  "122": {
+   "masks": [
+    3,
+    7,
+    7,
+    15,
+    23
+   ],
+   "reduced": [
+    7,
+    7,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 212,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 165,
+    "1": 44,
+    "2": 3
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "123": {
+   "masks": [
+    3,
+    7,
+    11,
+    15,
+    15
+   ],
+   "reduced": [
+    7,
+    11,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 9,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 90,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 54,
+    "1": 33,
+    "2": 3
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 8
+     }
+    }
+   ]
+  },
+  "124": {
+   "masks": [
+    3,
+    7,
+    11,
+    15,
+    20
+   ],
+   "reduced": [
+    7,
+    11,
+    15,
+    20
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 167,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 143,
+    "1": 24
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      1,
+      0,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 31
+     }
+    }
+   ]
+  },
+  "125": {
+   "masks": [
+    3,
+    7,
+    11,
+    15,
+    23
+   ],
+   "reduced": [
+    7,
+    11,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 174,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 132,
+    "1": 40,
+    "2": 2
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "126": {
+   "masks": [
+    3,
+    7,
+    11,
+    20,
+    23
+   ],
+   "reduced": [
+    7,
+    11,
+    20,
+    23
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 143,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 120,
+    "1": 23
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 1,
+     "roots": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 1
+     }
+    }
+   ]
+  },
+  "127": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    15,
+    15
+   ],
+   "reduced": [
+    7,
+    12,
+    13,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2212,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1350,
+    "1": 673,
+    "2": 177,
+    "3": 12
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 53,
+      "roots": 14
+     }
+    }
+   ]
+  },
+  "128": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    15,
+    23
+   ],
+   "reduced": [
+    7,
+    12,
+    13,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 20,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2714,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1869,
+    "1": 752,
+    "2": 93
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      6,
+      5,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 34,
+      "size": 6,
+      "sign": 47
+     }
+    }
+   ]
+  },
+  "129": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    15,
+    24
+   ],
+   "reduced": [
+    7,
+    12,
+    13,
+    15,
+    24
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2712,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1748,
+    "1": 843,
+    "2": 121
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      6,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 62,
+      "sign": 119
+     }
+    }
+   ]
+  },
+  "130": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    15,
+    29
+   ],
+   "reduced": [
+    7,
+    12,
+    13,
+    15,
+    29
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2714,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1622,
+    "1": 917,
+    "2": 169,
+    "3": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      6,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 100,
+      "roots": 58
+     }
+    }
+   ]
+  },
+  "131": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    23,
+    29
+   ],
+   "reduced": [
+    7,
+    12,
+    13,
+    23,
+    29
+   ],
+   "k": 1,
+   "ray": 21,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 4027,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2456,
+    "1": 1331,
+    "2": 235,
+    "3": 5
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      1,
+      2,
+      2,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      6,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 62,
+      "sign": 61,
+      "size": 8
+     }
+    }
+   ]
+  },
+  "132": {
+   "masks": [
+    3,
+    7,
+    12,
+    13,
+    24,
+    29
+   ],
+   "reduced": [
+    7,
+    12,
+    13,
+    24,
+    29
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3496,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2218,
+    "1": 1152,
+    "2": 126
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      6,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 124,
+      "sign": 271
+     }
+    }
+   ]
+  },
+  "133": {
+   "masks": [
+    3,
+    7,
+    12,
+    15,
+    15
+   ],
+   "reduced": [
+    7,
+    12,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 10,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 150,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 126,
+    "1": 24
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 30,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "134": {
+   "masks": [
+    3,
+    7,
+    12,
+    15,
+    23
+   ],
+   "reduced": [
+    7,
+    12,
+    15,
+    23
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 202,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 178,
+    "1": 24
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      3,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 43,
+      "roots": 7
+     }
+    }
+   ]
+  },
+  "135": {
+   "masks": [
+    3,
+    7,
+    12,
+    15,
+    28,
+    29
+   ],
+   "reduced": [
+    7,
+    12,
+    15,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1779,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1154,
+    "1": 555,
+    "2": 70
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 24,
+     "roots": [
+      1,
+      2,
+      3,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      6,
+      3,
+      0,
+      1,
+      4,
+      5
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 115,
+      "roots": 68
+     }
+    }
+   ]
+  },
+  "136": {
+   "masks": [
+    3,
+    7,
+    12,
+    23,
+    28,
+    29
+   ],
+   "reduced": [
+    7,
+    12,
+    23,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 19,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2206,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1382,
+    "1": 738,
+    "2": 86
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      6,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 87,
+      "sign": 278
+     }
+    }
+   ]
+  },
+  "137": {
+   "masks": [
+    3,
+    7,
+    12,
+    24,
+    28,
+    29
+   ],
+   "reduced": [
+    7,
+    12,
+    24,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1640,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1097,
+    "1": 513,
+    "2": 30
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      6,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 50,
+      "sign": 94
+     }
+    }
+   ]
+  },
+  "138": {
+   "masks": [
+    3,
+    7,
+    13,
+    15,
+    15
+   ],
+   "reduced": [
+    7,
+    13,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 10,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 153,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 74,
+    "1": 64,
+    "2": 15
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      2,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22,
+      "roots": 2
+     }
+    }
+   ]
+  },
+  "139": {
+   "masks": [
+    3,
+    7,
+    13,
+    15,
+    24
+   ],
+   "reduced": [
+    7,
+    13,
+    15,
+    24
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 196,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 119,
+    "1": 73,
+    "2": 4
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      5,
+      2,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 16,
+      "sign": 39
+     }
+    }
+   ]
+  },
+  "140": {
+   "masks": [
+    3,
+    7,
+    13,
+    15,
+    29
+   ],
+   "reduced": [
+    7,
+    13,
+    15,
+    29
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 242,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 144,
+    "1": 84,
+    "2": 14
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 49,
+      "roots": 18
+     }
+    }
+   ]
+  },
+  "141": {
+   "masks": [
+    3,
+    7,
+    13,
+    24,
+    29
+   ],
+   "reduced": [
+    7,
+    13,
+    24,
+    29
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 212,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 140,
+    "1": 68,
+    "2": 4
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 33,
+      "sign": 79
+     }
+    }
+   ]
+  },
+  "142": {
+   "masks": [
+    3,
+    7,
+    15,
+    24,
+    25,
+    27
+   ],
+   "reduced": [
+    7,
+    15,
+    24,
+    25,
+    27
+   ],
+   "k": 1,
+   "ray": 22,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1779,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1148,
+    "1": 555,
+    "2": 76
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      6,
+      0,
+      1,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 30,
+      "sign": 67,
+      "size": 4
+     }
+    }
+   ]
+  },
+  "143": {
+   "masks": [
+    3,
+    7,
+    15,
+    24,
+    25,
+    29
+   ],
+   "reduced": [
+    7,
+    15,
+    24,
+    25,
+    29
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2206,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1360,
+    "1": 734,
+    "2": 110,
+    "3": 2
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      1,
+      2,
+      2,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      6,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 64,
+      "sign": 68,
+      "size": 6
+     }
+    }
+   ]
+  },
+  "144": {
+   "masks": [
+    3,
+    7,
+    15,
+    24,
+    28,
+    29
+   ],
+   "reduced": [
+    7,
+    15,
+    24,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1135,
+   "colors": [
+    0
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 699,
+    "1": 381,
+    "2": 55
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      6,
+      4,
+      5,
+      2,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 82,
+      "sign": 203
+     }
+    }
+   ]
+  },
+  "145": {
+   "masks": [
+    3,
+    7,
+    24,
+    24,
+    25,
+    27
+   ],
+   "reduced": [
+    7,
+    24,
+    24,
+    25,
+    27
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 449,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 319,
+    "1": 121,
+    "2": 9
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      5,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 16,
+      "sign": 18
+     }
+    }
+   ]
+  },
+  "146": {
+   "masks": [
+    3,
+    7,
+    24,
+    24,
+    25,
+    29
+   ],
+   "reduced": [
+    7,
+    24,
+    24,
+    25,
+    29
+   ],
+   "k": 1,
+   "ray": 16,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 540,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 360,
+    "1": 162,
+    "2": 18
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      2,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 12,
+      "sign": 27
+     }
+    }
+   ]
+  },
+  "147": {
+   "masks": [
+    3,
+    7,
+    24,
+    24,
+    28,
+    29
+   ],
+   "reduced": [
+    7,
+    24,
+    24,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 292,
+   "colors": [
+    0
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 186,
+    "1": 100,
+    "2": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      0,
+      1,
+      3,
+      4
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 24,
+      "roots": 11
+     }
+    }
+   ]
+  },
+  "148": {
+   "masks": [
+    3,
+    12,
+    12,
+    13,
+    15,
+    15
+   ],
+   "reduced": [
+    12,
+    12,
+    13,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 11,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2064,
+   "colors": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1290,
+    "1": 670,
+    "2": 104
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 4
+     }
+    }
+   ]
+  },
+  "149": {
+   "masks": [
+    3,
+    12,
+    12,
+    13,
+    15,
+    28
+   ],
+   "reduced": [
+    12,
+    12,
+    13,
+    15,
+    28
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2020,
+   "colors": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1407,
+    "1": 580,
+    "2": 33
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22,
+      "roots": 10
+     }
+    }
+   ]
+  },
+  "150": {
+   "masks": [
+    3,
+    12,
+    12,
+    13,
+    15,
+    29
+   ],
+   "reduced": [
+    12,
+    12,
+    13,
+    15,
+    29
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1653,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1077,
+    "1": 516,
+    "2": 60
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 26,
+      "roots": 6
+     }
+    }
+   ]
+  },
+  "151": {
+   "masks": [
+    3,
+    12,
+    12,
+    13,
+    28,
+    29
+   ],
+   "reduced": [
+    12,
+    12,
+    13,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1637,
+   "colors": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1108,
+    "1": 500,
+    "2": 29
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22
+     }
+    }
+   ]
+  },
+  "152": {
+   "masks": [
+    3,
+    12,
+    12,
+    15,
+    28,
+    29
+   ],
+   "reduced": [
+    12,
+    12,
+    15,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1146,
+   "colors": [
+    1,
+    3
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 788,
+    "1": 339,
+    "2": 19
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 12,
+     "roots": [
+      1,
+      3,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      0,
+      1,
+      4,
+      5
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 23,
+      "roots": 14
+     }
+    }
+   ]
+  },
+  "153": {
+   "masks": [
+    3,
+    12,
+    12,
+    28,
+    28,
+    29
+   ],
+   "reduced": [
+    12,
+    12,
+    28,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 10,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 785,
+   "colors": [
+    0,
+    1,
+    3
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 553,
+    "1": 232
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {}
+    }
+   ]
+  },
+  "154": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    15
+   ],
+   "reduced": [
+    12,
+    13,
+    15,
+    15
+   ],
+   "k": 1,
+   "ray": 11,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 150,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 96,
+    "1": 48,
+    "2": 6
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 2,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 16,
+      "roots": 4
+     }
+    }
+   ]
+  },
+  "155": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    20,
+    23
+   ],
+   "reduced": [
+    12,
+    13,
+    15,
+    20,
+    23
+   ],
+   "k": 1,
+   "ray": 22,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2986,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2081,
+    "1": 817,
+    "2": 88
+   },
+   "kind": "fold",
+   "paths": [
+    {
+     "knots": [
+      12,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 28
+     }
+    },
+    {
+     "knots": [
+      13,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 2,
+      "sign": 17
+     }
+    },
+    {
+     "knots": [
+      13,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 5,
+      "sign": 24
+     }
+    },
+    {
+     "knots": [
+      15,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 31
+     }
+    },
+    {
+     "knots": [
+      15,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      4,
+      2,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 3,
+      "sign": 28
+     }
+    }
+   ]
+  },
+  "156": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    20,
+    28
+   ],
+   "reduced": [
+    12,
+    13,
+    15,
+    20,
+    28
+   ],
+   "k": 1,
+   "ray": 18,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2337,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1635,
+    "1": 669,
+    "2": 33
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      6,
+      5,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 68,
+      "sign": 61
+     }
+    }
+   ]
+  },
+  "157": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    28
+   ],
+   "reduced": [
+    12,
+    13,
+    15,
+    28
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 143,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 106,
+    "1": 37
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22,
+      "roots": 10
+     }
+    }
+   ]
+  },
+  "158": {
+   "masks": [
+    3,
+    12,
+    13,
+    15,
+    29
+   ],
+   "reduced": [
+    12,
+    13,
+    15,
+    29
+   ],
+   "k": 1,
+   "ray": 14,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 202,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 140,
+    "1": 58,
+    "2": 4
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 26,
+      "roots": 6
+     }
+    }
+   ]
+  },
+  "159": {
+   "masks": [
+    3,
+    12,
+    13,
+    20,
+    23,
+    29
+   ],
+   "reduced": [
+    12,
+    13,
+    20,
+    23,
+    29
+   ],
+   "k": 1,
+   "ray": 22,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 3206,
+   "colors": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 2075,
+    "1": 1023,
+    "2": 108
+   },
+   "kind": "fold",
+   "paths": [
+    {
+     "knots": [
+      12,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "sign": 120
+     }
+    },
+    {
+     "knots": [
+      12,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 8,
+      "sign": 76
+     }
+    },
+    {
+     "knots": [
+      13,
+      20
+     ],
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      2,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 8,
+      "sign": 47
+     }
+    },
+    {
+     "knots": [
+      13,
+      23
+     ],
+     "kind": "MZV",
+     "cost": 72,
+     "roots": [
+      2,
+      3,
+      3,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      4,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "fuse_H",
+     "stops": {
+      "roots": 16,
+      "sign": 37,
+      "size": 2
+     }
+    }
+   ]
+  },
+  "160": {
+   "masks": [
+    3,
+    12,
+    13,
+    20,
+    28,
+    29
+   ],
+   "reduced": [
+    12,
+    13,
+    20,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 15,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 2390,
+   "colors": [
+    0,
+    1,
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1632,
+    "1": 719,
+    "2": 39
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 16,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      5,
+      6,
+      3,
+      4,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 226,
+      "roots": 23
+     }
+    }
+   ]
+  },
+  "161": {
+   "masks": [
+    3,
+    12,
+    13,
+    28,
+    29
+   ],
+   "reduced": [
+    12,
+    13,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 12,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 167,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 129,
+    "1": 38
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      2,
+      1,
+      1,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 22
+     }
+    }
+   ]
+  },
+  "162": {
+   "masks": [
+    3,
+    12,
+    15,
+    20,
+    28,
+    29
+   ],
+   "reduced": [
+    12,
+    15,
+    20,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 17,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 1471,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 1007,
+    "1": 446,
+    "2": 18
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 48,
+     "roots": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      6,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 80,
+      "sign": 221
+     }
+    }
+   ]
+  },
+  "163": {
+   "masks": [
+    3,
+    12,
+    20,
+    28,
+    28,
+    29
+   ],
+   "reduced": [
+    12,
+    20,
+    28,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 589,
+   "colors": [
+    0,
+    1
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 412,
+    "1": 177
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 4,
+     "roots": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 101
+     }
+    }
+   ]
+  },
+  "164": {
+   "masks": [
+    3,
+    12,
+    21,
+    23,
+    28
+   ],
+   "reduced": [
+    12,
+    21,
+    23,
+    28
+   ],
+   "k": 1,
+   "ray": 20,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 212,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 158,
+    "1": 54
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 32,
+     "roots": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      3,
+      4,
+      5,
+      1,
+      0,
+      2
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "roots": 12,
+      "sign": 59
+     }
+    }
+   ]
+  },
+  "165": {
+   "masks": [
+    3,
+    12,
+    21,
+    28,
+    29
+   ],
+   "reduced": [
+    12,
+    21,
+    28,
+    29
+   ],
+   "k": 1,
+   "ray": 13,
+   "a_min": 2,
+   "s_minus_w": 1,
+   "s": 2,
+   "records": 196,
+   "colors": [
+    2
+   ],
+   "min01": 0,
+   "m0_counts": {
+    "0": 146,
+    "1": 50
+   },
+   "kind": "direct",
+   "paths": [
+    {
+     "kind": "MZV",
+     "cost": 8,
+     "roots": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+     ],
+     "order": [
+      2,
+      4,
+      5,
+      3,
+      1,
+      0
+     ],
+     "nonunit": [],
+     "gauge": 4,
+     "chart": "scaled",
+     "stops": {
+      "sign": 94
+     }
+    }
+   ]
+  }
+ }
+}

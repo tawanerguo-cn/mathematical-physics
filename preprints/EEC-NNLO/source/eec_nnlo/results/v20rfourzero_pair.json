@@ -1,0 +1,89 @@
+{
+ "group": 62,
+ "points": [
+  [
+   "2/3",
+   "3/5",
+   "4/7",
+   "5/9",
+   "6/11",
+   "7/13",
+   "8/15"
+  ],
+  [
+   "4/5",
+   "5/7",
+   "2/3",
+   "7/11",
+   "8/13",
+   "3/5",
+   "10/17"
+  ]
+ ],
+ "method": "Beta radial and elementary barycentric projection of alpha3/alpha4",
+ "cases": [
+  {
+   "color": "FFF",
+   "n": -1,
+   "method": "double binomial and two transports",
+   "rank": 5,
+   "exact": true,
+   "level": 7
+  },
+  {
+   "color": "FFF",
+   "n": 0,
+   "method": "independent double binomial",
+   "exact": true
+  },
+  {
+   "color": "FFA",
+   "n": -2,
+   "method": "vanishing packed numerator",
+   "exact": true
+  },
+  {
+   "color": "FFA",
+   "n": -1,
+   "method": "independent double binomial",
+   "exact": true
+  },
+  {
+   "color": "FFA",
+   "n": 0,
+   "method": "independent double binomial",
+   "exact": true
+  },
+  {
+   "color": "FAA",
+   "n": -2,
+   "method": "vanishing packed numerator",
+   "exact": true
+  },
+  {
+   "color": "FAA",
+   "n": -1,
+   "method": "independent double binomial",
+   "exact": true
+  },
+  {
+   "color": "FAA",
+   "n": 0,
+   "method": "independent double binomial",
+   "exact": true
+  },
+  {
+   "color": "FAf",
+   "n": 0,
+   "method": "independent double binomial",
+   "exact": true
+  },
+  {
+   "color": "S",
+   "n": 0,
+   "method": "independent double binomial",
+   "exact": true
+  }
+ ],
+ "result_sha256": "8e9f51dfe55aefb94536ed626051b47fa0782c47784f4d0eab54c34e6beb28ad"
+}

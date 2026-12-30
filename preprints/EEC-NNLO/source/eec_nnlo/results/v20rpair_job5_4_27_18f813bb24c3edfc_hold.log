@@ -1,0 +1,45 @@
+d=5 projected in 47213 at 8.274
+d=5 projected to 0 logarithmic forms after 491454 total steps at 9.537
+d=5 projected in 38785 at 11.29
+d=5 projected to 0 logarithmic forms after 1219403 total steps at 13.099
+d=5 projected in 42002 at 15.746
+d=5 projected to 0 logarithmic forms after 1998169 total steps at 17.754
+d=5 projected in 52543 at 20.315
+d=5 projected to 0 logarithmic forms after 2992085 total steps at 22.871
+d=5 projected in 46288 at 24.927
+d=5 projected to 0 logarithmic forms after 3766075 total steps at 26.956
+d=5 projected in 39063 at 29.204
+d=5 projected to 0 logarithmic forms after 4455202 total steps at 30.938
+d=5 projected in 43536 at 32.968
+d=5 projected to 0 logarithmic forms after 5160214 total steps at 34.693
+d=5 projected in 44103 at 37.582
+d=5 projected to 0 logarithmic forms after 5892218 total steps at 39.436
+d=5 projected in 44342 at 42.029
+d=5 projected to 0 logarithmic forms after 6681399 total steps at 44.087
+d=5 projected in 41678 at 45.466
+d=5 projected to 0 logarithmic forms after 7451596 total steps at 47.411
+d=5 projected in 39691 at 48.93
+d=5 projected to 0 logarithmic forms after 8102757 total steps at 50.494
+d=5 projected in 41190 at 52.872
+d=5 projected to 0 logarithmic forms after 8793696 total steps at 54.566
+d=5 projected in 35391 at 57.483
+d=5 projected to 0 logarithmic forms after 9300129 total steps at 58.732
+d=5 projected in 33199 at 59.739
+d=5 projected to 0 logarithmic forms after 9768770 total steps at 60.915
+d=5 projected in 36738 at 61.907
+d=5 projected to 0 logarithmic forms after 10245977 total steps at 63.099
+d=5 projected in 34143 at 64.039
+d=5 projected to 0 logarithmic forms after 10666755 total steps at 65.073
+4 n=5 records 2609 candidates 6401423 written 2589301
+0:0 reducing 0 at 65.719
+ -> 0 after 0 steps at 65.72
+0:1 reducing 0 at 65.72
+ -> 0 after 0 steps at 65.72
+d=5 projected in 22052 at 65.72
+d=5 projected to 52 logarithmic forms after 10913552 total steps at 66.31
+1:0 reducing 52 at 66.31
+ -> 76 after 143 steps at 66.31
+1:1 reducing 76 at 66.311
+ -> 39 after 98 steps at 66.311
+1:2 reducing 39 at 66.311
+ -> 20 after 37 steps at 66.311

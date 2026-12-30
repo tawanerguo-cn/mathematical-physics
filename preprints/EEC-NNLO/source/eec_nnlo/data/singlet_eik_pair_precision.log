@@ -1,0 +1,14 @@
+test_pair (__main__.PairTests.test_pair) ... FAIL
+
+======================================================================
+FAIL: test_pair (__main__.PairTests.test_pair)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/tests/test_singlet_eik_pair.py", line 29, in test_pair
+    self.assertLess(abs((plus+minus)/2-finite),mp.mpf('1e-20'))
+AssertionError: mpf('0.00000000000000018178854650574203839580956043976010605712078206116676177879742875722') not less than mpf('0.0000000000000000000099999999999999999999999999999999999999999999999999999999999999999928')
+
+----------------------------------------------------------------------
+Ran 1 test in 0.042s
+
+FAILED (failures=1)

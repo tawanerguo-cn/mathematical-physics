@@ -1,0 +1,72 @@
+rays 30 Counter({np.float64(4.0): 2, np.float64(3.0): 1, np.float64(2.0): 1})
+rays 37 Counter({np.float64(4.0): 2, np.float64(5.0): 1, np.float64(3.0): 1, np.float64(2.0): 1})
+extra [0, 1, -1, 0, -2, -2, -2, -1, -1, 0] [0, -4, -4, -13, -4]
+rays 42 Counter({np.float64(4.0): 2, np.float64(2.0): 1, np.float64(5.0): 1, np.float64(3.0): 1})
+extra [1, 0, 1, 0, 1, -1, -1, 0, -1, 0] [0, -1, 0, -2, -2]
+rays 42 Counter({np.float64(4.0): 2, np.float64(2.0): 1, np.float64(5.0): 1, np.float64(3.0): 1})
+extra [1, 0, 1, 0, 1, -1, -1, 0, -1, 0] [0, -1, 0, -2, -2]
+rays 36 Counter({np.float64(4.0): 2, np.float64(5.0): 1, np.float64(3.0): 1})
+extra [1, 1, 0, 1, -1, 0, -2, -1, -1, 0] [0, -2, 0, -3, 0]
+rays 34 Counter({np.float64(4.0): 2, np.float64(2.0): 1, np.float64(5.0): 1, np.float64(3.0): 1})
+extra [1, 1, 0, 1, -1, 0, -2, -1, -1, 0] [0, -2, 0, -3, 0]
+rays 34 Counter({np.float64(4.0): 2, np.float64(2.0): 1, np.float64(5.0): 1, np.float64(3.0): 1})
+extra [1, 1, 0, 1, -1, 0, -2, -1, -1, 0] [0, -2, 0, -3, 0]
+rays 31 Counter({np.float64(4.0): 2, np.float64(5.0): 1, np.float64(2.0): 1})
+extra [1, 0, 1, -1, 0, -1, -1, 0, 0, 0] [0, -1, 0, -2, -2]
+rays 32 Counter({np.float64(4.0): 1})
+rays 32 Counter({np.float64(4.0): 1})
+rays 29 Counter({np.float64(3.0): 1})
+rays 23 Counter({np.float64(2.0): 1})
+12 connected cuts, 7 forward h=5 rays. Exact replay complete.
+All 8 vertices conserve momentum. Oriented spin chain: -1 oTjrXfYlTkXaYs
+Matched 53 forward rays (including the x axis) to a second run before projection.
+Endpoint derivatives through m+4, 3 distinct test profiles per length, m=1,...,14.
+2 4 5 8 7 1 3 3
+3 5 7 24 18 1 3 7 7
+4 6 9 24 19 1 1 5 8 4
+5 7 11 64 43 1 1 5 12 16 8
+6 8 13 64 43 1 1 3 8 14 12 4
+7 9 15 160 91 1 1 3 8 18 28 24 8
+8 10 17 160 91 1 1 3 6 12 22 26 16 4
+9 11 19 384 187 1 1 3 6 12 26 46 52 32 8
+10 12 21 384 187 1 1 3 6 10 18 34 48 42 20 4
+11 13 23 896 379 1 1 3 6 10 18 38 72 98 84 40 8
+12 14 25 896 379 1 1 3 6 10 16 28 52 82 90 62 24 4
+13 15 27 2048 763 1 1 3 6 10 16 28 56 110 170 182 124 48 8
+14 16 29 2048 763 1 1 3 6 10 16 26 44 80 134 172 152 86 28 4
+15 17 31 4608 1531 1 1 3 6 10 16 26 44 84 166 280 352 306 172 56 8
+16 18 33 4608 1531 1 1 3 6 10 16 26 42 70 124 214 306 324 238 114 32 4
+17 19 35 10240 3067 1 1 3 6 10 16 26 42 70 128 250 446 632 658 478 228 64 8
+18 20 37 10240 3067 1 1 3 6 10 16 26 42 68 112 194 338 520 630 562 352 146 36 4
+19 21 39 22528 6139 1 1 3 6 10 16 26 42 68 112 198 378 696 1078 1290 1136 706 292 72 8
+20 22 41 22528 6139 1 1 3 6 10 16 26 42 68 110 180 306 532 858 1150 1192 914 498 182 40 4
+21 23 43 49152 12283 1 1 3 6 10 16 26 42 68 110 180 310 576 1074 1774 2368 2426 1842 998 364 80 8
+22 24 45 49152 12283 1 1 3 6 10 16 26 42 68 110 178 290 486 838 1390 2008 2342 2106 1412 680 222 44 4
+colour, gg and identical quark exchange (before statistics): 0 (N - 1)**2*(N + 1)**2*(N**2 + 1)/(16*N**3) 40/27
+expanded monomials (including D): 11586
+direct 4x4 gamma check 0 419397967872
+direct 4x4 gamma check 1 884012912640
+Full numerator --> degree 3 projection verified: 312 surviving terms before collecting
+Projected spin tensor --> angular weight verified at symbolic b
+three leading traces on the ideal:
+-D**2*alpha*v*w - D**2*beta*t*u + D**2*g*u*w + 8*D*alpha*v*w + 8*D*beta*t*u - 10*D*g*u*w - 16*alpha*v*w - 16*beta*t*u + 16*g*u*w
+-2*g*t*u*(D - 2)
+-2*g*v*w*(D - 2)
+Gram on ideal = -2*t*v*(alpha*v*w + beta*t*u - gamma*u*w)
+Three polynomial total derivatives verified.
+256 exact moment and dimension-shift checks.
+b 0.007 ratio errors 3.562e-66 sum 2.969e-66
+b 0.08 ratio errors 2.535e-66 sum 2.447e-66
+b 0.14 ratio errors 1.327e-66 sum 3.026e-66
+b 0.1875 ratio errors 4.28e-66 sum 1.187e-66
+b 0.231 ratio errors 2.654e-66 sum 4.05e-66
+Exact Laurent-function identity verified.
+b^-5, b^-4 (T0, stripped): 0.0888888888888888888888888888889 -1.26666666666666666666666666667
+++--- 4/45 -19/15 0
++-+-- 4/135 -19/45 0
++--+- 4/135 -19/45 0
++---- -8/135 38/45 -8/135
++++-- -8/135 38/45 8/135
+++-+- -8/135 38/45 8/135
+++++- 4/135 -19/45 -8/135
+Checked 12 rows and ordered-line cut identity up to eight insertions

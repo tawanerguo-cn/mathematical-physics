@@ -1,0 +1,13 @@
+{
+ "version":12,"complete":false,"C_point":null,
+ "scheme":"Born CDR dz alpha_s/(2pi) mu=Q",
+ "open_interval_complete":["Fff"],
+ "connected_NS_pole_identity":["FFF","FFA","FAA","FFf","FAf","Fff"],
+ "poles":[-4,-3,-2,-1],
+ "scope":"After factorization, two-leg calibration, independent hard logarithms. Shared four-leg insertion. No independent bare five-body Laurent calculation.",
+ "S":"existing singlet_pole_48.csv",
+ "finite_three_body":"v12finite.json, minimal connected scheme",
+ "Cpar":{"physical_estimate":null,"external_gap_resolved":false,"isolated_piece":"v12soft.json"},
+ "unresolved":["local implementation and finite RR-Kr, RV-Kv in same scheme","Dalitz and T boundaries","first moment missing physical cancellations and D5","singlet all-angle integration","all-color endpoints and external verification"],
+ "next":"python src/v12pair.py && python src/v12angles.py && python src/v12finite.py && python src/v12ledger.py"
+}

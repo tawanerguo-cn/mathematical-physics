@@ -1,0 +1,422 @@
+[
+  {
+    "z": null,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "s34",
+    "index": 4091,
+    "scalar": 140532176.30797324,
+    "vectorized": 140605438.88724998,
+    "scale_difference": 0.0005213224521255018,
+    "weighted_shift": 1.403073124282992e-07
+  },
+  {
+    "z": null,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "D",
+    "index": 516,
+    "scalar": -0.6576502524552014,
+    "vectorized": -16.41471968962236,
+    "scale_difference": 9.505665874830251,
+    "weighted_shift": 1.9349289713825104e-07
+  },
+  {
+    "z": null,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "H2",
+    "index": 4091,
+    "scalar": 140532176.30797324,
+    "vectorized": 140605438.88724998,
+    "scale_difference": 0.0005213224521255018,
+    "weighted_shift": 1.403073124282992e-07
+  },
+  {
+    "z": null,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "weight",
+    "index": 234,
+    "scalar": -12131.990283699084,
+    "vectorized": -12131.990283699119,
+    "scale_difference": 2.7769588502883506e-15,
+    "weighted_shift": 1.8371445548471958e-13
+  },
+  {
+    "z": 0.01,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "s34",
+    "index": 1714,
+    "scalar": -1418236.109617641,
+    "vectorized": -1418040.0265361965,
+    "scale_difference": 0.00013825832092159582,
+    "weighted_shift": 8.798713477998773e-17
+  },
+  {
+    "z": 0.01,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "D",
+    "index": 135,
+    "scalar": -12422.234470544357,
+    "vectorized": -12422.234470559553,
+    "scale_difference": 1.2232007744454559e-12,
+    "weighted_shift": 1.4897046533998728e-15
+  },
+  {
+    "z": 0.01,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "H2",
+    "index": 973,
+    "scalar": 2452148119.8226123,
+    "vectorized": 2452148118.204363,
+    "scale_difference": 6.599314444595508e-10,
+    "weighted_shift": 1.7167207652887551e-15
+  },
+  {
+    "z": 0.01,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "weight",
+    "index": 216,
+    "scalar": 189440.31534361222,
+    "vectorized": 189440.31535013445,
+    "scale_difference": 3.442879151970852e-11,
+    "weighted_shift": 2.0939508180317807e-10
+  },
+  {
+    "z": 0.01,
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mode": "s34",
+    "index": 973,
+    "scalar": 12.673391375163002,
+    "vectorized": -131306.45464800263,
+    "scale_difference": 9603.991024341782,
+    "weighted_shift": 1.3930994750366692e-10
+  },
+  {
+    "z": 0.01,
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mode": "D",
+    "index": 973,
+    "scalar": 12.673391375163002,
+    "vectorized": -131306.45464800263,
+    "scale_difference": 9603.991024341782,
+    "weighted_shift": 1.3930994750366692e-10
+  },
+  {
+    "z": 0.01,
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mode": "H2",
+    "index": 2381,
+    "scalar": -10006.844356359314,
+    "vectorized": 362832881.1202246,
+    "scale_difference": 36255.84841694892,
+    "weighted_shift": 2.4544381066526675e-11
+  },
+  {
+    "z": 0.01,
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mode": "weight",
+    "index": 3336,
+    "scalar": -41993.59844736602,
+    "vectorized": -41993.598447310185,
+    "scale_difference": 1.3296189723067968e-12,
+    "weighted_shift": 6.091604749737013e-12
+  },
+  {
+    "z": 0.01,
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "mode": "s34",
+    "index": 2226,
+    "scalar": 15864049.32490075,
+    "vectorized": 15864155.150512174,
+    "scale_difference": 6.67078137401609e-06,
+    "weighted_shift": 3.927307121691822e-23
+  },
+  {
+    "z": 0.01,
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "mode": "D",
+    "index": 135,
+    "scalar": 4.417139341894278,
+    "vectorized": 4.41710559894652,
+    "scale_difference": 6.228923723017122e-06,
+    "weighted_shift": 3.3078877561190365e-12
+  },
+  {
+    "z": 0.01,
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "mode": "H2",
+    "index": 2226,
+    "scalar": 15864049.32490075,
+    "vectorized": 15864155.150512174,
+    "scale_difference": 6.67078137401609e-06,
+    "weighted_shift": 3.927307121691822e-23
+  },
+  {
+    "z": 0.01,
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "mode": "weight",
+    "index": 3336,
+    "scalar": 22129.301504723142,
+    "vectorized": 22129.301504714167,
+    "scale_difference": 4.0550064290118067e-13,
+    "weighted_shift": 9.79016380370131e-13
+  },
+  {
+    "z": 0.99,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "s34",
+    "index": 1714,
+    "scalar": 995225.114490617,
+    "vectorized": 994961.2369023166,
+    "scale_difference": 0.0002651433523079025,
+    "weighted_shift": 1.1440991340477166e-10
+  },
+  {
+    "z": 0.99,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "D",
+    "index": 135,
+    "scalar": -9367.308635396526,
+    "vectorized": -9367.308619376538,
+    "scale_difference": 1.7100192642738605e-09,
+    "weighted_shift": 1.3187109874616663e-12
+  },
+  {
+    "z": 0.99,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "H2",
+    "index": 878,
+    "scalar": -1.3612676994884165,
+    "vectorized": -1.3596487144838347,
+    "scale_difference": 0.0006856422949979471,
+    "weighted_shift": 0.0002763712894863713
+  },
+  {
+    "z": 0.99,
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "mode": "weight",
+    "index": 3120,
+    "scalar": 1394.0888352482857,
+    "vectorized": 1394.0888352500017,
+    "scale_difference": 1.2299690949210136e-12,
+    "weighted_shift": 3.3962417920272656e-12
+  },
+  {
+    "z": 0.99,
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mode": "s34",
+    "index": 2381,
+    "scalar": 291.4423311372455,
+    "vectorized": -581.8527047961127,
+    "scale_difference": 2.9862128117270204,
+    "weighted_shift": 4.562562126988973e-11
+  },
+  {
+    "z": 0.99,
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mode": "D",
+    "index": 2381,
+    "scalar": 291.4423311372455,
+    "vectorized": -581.8527047961127,
+    "scale_difference": 2.9862128117270204,
+    "weighted_shift": 4.562562126988973e-11
+  },
+  {
+    "z": 0.99,
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mode": "H2",
+    "index": 973,
+    "scalar": 164.94777367023622,
+    "vectorized": 49.80625439829344,
+    "scale_difference": 0.6938419041447745,
+    "weighted_shift": 1.292716416450451e-07
+  },
+  {
+    "z": 0.99,
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "mode": "weight",
+    "index": 3466,
+    "scalar": -36361.1446921861,
+    "vectorized": -36361.14469218503,
+    "scale_difference": 2.945665834717546e-14,
+    "weighted_shift": 7.094117515619792e-13
+  },
+  {
+    "z": 0.99,
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "mode": "s34",
+    "index": 2226,
+    "scalar": -5834336.418191413,
+    "vectorized": -5834335.990173575,
+    "scale_difference": 7.33618590441405e-08,
+    "weighted_shift": 1.540669984192537e-19
+  },
+  {
+    "z": 0.99,
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "mode": "D",
+    "index": 135,
+    "scalar": -2.0717808229692856,
+    "vectorized": -2.0233541444571097,
+    "scale_difference": 0.01576501752666225,
+    "weighted_shift": 3.986319595420484e-09
+  },
+  {
+    "z": 0.99,
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "mode": "H2",
+    "index": 2226,
+    "scalar": -5834336.418191413,
+    "vectorized": -5834335.990173575,
+    "scale_difference": 7.33618590441405e-08,
+    "weighted_shift": 1.540669984192537e-19
+  },
+  {
+    "z": 0.99,
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "mode": "weight",
+    "index": 3510,
+    "scalar": -2071.853597187571,
+    "vectorized": -2071.8535971875726,
+    "scale_difference": 7.849654705949986e-16,
+    "weighted_shift": 2.1857979055789195e-14
+  }
+]

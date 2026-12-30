@@ -1,0 +1,37 @@
+{
+  "tree_sha256": "6565207bb1591bf0067d130a8102a2d116e0dbe749ff99fa5b4394c123015b0c",
+  "cdr_blocks": 303,
+  "orders": [
+    "12345",
+    "12435",
+    "21345",
+    "21435"
+  ],
+  "A14352_terms": 75,
+  "A15432_terms": 91,
+  "common_denominator": {
+    "34": 2,
+    "134": 2,
+    "25": 2,
+    "1345": 2,
+    "2345": 2,
+    "345": 2,
+    "234": 2,
+    "15": 2,
+    "35": 2,
+    "45": 2
+  },
+  "common_degree": 20,
+  "merged_denominators": 233,
+  "max_partial_support": 130404,
+  "residual_monomials": 0,
+  "double_soft_t4": {
+    "bare_D": "3/8",
+    "E40G": "1/12",
+    "E40i": "1/12",
+    "moment": "2/9",
+    "weighted_D": "1/12",
+    "original_residue": "23/432",
+    "original_ratio": "23/36"
+  }
+}

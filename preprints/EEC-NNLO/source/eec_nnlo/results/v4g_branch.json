@@ -1,0 +1,18 @@
+{
+  "A_R": "(D**2 + D - 11)/(2*(D - 4)*(D - 1))",
+  "A_Y": "(3*D - 8)/(4*(D - 4))",
+  "adjoint_self_R": "(6*D - 5)/(4*(D - 1))",
+  "adjoint_self_Y": "(6*D - 5)/(4*(D - 1))",
+  "adjoint_vertex_R": "-(4*D**3 - 38*D**2 + 97*D - 72)/(4*(D - 4)*(D - 2)*(D - 1))",
+  "adjoint_vertex_Y": "-(6*D**2 - 35*D + 20)/(8*(D - 4)*(D - 1))",
+  "f_R": "2*(D - 4)/((D - 2)*(D - 1))",
+  "f_Y": "0",
+  "ghost_self_R": "1/(4*(D - 1))",
+  "ghost_self_Y": "1/(4*(D - 1))",
+  "ghost_vertex_R": "-1/(4*(D - 2)*(D - 1))",
+  "ghost_vertex_Y": "-1/(8*(D - 1))",
+  "quark_self_R": "-2*(D - 2)/(D - 1)",
+  "quark_self_Y": "-2*(D - 2)/(D - 1)",
+  "quark_vertex_R": "2*D*(D - 3)/((D - 2)*(D - 1))",
+  "quark_vertex_Y": "2*(D - 2)/(D - 1)"
+}

@@ -1,0 +1,84 @@
+{
+ "observable": "I0_A5",
+ "common_cut": [
+  1e-06,
+  1e-10
+ ],
+ "batches": [
+  {
+   "mode": 8,
+   "first": 7200,
+   "n": 48,
+   "quad": 34112,
+   "nonfinite": 0,
+   "max_correction": 8.290167416762369,
+   "mean_absolute_replay_change": 0.23061444155557145,
+   "mean_absolute_replay_change10": 0.00030373093287622705,
+   "phase": 0.006946695492587255,
+   "phase_se": 4.286213952481458e-06
+  },
+  {
+   "mode": 108,
+   "first": 7300,
+   "n": 64,
+   "quad": 11043,
+   "nonfinite": 0,
+   "max_correction": 1236.3151661438415,
+   "mean_absolute_replay_change": 19.50093840737425,
+   "mean_absolute_replay_change10": 0.0031651863383404723,
+   "phase": 7.829610483464658e-07,
+   "phase_se": 1.4781054041605986e-08
+  },
+  {
+   "mode": 208,
+   "first": 7400,
+   "n": 96,
+   "quad": 16864,
+   "nonfinite": 0,
+   "max_correction": 1.219251217158709,
+   "mean_absolute_replay_change": 0.053853230700813375,
+   "mean_absolute_replay_change10": 0.0002758070543776088,
+   "phase": 8.404170754415733e-07,
+   "phase_se": 2.836453531819704e-08
+  }
+ ],
+ "labels": [
+  "value",
+  "replica_se"
+ ],
+ "base_v6": [
+  13.934087748057046,
+  0.6485201321173539
+ ],
+ "base_v7": [
+  12.93027747931194,
+  0.5559428595559707
+ ],
+ "base_v7_cov_delta": 0.013231362125796712,
+ "base_equal": [
+  13.432182613684493,
+  0.4270980053959454
+ ],
+ "delta": [
+  2.868144549160242,
+  0.40852006465411667
+ ],
+ "v6_plus_delta": [
+  16.802232297217287,
+  0.766463961962018
+ ],
+ "v7_plus_delta": [
+  15.798422028472181,
+  0.7088186161267682
+ ],
+ "equal_plus_delta": [
+  16.300327162844734,
+  0.6021068938020852
+ ],
+ "delta_SU3_C_parameter": [
+  206.50640753953743,
+  29.4134446550964
+ ],
+ "technical_cut_only": true,
+ "note": "A5 only. No A4 adjustment. The technical tail below 1e-10 is not included."
+}

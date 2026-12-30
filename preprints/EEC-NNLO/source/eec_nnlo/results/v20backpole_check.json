@@ -1,0 +1,198 @@
+{
+ "scope": "Exact elementary and direct-RV checks. Numerical comparison to independent finite-angle GPL projections. No fitted rows.",
+ "nmax": 6,
+ "low_max": 32,
+ "elementary": 11424,
+ "W_low_nonzero": 428,
+ "constant_support": {
+  "RR": {
+   "-4": [
+    0
+   ],
+   "-3": [
+    0,
+    1
+   ],
+   "-2": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "-1": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "RV": {
+   "-4": [
+    0
+   ],
+   "-3": [
+    0,
+    1
+   ],
+   "-2": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "-1": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "UV": {
+   "-4": [],
+   "-3": [
+    0
+   ],
+   "-2": [
+    0,
+    1
+   ],
+   "-1": [
+    0,
+    1,
+    2,
+    6
+   ]
+  },
+  "VV": {
+   "-4": [
+    0
+   ],
+   "-3": [
+    0,
+    1
+   ],
+   "-2": [
+    0,
+    1,
+    2
+   ],
+   "-1": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "sha256": {
+  "v20backpole.json.gz": "696f21b2e2cb70c8ab81a673c5f71a27dc54e7ea24f39b54dd552efc6dae1828",
+  "v20backpole_low.json.gz": "6f8889fc8f612a55cfa3878cd4549c64056f3ae61d5b865441e27e501012baad",
+  "v20backpole_words.json.gz": "2480cd628aea9ae95be4d7f864e9a5d43567934e44c835294c93a498119e9ef3"
+ },
+ "angles": {
+  "0.95": {
+   "low_32": {
+    "RR": {
+     "absolute": "3.944907e-12",
+     "scaled": "1.07850782e-15"
+    },
+    "RV": {
+     "absolute": "3.10763254e-12",
+     "scaled": "4.94467097e-16"
+    },
+    "UV": {
+     "absolute": "3.79818809e-12",
+     "scaled": "1.7301765e-15"
+    },
+    "VV": {
+     "absolute": "4.13804345e-35",
+     "scaled": "3.45663361e-38"
+    }
+   },
+   "single": {
+    "RR": {
+     "absolute": "0.000820800476",
+     "scaled": "4.20367228e-6"
+    },
+    "RV": {
+     "absolute": "0.00133570669",
+     "scaled": "4.20367228e-6"
+    },
+    "UV": {
+     "absolute": "8.38140075e-5",
+     "scaled": "1.19836523e-8"
+    },
+    "VV": {
+     "absolute": "0.000514906218",
+     "scaled": "5.54863444e-8"
+    }
+   },
+   "three_32": {
+    "rr3": {
+     "absolute": "2.19567206e-35",
+     "scaled": "6.42753494e-39"
+    },
+    "rv3": {
+     "absolute": "4.33574791e-35",
+     "scaled": "1.06817729e-38"
+    }
+   }
+  },
+  "0.99": {
+   "low_32": {
+    "RR": {
+     "absolute": "8.54193128e-11",
+     "scaled": "3.19404656e-15"
+    },
+    "RV": {
+     "absolute": "6.94216693e-11",
+     "scaled": "1.29818383e-15"
+    },
+    "UV": {
+     "absolute": "8.48463275e-11",
+     "scaled": "4.41161936e-15"
+    },
+    "VV": {
+     "absolute": "4.08683822e-34",
+     "scaled": "2.73818939e-38"
+    }
+   },
+   "single": {
+    "RR": {
+     "absolute": "1.45240171e-8",
+     "scaled": "7.98425519e-11"
+    },
+    "RV": {
+     "absolute": "1.78504305e-8",
+     "scaled": "7.98425519e-11"
+    },
+    "UV": {
+     "absolute": "3.87708809e-9",
+     "scaled": "5.87262366e-14"
+    },
+    "VV": {
+     "absolute": "5.55277469e-9",
+     "scaled": "5.7504331e-14"
+    }
+   },
+   "three_32": {
+    "rr3": {
+     "absolute": "1.83485054e-58",
+     "scaled": "6.72704542e-63"
+    },
+    "rv3": {
+     "absolute": "4.98449213e-58",
+     "scaled": "1.18611514e-62"
+    }
+   }
+  }
+ }
+}

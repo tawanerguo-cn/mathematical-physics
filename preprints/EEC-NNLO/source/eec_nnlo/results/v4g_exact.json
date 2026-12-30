@@ -1,0 +1,53 @@
+[
+  {
+    "s_unnormalized": [
+      8,
+      5,
+      6,
+      4,
+      9,
+      7
+    ],
+    "tree": "13*(83341*D**2 - 320715*D + 164399)/1209600",
+    "TV": "13*(144578*D**2 - 403557*D + 104971)/1209600",
+    "ratios": {
+      "closed_over_W": "2*(D - 4)/((D - 2)*(D - 1))",
+      "g_plus_ghost_over_fermion": "-(3*D - 2)/(4*(D - 2))",
+      "full_g_plus_ghost_over_projection": "1"
+    }
+  },
+  {
+    "s_unnormalized": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    "tree": "41*(502934779*D**2 - 2369569422*D + 2524016912)/31513842360",
+    "TV": "41*(1077145403*D**2 - 5980845482*D + 8438137232)/31513842360",
+    "ratios": {
+      "closed_over_W": "2*(D - 4)/((D - 2)*(D - 1))",
+      "g_plus_ghost_over_fermion": "-(3*D - 2)/(4*(D - 2))",
+      "full_g_plus_ghost_over_projection": "1"
+    }
+  },
+  {
+    "s_unnormalized": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "tree": "3*(3*D**2 - 12*D + 8)/8",
+    "TV": "(69*D**2 - 280*D + 276)/24",
+    "ratios": {
+      "closed_over_W": "2*(D - 4)/((D - 2)*(D - 1))",
+      "g_plus_ghost_over_fermion": "-(3*D - 2)/(4*(D - 2))",
+      "full_g_plus_ghost_over_projection": "1"
+    }
+  }
+]

@@ -1,0 +1,213 @@
+LO passed 3.68276e-61
+Symbolic LO, RG and nf2 pole identities OK
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 1.937s
+
+OK
+{'quadrature': [{'n': 24, 'abs_error': [9.7533796e-16, 2.0775289e-8, 4.3323854e-7]}, {'n': 40, 'abs_error': [2.4662036e-17, 2.3367478e-10, 6.0961190e-9]}, {'n': 64, 'abs_error': [2.4662036e-17, 2.7467767e-12, 8.7048981e-11]}, {'n': 96, 'abs_error': [2.4662036e-17, 5.2776712e-14, 1.9489810e-12]}, {'n': 128, 'abs_error': [2.4662036e-17, 2.7767125e-15, 1.2898101e-13]}], 'angular_max_rel': 3.892286e-17, 'SU3_nf5_Cff': 1136.787182829995324841761}
+{'expr': z*(1 - z)*(2*z - 1)*(7*(2*z - 1)**2 - 3), 'projections': [0, 0, 0], 'unused_z3': 1/630}
+moments passed
+{'tree_projection': np.float64(1.7763568394002505e-14), 'rotation': np.float64(1.5987211554602254e-14), 'permutation': np.float64(7.105427357601002e-15), 'V_pole': np.float64(2.220446049250313e-15), 'scalar_triangle': np.float64(1.0658141036401503e-14), 'unchanged': np.float64(0.0), 'conservation': np.float64(1.1102230246251565e-16), 'mass_shell': np.float64(7.28583859910259e-17), 'collinear_dot': np.float64(5.551115123125783e-17), 'soft_0.001': np.float64(0.1122358966412429), 'soft_1e-05': np.float64(0.0011324861841230938), 'soft_1e-07': np.float64(1.1325880845403091e-05)}
+all nine nf2 samples and missing-channel guard passed
+fold max scaled difference 2.703621672856468e-12 Miller vs q 8.96831017167883e-44
+0.01 6.35614405292883e-13 6.510639496223169e-13 9.96164767504601e-16 3.8163916471489756e-16
+0.5 9.742207041085749e-15 8.049116928532385e-15 1.0073666407161688e-15 2.7755575615628914e-16
+0.99 1.6653345369377348e-15 1.186550857568136e-15 2.764654690298418e-15 8.881784197001252e-16
+secondary moments, color, soft audit and tree checks passed
+{'finite_VV_scaled': 8.8243555045054e-44, 'Antenna_0.0004': 6.167836460601952e-15, 'Antenna_0.05': 2.660870244444862e-16, 'Antenna_0.3': 5.868889556000559e-17, 'Antenna_0.6': 1.2675487534937729e-17, 'massless_False': np.float64(6.451632385215485e-05), 'massless_True': np.float64(3.740106654938467e-05), 'PS_variance_4': np.float64(3.3306690738754696e-16), 'PS_variance_5': np.float64(3.3306690738754696e-16), 'mass_residual_ratio': 0.010000155438057058}
+max event discrepancy 1.7970193111338517e-09
+all smooth projections and missing-angle guard passed
+
+real	0m17.493s
+user	0m16.116s
+sys	0m1.335s
+D8 held-out point 0.375 max norm residual 3.489877e-16
+trace, projection, dimensions, Laurent tables and color combinations OK
+test_kernel ok
+test_moments ok
+test_spectrum ok
+test_matrix ok
+test_small ok
+test_gpl ok
+test_angle (__main__.Checks.test_angle) ... ok
+test_direct_angular_quadrature (__main__.Checks.test_direct_angular_quadrature) ... ok
+test_grid (__main__.Checks.test_grid) ... ok
+test_hermite (__main__.Checks.test_hermite) ... ok
+test_majorant (__main__.Checks.test_majorant) ... ok
+test_nonzero_scale (__main__.Checks.test_nonzero_scale) ... skipped 'set EX3_SLOW=1 for exact-table transport'
+test_paths (__main__.Checks.test_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 14.579s
+
+OK (skipped=1)
+RG, H0, endpoint moments, Bernstein map, rotation, event weights and deterministic terms OK
+Exact contact projections and subtracted angle integrals OK
+pilot {'beta': 1.7829562840858832, 'GL': 0.0087153709746417, 'NLO': 1.5547161069662252e-07, 'F0': 1.6287586895708814, 'B': 4.472611560026784}
+tune {'beta': 2.46651611377149, 'GL': 0.008715370974869074, 'NLO': 1.5547161069662252e-07, 'F0': 2.1107907753532467, 'B': 3.103947648478622}
+main {'beta': 1.1809162138510128, 'GL': 0.008715370974381844, 'NLO': 1.5547161069662252e-07, 'F0': 1.7914875177983736, 'B': 2.0224942690934777}
+dual {'beta': 0.95767459787468, 'GL': 0.008715370974812231, 'NLO': 1.5547161069662252e-07, 'F0': 1.054909205791526, 'B': 2.4719752035871108}
+all labelled moment identities 3
+all labelled moment identities 4
+all labelled moment identities 5
+both exchanges and exact saved coefficients 38
+Mellin 1.345246525751824388086780399958319486029051e-43
+integer Gauss functions and born powers
+assembly and no missing colours silently zeroed
+singlet scalarization, 52 trees, exact kernels and regulated angular projections OK
+power check after triangle identities passed 29
+2
+remainder Poly(0, x, y, domain='ZZ(a,b,Ja,Jb,Ls,Lu)')
+16*(4*Ja*a**2*b + 8*Ja*a*b**2 + 4*Ja*b**3 + 4*Jb*a**3 + 8*Jb*a**2*b + 4*Jb*a*b**2 - 4*Ls*a*b + 6*Lu*a**2 + 12*Lu*a*b + 6*Lu*b**2 + a**3 - a**2*b + 32*a**2 - a*b**2 + 64*a*b + b**3 + 32*b**2)/(a + b)**2
+combined 0.8021883964538574
+denominator cleared 1.4374618530273438
+zero True elapsed 7.39418363571167
+H_bdk_52 5.636894906418854e-11
+H_bdk_104 5.848689991450257e-13
+H_bdk_160 8.538428380194394e-12
+Born 2.2855487111606586e-15
+regulated_H_112 1.1369349030325476e-16
+regulated_H_222 8.967501424659568e-15
+regulated_H_134 3.7824042838587816e-16
+regulated_4_111 5.0821686873906e-21
+regulated_4_112 1.016432106404088e-20
+regulated_4_211 2.168007408086468e-19
+P 4.619953107904938e-15
+regulated_5_111 3.7937349354249004e-19
+regulated_5_112 2.4921493687569648e-18
+regulated_5_211 2.676787239105187e-17
+identical 4qg exchange: exact trace, physical spin, SU(2,3,5), swaps, scalar kernel, CDR base checks OK
+rational ['182798532828/41925625', '267285398553/41925625', '22140635219343/10146001250'] relative 1.2837453309698389e-15
+nine PP points OK
+event checks OK
+24-graph Ward, spinor, stored A345q OK
+2*first moment = inclusive 11 244070951/314276519279923200000
+2*first moment = inclusive 12 126361894484261/51621489674323785216000000
+finite regulator L=J=1 QQ all-angle table OK
+.S2 x S3 symmetry, FFF agreement, ghost FFF zero for every D power
+...
+----------------------------------------------------------------------
+Ran 4 tests in 2.798s
+
+OK
+cdri5 passed: 5 exact epsilon rows, fixed Born, charge averaging, CDR currents, rational archive check
+D 6 J 1 pair 1.9968727767268176e-15 color 4.423416766460315e-16 poly 3.317562574845236e-16 values [0.12549383 0.09917634]
+63 exact first moments verified across 9 source channels and 7 settings
+CDR projection, symmetry, bare spin sum and inclusive constants OK
+0.5 20 ['1.2536948e-12', '2.4396051e-15', '3.3151589e-12', '2.5023394e-15']
+seconds 2.873
+5-parton projection errors [4.05332177e-16 2.14667164e-16]
+D-dimensional 4/5-body transforms, all-color J=1,2, fan and bare PP checks passed
+v3 regression passed
+
+real	1m7.397s
+user	1m4.650s
+sys	0m2.633s
+0.01 3172.9428 10866.396 2575.6576 -0.063405848 0.0078678778
+0.05 490.0314 929.42963 8.1837888 -0.05898233 0.0020527083
+0.1 226.19394 342.77073 10.217607 -0.053431151 0.0010471424
+0.25 92.575839 64.516766 0.69423641 -0.059793412 0.00074889153
+0.5 66.748679 -7.0811059 0.43507174 -0.10156788 0.00083137248
+0.75 105.53929 -36.897313 0.51064253 -0.26001752 0.0012587892
+0.9 323.03707 127.68768 2.7727758 -0.65259428 0.0031570049
+0.95 854.64825 1199.9329 14.719765 -1.0723651 0.0046072913
+0.99 8805.6104 38141.415 205.06704 -2.1521231 0.030217445
+sample q 1 [13, 13] 0.387
+sample q 2 [13, 13] 0.409
+sample q 3 [13, 13] 0.432
+sample q 4 [13, 13] 0.453
+sample q 5 [13, 13] 0.474
+sample q 6 [13, 13] 0.495
+sample q 7 [13, 13] 0.519
+sample q 8 [13, 13] 0.542
+sample q 9 [13, 13] 0.563
+sample q 10 [13, 13] 0.585
+sample q 11 [13, 13] 0.607
+sample q 12 [13, 13] 0.63
+sample q 13 [13, 13] 0.651
+sample q 14 [13, 13] 0.673
+sample q 15 [13, 13] 0.694
+sample q 16 [13, 13] 0.716
+sample q 17 [13, 13] 0.738
+sample q 18 [13, 13] 0.76
+sample q 19 [13, 13] 0.782
+sample q 5/4 [13, 13] 0.805
+sample q 11/9 [13, 13] 0.828
+sample q 21 [13, 13] 0.849
+sample i 1 [13, 13, 13] 2.241
+sample i 2 [13, 11, 12] 2.283
+sample i 3 [13, 13, 13] 2.321
+sample i 4 [13, 13, 13] 2.442
+sample i 5 [13, 13, 13] 2.483
+sample i 6 [13, 13, 13] 2.521
+sample i 7 [13, 13, 13] 2.561
+sample i 8 [13, 13, 13] 2.599
+sample i 9 [13, 13, 13] 2.64
+sample i 10 [13, 13, 13] 2.679
+sample i 11 [13, 13, 13] 2.716
+sample i 12 [13, 13, 13] 2.762
+sample i 13 [13, 13, 13] 2.8
+sample i 14 [13, 13, 13] 2.84
+sample i 15 [13, 13, 13] 2.883
+sample i 16 [13, 13, 13] 2.92
+sample i 17 [13, 13, 13] 2.96
+sample i 18 [13, 13, 13] 3.002
+sample i 19 [13, 13, 13] 3.043
+sample i 5/4 [13, 13, 13] 3.085
+sample i 11/9 [13, 13, 13] 3.188
+sample i 21 [13, 13, 13] 3.238
+sample s 1 [13] 1.808
+sample s 2 [13] 3.382
+sample s 3 [13] 4.971
+sample s 4 [13] 4.985
+sample s 5 [13] 4.997
+sample s 6 [13] 5.011
+sample s 7 [13] 5.023
+sample s 8 [13] 5.035
+sample s 9 [13] 5.047
+sample s 10 [13] 5.059
+sample s 11 [13] 5.071
+sample s 12 [13] 5.084
+sample s 13 [13] 5.103
+sample s 14 [13] 5.119
+sample s 15 [13] 5.131
+sample s 16 [13] 5.143
+sample s 17 [13] 5.155
+sample s 18 [13] 5.166
+sample s 19 [13] 5.178
+sample s 5/4 [13] 5.19
+sample s 11/9 [13] 5.202
+sample s 21 [13] 5.215
+sample g 1 [14, 14, 20] 0.173
+sample g 2 [14, 14, 20] 0.216
+sample g 3 [14, 14, 20] 0.254
+sample g 4 [14, 14, 20] 0.297
+sample g 5 [14, 14, 20] 0.336
+sample g 6 [14, 14, 20] 0.374
+sample g 7 [14, 14, 20] 0.416
+sample g 8 [14, 14, 20] 0.454
+sample g 9 [14, 14, 20] 0.494
+sample g 10 [14, 14, 20] 0.535
+sample g 11 [14, 14, 20] 0.573
+sample g 12 [14, 14, 20] 0.614
+sample g 13 [14, 14, 20] 0.653
+sample g 14 [14, 14, 20] 0.694
+sample g 15 [14, 14, 20] 0.734
+sample g 16 [14, 14, 20] 0.792
+sample g 17 [14, 14, 20] 0.834
+sample g 18 [14, 14, 20] 0.872
+sample g 19 [14, 14, 20] 0.915
+sample g 5/4 [14, 14, 20] 0.953
+sample g 11/9 [14, 14, 20] 0.993
+sample g 21 [14, 14, 20] 1.034
+UNSUBTRACTED finite-regulator five-body moments only; C_total unavailable
+FFF 4.5296022704351662828e-48
+FFA -1.4925721592790042874e-49
+FAA 2.2124277693801312866e-48
+FFf 4.117965317784745478e-49
+FAf 5.8823448440780069819e-50
+S -8.7845611445504230527e-52
+Fff 0.0
+SU3 nf5 regulated 3.890801611956336463e-47
+STRICT_PASS

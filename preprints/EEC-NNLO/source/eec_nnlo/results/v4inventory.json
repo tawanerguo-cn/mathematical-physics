@@ -1,0 +1,160 @@
+{
+ "RRg": {
+  "FFF": {
+   "rows": 5078,
+   "terms": 796268,
+   "max_ext": 6
+  },
+  "FFA": {
+   "rows": 4622,
+   "terms": 736272,
+   "max_ext": 6
+  },
+  "FAA": {
+   "rows": 3021,
+   "terms": 483775,
+   "max_ext": 6
+  }
+ },
+ "RRi": {
+  "FFF": {
+   "rows": 495,
+   "terms": 53534,
+   "max_ext": 6
+  },
+  "FFA": {
+   "rows": 655,
+   "terms": 79670,
+   "max_ext": 6
+  },
+  "FAA": {
+   "rows": 535,
+   "terms": 71112,
+   "max_ext": 6
+  }
+ },
+ "RRq": {
+  "FFf": {
+   "rows": 120,
+   "terms": 7877,
+   "max_ext": 6
+  },
+  "FAf": {
+   "rows": 183,
+   "terms": 21772,
+   "max_ext": 6
+  }
+ },
+ "RRs": {
+  "S": {
+   "rows": 156,
+   "terms": 21672,
+   "max_ext": 6
+  }
+ },
+ "RVq": {
+  "FAA": {
+   "rows": 76,
+   "terms": 44539,
+   "max_ext": 5,
+   "max_N": 5
+  },
+  "FAf": {
+   "rows": 43,
+   "terms": 16590,
+   "max_ext": 5,
+   "max_N": 5
+  },
+  "FFA": {
+   "rows": 92,
+   "terms": 52331,
+   "max_ext": 5,
+   "max_N": 5
+  },
+  "FFF": {
+   "rows": 64,
+   "terms": 37625,
+   "max_ext": 5,
+   "max_N": 5
+  },
+  "FFf": {
+   "rows": 39,
+   "terms": 14508,
+   "max_ext": 5,
+   "max_N": 5
+  },
+  "Fff": {
+   "rows": 3,
+   "terms": 695,
+   "max_ext": 5,
+   "max_N": 2
+  },
+  "S": {
+   "rows": 12,
+   "terms": 4718,
+   "max_ext": 3,
+   "max_N": 5
+  }
+ },
+ "RVg": {
+  "FAA": {
+   "rows": 478,
+   "terms": 555477,
+   "max_ext": 6,
+   "max_N": 5
+  },
+  "FAf": {
+   "rows": 30,
+   "terms": 17593,
+   "max_ext": 6,
+   "max_N": 3
+  },
+  "FFA": {
+   "rows": 518,
+   "terms": 539006,
+   "max_ext": 6,
+   "max_N": 5
+  },
+  "FFF": {
+   "rows": 276,
+   "terms": 263748,
+   "max_ext": 6,
+   "max_N": 5
+  }
+ },
+ "RVs": {
+  "S": {
+   "rows": 36,
+   "terms": 40942,
+   "max_ext": 4,
+   "max_N": 4
+  }
+ },
+ "UV": {
+  "FFA": {
+   "rows": 100,
+   "terms": 1207,
+   "max_ext": 4
+  },
+  "FFf": {
+   "rows": 100,
+   "terms": 1207,
+   "max_ext": 4
+  },
+  "FAA": {
+   "rows": 103,
+   "terms": 1783,
+   "max_ext": 4
+  },
+  "FAf": {
+   "rows": 112,
+   "terms": 1886,
+   "max_ext": 4
+  },
+  "Fff": {
+   "rows": 9,
+   "terms": 103,
+   "max_ext": 4
+  }
+ }
+}

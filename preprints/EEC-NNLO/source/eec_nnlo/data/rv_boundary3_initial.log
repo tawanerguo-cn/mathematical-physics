@@ -1,0 +1,16 @@
+combined 0.8492555618286133
+denominator cleared 1.5680930614471436
+zero False elapsed 7.672053575515747
+-4*a**2*b**2*(a - 1)**2*(a + b)*(b - 1)**2*(a + b - 1)**2*(7*Ls*a**5 + 59*Ls*a**4*b - 16*Ls*a**4 + 142*Ls*a**3*b**2 - 108*Ls*a**3*b + 13*Ls*a**3 + 142*Ls*a**2*b**3 - 184*Ls*a**2*b**2 + 71*Ls*a**2*b - 4*Ls*a**2 + 59*Ls*a*b**4 - 108*Ls*a*b**3 + 71*Ls*a*b**2 - 16*Ls*a*b + 7*Ls*b**5 - 16*Ls*b**4 + 13*Ls*b**3 - 4*Ls*b**2 + 6*a**4*b + 18*a**3*b**2 - 2*a**3*b + 18*a**2*b**3 - 4*a**2*b**2 + 6*a*b**4 - 2*a*b**3)
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/rv_boundary3.py", line 63, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/rv_boundary3.py", line 62, in run
+    assert p.is_zero
+           ^^^^^^^^^
+AssertionError
+
+real	0m8.606s
+user	0m8.358s
+sys	0m0.208s

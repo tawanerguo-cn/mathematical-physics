@@ -1,0 +1,35 @@
+{
+  "chain_checks": {
+    "newton_distinct": 308,
+    "newton_repeated": 308,
+    "phase": 238,
+    "shell_and_prefactor": 308
+  },
+  "exchanges": {
+    "exchange": [
+      4,
+      8
+    ],
+    "fibre_digest": "65d0e2bf142b2fb12130dda91145c62b4e5553eb01f815fc21799399f7da1b2c",
+    "star_other": {
+      "1": 6480,
+      "128": 6480,
+      "129": 6480
+    },
+    "total": 19440,
+    "unmarked_opposite_end": {
+      "1": 18576,
+      "128": 18576,
+      "129": 18576,
+      "4": 30780,
+      "8": 72900
+    },
+    "unmarked_star_other": {
+      "1": 53136,
+      "128": 53136,
+      "129": 53136
+    },
+    "unmarked_total": 159408
+  },
+  "source_checks": 216
+}

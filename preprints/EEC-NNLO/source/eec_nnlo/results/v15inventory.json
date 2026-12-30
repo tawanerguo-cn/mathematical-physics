@@ -1,0 +1,40 @@
+{
+ "RRg": {
+  "star1": 70759,
+  "total": 127210,
+  "split": 14912,
+  "split_laminar": 2752,
+  "coupled": 112298,
+  "star0": 9283,
+  "star2": 47168,
+  "no_pair": 1680,
+  "denominators": 683
+ },
+ "RRi": {
+  "star1": 8411,
+  "total": 16850,
+  "coupled": 15654,
+  "star2": 7836,
+  "split": 1196,
+  "star0": 603,
+  "denominators": 139
+ },
+ "RRq": {
+  "star1": 2053,
+  "total": 3030,
+  "split": 520,
+  "split_laminar": 200,
+  "coupled": 2510,
+  "star0": 249,
+  "star2": 728,
+  "denominators": 75
+ },
+ "RRs": {
+  "star2": 816,
+  "total": 1560,
+  "coupled": 1560,
+  "star1": 696,
+  "star0": 48,
+  "denominators": 52
+ }
+}

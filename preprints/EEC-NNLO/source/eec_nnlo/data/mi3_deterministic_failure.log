@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/tests/mi3_test.py", line 40, in <module>
+    if __name__=='__main__':test_mi3()
+                            ^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/tests/mi3_test.py", line 30, in test_mi3
+    assert r<1e-11,r
+           ^^^^^^^
+AssertionError: 0.000000000107619929720208651693093977812491635499

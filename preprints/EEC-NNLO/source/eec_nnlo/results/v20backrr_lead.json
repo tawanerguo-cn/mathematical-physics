@@ -1,0 +1,45 @@
+{
+ "scope": "H=z^3 RR. Coefficient [b^(j-5)] of x^(-1+m*b) log(x)^j, x=(1-z)/z. Born.",
+ "source_sha256": "fb2ee17b9b089c9ed3f80251af1fd02b9bc75246a277080d4b88f25dfa325eb2",
+ "families": 35,
+ "faces": 173,
+ "active": 173,
+ "log": [
+  [
+   "FFF",
+   3,
+   1,
+   "-2"
+  ],
+  [
+   "FFF",
+   3,
+   2,
+   "4"
+  ],
+  [
+   "FFF",
+   3,
+   3,
+   "-2"
+  ],
+  [
+   "FFA",
+   3,
+   1,
+   "-5/2"
+  ],
+  [
+   "FFA",
+   3,
+   2,
+   "3"
+  ],
+  [
+   "FAA",
+   3,
+   1,
+   "-3/4"
+  ]
+ ]
+}

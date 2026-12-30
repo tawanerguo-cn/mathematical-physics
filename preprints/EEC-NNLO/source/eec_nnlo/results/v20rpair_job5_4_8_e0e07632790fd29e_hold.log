@@ -1,0 +1,13 @@
+4 n=5 records 1190 candidates 8296488 written 5562728
+d=4 projected in 16455 at 48.548
+d=4 projected to 3 logarithmic forms after 36005 total steps at 48.624
+0:0 reducing 3 at 48.625
+ -> 3 after 9 steps at 48.625
+0:1 reducing 3 at 48.626
+ -> 3 after 7 steps at 48.626
+1:0 reducing 0 at 48.626
+ -> 0 after 0 steps at 48.627
+1:1 reducing 0 at 48.627
+ -> 0 after 0 steps at 48.628
+1:2 reducing 0 at 48.628
+ -> 0 after 0 steps at 48.628

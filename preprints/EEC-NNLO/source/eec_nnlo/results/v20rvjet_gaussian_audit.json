@@ -1,0 +1,20 @@
+{
+  "families_by_color": {
+    "FAA": 209,
+    "FAf": 52,
+    "FFA": 209,
+    "FFF": 134,
+    "FFf": 17,
+    "Fff": 3
+  },
+  "input_monomials": 167643,
+  "scalar_entries": 53998,
+  "degree_histogram": {
+    "1": 15344,
+    "2": 21832,
+    "3": 13612,
+    "4": 2986,
+    "5": 224
+  },
+  "unmatched": 0
+}

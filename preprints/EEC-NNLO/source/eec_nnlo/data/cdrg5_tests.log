@@ -1,0 +1,10 @@
+test_event (__main__.CDR.test_event) ... ok
+test_exact_abelian (__main__.CDR.test_exact_abelian) ... S2 x S3 symmetry, FFF agreement, ghost FFF zero for every D power
+ok
+test_symmetries (__main__.CDR.test_symmetries) ... ok
+test_tables (__main__.CDR.test_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.488s
+
+OK

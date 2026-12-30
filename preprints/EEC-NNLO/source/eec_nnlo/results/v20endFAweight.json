@@ -1,0 +1,46 @@
+{
+ "scope": "Comparison after summing FFF, FFA, FAA with CF=CA. No fitting or reconstruction.",
+ "scale": "2*(2**3) after stripping CA^3, comparing weight six only",
+ "source": [
+  "https://arxiv.org/pdf/1905.01311#page=78",
+  "https://arxiv.org/pdf/1905.01444#page=24"
+ ],
+ "QCD": {
+  "FFF": {
+   "v0": "-197*pi**6/945 - 4*zeta(3)**2",
+   "v1": "-4*pi**6/45 - 8*zeta(3)**2",
+   "mu0": "12*zeta(3)**2 + 281*pi**6/945",
+   "mu1": "8*zeta(3)**2 + 4*pi**6/45"
+  },
+  "FFA": {
+   "v0": "12*zeta(3)**2 + 373*pi**6/1890",
+   "v1": "11*pi**6/3780 + 8*zeta(3)**2",
+   "mu0": "-757*pi**6/3780 - 20*zeta(3)**2",
+   "mu1": "-8*zeta(3)**2 - 11*pi**6/3780"
+  },
+  "FAA": {
+   "v0": "-44*pi**6/945 - 5*zeta(3)**2",
+   "v1": "-7*zeta(3)**2 + 59*pi**6/7560",
+   "mu0": "12*zeta(3)**2 + 293*pi**6/7560",
+   "mu1": "-59*pi**6/7560 + 7*zeta(3)**2"
+  }
+ },
+ "QCD_sum": {
+  "v0": "-109*pi**6/1890 + 3*zeta(3)**2",
+  "v1": "-197*pi**6/2520 - 7*zeta(3)**2",
+  "mu0": "4*zeta(3)**2 + 1027*pi**6/7560",
+  "mu1": "7*zeta(3)**2 + 197*pi**6/2520"
+ },
+ "SYM_scaled": {
+  "v0": "-109*pi**6/1890 + 3*zeta(3)**2",
+  "v1": "-197*pi**6/2520 - 7*zeta(3)**2",
+  "mu0": "4*zeta(3)**2 + 1027*pi**6/7560",
+  "mu1": "7*zeta(3)**2 + 197*pi**6/2520"
+ },
+ "difference": {
+  "v0": "0",
+  "v1": "0",
+  "mu0": "0",
+  "mu1": "0"
+ }
+}

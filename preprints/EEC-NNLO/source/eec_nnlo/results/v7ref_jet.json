@@ -1,0 +1,156 @@
+{
+  "source": "arXiv:2612.15376v1 Figures 3,5 (CTTW C>=0.80 only)",
+  "first_ratio": 0.9984675187446708,
+  "LO_midpoint": {
+    "max": 0.009462639125294658,
+    "median": 0.0007326670357082898,
+    "early_rms": 0.00024433948651516495,
+    "first": 0.9984545012905319
+  },
+  "LO_integral": {
+    "max": 0.009429655624606292,
+    "median": 0.0008881744872611397,
+    "early_rms": 0.004562968994976186,
+    "first": 1.0076898298575512
+  },
+  "bulk": [
+    7.751912566861929,
+    182.17466351271958,
+    3443.9697756676687
+  ],
+  "tail": [
+    0.0,
+    4.748340539945722,
+    307.5262246736999
+  ],
+  "segments": [
+    {
+      "lo": 0.04,
+      "hi": 0.1,
+      "CoLoRFulNNLO": -126.80498403390855,
+      "NNLOJET": -204.48898306302098,
+      "difference": -77.68399902911243,
+      "bin_mean_numerator": -208.68331897746077,
+      "midpoint_weight": -207.144315935008,
+      "readout_shift": 0.061055300043232494
+    },
+    {
+      "lo": 0.1,
+      "hi": 0.2,
+      "CoLoRFulNNLO": 528.1959112501547,
+      "NNLOJET": 459.9840722924058,
+      "difference": -68.21183895774891,
+      "bin_mean_numerator": 459.5091647863134,
+      "midpoint_weight": 459.84517452741153,
+      "readout_shift": 0.09532801079392127
+    },
+    {
+      "lo": 0.2,
+      "hi": 0.4,
+      "CoLoRFulNNLO": 1431.0667614770264,
+      "NNLOJET": 1400.5868291997479,
+      "difference": -30.47993227727852,
+      "bin_mean_numerator": 1400.6205804482693,
+      "midpoint_weight": 1400.702346223005,
+      "readout_shift": 0.15197046213080573
+    },
+    {
+      "lo": 0.4,
+      "hi": 0.6,
+      "CoLoRFulNNLO": 1240.7697314646298,
+      "NNLOJET": 1223.8215809068433,
+      "difference": -16.948150557786448,
+      "bin_mean_numerator": 1223.8715864536236,
+      "midpoint_weight": 1223.883262197917,
+      "readout_shift": 0.10894870795871472
+    },
+    {
+      "lo": 0.6,
+      "hi": 0.74,
+      "CoLoRFulNNLO": 691.6106188737336,
+      "NNLOJET": 692.3619429343908,
+      "difference": 0.7513240606571117,
+      "bin_mean_numerator": 692.3833572083294,
+      "midpoint_weight": 692.3862950158476,
+      "readout_shift": 0.057034975553362385
+    },
+    {
+      "lo": 0.04,
+      "hi": 0.74,
+      "CoLoRFulNNLO": 3764.838039031635,
+      "NNLOJET": 3572.265442270367,
+      "difference": -192.57259676126796,
+      "bin_mean_numerator": 3567.7013699190743,
+      "midpoint_weight": 3569.6727620291736,
+      "readout_shift": 0.47433745648003656
+    },
+    {
+      "lo": 0.8,
+      "hi": 1.0,
+      "CoLoRFulNNLO": 307.2032997939513,
+      "NNLOJET": 307.5262246736999,
+      "difference": 0.32292487974859796,
+      "bin_mean_numerator": null,
+      "midpoint_weight": 307.5262246736999,
+      "readout_shift": 9.435688617233206
+    }
+  ],
+  "mixed": [
+    {
+      "cut": 0.03,
+      "LP": -965.6467218953394,
+      "NNLOJET": 3399.7731073658656,
+      "CoLoRFulNNLO_shoulder": 541.0476903102365,
+      "NNLOJET_tail": 307.5262246736999,
+      "hybrid_diagnostic": 3282.7003004544626
+    },
+    {
+      "cut": 0.04,
+      "LP": -1115.8144357509955,
+      "NNLOJET": 3572.265442270367,
+      "CoLoRFulNNLO_shoulder": 541.0476903102365,
+      "NNLOJET_tail": 307.5262246736999,
+      "hybrid_diagnostic": 3305.0249215033077
+    },
+    {
+      "cut": 0.06,
+      "LP": -1282.2961700402357,
+      "NNLOJET": 3725.0025346447483,
+      "CoLoRFulNNLO_shoulder": 541.0476903102365,
+      "NNLOJET_tail": 307.5262246736999,
+      "hybrid_diagnostic": 3291.2802795884486
+    },
+    {
+      "cut": 0.08,
+      "LP": -1341.2492486736173,
+      "NNLOJET": 3781.8841254651893,
+      "CoLoRFulNNLO_shoulder": 541.0476903102365,
+      "NNLOJET_tail": 307.5262246736999,
+      "hybrid_diagnostic": 3289.2087917755084
+    },
+    {
+      "cut": 0.1,
+      "LP": -1335.589385291265,
+      "NNLOJET": 3776.754425333388,
+      "CoLoRFulNNLO_shoulder": 541.0476903102365,
+      "NNLOJET_tail": 307.5262246736999,
+      "hybrid_diagnostic": 3289.738955026059
+    },
+    {
+      "cut": 0.12,
+      "LP": -1287.8561941253938,
+      "NNLOJET": 3739.029157071045,
+      "CoLoRFulNNLO_shoulder": 541.0476903102365,
+      "NNLOJET_tail": 307.5262246736999,
+      "hybrid_diagnostic": 3299.7468779295873
+    },
+    {
+      "cut": 0.14,
+      "LP": -1211.3778835889661,
+      "NNLOJET": 3660.8238942637026,
+      "CoLoRFulNNLO_shoulder": 541.0476903102365,
+      "NNLOJET_tail": 307.5262246736999,
+      "hybrid_diagnostic": 3298.0199256586725
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "P": 65537,
+  "checks_times_64": {
+    "2": [
+      0,
+      6
+    ],
+    "3": [
+      0,
+      144
+    ]
+  },
+  "spins": [
+    {
+      "D": 4,
+      "dimension": 4,
+      "hard_pairs": 16,
+      "jet_matrices": 128,
+      "soft_contractions": 4
+    },
+    {
+      "D": 6,
+      "dimension": 8,
+      "hard_pairs": 36,
+      "jet_matrices": 432,
+      "soft_contractions": 4
+    },
+    {
+      "D": 8,
+      "dimension": 16,
+      "hard_pairs": 64,
+      "jet_matrices": 1024,
+      "soft_contractions": 4
+    }
+  ],
+  "trace_times_64": {
+    "daughter": {
+      "1": 3,
+      "3": -4,
+      "5": 1
+    },
+    "parent": {}
+  }
+}

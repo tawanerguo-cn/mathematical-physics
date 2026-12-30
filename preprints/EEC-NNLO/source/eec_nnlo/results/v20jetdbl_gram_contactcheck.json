@@ -1,0 +1,255 @@
+[
+ {
+  "color": 0,
+  "p": [
+   0,
+   1
+  ],
+  "records": 30,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 0,
+  "p": [
+   0,
+   4
+  ],
+  "records": 31,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 0,
+  "p": [
+   1
+  ],
+  "records": 19,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 0,
+  "p": [
+   1,
+   2
+  ],
+  "records": 10,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 0,
+  "p": [
+   2,
+   4
+  ],
+  "records": 19,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 0,
+  "p": [
+   4
+  ],
+  "records": 14,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 1,
+  "p": [
+   0,
+   1
+  ],
+  "records": 43,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 1,
+  "p": [
+   0,
+   4
+  ],
+  "records": 41,
+  "bad": [
+   [
+    [
+     0,
+     1,
+     1,
+     -1,
+     0,
+     -1
+    ],
+    0,
+    0
+   ]
+  ],
+  "verified": true
+ },
+ {
+  "color": 1,
+  "p": [
+   1
+  ],
+  "records": 19,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 1,
+  "p": [
+   1,
+   2
+  ],
+  "records": 35,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 1,
+  "p": [
+   2,
+   4
+  ],
+  "records": 19,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 1,
+  "p": [
+   4
+  ],
+  "records": 35,
+  "bad": [
+   [
+    [
+     0,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    0,
+    0
+   ]
+  ],
+  "verified": true
+ },
+ {
+  "color": 2,
+  "p": [
+   0,
+   1
+  ],
+  "records": 64,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 2,
+  "p": [
+   0,
+   4
+  ],
+  "records": 62,
+  "bad": [
+   [
+    [
+     0,
+     1,
+     1,
+     -1,
+     0,
+     -1
+    ],
+    0,
+    0
+   ]
+  ],
+  "verified": true
+ },
+ {
+  "color": 2,
+  "p": [
+   1
+  ],
+  "records": 19,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 2,
+  "p": [
+   1,
+   2
+  ],
+  "records": 37,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 2,
+  "p": [
+   2,
+   4
+  ],
+  "records": 19,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 2,
+  "p": [
+   4
+  ],
+  "records": 37,
+  "bad": [
+   [
+    [
+     0,
+     1,
+     1,
+     -1,
+     -1
+    ],
+    0,
+    0
+   ]
+  ],
+  "verified": true
+ },
+ {
+  "color": 4,
+  "p": [
+   0,
+   1
+  ],
+  "records": 41,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 4,
+  "p": [
+   0,
+   4
+  ],
+  "records": 38,
+  "bad": [],
+  "verified": true
+ },
+ {
+  "color": 4,
+  "p": [
+   4
+  ],
+  "records": 10,
+  "bad": [],
+  "verified": true
+ }
+]

@@ -1,0 +1,23 @@
+reference_ns_pilot_bins.csv
+reference_ns_pilot_moments.csv
+k0 1069.204177998399 +- 139.73149727301856
+reference_lo_bins.csv
+reference_lo_moments.csv
+k0 2.87929063429247 +- 6.71181118977511e-06
+reference_lo_comparison.csv
+max quadrature change 6.664531859712497e-08 max abs pull 2.6546020293819477 max abs pull (omit endpoint bins) 2.6546020293819477
+reference_nf_bins.csv
+reference_nf_moments.csv
+k0 -9.593599326287114 +- 0.0028359809986701814
+reference_nf_comparison.csv
+max quadrature change 1.2597662006896826e-06 max abs pull 2.540657094567732 max abs pull (omit endpoint bins) 2.540657094567732
+reference_nf2_y8_bins.csv
+reference_nf2_y8_moments.csv
+k0 45.383267725695234 +- 0.01624369145666007
+reference_nf2_bins.csv
+reference_nf2_moments.csv
+k0 45.48513976170312 +- 0.033346807751077054
+reference_nf2_cut.csv
+Last |u*NNLO|: [7.494768753234577e-08, 3.2011839917487615e-07, 3.9694505398581894e-07]
+{'B40_minus_compact': '0', 'u_B40_minus_F_plus_H_over_u': '0', 'parts_per_ordering_over_T': {'F20': '5*L**2/72 + L*M/36 - 5*L/27 + 5*M**2/72 - 5*M/27 - 17*zeta2/18', 'F11': 'L**2/72 + L*M/36 + M**2/72 + zeta2/3', 'FR': 'L**2/36 - L*M/18 - 13*L/27 + M**2/36 - 13*M/27 + zeta2/6 + 182/81'}, 'VV_sum_minus_shortcut_per_ordering': '0'}
+EERAD3 histogram, kernel, collinear and digitization checks passed

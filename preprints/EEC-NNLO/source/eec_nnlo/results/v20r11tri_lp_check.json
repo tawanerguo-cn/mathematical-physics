@@ -1,0 +1,19 @@
+{
+ "leading_rows": 11546,
+ "projection": [
+  "FFF",
+  0
+ ],
+ "same_rational_rows": true,
+ "old_rows": 187,
+ "new_rows": 187,
+ "equal_powers": [
+  -6,
+  -5,
+  -4,
+  -3,
+  -2,
+  -1,
+  0
+ ]
+}

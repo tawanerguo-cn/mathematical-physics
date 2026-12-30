@@ -1,0 +1,16 @@
+test_delta (__main__.Difference.test_delta) ... ok
+test_moments (__main__.Difference.test_moments) ... FAIL
+test_symbolic (__main__.Difference.test_symbolic) ... ok
+
+======================================================================
+FAIL: test_moments (__main__.Difference.test_moments)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/tests/test_longps_delta.py", line 55, in test_moments
+    self.assertLess(max(errors),mp.mpf('2e-18'))
+AssertionError: mpf('0.000000000000000048721077933463698858271768733421829153876961804947135235719364248707692151011083905813284097315151943396522487206194069937760125277620838088426401711') not less than mpf('0.0000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000021')
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.713s
+
+FAILED (failures=1)

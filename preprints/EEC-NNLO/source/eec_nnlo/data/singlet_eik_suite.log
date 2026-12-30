@@ -1,0 +1,14 @@
+test_angle (test_singlet_eik.TestSinglet.test_angle) ... ok
+test_collinear (test_singlet_eik.TestSinglet.test_collinear) ... ok
+test_color (test_singlet_eik.TestSinglet.test_color) ... ok
+test_local_poles (test_singlet_eik.TestSinglet.test_local_poles) ... ok
+test_map (test_singlet_eik.TestSinglet.test_map) ... ok
+test_real_soft (test_singlet_eik.TestSinglet.test_real_soft) ... ok
+test_tree_permutations (test_singlet_eik.TestSinglet.test_tree_permutations) ... ok
+test_angle (test_singlet_eik_angles.CrossCheck.test_angle) ... ok
+test_pair (test_singlet_eik_pair.PairTests.test_pair) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 8.224s
+
+OK

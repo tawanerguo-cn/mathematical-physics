@@ -1,0 +1,33 @@
+{
+ "b": "0.0017",
+ "dps": 65,
+ "formal_precision": 17,
+ "kernels": {
+  "scalar": {
+   "n": 324,
+   "max_scaled_error": "3.6376005e-41"
+  },
+  "beta": {
+   "n": 72,
+   "max_scaled_error": "5.1717407e-27"
+  },
+  "radial": {
+   "n": 32,
+   "max_scaled_error": "4.938299e-47"
+  },
+  "orbit": {
+   "n": 32,
+   "max_scaled_error": "2.4165157e-64"
+  }
+ },
+ "source": {
+  "0": {
+   "groups": 43,
+   "n": 2278
+  },
+  "1": {
+   "groups": 63,
+   "n": 19957
+  }
+ }
+}

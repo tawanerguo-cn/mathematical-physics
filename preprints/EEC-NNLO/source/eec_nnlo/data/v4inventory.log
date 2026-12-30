@@ -1,0 +1,8 @@
+RRg {'FFF': Counter({'terms': 796268, 'rows': 5078, 'max_ext': 6}), 'FFA': Counter({'terms': 736272, 'rows': 4622, 'max_ext': 6}), 'FAA': Counter({'terms': 483775, 'rows': 3021, 'max_ext': 6})}
+RRi {'FFF': Counter({'terms': 53534, 'rows': 495, 'max_ext': 6}), 'FFA': Counter({'terms': 79670, 'rows': 655, 'max_ext': 6}), 'FAA': Counter({'terms': 71112, 'rows': 535, 'max_ext': 6})}
+RRq {'FFf': Counter({'terms': 7877, 'rows': 120, 'max_ext': 6}), 'FAf': Counter({'terms': 21772, 'rows': 183, 'max_ext': 6})}
+RRs {'S': Counter({'terms': 21672, 'rows': 156, 'max_ext': 6})}
+RVq {'FAA': Counter({'terms': 44539, 'rows': 76, 'max_ext': 5, 'max_N': 5}), 'FAf': Counter({'terms': 16590, 'rows': 43, 'max_ext': 5, 'max_N': 5}), 'FFA': Counter({'terms': 52331, 'rows': 92, 'max_ext': 5, 'max_N': 5}), 'FFF': Counter({'terms': 37625, 'rows': 64, 'max_ext': 5, 'max_N': 5}), 'FFf': Counter({'terms': 14508, 'rows': 39, 'max_ext': 5, 'max_N': 5}), 'Fff': Counter({'terms': 695, 'max_ext': 5, 'rows': 3, 'max_N': 2}), 'S': Counter({'terms': 4718, 'rows': 12, 'max_N': 5, 'max_ext': 3})}
+RVg {'FAA': Counter({'terms': 555477, 'rows': 478, 'max_ext': 6, 'max_N': 5}), 'FAf': Counter({'terms': 17593, 'rows': 30, 'max_ext': 6, 'max_N': 3}), 'FFA': Counter({'terms': 539006, 'rows': 518, 'max_ext': 6, 'max_N': 5}), 'FFF': Counter({'terms': 263748, 'rows': 276, 'max_ext': 6, 'max_N': 5})}
+RVs {'S': Counter({'terms': 40942, 'rows': 36, 'max_ext': 4, 'max_N': 4})}
+UV {'FFA': Counter({'terms': 1207, 'rows': 100, 'max_ext': 4}), 'FFf': Counter({'terms': 1207, 'rows': 100, 'max_ext': 4}), 'FAA': Counter({'terms': 1783, 'rows': 103, 'max_ext': 4}), 'FAf': Counter({'terms': 1886, 'rows': 112, 'max_ext': 4}), 'Fff': Counter({'terms': 103, 'rows': 9, 'max_ext': 4})}

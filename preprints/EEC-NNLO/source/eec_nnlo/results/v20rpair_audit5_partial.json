@@ -1,0 +1,50 @@
+{
+  "method": "integer terminal sums before multiplying common moments",
+  "N": 5,
+  "complete": false,
+  "colors": {
+    "FFf": {
+      "jobs": 12,
+      "directions": [
+        [
+          3,
+          1
+        ]
+      ],
+      "terminal": [
+        45,
+        54
+      ],
+      "checks": 10
+    },
+    "FAf": {
+      "jobs": 40,
+      "directions": [
+        [
+          4,
+          1
+        ]
+      ],
+      "terminal": [
+        59,
+        79
+      ],
+      "checks": 10
+    },
+    "S": {
+      "jobs": 4,
+      "directions": [
+        [
+          6,
+          1
+        ]
+      ],
+      "terminal": [
+        65,
+        209
+      ],
+      "checks": 10
+    }
+  },
+  "checks": 30
+}

@@ -1,0 +1,29 @@
+{
+  "LO_symbolic_error": 0,
+  "RG_error": 0,
+  "epsilon_poles_nf2": {
+    "-4": 0,
+    "-3": 0,
+    "-2": 0,
+    "-1": 0
+  },
+  "VV_RVct_RVbare_eps_minus2_minus1_finite": [
+    [
+      "A",
+      "-2*A",
+      "A"
+    ],
+    [
+      "A1",
+      "-2*A*c - 2*A1 + 2*q1",
+      "2*A*c + A1 - 2*q1"
+    ],
+    [
+      "A2",
+      "-2*A*f2 - 2*A1*c - 2*A2 + 2*c*q1 + 2*q1e - q2",
+      "A*c**2 + 2*A*f2 + 2*A1*c + A2 - 4*c*q1 - 2*q1e + 2*q2"
+    ]
+  ],
+  "finite": "A*c**2 - 2*c*q1 + q2",
+  "bubble": "5*epsilon/3 + 1"
+}

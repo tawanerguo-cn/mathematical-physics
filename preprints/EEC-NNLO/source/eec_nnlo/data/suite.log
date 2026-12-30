@@ -1,0 +1,86 @@
+=== tests/test_algebra.py
+Symbolic LO, RG and nf2 pole identities OK
+=== tests/test_amplitude_exact.py
+OK: nine binary128 angles, exact archive, independent evaluation of the extra z=0.37 point.
+=== tests/test_amplitude_ggg.py
+ggg spinors, Bose symmetry, colors, integral and GPL reduction passed.
+=== tests/test_amplitude_moments.py
+OK: inclusive identities, two- and three-particle contacts, six z(1-z) moments vs EERAD3.
+=== tests/test_amplitude_qqg.py
+OK: exact EERAD3-G20 comparison, seven dlog systems, fixed-angle GPL, color and detector exchange.
+=== tests/test_bubbles.py
+0.1 226.19393631142539585225 3.71e-68 2.72e-55
+0.25 92.575839447436732648864 1.38e-66 1.89e-43
+0.05 490.03140253138408534946 2.64e-66 5.81e-64
+0.01 3172.9427796875714667159 1.03e-65 1.38e-60
+0.5 66.748679278263368685903 3.88e-67 4.84e-45
+0.75 105.53929376410065159551 2.13e-67 4.47e-46
+0.95 854.64824749390845326019 6.68e-66 5.65e-53
+0.99 8805.6104296031773882991 1.41e-65 4.94e-60
+0.9 323.03706920948226228045 4.27e-66 7.5e-46
+=== tests/test_endpoints.py
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 1.447s
+
+OK
+=== tests/test_endpoints_contact.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.492s
+
+OK
+=== tests/test_endpoints_ps.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 9.904s
+
+OK
+=== tests/test_ibp.py
+........
+----------------------------------------------------------------------
+Ran 8 tests in 2.410s
+
+OK
+=== tests/test_ibp_vv.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.790s
+
+OK
+=== tests/test_moments.py
+{'quadrature': [{'n': 24, 'abs_error': [9.7533796e-16, 2.0775289e-8, 4.3323854e-7]}, {'n': 40, 'abs_error': [2.4662036e-17, 2.3367478e-10, 6.0961190e-9]}, {'n': 64, 'abs_error': [2.4662036e-17, 2.7467767e-12, 8.7048981e-11]}, {'n': 96, 'abs_error': [2.4662036e-17, 5.2776712e-14, 1.9489810e-12]}, {'n': 128, 'abs_error': [2.4662036e-17, 2.7767125e-15, 1.2898101e-13]}], 'angular_max_rel': 3.892286e-17, 'SU3_nf5_Cff': 1136.787182829995324841761}
+{'expr': z*(1 - z)*(2*z - 1)*(7*(2*z - 1)**2 - 3), 'projections': [0, 0, 0], 'unused_z3': 1/630}
+moments passed
+=== tests/test_nlo.py
+NLO quick checks passed.
+=== tests/test_nlo_ss.py
+[{'z': 0.17, 'h': 0.65, 'K': 0.32, 'n_cos': 96, 'n_phi': 4, 'trace': 110.10374083498999, 'analytic': 110.1037408349912, 'relative': 1.099120794378905e-14}, {'z': 0.37, 'h': 0.1, 'K': 0.85, 'n_cos': 96, 'n_phi': 4, 'trace': 4.49161718657595, 'analytic': 4.491617186575969, 'relative': 4.107825191113079e-15}, {'z': 0.56, 'h': 0.41, 'K': 0.186, 'n_cos': 96, 'n_phi': 4, 'trace': 242.549204192384, 'analytic': 242.5492041923846, 'relative': 2.4424906541753444e-15}, {'z': 0.75, 'h': 0.8, 'K': 1.05, 'n_cos': 96, 'n_phi': 4, 'trace': 3.056979157860427, 'analytic': 3.0569791578604186, 'relative': 2.6645352591003757e-15}, {'z': 0.995, 'h': 0.02, 'K': 1.35, 'n_cos': 96, 'n_phi': 4, 'trace': 0.6649824061162231, 'analytic': 0.6649824061162236, 'relative': 8.881784197001252e-16}]
+SS quick checks passed.
+=== tests/test_reference.py
+EERAD3 histogram, kernel, collinear and digitization checks passed
+=== tests/test_reference_rr.py
+5-body singlet spin sum, soft test and scrambled-Sobol checks passed
+=== tests/test_rr_master.py
+[0.0, 0.0, 0.0, 0.0]
+=== tests/test_singlet_eik.py
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.980s
+
+OK
+=== tests/test_singlet_eik_angles.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 3.168s
+
+OK
+=== tests/test_singlet_eik_pair.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.149s
+
+OK
+=== tests/test_singlet_fixed.py
+{'tree_projection': np.float64(1.7763568394002505e-14), 'rotation': np.float64(1.5987211554602254e-14), 'permutation': np.float64(7.105427357601002e-15), 'V_pole': np.float64(2.220446049250313e-15), 'scalar_triangle': np.float64(1.0658141036401503e-14), 'unchanged': np.float64(0.0), 'conservation': np.float64(1.1102230246251565e-16), 'mass_shell': np.float64(7.28583859910259e-17), 'collinear_dot': np.float64(5.551115123125783e-17), 'cpp_python': np.float64(1.0769163338864018e-14), 'soft_0.001': np.float64(0.1122358966412429), 'soft_1e-05': np.float64(0.0011324861841230938), 'soft_1e-07': np.float64(1.1325880845403091e-05)}
+closed forms, nine angles, singlet MC and missing channels verified

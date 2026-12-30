@@ -1,0 +1,170 @@
+{
+  "collinear": {
+    "energy_ratios": [
+      2,
+      3
+    ],
+    "matrix_components": 256,
+    "orders": [
+      0,
+      1,
+      2
+    ],
+    "t": "2/5",
+    "transverse_squared": 5
+  },
+  "colour": {
+    "SU3": "-5/12",
+    "SU_Nc": "-(Nc - 1)*(Nc + 1)*(Nc**2 + 1)/(64*Nc)",
+    "contractions": 1024,
+    "flow": "LNHPJRGVSXZF",
+    "gluons": [
+      "HQ",
+      "NS",
+      "VW",
+      "GX",
+      "PW",
+      "QZ",
+      "FW",
+      "QJ"
+    ],
+    "trace": [
+      "NS",
+      "HQ",
+      "PW",
+      "QJ",
+      "GX",
+      "VW",
+      "NS",
+      "GX",
+      "QZ",
+      "FW"
+    ],
+    "triples": [
+      [
+        "HQ",
+        "QJ",
+        "QZ"
+      ],
+      [
+        "VW",
+        "FW",
+        "PW"
+      ]
+    ]
+  },
+  "homogeneous_integral": {
+    "after_current": "r**2*rho**3*(r*rho + r - rho)/7",
+    "fixed_time_bracket": "2*A*(C*M*(A*ha**2 + A*ha*hb + 2*B*hb**2) + M*T*(A + B)*(A*ha + B*hb) - N*(A*ha + B*hb)**2)",
+    "gamma_checks_k_l_i_j_residue": [
+      [
+        0,
+        2,
+        0,
+        2,
+        "1/21"
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        "1/42"
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        "1/21"
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        "1/42"
+      ],
+      [
+        1,
+        1,
+        0,
+        2,
+        "-1/7"
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        "-1/14"
+      ],
+      [
+        1,
+        1,
+        2,
+        0,
+        "-1/7"
+      ],
+      [
+        2,
+        0,
+        0,
+        2,
+        "1/7"
+      ],
+      [
+        2,
+        0,
+        1,
+        1,
+        "1/14"
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        "1/7"
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        "-1/14"
+      ]
+    ],
+    "hard_power_order": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "hard_ratio_residue": "4*rho/35 - 2/35",
+    "projective_residue": "-A**2*(2*B*N - C*M)/(28*C)",
+    "reduced_hard_double_pole": "1/1470",
+    "scalar_powers": [
+      "-5*w - 3",
+      "-5*w - 3",
+      "7*w - 1",
+      "22*w + 2"
+    ],
+    "spin_powers": [
+      "-5*w - 4",
+      "-5*w - 3",
+      "7*w + 1",
+      "22*w + 8"
+    ],
+    "splitting_fraction": "11/420"
+  },
+  "scope": "Labelled homogeneous term only. No full-spectrum conclusion.",
+  "section": "28b",
+  "spin_projection": {
+    "aa": "-A**2*(D - 2)*(A*N - C*M)/2",
+    "ab": "-A**2*B*N",
+    "ba": "A*B*(A*D**2*N - 9*A*D*N + 18*A*N - C*D*M + 2*C*M)/2",
+    "bb": "-A*B*(B*D*N - 3*B*N - C*D*M + 2*C*M)",
+    "g": "A*(D - 2)**2*(A*B*D*N - 4*A*B*N - 2*A*C*M - 2*B*C*M)/(4*C)"
+  }
+}

@@ -1,0 +1,29 @@
+test_event (__main__.CDR.test_event) ... FAIL
+test_exact_abelian (__main__.CDR.test_exact_abelian) ... S2 x S3 symmetry, FFF agreement, ghost FFF zero for every D power
+ok
+test_symmetries (__main__.CDR.test_symmetries) ... ok
+test_tables (__main__.CDR.test_tables) ... ok
+
+======================================================================
+FAIL: test_event (__main__.CDR.test_event)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/tests/cdrg5_test.py", line 21, in test_event
+    self.assertEqual([len(f) for f in P],[478,478,615])
+AssertionError: Lists differ: [478, 478, 612] != [478, 478, 615]
+
+First differing element 2:
+612
+615
+
+- [478, 478, 612]
+?              ^
+
++ [478, 478, 615]
+?              ^
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.713s
+
+FAILED (failures=1)

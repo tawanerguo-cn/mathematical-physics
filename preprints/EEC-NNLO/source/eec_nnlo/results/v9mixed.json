@@ -1,0 +1,32 @@
+{
+ "FFF": {
+  "equal": true,
+  "terms": 108,
+  "den": "2*a*b*l*n*x^2*H*J*K - 2*a*b*l*n*x*H*J*K"
+ },
+ "FFA": {
+  "equal": true,
+  "terms": 268,
+  "den": "2*a*b*l*n*x^2*H*J*K - 2*a*b*l*n*x*H*J*K"
+ },
+ "FAA": {
+  "equal": true,
+  "terms": 210,
+  "den": "2*a*b*l*n*x^2*H*J - 2*a*b*l*n*x*H*J"
+ },
+ "FFf": {
+  "equal": true,
+  "terms": 30,
+  "den": "-2*b*l*n*H*J"
+ },
+ "FAf": {
+  "equal": true,
+  "terms": 90,
+  "den": "2*a*b*l*n*H*J"
+ },
+ "S": {
+  "equal": true,
+  "terms": 0,
+  "den": "-2"
+ }
+}

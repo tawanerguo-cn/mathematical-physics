@@ -1,0 +1,99 @@
+{
+  "P": 65537,
+  "checks": [
+    {
+      "D": 4,
+      "gluon_chain": 128,
+      "reversed_lower_orders": 128
+    },
+    {
+      "D": 6,
+      "gluon_chain": 432,
+      "reversed_lower_orders": 432
+    },
+    {
+      "D": 8,
+      "gluon_chain": 1024,
+      "reversed_lower_orders": 1024
+    }
+  ],
+  "colour": {
+    "order": [
+      "parent",
+      "quark",
+      "gluon"
+    ],
+    "rows": {
+      "00": {
+        "SU3": [
+          "0",
+          "9/4",
+          "-9/4"
+        ],
+        "times_64": [
+          "0",
+          "N**5 - 4*N**3 + 3*N",
+          "-N**5 + 4*N**3 - 3*N"
+        ]
+      },
+      "01": {
+        "SU3": [
+          "-3/4",
+          "3",
+          "-15/4"
+        ],
+        "times_64": [
+          "-2*N**3 + 2*N",
+          "N**5 - 2*N**3 + N",
+          "-N**5 + N"
+        ]
+      },
+      "10": {
+        "SU3": [
+          "3/4",
+          "-15/4",
+          "9/2"
+        ],
+        "times_64": [
+          "2*N**3 - 2*N",
+          "-N**5 + N",
+          "N**5 + 2*N**3 - 3*N"
+        ]
+      },
+      "11": {
+        "SU3": [
+          "0",
+          "-51/8",
+          "51/8"
+        ],
+        "times_64": [
+          "0",
+          "-2*N**5 + 3*N**3 - N",
+          "2*N**5 - 3*N**3 + N"
+        ]
+      }
+    },
+    "signed_sum_SU3": [
+      "0",
+      "-27/8",
+      "27/8"
+    ],
+    "signed_sum_times_64": [
+      "0",
+      "-N**5 + N**3",
+      "N**5 - N**3"
+    ]
+  },
+  "factors": {
+    "gluon_over_quark": "(5*E*J + 4*K**2*b + 4*K**2)/(4*(E*J + K**2*b + K**2))",
+    "limit": "-3/16",
+    "nM_over_scalar": "-Delta/(2*E)",
+    "recoil_swap": "-p/(p - q + 1)",
+    "sum_over_quark": "-(10*b + 3)/(4*(5*b**2 + 16*b + 4))",
+    "three_sites_SU3": "-3/49000",
+    "three_sites_four_orders_SU3": "9/98000",
+    "three_sites_overall_colour_removed": "-1/36750"
+  },
+  "scope": "Directed homogeneous terms, series insertions only. No gauge-complete sum.",
+  "section": "28c"
+}

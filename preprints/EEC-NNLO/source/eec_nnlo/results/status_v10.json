@@ -1,0 +1,15 @@
+{
+ "version":10,
+ "complete":false,
+ "scheme":"Born CDR dz alpha_s/(2pi) mu=Q",
+ "C_point":null,
+ "open_interval_complete":["Fff"],
+ "triple_extension_closed":["FFF_Q","FFA_Q","FAA_G","FFf_Q","FFf_G","FAf_G"],
+ "extension_powers":[-4,-3,-2,-1,0],
+ "matched_high_poles":[-4,-3],
+ "unmatched_poles":[-2,-1],
+ "extensions_only":["v10exact.json","v10sub.json","v10boundary.json","v10match.json"],
+ "Cpar":{"physical_estimate":null,"external_gap_resolved":false,"old_A5_ordinary_mean":false,"repair":"v10fix.json, hard-interior tests only"},
+ "next":"python src/v10boundary.py && python src/v10match.py",
+ "unresolved":["four-leg recoil and single-unresolved overlap","lower poles and finite part","general angular integration","A5 joint limit and D5 tail","all-color endpoints and external validation"]
+}

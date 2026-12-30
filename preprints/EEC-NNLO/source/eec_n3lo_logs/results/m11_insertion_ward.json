@@ -1,0 +1,22 @@
+{
+  "b": "1e-21",
+  "coefficients": 60,
+  "kinematics": {
+    "adjoint_operator": 1344,
+    "hard_denominators": 192
+  },
+  "oriented": {
+    "before_WN_sum": 13770,
+    "channels": {
+      "C1X": 5670,
+      "C1hj": 1620,
+      "C1jj": 1620,
+      "D+": 1620,
+      "D-": 1620,
+      "WN": 810
+    },
+    "digest": "810e5f15dee89cfe3f58f8bbb029e657ba5dd912a026c40932f01022cf61ea38",
+    "grouped": 12960
+  },
+  "relative_tolerance": "1e-17"
+}

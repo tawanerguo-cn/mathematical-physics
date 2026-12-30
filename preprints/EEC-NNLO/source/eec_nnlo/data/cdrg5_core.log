@@ -1,0 +1,7 @@
+ghost 52
+0 6.591455459594727 CacheInfo(hits=1786, misses=2310, maxsize=8192, currsize=2310) CacheInfo(hits=2155, misses=155, maxsize=None, currsize=155) [613, 615, 593, 449, 85]
+1 11.832656860351562 CacheInfo(hits=4294, misses=3898, maxsize=8192, currsize=3898) CacheInfo(hits=3731, misses=167, maxsize=None, currsize=167) [613, 614, 595, 502, 181]
+2 16.50654697418213 CacheInfo(hits=7202, misses=5086, maxsize=8192, currsize=5086) CacheInfo(hits=4909, misses=177, maxsize=None, currsize=177) [591, 591, 574, 509, 240]
+3 21.2593195438385 CacheInfo(hits=10151, misses=6233, maxsize=8192, currsize=6233) CacheInfo(hits=6049, misses=184, maxsize=None, currsize=184) [614, 615, 601, 538, 254]
+4 25.622393369674683 CacheInfo(hits=13188, misses=7292, maxsize=8192, currsize=7292) CacheInfo(hits=7105, misses=187, maxsize=None, currsize=187) [615, 615, 600, 550, 217]
+5 28.705841064453125 CacheInfo(hits=16660, misses=7916, maxsize=8192, currsize=7916) CacheInfo(hits=7728, misses=188, maxsize=None, currsize=188) [589, 589, 577, 523, 180]

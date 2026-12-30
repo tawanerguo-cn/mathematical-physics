@@ -1,0 +1,660 @@
+{
+  "exhaustive": [
+    {
+      "counts": {
+        "1,2": {
+          "active": 12,
+          "total": 237,
+          "weight": 12
+        },
+        "1,A2": {
+          "active": 6,
+          "total": 186,
+          "weight": 13
+        },
+        "1,B2": {
+          "active": 3,
+          "total": 144,
+          "weight": 13
+        },
+        "2,A2": {
+          "active": 9,
+          "total": 221,
+          "weight": 13
+        },
+        "2,B2": {
+          "active": 6,
+          "total": 181,
+          "weight": 13
+        },
+        "A2,B2": {
+          "active": 12,
+          "total": 212,
+          "weight": 13
+        },
+        "tree": {
+          "active": 9,
+          "total": 307,
+          "weight": 13
+        }
+      },
+      "cubic": false,
+      "edges": [
+        [
+          "O",
+          "F2",
+          0
+        ],
+        [
+          "O",
+          "X1",
+          1
+        ],
+        [
+          "F2",
+          "A2",
+          1
+        ],
+        [
+          "F2",
+          "B2",
+          1
+        ],
+        [
+          "X1",
+          "X2",
+          2
+        ],
+        [
+          "T1",
+          "T2",
+          2
+        ],
+        [
+          "Y2",
+          "X2",
+          3
+        ],
+        [
+          "Y2",
+          "T2",
+          3
+        ],
+        [
+          "Y2",
+          "A2",
+          3
+        ],
+        [
+          "Z2",
+          "T1",
+          2
+        ],
+        [
+          "Z2",
+          "A2",
+          2
+        ],
+        [
+          "Z2",
+          "B2",
+          2
+        ],
+        [
+          "X1",
+          "T1",
+          1
+        ]
+      ],
+      "labels": {
+        "1": "X2",
+        "2": "T2",
+        "A2": "A2",
+        "B2": "B2"
+      },
+      "left_rank": 13,
+      "minor": 1,
+      "right_edges": [
+        [
+          "R",
+          "P",
+          1
+        ],
+        [
+          "R",
+          "F2",
+          0
+        ]
+      ],
+      "row_indices": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        11,
+        20,
+        23,
+        26,
+        29,
+        32,
+        44,
+        47
+      ],
+      "rows_sha256": "e1499a0667939aa375075ca8ab12a799dadcfc60dccbf4eb543c671b11a27d11"
+    },
+    {
+      "counts": {
+        "1,2": {
+          "active": 12,
+          "total": 331,
+          "weight": 13
+        },
+        "1,A2": {
+          "active": 9,
+          "total": 254,
+          "weight": 14
+        },
+        "1,B2": {
+          "active": 3,
+          "total": 200,
+          "weight": 14
+        },
+        "2,A2": {
+          "active": 15,
+          "total": 314,
+          "weight": 14
+        },
+        "2,B2": {
+          "active": 6,
+          "total": 254,
+          "weight": 14
+        },
+        "A2,B2": {
+          "active": 15,
+          "total": 331,
+          "weight": 14
+        },
+        "tree": {
+          "active": 9,
+          "total": 429,
+          "weight": 14
+        }
+      },
+      "cubic": true,
+      "edges": [
+        [
+          "O",
+          "F2",
+          0
+        ],
+        [
+          "O",
+          "X1",
+          1
+        ],
+        [
+          "F2",
+          "U2",
+          1
+        ],
+        [
+          "F2",
+          "B2",
+          1
+        ],
+        [
+          "X1",
+          "X2",
+          2
+        ],
+        [
+          "T1",
+          "T2",
+          2
+        ],
+        [
+          "Y2",
+          "X2",
+          3
+        ],
+        [
+          "Y2",
+          "T2",
+          3
+        ],
+        [
+          "Y2",
+          "U2",
+          3
+        ],
+        [
+          "Z2",
+          "T1",
+          2
+        ],
+        [
+          "Z2",
+          "A2",
+          2
+        ],
+        [
+          "Z2",
+          "B2",
+          2
+        ],
+        [
+          "U2",
+          "A2",
+          1
+        ],
+        [
+          "X1",
+          "T1",
+          1
+        ]
+      ],
+      "labels": {
+        "1": "X2",
+        "2": "T2",
+        "A2": "A2",
+        "B2": "B2"
+      },
+      "left_rank": 14,
+      "minor": 1,
+      "right_edges": [
+        [
+          "R",
+          "P",
+          1
+        ],
+        [
+          "R",
+          "F2",
+          0
+        ]
+      ],
+      "row_indices": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        11,
+        20,
+        23,
+        26,
+        29,
+        32,
+        38,
+        53,
+        59
+      ],
+      "rows_sha256": "520e68bd7044e436fa570a8eabe77bf3a2f381137adf79a44c2534e85de17900"
+    }
+  ],
+  "extra_spectator": [
+    {
+      "N": 5,
+      "cubic": false,
+      "four_gluon": 2,
+      "k": 7,
+      "left_edges": 13,
+      "left_tree_weight": 13,
+      "loops": 4,
+      "max_c": 2,
+      "max_d": 3,
+      "minor": 1,
+      "p": 2,
+      "rows_sha256": "f3208528ebec54050e89f49198d9e32b4c3d91f6ccad94f6e1a3e9d7dc717039",
+      "slope": 13
+    },
+    {
+      "N": 5,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 7,
+      "left_edges": 15,
+      "left_tree_weight": 16,
+      "loops": 4,
+      "max_c": 2,
+      "max_d": 3,
+      "minor": 1,
+      "p": 2,
+      "rows_sha256": "9a219d60dcd781369313c1e9f5e99c9bfa1e10e93e82968501c73a4a1efc8e75",
+      "slope": 13
+    },
+    {
+      "N": 7,
+      "cubic": false,
+      "four_gluon": 4,
+      "k": 13,
+      "left_edges": 25,
+      "left_tree_weight": 32,
+      "loops": 8,
+      "max_c": 3,
+      "max_d": 5,
+      "minor": 1,
+      "p": 3,
+      "rows_sha256": "01d85425db00f66bbd684a41af123e729019843d8fe07774fb9c1eadb66e8202",
+      "slope": 32
+    },
+    {
+      "N": 7,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 13,
+      "left_edges": 29,
+      "left_tree_weight": 40,
+      "loops": 8,
+      "max_c": 3,
+      "max_d": 5,
+      "minor": -1,
+      "p": 3,
+      "rows_sha256": "c5745000dcaa3eb75981031b872a89f83d2271073c3026bcd11bae39348e86ec",
+      "slope": 32
+    },
+    {
+      "N": 9,
+      "cubic": false,
+      "four_gluon": 6,
+      "k": 19,
+      "left_edges": 37,
+      "left_tree_weight": 59,
+      "loops": 12,
+      "max_c": 4,
+      "max_d": 7,
+      "minor": 1,
+      "p": 4,
+      "rows_sha256": "689404ab7f5f09cf81c9065a5a47259c26f18b0d3f745bd423a9a5df7119f2d4",
+      "slope": 59
+    },
+    {
+      "N": 9,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 19,
+      "left_edges": 43,
+      "left_tree_weight": 74,
+      "loops": 12,
+      "max_c": 4,
+      "max_d": 7,
+      "minor": 1,
+      "p": 4,
+      "rows_sha256": "6f2c2cc7e54af23a7c46f66bddf7d6b9bc3a5299a6a4707aa5258d1ed52dd61a",
+      "slope": 59
+    },
+    {
+      "N": 11,
+      "cubic": false,
+      "four_gluon": 8,
+      "k": 25,
+      "left_edges": 49,
+      "left_tree_weight": 94,
+      "loops": 16,
+      "max_c": 5,
+      "max_d": 9,
+      "minor": 1,
+      "p": 5,
+      "rows_sha256": "d5079d0fce9d14a4ac30d15a2549a81f66a6a4f90343118d70fb617d89b3299b",
+      "slope": 94
+    },
+    {
+      "N": 11,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 25,
+      "left_edges": 57,
+      "left_tree_weight": 118,
+      "loops": 16,
+      "max_c": 5,
+      "max_d": 9,
+      "minor": -1,
+      "p": 5,
+      "rows_sha256": "7514730d058da6b2edc13052c334cc7aa2cdffb5bbc1776fef8b29b09a09983e",
+      "slope": 94
+    },
+    {
+      "N": 17,
+      "cubic": false,
+      "four_gluon": 14,
+      "k": 43,
+      "left_edges": 85,
+      "left_tree_weight": 247,
+      "loops": 28,
+      "max_c": 8,
+      "max_d": 15,
+      "minor": 1,
+      "p": 8,
+      "rows_sha256": "33ca4e2e44de0cc6000f1946b13a033d1d6830441e93349dfe4573dbb8e9271c",
+      "slope": 247
+    },
+    {
+      "N": 17,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 43,
+      "left_edges": 99,
+      "left_tree_weight": 310,
+      "loops": 28,
+      "max_c": 8,
+      "max_d": 15,
+      "minor": 1,
+      "p": 8,
+      "rows_sha256": "88bf5ec845bb5bb8e6fb6f70ee79668eb4e0e83fb3c1cf0d0d204573080693bb",
+      "slope": 247
+    },
+    {
+      "N": 25,
+      "cubic": false,
+      "four_gluon": 22,
+      "k": 67,
+      "left_edges": 133,
+      "left_tree_weight": 563,
+      "loops": 44,
+      "max_c": 12,
+      "max_d": 23,
+      "minor": 1,
+      "p": 12,
+      "rows_sha256": "b6b3f1dcef7a0abfe9c2467f1423cb3f48be55bc1bc259bf6fbbcc1dc03e3af6",
+      "slope": 563
+    },
+    {
+      "N": 25,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 67,
+      "left_edges": 155,
+      "left_tree_weight": 706,
+      "loops": 44,
+      "max_c": 12,
+      "max_d": 23,
+      "minor": 1,
+      "p": 12,
+      "rows_sha256": "1cd81227425c0b0249ef0bbd070175f5ea10ff1720e2e308411141f41f224b5d",
+      "slope": 563
+    }
+  ],
+  "family": [
+    {
+      "N": 4,
+      "cubic": false,
+      "four_gluon": 1,
+      "k": 6,
+      "left_edges": 13,
+      "left_tree_weight": 13,
+      "loops": 4,
+      "max_c": 0,
+      "max_d": 3,
+      "minor": 1,
+      "p": 2,
+      "rows_sha256": "f151547d0c41a0868d3c81d2aeee53fcab2259a8bb043bb6ff29982f346b1b98",
+      "slope": 11
+    },
+    {
+      "N": 4,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 6,
+      "left_edges": 14,
+      "left_tree_weight": 14,
+      "loops": 4,
+      "max_c": 0,
+      "max_d": 3,
+      "minor": 1,
+      "p": 2,
+      "rows_sha256": "cf780f38f2e599b62fb17bcd728b35c59ff96e9763a6d3b3c011959dd25a28c2",
+      "slope": 11
+    },
+    {
+      "N": 6,
+      "cubic": false,
+      "four_gluon": 3,
+      "k": 12,
+      "left_edges": 25,
+      "left_tree_weight": 32,
+      "loops": 8,
+      "max_c": 0,
+      "max_d": 5,
+      "minor": 1,
+      "p": 3,
+      "rows_sha256": "95f1e3081893f468ea78d8d975ec7bce082c585b8f5d791fe67b30b5c41e1861",
+      "slope": 29
+    },
+    {
+      "N": 6,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 12,
+      "left_edges": 28,
+      "left_tree_weight": 37,
+      "loops": 8,
+      "max_c": 0,
+      "max_d": 5,
+      "minor": -1,
+      "p": 3,
+      "rows_sha256": "8307e7a72d8127b8cc038a06d82503ea4f48499003e53b3a688438ec1b805fe9",
+      "slope": 29
+    },
+    {
+      "N": 8,
+      "cubic": false,
+      "four_gluon": 5,
+      "k": 18,
+      "left_edges": 37,
+      "left_tree_weight": 59,
+      "loops": 12,
+      "max_c": 0,
+      "max_d": 7,
+      "minor": 1,
+      "p": 4,
+      "rows_sha256": "fcc1805f127356bd3f7ceb70e199d67acd6079dc945741dd87fe8dcf678e386c",
+      "slope": 55
+    },
+    {
+      "N": 8,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 18,
+      "left_edges": 42,
+      "left_tree_weight": 70,
+      "loops": 12,
+      "max_c": 0,
+      "max_d": 7,
+      "minor": 1,
+      "p": 4,
+      "rows_sha256": "4ab83cc3aa3c66cd51ee43180b1390ce7442edd61d3a8546fd692ab80dd81277",
+      "slope": 55
+    },
+    {
+      "N": 10,
+      "cubic": false,
+      "four_gluon": 7,
+      "k": 24,
+      "left_edges": 49,
+      "left_tree_weight": 94,
+      "loops": 16,
+      "max_c": 0,
+      "max_d": 9,
+      "minor": 1,
+      "p": 5,
+      "rows_sha256": "71cea8e255ef26672a598996dbd8796ac08219b7972ae36127efcbdaec0b657d",
+      "slope": 89
+    },
+    {
+      "N": 10,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 24,
+      "left_edges": 56,
+      "left_tree_weight": 113,
+      "loops": 16,
+      "max_c": 0,
+      "max_d": 9,
+      "minor": -1,
+      "p": 5,
+      "rows_sha256": "d369ab50969374af62584c3336616d0a96e16616ef77b511b4dc2a45db77d4f9",
+      "slope": 89
+    },
+    {
+      "N": 16,
+      "cubic": false,
+      "four_gluon": 13,
+      "k": 42,
+      "left_edges": 85,
+      "left_tree_weight": 247,
+      "loops": 28,
+      "max_c": 0,
+      "max_d": 15,
+      "minor": 1,
+      "p": 8,
+      "rows_sha256": "3de251690ce3d971ad141f59b0476bb35d5fb8ec7a0f1b3a3452df9e475dbf91",
+      "slope": 239
+    },
+    {
+      "N": 16,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 42,
+      "left_edges": 98,
+      "left_tree_weight": 302,
+      "loops": 28,
+      "max_c": 0,
+      "max_d": 15,
+      "minor": 1,
+      "p": 8,
+      "rows_sha256": "cb7e29d784483783d0d4f37328c5d2b3453d860faac0ebfc399d7ffac7bf9a8e",
+      "slope": 239
+    },
+    {
+      "N": 24,
+      "cubic": false,
+      "four_gluon": 21,
+      "k": 66,
+      "left_edges": 133,
+      "left_tree_weight": 563,
+      "loops": 44,
+      "max_c": 0,
+      "max_d": 23,
+      "minor": 1,
+      "p": 12,
+      "rows_sha256": "eb3305ccf4e3158f58c6b869aa1aa957769c4fafc73b3eb1b5c5ea9ea25429ae",
+      "slope": 551
+    },
+    {
+      "N": 24,
+      "cubic": true,
+      "four_gluon": 0,
+      "k": 66,
+      "left_edges": 154,
+      "left_tree_weight": 694,
+      "loops": 44,
+      "max_c": 0,
+      "max_d": 23,
+      "minor": 1,
+      "p": 12,
+      "rows_sha256": "a8e0d3c3850e2272383943f73fe9e363936a1d23e074a29622b5835ee09479db",
+      "slope": 551
+    }
+  ]
+}

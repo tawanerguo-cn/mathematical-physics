@@ -1,0 +1,12 @@
+nsref_additivity.csv 6
+nsref_bins.csv 50
+nsref_moments.csv 5
+nsref_layers.csv 330
+nsref_cov.csv 935
+nsref_Cpar.csv 6
+nsref_CF2Tnf_cut.csv 14
+nsref_CF2Tnf_cov.csv 210
+nsref_diagnostics.csv 50
+nsref_replicas.csv 15
+nsref_vegas.csv 13
+I0 {'k': 0, 'CF3': np.longdouble('29.30286415056689031'), 'CF3_err': np.longdouble('2.1064928532667605487'), 'CF3_VV_change': np.longdouble('1.996105492993395427e-09'), 'CF2CA': np.longdouble('-151.06096442991503179'), 'CF2CA_err': np.longdouble('12.121381144923963713'), 'CF2CA_VV_change': np.longdouble('1.414670980475618697e-08'), 'CFCA2': np.longdouble('317.049920539742872'), 'CFCA2_err': np.longdouble('20.38292589677795505'), 'CFCA2_VV_change': np.longdouble('9.775071175314559759e-09'), 'CF2Tnf': np.longdouble('50.752851461487988233'), 'CF2Tnf_err': np.longdouble('0.8457857903089171669'), 'CF2Tnf_VV_change': np.longdouble('2.6133412621420770705e-09'), 'CFCATnf': np.longdouble('-285.0105014874343624'), 'CFCATnf_err': np.longdouble('48.460273009732791324'), 'CFCATnf_VV_change': np.longdouble('7.926500374469402921e-09'), 'CFTnf2': np.longdouble('45.022548490735547315'), 'CFTnf2_err': np.longdouble('0.015209115966561120857'), 'CFTnf2_VV_change': np.longdouble('5.9218161041485473104e-10'), 'NS': np.longdouble('819.05032839970317826'), 'NS_err': np.longdouble('538.09168938316294284'), 'NS_VV_change': np.longdouble('1.02073456700547602043e-07')}

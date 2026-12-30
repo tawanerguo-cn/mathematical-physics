@@ -1,0 +1,59 @@
+{
+  "angular": {
+    "cases": 1659,
+    "maximum_outer": {
+      "h-j": 1,
+      "j-h": 1,
+      "same": 1
+    }
+  },
+  "catalogue": {
+    "A": {
+      "kh|sk+skj": 6750,
+      "kj|sk+skh": 6750
+    },
+    "B_hj": {
+      "kj+sh|sk": 6750,
+      "sh|sk+skj": 6750
+    },
+    "B_jh": {
+      "kh+sj|sk": 6750,
+      "sj|sk+skh": 6750
+    },
+    "B_jj": {
+      "kj+skj|sk": 6750,
+      "sj+skj|sk": 6750,
+      "sj|sk+skj": 6750
+    },
+    "C": {
+      "sk|sk+skj": 6750
+    }
+  },
+  "hard": {
+    "critical_hj": {
+      "1": 180,
+      "2": 60
+    },
+    "minima": {
+      "001": 1,
+      "010": 1,
+      "011": 1,
+      "100": 2,
+      "101": 1,
+      "110": 2,
+      "111": 3
+    },
+    "tests": 18900
+  },
+  "highest_B": {
+    "b": "1e-20",
+    "orders_directions": 36,
+    "tolerance": "1e-16"
+  },
+  "moving_shells": 128,
+  "phases": {
+    "lip_integrals": 2,
+    "phase_triples": 648,
+    "tolerance": "1e-13"
+  }
+}

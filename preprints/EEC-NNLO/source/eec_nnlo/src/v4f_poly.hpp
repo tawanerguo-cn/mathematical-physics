@@ -1,0 +1,127 @@
+// Derived by src/v4f_trace.py
+inline R x_trace(R a,R b,R c,R d,R e,R f){
+    R x0=a + b + d;
+    R x1=b + c + f;
+    R x2=b*((e)*(e));
+    R x3=d*f;
+    R x4=b*x3;
+    R x5=a*f;
+    R x6=e*x5;
+    R x7=c*d;
+    R x8=e*x7;
+    R x9=4*e;
+    R x10=a*d;
+    R x11=c*f;
+    R x12=c*((d)*(d));
+    R x13=b*e;
+    R x14=a*x3 + d*x13 - x12;
+    R x15=a*((f)*(f));
+    R x16=c*x3 + f*x13 - x15;
+    R x17=x14 + x16;
+    R x18=d + e + f;
+    R x19=((a)*(a))*f;
+    R x20=a*x13;
+    R x21=a*c;
+    R x22=d*x21;
+    R x23=2*e;
+    R x24=((c)*(c))*d;
+    R x25=f*x21;
+    R x26=c*x13;
+    R x27=-x24 + x25 + x26;
+    R x28=b*x5;
+    R x29=b*x7;
+    R x30=-((b)*(b))*e - x2 + x28 + x29 + x6 + x8;
+    R x31=-x19 + x20 + x22;
+    return x0*x1*(x10*x9 + x11*x9 + x17 - 3*x2 + 2*x4 + 3*x6 + 3*x8) + x0*x18*(x11*x23 + x14 + 2*x15 + 2*x19 - 2*x20 - 2*x22 + x27 + x30) + x1*x18*(x10*x23 + 2*x12 + x16 + 2*x24 - 2*x25 - 2*x26 + x30 + x31) + ((x18)*(x18))*(2*a*e*f - 2*b*x21 + 2*c*d*e - x17 - 2*x2 - x27 - 2*x28 - 2*x29 - x31 - 4*x4);
+}
+inline R k0(R B,R m,R p,R g,R r){
+    R x0=((B)*(B));
+    R x1=((p)*(p));
+    R x2=2*g;
+    R x3=B*x2;
+    R x4=((r)*(r));
+    return -g*x0 - g*x1 + g*x4 - ((m)*(m))*x2 + 2*m*p*r - m*p*x2 - m*x3 + 2*m*x4 - p*x3 + 2*p*x4 + ((r)*(r)*(r)) - r*x0 + r*x1 - r*x3;
+}
+inline R reg0(R B,R m,R p,R g,R r,R Q){
+    R x0=((p)*(p)*(p));
+    R x1=((r)*(r)*(r));
+    R x2=3*p;
+    R x3=((B)*(B));
+    R x4=g*m;
+    R x5=p*x3;
+    R x6=r*x3;
+    R x7=((p)*(p));
+    R x8=B*p;
+    R x9=2*x4;
+    R x10=2*((m)*(m));
+    R x11=g*x10;
+    R x12=2*g;
+    R x13=((r)*(r));
+    R x14=((g)*(g));
+    R x15=2*m;
+    R x16=x13*x2;
+    R x17=3*x7;
+    R x18=r*x17;
+    R x19=B*r;
+    return -((B)*(B)*(B))*r + 2*B*g*x13 + 4*B*m*p*r + 4*B*m*x13 + 2*B*p*x13 + B*r*x7 + B*x1 - B*x11 - B*x12*x7 - B*x14*x15 + Q*(p*x9 + r*x9 - x0 - x1 + x12*x19 + x12*x8 + x15*x19 + x15*x8 - x16 - x18 + x5 + x6) + g*m*x13 - g*x0 - g*x1 - g*x16 - g*x18 - g*x5 - g*x6 + p*r*x3 - p*x11 - ((r)*(r)*(r)*(r)) - r*x0 - r*x11 - x1*x2 - x10*x14 - x13*x17 + x13*x3 - x3*x4 - x4*x7 - x8*x9;
+}
+inline R k1(R B,R m,R p,R g,R r){
+    R x0=B*r;
+    R x1=((r)*(r));
+    R x2=((m)*(m));
+    R x3=5*g;
+    R x4=m*x3;
+    R x5=p*r;
+    R x6=((g)*(g));
+    R x7=2*x6;
+    R x8=2*((B)*(B));
+    R x9=2*((p)*(p));
+    R x10=4*x1;
+    return 3*B*g*p + B*x1 + B*x4 + B*x7 + 2*((g)*(g)*(g)) + 7*g*x0 + g*x10 + 2*g*x5 + g*x8 + g*x9 + m*x0 - m*x1 - 3*m*x5 + m*x7 - p*x0 - p*x10 + p*x4 + p*x7 + r*x2 + r*x4 + 6*r*x6 + r*x8 - r*x9 + x2*x3;
+}
+inline R reg1(R B,R m,R p,R g,R r,R Q){
+    R x0=((r)*(r)*(r));
+    R x1=2*r;
+    R x2=((m)*(m)*(m));
+    R x3=((p)*(p)*(p));
+    R x4=2*x3;
+    R x5=4*g;
+    R x6=((g)*(g)*(g));
+    R x7=2*p;
+    R x8=3*m;
+    R x9=4*p;
+    R x10=6*B;
+    R x11=g*m;
+    R x12=B*x1;
+    R x13=p*x5;
+    R x14=B*r;
+    R x15=m*x7;
+    R x16=g*r;
+    R x17=((B)*(B));
+    R x18=((r)*(r));
+    R x19=((m)*(m));
+    R x20=3*x19;
+    R x21=((p)*(p));
+    R x22=B*x21;
+    R x23=3*g;
+    R x24=B*x18;
+    R x25=((g)*(g));
+    R x26=m*x25;
+    R x27=B*x7;
+    R x28=5*x14;
+    R x29=2*x18;
+    R x30=B*p;
+    R x31=2*g;
+    R x32=m*x31;
+    R x33=x17*x7;
+    R x34=r*x17;
+    R x35=m*x21;
+    R x36=m*x18;
+    R x37=p*x19;
+    R x38=6*x18;
+    R x39=g*x38;
+    R x40=4*x25;
+    R x41=r*x40;
+    R x42=2*x21;
+    return ((B)*(B)*(B))*x1 + B*g*x20 - B*x0 + 2*B*x26 + ((Q)*(Q)*(Q))*(x1 + x7) + ((Q)*(Q))*(-m*x1 + r*x9 - x12 + x13 + x15 + x29 - x32 + x42) + Q*(6*g*p*r - g*x15 + 4*g*x21 - g*x27 + 2*m*p*r - 14*m*x16 + m*x21 - m*x28 - m*x40 + 6*p*x18 + p*x19 + 4*p*x25 - r*x20 + 8*r*x21 - x1*x17 - x10*x16 - x14*x7 - x19*x31 - x22 - 5*x24 + 2*x3 - x30*x8 - x33 - 7*x36 - x39 - x41) + 8*g*r*x21 - g*x1*x19 - g*x2 - g*x24 + g*x33 - 13*g*x36 + g*x4 - 4*m*x6 - p*r*x17 + p*x10*x11 + p*x39 + p*x41 - r*x22 - 12*r*x26 + 3*r*x35 + 5*r*x37 + r*x4 - x0*x5 - x0*x8 + x0*x9 + x1*x2 - x1*x6 + x11*x12 + x12*x25 + x13*x14 + x15*x16 - x15*x25 + x17*x18 + x17*x32 + x18*x19 + x19*x28 + x21*x38 + x22*x23 + x23*x35 + x25*x27 - x25*x38 + x25*x42 - x29*x30 + x34*x5 + x34*x8 + x36*x9 + x37*x5 + x6*x7;
+}

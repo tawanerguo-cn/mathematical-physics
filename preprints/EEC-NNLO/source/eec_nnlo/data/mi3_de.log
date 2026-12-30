@@ -1,0 +1,10 @@
+-1 -2 DE and shift identities OK, residual 6.1247e-60
+0 -3 DE and shift identities OK, residual 1.0292e-58
+0 -2 DE and shift identities OK, residual 2.5471e-59
+1 -4 DE and shift identities OK, residual 5.1131e-58
+1 -3 DE and shift identities OK, residual 2.7243e-58
+1 -2 DE and shift identities OK, residual 2.7007e-58
+P Laurent max abs residual 1.03429e-36
+S Laurent max abs residual 7.62116e-38
+CA Laurent max abs residual 2.37933e-35
+J Laurent max abs residual 3.50303e-36

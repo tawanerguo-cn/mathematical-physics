@@ -1,0 +1,38 @@
+{
+  "quadrature": [
+    {
+      "b": "0.32",
+      "moment_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pv": true,
+      "real_directions": 2,
+      "x": "0.13"
+    },
+    {
+      "b": "0.61",
+      "moment_ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pv": true,
+      "real_directions": 2,
+      "x": "0.08"
+    }
+  ],
+  "spin": {
+    "coefficient_of_a_q_slash_q": -4,
+    "entries_per_matrix": 16,
+    "matrices": 4
+  },
+  "tolerance": "1e-20 * (1 + abs(reference))"
+}

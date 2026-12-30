@@ -1,0 +1,22 @@
+{
+ "total_sha256": "ff18b7262f8a5ad12566a45d2c401bb4866f1d66310d5bf09e81a78604b038b3",
+ "checked_original_groups": 365,
+ "sample_510_all_colours": true,
+ "unbatched_groups": [
+  178,
+  187,
+  242,
+  251,
+  293
+ ],
+ "repeat_batches": [
+  293,
+  178,
+  445
+ ],
+ "inverse_matrix_tests": 24,
+ "common_mass_comparisons": [
+  398,
+  481
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "FFF": {
+  "expected_groups": 84,
+  "computed_groups": 84,
+  "expected_records": 4363,
+  "computed_records": 4363,
+  "methods": {
+   "star": 58,
+   "raw": 10,
+   "nested": 2,
+   "fraction": 7,
+   "reverse": 7
+  },
+  "rays": 1158,
+  "signed_last": 16,
+  "face_checks": 4,
+  "face_corrections": 4,
+  "complete": true,
+  "missing": []
+ },
+ "FFA": {
+  "expected_groups": 88,
+  "computed_groups": 88,
+  "expected_records": 9389,
+  "computed_records": 9389,
+  "methods": {
+   "star": 58,
+   "linear": 7,
+   "raw": 7,
+   "nested": 2,
+   "fraction": 7,
+   "reverse": 7
+  },
+  "rays": 1112,
+  "signed_last": 14,
+  "face_checks": 7,
+  "face_corrections": 7,
+  "complete": true,
+  "missing": []
+ },
+ "FAA": {
+  "expected_groups": 88,
+  "computed_groups": 88,
+  "expected_records": 11712,
+  "computed_records": 11712,
+  "methods": {
+   "star": 51,
+   "linear": 17,
+   "raw": 7,
+   "nested": 1,
+   "fraction": 6,
+   "reverse": 6
+  },
+  "rays": 948,
+  "signed_last": 10,
+  "face_checks": 6,
+  "face_corrections": 6,
+  "complete": true,
+  "missing": []
+ }
+}

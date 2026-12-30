@@ -1,0 +1,1 @@
+{"schema":2,"key":22,"seed":22,"members":[{"i":22,"masks":[3,3,12,12,28,28],"p":[0,1,2,3,4],"records":117,"used":{"1":54,"0":25,"3":38}}],"branches":[{"knots":[],"order":[2,3,0,1],"shifts":0,"profile":[],"stats":[{"masks":[12,12,28,28],"monomials":0}]}],"b":{},"complete":true,"seconds":0.015}

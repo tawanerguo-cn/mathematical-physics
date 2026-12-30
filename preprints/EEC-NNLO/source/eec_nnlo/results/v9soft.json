@@ -1,0 +1,87 @@
+{
+ "FAA_0": {
+  "rows": 483,
+  "terms": 0,
+  "degree": 26
+ },
+ "FAA_1": {
+  "rows": 465,
+  "terms": 0,
+  "degree": 20
+ },
+ "FAA_2": {
+  "rows": 519,
+  "terms": 0,
+  "degree": 26
+ },
+ "FAA_3": {
+  "rows": 36,
+  "terms": 0,
+  "degree": 14
+ },
+ "FAf_0": {
+  "rows": 45,
+  "terms": 0,
+  "degree": 14
+ },
+ "FAf_1": {
+  "rows": 45,
+  "terms": 0,
+  "degree": 14
+ },
+ "FAf_2": {
+  "rows": 45,
+  "terms": 0,
+  "degree": 14
+ },
+ "FFA_0": {
+  "rows": 270,
+  "terms": 0,
+  "degree": 26
+ },
+ "FFA_1": {
+  "rows": 252,
+  "terms": 0,
+  "degree": 20
+ },
+ "FFA_2": {
+  "rows": 270,
+  "terms": 0,
+  "degree": 26
+ },
+ "FFA_3": {
+  "rows": 27,
+  "terms": 0,
+  "degree": 14
+ },
+ "FFF_0": {
+  "rows": 45,
+  "terms": 0,
+  "degree": 15
+ },
+ "FFF_1": {
+  "rows": 45,
+  "terms": 0,
+  "degree": 15
+ },
+ "FFF_2": {
+  "rows": 45,
+  "terms": 0,
+  "degree": 15
+ },
+ "FFf_0": {
+  "rows": 30,
+  "terms": 0,
+  "degree": 14
+ },
+ "FFf_1": {
+  "rows": 30,
+  "terms": 0,
+  "degree": 14
+ },
+ "FFf_2": {
+  "rows": 30,
+  "terms": 0,
+  "degree": 14
+ }
+}

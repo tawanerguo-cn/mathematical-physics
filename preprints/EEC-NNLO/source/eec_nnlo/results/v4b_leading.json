@@ -1,0 +1,74 @@
+{
+  "theta=0,swap=0,pair=0": {
+    "W": 0,
+    "Y": "(A**2 + 2*A*g + B**2 + 2*B*g + 2*g**2)/(8*A*B)",
+    "alpha": 1,
+    "beta": 0
+  },
+  "theta=0,swap=0,pair=3": {
+    "W": 0,
+    "Y": "(A**2 + 2*A*B + 2*B**2 + 2*B*g + g**2)/(4*A*g)",
+    "alpha": 1,
+    "beta": 1
+  },
+  "theta=0,swap=0,pair=4": {
+    "W": 0,
+    "Y": "(2*A**2 + 2*A*B + 2*A*g + B**2 + g**2)/(8*B*g)",
+    "alpha": 1,
+    "beta": 0
+  },
+  "theta=0,swap=1,pair=0": {
+    "W": 0,
+    "Y": "(A**2 + 2*A*g + B**2 + 2*B*g + 2*g**2)/(8*A*B)",
+    "alpha": 1,
+    "beta": 0
+  },
+  "theta=0,swap=1,pair=3": {
+    "W": 0,
+    "Y": "(A**2 + 2*A*B + 2*B**2 + 2*B*g + g**2)/(8*A*g)",
+    "alpha": 1,
+    "beta": 0
+  },
+  "theta=0,swap=1,pair=4": {
+    "W": 0,
+    "Y": "(2*A**2 + 2*A*B + 2*A*g + B**2 + g**2)/(4*B*g)",
+    "alpha": 1,
+    "beta": 1
+  },
+  "theta=1,swap=0,pair=0": {
+    "W": 0,
+    "Y": "(A**2 + 2*A*g + B**2 + 2*B*g + 2*g**2)/(4*A*B)",
+    "alpha": 1,
+    "beta": 1
+  },
+  "theta=1,swap=0,pair=3": {
+    "W": 0,
+    "Y": "(A**2 + 2*A*B + 2*B**2 + 2*B*g + g**2)/(8*A*g)",
+    "alpha": 1,
+    "beta": 0
+  },
+  "theta=1,swap=0,pair=4": {
+    "W": 0,
+    "Y": "(2*A**2 + 2*A*B + 2*A*g + B**2 + g**2)/(8*B*g)",
+    "alpha": 1,
+    "beta": 0
+  },
+  "theta=1,swap=1,pair=0": {
+    "W": 0,
+    "Y": "(A**2 + 2*A*g + B**2 + 2*B*g + 2*g**2)/(4*A*B)",
+    "alpha": 1,
+    "beta": 1
+  },
+  "theta=1,swap=1,pair=3": {
+    "W": 0,
+    "Y": "(A**2 + 2*A*B + 2*B**2 + 2*B*g + g**2)/(8*A*g)",
+    "alpha": 1,
+    "beta": 0
+  },
+  "theta=1,swap=1,pair=4": {
+    "W": 0,
+    "Y": "(2*A**2 + 2*A*B + 2*A*g + B**2 + g**2)/(8*B*g)",
+    "alpha": 1,
+    "beta": 0
+  }
+}

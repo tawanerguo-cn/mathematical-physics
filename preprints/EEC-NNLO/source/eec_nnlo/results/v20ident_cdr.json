@@ -1,0 +1,48 @@
+{
+  "normalization": "eta=1, b=-epsilon, both quark parents; times (1,-1/2,0)",
+  "numerator": "a^2*x^3*e - a^2*x^3 - a^2*x^2*y*e^2 + 2*a^2*x^2*y*e - a^2*x^2*y + a^2*x^2*e^2 - 2*a^2*x^2*e + 3*a^2*x^2 - 2*a^2*x*y^2*e^2 + 2*a^2*x*y^2*e + 3*a^2*x*y*e^2 - 5*a^2*x*y*e + 4*a^2*x*y - a^2*x*e^2 + 2*a^2*x*e - 3*a^2*x - a^2*y^3*e^2 + a^2*y^3*e + 2*a^2*y^2*e^2 - 4*a^2*y^2*e + 2*a^2*y^2 - a^2*y*e^2 + 4*a^2*y*e - 3*a^2*y - a^2*e + a^2 + a*b*x^3*e - a*b*x^3 - a*b*x^2*y*e^2 + a*b*x^2*y*e + a*b*x^2*e^2 - 2*a*b*x^2*e + 3*a*b*x^2 - a*b*x*y^2*e^2 + a*b*x*y^2*e - 4*a*b*x*y*e + 4*a*b*x*y + a*b*x*e^2 - 3*a*b*x - a*b*y^2*e^2 - 3*a*b*y^2*e + 4*a*b*y^2 + a*b*y*e^2 + 3*a*b*y*e - 4*a*b*y - a*b*e + a*b + 2*a*c*x^3*e - 2*a*c*x^3 - 2*a*c*x^2*y*e^2 + 3*a*c*x^2*y*e - a*c*x^2*y + 2*a*c*x^2*e^2 - a*c*x^2*e + 3*a*c*x^2 - 3*a*c*x*y^2*e^2 + 3*a*c*x*y^2*e + 4*a*c*x*y*e^2 - 4*a*c*x*y*e + 2*a*c*x*y - a*c*x*e^2 + a*c*x*e - 2*a*c*x - a*c*y^3*e^2 + a*c*y^3*e + 2*a*c*y^2*e^2 - 2*a*c*y^2*e - a*c*y*e^2 + 2*a*c*y*e - a*c*y - a*c*e + a*c - b^2*x^2*y*e + b^2*x^2*y + b^2*x*y^2*e^2 - b^2*x*y^2*e - b^2*x*y*e^2 - b^2*x*y*e + b^2*y^3*e^2 - b^2*y^3*e - b^2*y^2*e^2 - b^2*y^2*e + 2*b^2*y^2 + b^2*y*e - b^2*y + b*c*x^3*e - b*c*x^3 - b*c*x^2*y*e^2 + b*c*x^2*y + b*c*x^2*e^2 + b*c*x^2*e - 2*b*c*x*y - b*c*x*e + b*c*x + b*c*y^3*e^2 - b*c*y^3*e - b*c*y^2*e^2 + b*c*y^2*e - b*c*y*e + b*c*y + c^2*x^3*e - c^2*x^3 - c^2*x^2*y*e^2 + c^2*x^2*y*e + c^2*x^2*e^2 + c^2*x^2*e - c^2*x*y^2*e^2 + c^2*x*y^2*e + c^2*x*y*e^2 - c^2*x*y*e + c^2*x*e - c^2*x",
+  "numerator_variables": "x=leg 3, y=leg 2, a=s23, b=s34, c=s24, e=epsilon",
+  "denominator": "a*b*(a+b+c)^2*(x+y)*(1-y)",
+  "masters": {
+    "Gcross": [
+      "-8*b - 4",
+      "b"
+    ],
+    "base": [
+      "b^3 + 7/2*b^2 + 23/2*b + 13/2",
+      "b + 1/2"
+    ],
+    "cross": [
+      "2*b + 4",
+      "b"
+    ]
+  },
+  "powers": [
+    -1,
+    0
+  ],
+  "coefficients": [
+    "-3*Z2 + 2*Z3 + 13/4",
+    "6*Z2 + 21*Z3 - 33*Z4/2 - 175/8"
+  ],
+  "checks": [
+    {
+      "b": 1.0,
+      "raw": 0.04833916753166842,
+      "reduced": 0.048339167531752575,
+      "difference": -8.415490526658687e-14
+    },
+    {
+      "b": 1.5,
+      "raw": 0.010519213869255141,
+      "reduced": 0.010519213869255261,
+      "difference": -1.196959198423997e-16
+    },
+    {
+      "b": 2.0,
+      "raw": 0.0022855465992335585,
+      "reduced": 0.0022855465992335576,
+      "difference": 8.673617379884035e-19
+    }
+  ]
+}

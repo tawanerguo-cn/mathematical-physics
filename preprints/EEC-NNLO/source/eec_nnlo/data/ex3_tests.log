@@ -1,0 +1,11 @@
+test_angle (__main__.Checks.test_angle) ... ok
+test_grid (__main__.Checks.test_grid) ... ok
+test_hermite (__main__.Checks.test_hermite) ... ok
+test_majorant (__main__.Checks.test_majorant) ... ok
+test_nonzero_scale (__main__.Checks.test_nonzero_scale) ... ok
+test_paths (__main__.Checks.test_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 32.297s
+
+OK

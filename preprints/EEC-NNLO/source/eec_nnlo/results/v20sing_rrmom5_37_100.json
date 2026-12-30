@@ -1,0 +1,20 @@
+{
+ "scope": "Finite five-dimensional shape moments of the exact r/phi primitive. Intervals include Taylor errors but exclude the outer moment remainder.",
+ "rows": [
+  {
+   "z": "37/100",
+   "level": 0,
+   "count": 1,
+   "guarded": 0,
+   "order": 176,
+   "dps": 135,
+   "values": {
+    "same": "[-0.052844015432094050623776849936917261610 +/- 1.88e-40]",
+    "cross": "[-0.034164847834993324099882440482967907653 +/- 6.16e-40]",
+    "qg": "[0.043598189315220040240597385714662382130 +/- 3.80e-40]",
+    "total": "[-0.043410673951867334483061904705222787132 +/- 5.51e-40]"
+   },
+   "seconds": 11.852370999986306
+  }
+ ]
+}

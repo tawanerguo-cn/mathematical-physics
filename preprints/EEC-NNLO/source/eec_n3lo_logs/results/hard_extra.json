@@ -1,0 +1,188 @@
+{
+  "axes": "J,K,T",
+  "boundary_fermions": [
+    [
+      2,
+      76608
+    ],
+    [
+      4,
+      153216
+    ],
+    [
+      6,
+      12096
+    ]
+  ],
+  "cases": 7560,
+  "collinear_insertion_side": [
+    "L",
+    "R"
+  ],
+  "kinds": [
+    "remote_fusion",
+    "collinear_fusion",
+    "near_remote",
+    "near_bridge"
+  ],
+  "parameter": "b,zeta_1+zeta_2",
+  "parent_positions": [
+    "j",
+    "k",
+    "N"
+  ],
+  "sites": [
+    "A+",
+    "A-",
+    "B+",
+    "B-",
+    "WN",
+    "WA",
+    "WB"
+  ],
+  "summary": {
+    "001": {
+      "counts": [
+        [
+          2,
+          7560
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        7,
+        1
+      ],
+      "slope_at_both_special_weights": 3
+    },
+    "010": {
+      "counts": [
+        [
+          2,
+          4536
+        ],
+        [
+          3,
+          3024
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        10,
+        1
+      ],
+      "slope_at_both_special_weights": 6
+    },
+    "011": {
+      "counts": [
+        [
+          2,
+          672
+        ],
+        [
+          3,
+          2520
+        ],
+        [
+          4,
+          3024
+        ],
+        [
+          5,
+          1344
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        17,
+        2
+      ],
+      "slope_at_both_special_weights": 9
+    },
+    "100": {
+      "counts": [
+        [
+          2,
+          4536
+        ],
+        [
+          3,
+          3024
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        10,
+        1
+      ],
+      "slope_at_both_special_weights": 6
+    },
+    "101": {
+      "counts": [
+        [
+          2,
+          672
+        ],
+        [
+          3,
+          2520
+        ],
+        [
+          4,
+          3024
+        ],
+        [
+          5,
+          1344
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        17,
+        2
+      ],
+      "slope_at_both_special_weights": 9
+    },
+    "110": {
+      "counts": [
+        [
+          2,
+          2688
+        ],
+        [
+          3,
+          3024
+        ],
+        [
+          4,
+          1512
+        ],
+        [
+          5,
+          336
+        ]
+      ],
+      "lowest_integer_power": 2,
+      "parameter": [
+        12,
+        1
+      ],
+      "slope_at_both_special_weights": 8
+    },
+    "111": {
+      "counts": [
+        [
+          4,
+          7560
+        ]
+      ],
+      "lowest_integer_power": 4,
+      "parameter": [
+        19,
+        2
+      ],
+      "slope_at_both_special_weights": 11
+    }
+  },
+  "tests": 52920
+}

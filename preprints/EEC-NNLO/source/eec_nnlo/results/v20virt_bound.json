@@ -1,0 +1,698 @@
+{
+ "orders": [
+  "d",
+  "h",
+  "2g"
+ ],
+ "max_orders": [
+  10,
+  3,
+  5
+ ],
+ "rows": [
+  {
+   "form": [
+    "one"
+   ],
+   "terms": 7204,
+   "Laurent_order": 8,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    8,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "log",
+    "12",
+    "123"
+   ],
+   "terms": 877,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "log",
+    "123",
+    "1234"
+   ],
+   "terms": 2689,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "lc0",
+    "12",
+    "34"
+   ],
+   "terms": 2782,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    1
+   ],
+   "total_orders": [
+    6,
+    0,
+    1
+   ]
+  },
+  {
+   "form": [
+    "lc1",
+    "1",
+    "23"
+   ],
+   "terms": 1673,
+   "Laurent_order": 6,
+   "form_orders": [
+    1,
+    0,
+    0
+   ],
+   "total_orders": [
+    7,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "lc1",
+    "1",
+    "234"
+   ],
+   "terms": 2521,
+   "Laurent_order": 6,
+   "form_orders": [
+    1,
+    0,
+    0
+   ],
+   "total_orders": [
+    7,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "lc1",
+    "12",
+    "34"
+   ],
+   "terms": 2667,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    3
+   ],
+   "total_orders": [
+    6,
+    0,
+    3
+   ]
+  },
+  {
+   "form": [
+    "lc2",
+    "1",
+    "23"
+   ],
+   "terms": 693,
+   "Laurent_order": 5,
+   "form_orders": [
+    2,
+    0,
+    0
+   ],
+   "total_orders": [
+    7,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "lc2",
+    "1",
+    "234"
+   ],
+   "terms": 1341,
+   "Laurent_order": 6,
+   "form_orders": [
+    2,
+    0,
+    0
+   ],
+   "total_orders": [
+    8,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "lc2",
+    "12",
+    "34"
+   ],
+   "terms": 2237,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    5
+   ],
+   "total_orders": [
+    6,
+    0,
+    5
+   ]
+  },
+  {
+   "form": [
+    "lc3",
+    "12",
+    "34"
+   ],
+   "terms": 2290,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    5
+   ],
+   "total_orders": [
+    6,
+    0,
+    5
+   ]
+  },
+  {
+   "form": [
+    "lcd0",
+    "1",
+    "23",
+    "4"
+   ],
+   "terms": 1285,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    1,
+    0
+   ],
+   "total_orders": [
+    6,
+    1,
+    0
+   ]
+  },
+  {
+   "form": [
+    "lcd1",
+    "1",
+    "23",
+    "4"
+   ],
+   "terms": 905,
+   "Laurent_order": 6,
+   "form_orders": [
+    1,
+    1,
+    0
+   ],
+   "total_orders": [
+    7,
+    1,
+    0
+   ]
+  },
+  {
+   "form": [
+    "lcd2",
+    "1",
+    "23",
+    "4"
+   ],
+   "terms": 240,
+   "Laurent_order": 5,
+   "form_orders": [
+    2,
+    1,
+    0
+   ],
+   "total_orders": [
+    7,
+    1,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld0",
+    "1",
+    "2",
+    "3"
+   ],
+   "terms": 1282,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld0",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 1991,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld0",
+    "1",
+    "23",
+    "4"
+   ],
+   "terms": 750,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld1",
+    "1",
+    "2",
+    "3"
+   ],
+   "terms": 312,
+   "Laurent_order": 5,
+   "form_orders": [
+    1,
+    0,
+    0
+   ],
+   "total_orders": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld1",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 2436,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    1,
+    1
+   ],
+   "total_orders": [
+    6,
+    1,
+    1
+   ]
+  },
+  {
+   "form": [
+    "ld21",
+    "1",
+    "2",
+    "3"
+   ],
+   "terms": 265,
+   "Laurent_order": 6,
+   "form_orders": [
+    3,
+    0,
+    0
+   ],
+   "total_orders": [
+    9,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld21",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 860,
+   "Laurent_order": 6,
+   "form_orders": [
+    1,
+    2,
+    3
+   ],
+   "total_orders": [
+    7,
+    2,
+    3
+   ]
+  },
+  {
+   "form": [
+    "ld22",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 959,
+   "Laurent_order": 6,
+   "form_orders": [
+    2,
+    2,
+    3
+   ],
+   "total_orders": [
+    8,
+    2,
+    3
+   ]
+  },
+  {
+   "form": [
+    "ld24",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 1064,
+   "Laurent_order": 6,
+   "form_orders": [
+    2,
+    2,
+    3
+   ],
+   "total_orders": [
+    8,
+    2,
+    3
+   ]
+  },
+  {
+   "form": [
+    "ld311",
+    "1",
+    "2",
+    "3"
+   ],
+   "terms": 18,
+   "Laurent_order": 5,
+   "form_orders": [
+    5,
+    0,
+    0
+   ],
+   "total_orders": [
+    10,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld311",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 588,
+   "Laurent_order": 6,
+   "form_orders": [
+    2,
+    3,
+    5
+   ],
+   "total_orders": [
+    8,
+    3,
+    5
+   ]
+  },
+  {
+   "form": [
+    "ld314",
+    "1",
+    "2",
+    "3"
+   ],
+   "terms": 12,
+   "Laurent_order": 4,
+   "form_orders": [
+    5,
+    0,
+    0
+   ],
+   "total_orders": [
+    9,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld314",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 581,
+   "Laurent_order": 6,
+   "form_orders": [
+    3,
+    3,
+    5
+   ],
+   "total_orders": [
+    9,
+    3,
+    5
+   ]
+  },
+  {
+   "form": [
+    "ld322",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 371,
+   "Laurent_order": 6,
+   "form_orders": [
+    4,
+    3,
+    5
+   ],
+   "total_orders": [
+    10,
+    3,
+    5
+   ]
+  },
+  {
+   "form": [
+    "ld344",
+    "1",
+    "2",
+    "34"
+   ],
+   "terms": 358,
+   "Laurent_order": 6,
+   "form_orders": [
+    4,
+    3,
+    5
+   ],
+   "total_orders": [
+    10,
+    3,
+    5
+   ]
+  },
+  {
+   "form": [
+    "le1",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "terms": 1031,
+   "Laurent_order": 5,
+   "form_orders": [
+    0,
+    1,
+    0
+   ],
+   "total_orders": [
+    5,
+    1,
+    0
+   ]
+  },
+  {
+   "form": [
+    "log",
+    "12",
+    "1234"
+   ],
+   "terms": 1907,
+   "Laurent_order": 6,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld1",
+    "1",
+    "23",
+    "4"
+   ],
+   "terms": 193,
+   "Laurent_order": 5,
+   "form_orders": [
+    1,
+    0,
+    0
+   ],
+   "total_orders": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "ld21",
+    "1",
+    "23",
+    "4"
+   ],
+   "terms": 865,
+   "Laurent_order": 6,
+   "form_orders": [
+    2,
+    0,
+    0
+   ],
+   "total_orders": [
+    8,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "z2"
+   ],
+   "terms": 1420,
+   "Laurent_order": 4,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "form": [
+    "log",
+    "1234",
+    "12"
+   ],
+   "terms": 142,
+   "Laurent_order": 4,
+   "form_orders": [
+    0,
+    0,
+    0
+   ],
+   "total_orders": [
+    4,
+    0,
+    0
+   ]
+  }
+ ],
+ "m_strict": 11
+}

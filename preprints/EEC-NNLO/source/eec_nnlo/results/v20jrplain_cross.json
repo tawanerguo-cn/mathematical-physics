@@ -1,0 +1,126 @@
+{
+ "all_families": 186,
+ "all_scalars": 5855,
+ "comparison_to_v20rvjet_exact": {
+  "FAA_03": {
+   "checked": 104,
+   "scalar_count": 132,
+   "zero_orders": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1
+   ]
+  },
+  "FAA_013": {
+   "checked": 306,
+   "scalar_count": 418,
+   "zero_orders": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1
+   ]
+  },
+  "FFA_0715": {
+   "checked": 52,
+   "scalar_count": 58,
+   "zero_orders": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1
+   ]
+  },
+  "FFA_07": {
+   "checked": 52,
+   "scalar_count": 63,
+   "zero_orders": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1
+   ]
+  }
+ },
+ "identities": {
+  "F=p+q+f": {
+   "inputs": 627,
+   "joint_zero_orders": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1
+   ]
+  },
+  "1-x[i]=x[j]+x[l]": {
+   "inputs": 889,
+   "joint_zero_orders": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1
+   ]
+  }
+ },
+ "direct_finite_b": {
+  "line_families": 21,
+  "line_scalars": 671,
+  "massless_scalars": 852,
+  "step": "1e-9",
+  "precision_bits": 590,
+  "recurrence": 460,
+  "comparisons": {
+   "FAA_03": {
+    "exact_b1": "64.9558997329908672463227031",
+    "even_residual": "[-4.11681087602e-16 +/- 2.61e-28]",
+    "odd_over_b_residual": "[2.45586883326e-15 +/- 1.70e-28]"
+   },
+   "FAA_013": {
+    "exact_b1": "-218.709559247123350093711331",
+    "even_residual": "[1.34912061601e-15 +/- 1.16e-27]",
+    "odd_over_b_residual": "[-7.97134067107e-15 +/- 9.45e-28]"
+   },
+   "FFA_0715": {
+    "exact_b1": "-462.049541063824569327797061",
+    "even_residual": "[2.27535067204e-15 +/- 4.83e-28]",
+    "odd_over_b_residual": "[-1.13035667555e-14 +/- 2.27e-26]"
+   },
+   "FFA_07": {
+    "exact_b1": "46.7256750734848954734278209",
+    "even_residual": "[-2.31024770532e-16 +/- 8.78e-29]",
+    "odd_over_b_residual": "[1.13767533602e-15 +/- 4.49e-28]"
+   },
+   "k=0": {
+    "exact_b1": "1154.89035359117700488088418",
+    "even_residual": "[-7.80424828993e-15 +/- 9.9e-29]",
+    "odd_over_b_residual": "[4.87672818520e-14 +/- 2.18e-26]"
+   }
+  },
+  "note": "Even residual and odd residual divided by b after subtracting the exact series through b^1. Finite-b truncation is not enclosed."
+ }
+}

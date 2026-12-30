@@ -1,0 +1,65 @@
+start 37 ((13, 15), (0, 3), (5,))
+system 0 () 0 4 3 0 0 [[(0, 1)], [(1, 1)]]
+system 0 () 1 8 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 0 () 2 24 3 1 0 [[(0, -1), (1, 1)]]
+integrate 0 4 3709
+integrate 1 8 307
+integrate 2 24 13
+words 71 Counter({0: 79, 2: 79})
+2 9 4 4
+3 27 12 12
+4 98 36 36
+letters (0, -1) crossing checks 0
+system 0 () 0 2 2 0 0 [[(0, 1)]]
+system 0 () 1 2 4 1 0 [[(2, 1)], [(0, 1), (1, 1)]]
+system 0 () 2 6 3 1 0 [[(0, -1), (1, 1)]]
+integrate 0 2 731
+integrate 1 2 74
+integrate 2 6 13
+words 72 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 37 ((5,), 0)
+integrate 0 4 12049
+integrate 1 8 266
+integrate 2 24 13
+words 71 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+integrate 0 2 1953
+integrate 1 2 77
+integrate 2 6 11
+words 71 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 37 ((5,), 3)
+integrate 0 4 12760
+integrate 1 8 296
+integrate 2 24 13
+words 71 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+integrate 0 2 2128
+integrate 1 2 96
+integrate 2 6 15
+words 72 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 37 ((5,), 4)
+integrate 0 4 16945
+integrate 1 8 379
+integrate 2 24 14
+words 72 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+integrate 0 2 2893
+integrate 1 2 111
+integrate 2 6 16
+words 72 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 37 ((5,), 1)
+integrate 0 4 17743
+integrate 1 8 379
+integrate 2 24 14
+words 72 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+integrate 0 2 3122
+integrate 1 2 132
+integrate 2 6 17
+words 73 Counter({0: 79, 2: 79})
+letters (0, -1) crossing checks 0
+done 37 ((5,), 2)

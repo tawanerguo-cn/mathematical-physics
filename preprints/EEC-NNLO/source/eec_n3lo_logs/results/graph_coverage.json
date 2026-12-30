@@ -1,0 +1,74 @@
+[
+  {
+    "active": 34,
+    "additional_scaleless": 0,
+    "by_degree": 55,
+    "by_edges": 55,
+    "loops": 1,
+    "particles": 3
+  },
+  {
+    "active": 485,
+    "additional_scaleless": 50,
+    "by_degree": 890,
+    "by_edges": 840,
+    "loops": 2,
+    "particles": 3
+  },
+  {
+    "active": 8437,
+    "additional_scaleless": 1374,
+    "by_degree": 15714,
+    "by_edges": 14340,
+    "loops": 3,
+    "particles": 3
+  },
+  {
+    "active": 15,
+    "additional_scaleless": 0,
+    "by_degree": 15,
+    "by_edges": 15,
+    "loops": 0,
+    "particles": 4
+  },
+  {
+    "active": 132,
+    "additional_scaleless": 0,
+    "by_degree": 192,
+    "by_edges": 192,
+    "loops": 1,
+    "particles": 4
+  },
+  {
+    "active": 1377,
+    "additional_scaleless": 105,
+    "by_degree": 2280,
+    "by_edges": 2175,
+    "loops": 2,
+    "particles": 4
+  },
+  {
+    "active": 105,
+    "additional_scaleless": 0,
+    "by_degree": 105,
+    "by_edges": 105,
+    "loops": 0,
+    "particles": 5
+  },
+  {
+    "active": 1395,
+    "additional_scaleless": 0,
+    "by_degree": 1920,
+    "by_edges": 1920,
+    "loops": 1,
+    "particles": 5
+  },
+  {
+    "active": 945,
+    "additional_scaleless": 0,
+    "by_degree": 945,
+    "by_edges": 945,
+    "loops": 0,
+    "particles": 6
+  }
+]

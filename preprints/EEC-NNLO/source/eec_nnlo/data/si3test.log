@@ -1,0 +1,6 @@
+test_kernel ok
+test_moments ok
+test_spectrum ok
+test_matrix ok
+test_small ok
+test_gpl ok

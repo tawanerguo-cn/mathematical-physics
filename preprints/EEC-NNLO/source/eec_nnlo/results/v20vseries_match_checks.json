@@ -1,0 +1,90 @@
+{
+ "scope": "H3 from matched GPL input, rr3 and rv3 from v20vvrest. All three share the same local factorisation.",
+ "word_closure": 3454,
+ "colors": [
+  "FFF",
+  "FFA",
+  "FAA",
+  "FFf",
+  "FAf",
+  "Fff",
+  "S"
+ ],
+ "basis": [
+  "1",
+  "zeta2",
+  "zeta3",
+  "zeta2^2"
+ ],
+ "powers": [
+  -4,
+  -3,
+  -2,
+  -1,
+  0
+ ],
+ "nmax": 192,
+ "sha256": {
+  "v20vseries_match_words.json.gz": "9156801ddb6fb260ce338b3856e2b6d80dca66a1a8c50478bfa27efae8d48aca",
+  "v20vseries_match_exact.json.gz": "0a95b4d99fa7ee035ce3f254c2fc3de5b1506e0be34701b1656a5e96fe5d576c",
+  "v20vseries_words.json.gz": "e9f3ff9764b85ff7604704392798294f652ad5209776324f2d39b551f8350438",
+  "v20vseries_exact.json.gz": "e2d3952f64616c61d62a0f145e64aa98f6bfcb2c21056060c1f5178b7405720f"
+ },
+ "exact_checks": {
+  "z": {
+   "rows": 116,
+   "indices": 22504
+  },
+  "x": {
+   "rows": 116,
+   "indices": 22504
+  }
+ },
+ "checks": {
+  "rr3": {
+   "z": {
+    "nmax": 192,
+    "overlap_count": 35,
+    "absolute_gap": "2.780889155e-54",
+    "max_bound": "2.276165586e-35"
+   },
+   "x": {
+    "nmax": 100,
+    "overlap_count": 35,
+    "absolute_gap": "1.006998929e-57",
+    "max_bound": "8.997386112e-56"
+   },
+   "iterate_vs_sum_row": "2.7526427e-62"
+  },
+  "rv3": {
+   "z": {
+    "nmax": 192,
+    "overlap_count": 35,
+    "absolute_gap": "1.325768146e-54",
+    "max_bound": "1.499623785e-35"
+   },
+   "x": {
+    "nmax": 100,
+    "overlap_count": 35,
+    "absolute_gap": "1.004777264e-56",
+    "max_bound": "6.801836874e-56"
+   },
+   "iterate_vs_sum_row": "2.8382057e-62"
+  },
+  "H3": {
+   "z": {
+    "nmax": 192,
+    "overlap_count": 7,
+    "absolute_gap": "1.351947799e-55",
+    "max_bound": "8.153377074e-37"
+   },
+   "x": {
+    "nmax": 100,
+    "overlap_count": 7,
+    "absolute_gap": "6.165281377e-56",
+    "max_bound": "4.216091866e-57"
+   },
+   "iterate_vs_sum_row": "1.6605215e-63"
+  }
+ }
+}

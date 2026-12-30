@@ -1,0 +1,220 @@
+{
+ "collar_checks": 50,
+ "RR": {
+  "optimal_twice_degree": {
+   "4": 1311,
+   "6": 159,
+   "3": 277,
+   "5": 35,
+   "2": 108
+  },
+  "positive_rays": {
+   "(1, 1)": 630,
+   "(1, 2)": 354,
+   "(1, 3)": 653
+  },
+  "pole_orders": {
+   "1": 11,
+   "2": 11,
+   "3": 11,
+   "4": 11,
+   "5": 6,
+   "6": 8,
+   "7": 4,
+   "8": 7,
+   "9": 4,
+   "10": 2
+  },
+  "sum_s": 74,
+  "sum_w": 6,
+  "source": [
+   3058034121768960,
+   0,
+   0,
+   4,
+   78710016
+  ],
+  "hashes": {
+   "v20_RR.jsonl.gz": "2b3fed8436ae234b481570bce3e6ef17974cfad3093fd6ca137dd397e980d35b",
+   "v20_MRR.jsonl.gz": "cca1323e12e678b3f556710f3c9d99632e4580bc8200096c5b0376f3c3a1b456",
+   "v20degrees_mellin_RR.json.gz": "eafe244bdce0591d96db10d60bed2701fa99308f77090bd06a03e53af38db026"
+  },
+  "budgets": {
+   "400": {
+    "target": 400,
+    "left": "-9825/32",
+    "right": "65/32",
+    "old_exponent": 154,
+    "left_intercept": 680183,
+    "right_intercept": 2800,
+    "theta": "131/19780",
+    "density": 190,
+    "blaschke": 7633,
+    "barrier": 1981,
+    "interpolated": 7287,
+    "post": 64,
+    "exponent": 16965
+   },
+   "2000": {
+    "target": 2000,
+    "left": "-2849/32",
+    "right": "65/32",
+    "old_exponent": 154,
+    "left_intercept": 199525,
+    "right_intercept": 2800,
+    "theta": "131/5828",
+    "density": 190,
+    "blaschke": 6266,
+    "barrier": 1581,
+    "interpolated": 7222,
+    "post": 64,
+    "exponent": 15133
+   }
+  }
+ },
+ "RV": {
+  "optimal_twice_degree": {
+   "8": 52,
+   "6": 413,
+   "4": 838,
+   "5": 49,
+   "3": 290,
+   "2": 378,
+   "1": 12
+  },
+  "positive_rays": {
+   "(2, 4)": 313,
+   "(2, 6)": 616,
+   "(1, 3)": 172,
+   "(1, 1)": 965,
+   "(1, 2)": 352
+  },
+  "pole_orders": {
+   "1": 12,
+   "2": 12,
+   "3": 12,
+   "4": 12,
+   "5": 7,
+   "6": 9,
+   "7": 3,
+   "8": 7,
+   "9": 2,
+   "10": 4,
+   "12": 3,
+   "14": 2,
+   "16": 1,
+   "18": 2
+  },
+  "sum_s": 134,
+  "sum_w": 8,
+  "source": [
+   31577792673858481800000000000000000,
+   4,
+   5,
+   5,
+   5088884736
+  ],
+  "hashes": {
+   "v20_RV.jsonl.gz": "449737f0adf81bf5e05c57943bb8cbb7ce5fe8baf89ff7106a43f02673dcc578",
+   "v20_MRV.jsonl.gz": "95f630fa7b1ac5ec2e02cd9c6d8a993bc47a192589be938f7ea0b7ca3d7bdbb9",
+   "v20degrees_mellin_RV.json.gz": "ba54323eba2a98e0c6712db9dc0d5b20ffe8c13d0964bc854e33e841b4958b2c"
+  },
+  "budgets": {
+   "400": {
+    "target": 400,
+    "left": "-6433/32",
+    "right": "97/32",
+    "old_exponent": 188,
+    "left_intercept": 690665,
+    "right_intercept": 2800,
+    "theta": "39/2612",
+    "density": 236,
+    "blaschke": 12208,
+    "barrier": 2548,
+    "interpolated": 13071,
+    "post": 64,
+    "exponent": 27891
+   },
+   "2000": {
+    "target": 2000,
+    "left": "-3425/32",
+    "right": "97/32",
+    "old_exponent": 188,
+    "left_intercept": 369291,
+    "right_intercept": 2800,
+    "theta": "65/2348",
+    "density": 236,
+    "blaschke": 10931,
+    "barrier": 2247,
+    "interpolated": 12946,
+    "post": 64,
+    "exponent": 26188
+   }
+  }
+ },
+ "UV": {
+  "optimal_twice_degree": {
+   "4": 46,
+   "3": 16,
+   "2": 16
+  },
+  "positive_rays": {
+   "(1, 1)": 39,
+   "(1, 2)": 30
+  },
+  "pole_orders": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 8,
+   "5": 1,
+   "6": 2
+  },
+  "sum_s": 26,
+  "sum_w": 3,
+  "source": [
+   6577127424,
+   0,
+   0,
+   3,
+   17301504
+  ],
+  "hashes": {
+   "v20_UV.jsonl.gz": "5be3cfc9bf9dd47319a30c55cf7d0040c2ef24c903735c4df63eb22ad083e363",
+   "v20_MUV.jsonl.gz": "e8b8b7b86a93bd28fbbb2d75fc4ab80dff1df525554c54132cfe32e72a5052cd",
+   "v20degrees_mellin_UV.json.gz": "5764c556a77820f8fb9fb958d446f749e8bebf7c1774eafd9760ca75cd77dd85"
+  },
+  "budgets": {
+   "400": {
+    "target": 400,
+    "left": "-1025/32",
+    "right": "33/32",
+    "old_exponent": 58,
+    "left_intercept": 26145,
+    "right_intercept": 2800,
+    "theta": "67/2116",
+    "density": 56,
+    "blaschke": 929,
+    "barrier": 756,
+    "interpolated": 3540,
+    "post": 64,
+    "exponent": 5289
+   },
+   "2000": {
+    "target": 2000,
+    "left": "-1025/32",
+    "right": "33/32",
+    "old_exponent": 58,
+    "left_intercept": 26145,
+    "right_intercept": 2800,
+    "theta": "67/2116",
+    "density": 56,
+    "blaschke": 929,
+    "barrier": 756,
+    "interpolated": 3540,
+    "post": 64,
+    "exponent": 5289
+   }
+  }
+ }
+}

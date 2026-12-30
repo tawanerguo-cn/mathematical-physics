@@ -1,0 +1,52 @@
+{
+  "archive": "00a934339a2803c3e3b215690611a3982a08760b9ea688d1c940481933071469",
+  "files": {
+    "output/all-cuts.csv": {
+      "equal_content": true,
+      "exact_bytes": true,
+      "original": "5c4a32e269e6e71cf1b65083f9a8092af260a50cd0ea25e659059eae178a936d",
+      "sha256": "5c4a32e269e6e71cf1b65083f9a8092af260a50cd0ea25e659059eae178a936d"
+    },
+    "output/cuts.csv": {
+      "equal_content": true,
+      "exact_bytes": true,
+      "original": "ade82b29105d751f19f4eb8e69002a5f83a71c6d9d71cc6c629349e34387e06f",
+      "sha256": "ade82b29105d751f19f4eb8e69002a5f83a71c6d9d71cc6c629349e34387e06f"
+    },
+    "output/family.csv": {
+      "equal_content": true,
+      "exact_bytes": true,
+      "original": "e0de338ccdf8d8eb9df01c685eb060d8cb8f48ad5d1311f72e10e782a423cd9a",
+      "sha256": "e0de338ccdf8d8eb9df01c685eb060d8cb8f48ad5d1311f72e10e782a423cd9a"
+    },
+    "output/leading.csv": {
+      "equal_content": true,
+      "exact_bytes": true,
+      "original": "f3248930176e3451c52ee413713e1d4e634500448bb3976925146313f7d49322",
+      "sha256": "f3248930176e3451c52ee413713e1d4e634500448bb3976925146313f7d49322"
+    },
+    "output/projected.json": {
+      "equal_content": true,
+      "exact_bytes": true,
+      "original": "b7f0a0013a914a08ae358eadee5fab28e29eeccd116ff209f0d3dbb293d3c531",
+      "sha256": "b7f0a0013a914a08ae358eadee5fab28e29eeccd116ff209f0d3dbb293d3c531"
+    },
+    "output/ratios.csv": {
+      "equal_content": true,
+      "exact_bytes": true,
+      "original": "bed8dd2fe9d5a9e683fac275cade240ea5adb2b05fe726f24e5865791345298a",
+      "sha256": "bed8dd2fe9d5a9e683fac275cade240ea5adb2b05fe726f24e5865791345298a"
+    },
+    "output/trace.txt": {
+      "equal_content": true,
+      "exact_bytes": false,
+      "original": "6d94e799d937f50ab1da1763fd552e1ae7e4d52351ccb55a5b53d78a76d525f9",
+      "sha256": "216d22895f588a97e5632e913152a719ba951d82b9019cc9e22a44abcef347d8"
+    }
+  },
+  "mpmath": "1.3.0",
+  "numpy": "2.4.1",
+  "python": "3.12.12",
+  "return_code": 0,
+  "sympy": "1.14.0"
+}

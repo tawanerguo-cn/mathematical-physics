@@ -1,0 +1,19 @@
+The first exchange test used exchange(f,e,c,d,b,a) in the reverse-order check.
+This swapped slots 3 and 4 in the six-invariant array. The source uses
+exchange(f,e,d,c,b,a). At z=.75 the old diagnostic gave -4.585 standard errors
+between the weighted and unsymmetrized estimator (8 scrambles, p=15,
+seed=47079). Neither the primary estimator nor the NLO comparison used that
+call. The final version uses the corrected reversal, tests the integrated
+identity and retains every scramble. The original erroneous comparison is
+not included in any reported number.
+
+Subsequent investigation supersedes the initial simplification. The exact
+six-argument complement in the upstream code is NOT a leg permutation.
+An uncut test of this complement at z=.99 failed by 5.016 naive standard
+errors in a 16-scramble sample. Its soft divergence makes such a comparison
+ill-defined. For forensic replay only, stress_dual_undefined* records those
+failed diagnostics. Its NNLO_exchange column used the 4321 hypothesis,
+and direct used the uncut upstream complement. Never use either column as
+a physical reference. The final nsref_exchange implementation compares
+C40(1234) and its 2<->4 symmetry with y34 weighting, and uses no complement.
+The upstream comparison itself uses finite cutoffs in nsref_delta.py.

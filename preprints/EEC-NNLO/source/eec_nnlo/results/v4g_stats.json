@@ -1,0 +1,23 @@
+{
+  "by_color": {
+    "FAA": 478,
+    "FAf": 30,
+    "FFA": 518,
+    "FFF": 276
+  },
+  "by_cycle_edges": {
+    "2": 181,
+    "3": 531,
+    "4": 400,
+    "5": 190
+  },
+  "maximum_D_degree": {
+    "FAA": 4,
+    "FAf": 2,
+    "FFA": 4,
+    "FFF": 4
+  },
+  "rows": 1302,
+  "sha256_decompressed": "60696a75c7cdee963ec46ba31c6b7a0015fba89a83f2e4a486c8fc8526b1d6c8",
+  "terms": 1375824
+}

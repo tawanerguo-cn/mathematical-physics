@@ -1,0 +1,9 @@
+{
+  "max_abs_PP_pole": 2.3592239273284576e-13,
+  "max_local_PP_CDR_difference": 7.473195034402572e-15,
+  "max_QMC_pull_L2": 1.32905426986203,
+  "PS_new_QMC_pull": -0.8521050901080486,
+  "max_abs_offset_difference": 9.805489753489383e-13,
+  "Gram_trigger_vs_fast_half": 1.1723955140041653e-13,
+  "all_nine_component_sums_checked": true
+}

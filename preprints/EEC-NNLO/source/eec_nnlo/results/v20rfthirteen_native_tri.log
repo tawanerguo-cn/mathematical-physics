@@ -1,0 +1,108 @@
+homogeneity insertion matched for no, simple and double moving poles
+start 7 ((13, 15), (1, 3), ())
+triangle sizes 2432 4097 18683
+v 32268
+apart 0 1484
+apart 1 60
+end 294
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+6 1110 324 323
+ok 7
+start 40 ((13, 15), (1, 3), (5,))
+triangle sizes 4837 7319 32812
+v 188360
+apart 0 8171
+apart 1 126
+end 1143
+ok 40
+start 48 ((13, 15), (1, 3), (5, 5))
+triangle sizes 1435 2177 13444
+v 108016
+apart 0 5932
+apart 1 99
+end 942
+ok 48
+start 88 ((13, 15), (0, 2), (6,))
+triangle sizes 2291 3878 79082
+v 294591
+apart 0 6958
+apart 1 77
+end 894
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+6 1110 324 323
+ok 88
+start 111 ((13, 15), (0, 2), (6, 7))
+triangle sizes 2716 3969 79962
+v 294080
+apart 0 7222
+apart 1 87
+end 1200
+triangle sizes 2716 3969 46462
+v 65982
+apart 0 1868
+apart 1 61
+end 504
+2 9 4 4
+3 27 12 12
+4 98 36 36
+5 322 108 108
+6 1110 324 323
+ok 111
+start 119 ((13, 15), (0, 2), (6, 7, 7))
+triangle sizes 177 202 5615
+v 28842
+apart 0 832
+apart 1 47
+end 858
+triangle sizes 177 202 4136
+v 8843
+apart 0 545
+apart 1 34
+end 376
+triangle sizes 177 202 6368
+v 11849
+apart 0 860
+apart 1 40
+end 376
+ok 119
+start 144 ((13, 15), (0, 2), (7,))
+triangle sizes 1863 2535 35001
+v 52239
+apart 0 1440
+apart 1 48
+end 384
+ok 144
+start 154 ((13, 15), (0, 2), (7, 7))
+triangle sizes 102 114 4023
+v 8490
+apart 0 711
+apart 1 39
+end 372
+ok 154
+start 197 ((13, 15), (1, 3), (13,))
+triangle sizes 1755 2797 14404
+v 25987
+apart 0 1411
+apart 1 71
+end 392
+ok 197
+start 210 ((13, 15), (1, 3), (13, 13))
+triangle sizes 714 1113 7201
+v 18214
+apart 0 1219
+apart 1 67
+end 392
+ok 210
+start 241 ((13, 15, 15), (1, 3), ())
+triangle sizes 5493 8226 37577
+v 50927
+apart 0 2432
+apart 1 81
+end 440
+ok 241

@@ -1,0 +1,1859 @@
+{
+ "scope": "m=1 ordinary x^0 coefficient of Q for the 497 connected RR groups. b=-epsilon. No G3 or explicit angular factors.",
+ "complete": true,
+ "computed": 365,
+ "scaleless": [
+  1,
+  2,
+  5,
+  6,
+  7,
+  8,
+  9,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  21,
+  23,
+  24,
+  27,
+  28,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  49,
+  50,
+  51,
+  52,
+  53,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  102,
+  103,
+  105,
+  106,
+  107,
+  108,
+  109,
+  111,
+  113,
+  114,
+  115,
+  117,
+  118,
+  119,
+  122,
+  124,
+  125,
+  126,
+  128,
+  129,
+  130,
+  131,
+  132,
+  134,
+  135,
+  136,
+  137,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  149,
+  150,
+  152,
+  155,
+  156,
+  157,
+  158,
+  159,
+  162,
+  164
+ ],
+ "missing": [],
+ "groups": 365,
+ "orbits": 124,
+ "input_records": {
+  "2": 240724,
+  "4": 25443,
+  "3": 11797,
+  "1": 245908,
+  "0": 168131,
+  "6": 15485
+ },
+ "m01_zero_records": {
+  "2": 160162,
+  "4": 16793,
+  "3": 7811,
+  "1": 164091,
+  "0": 112192,
+  "6": 9939
+ },
+ "colors": [
+  "FFF",
+  "FFA",
+  "FAA",
+  "FFf",
+  "FAf",
+  "Fff",
+  "S"
+ ],
+ "seconds": 1632.807,
+ "b": {
+  "0": {
+   "-4": "-6",
+   "-3": "36887/60 - 60*pi**2",
+   "-2": "-1711073/450 - 1036*pi**2/3 + 5880*zeta(3)",
+   "-1": "-1850*pi**4/3 - 533933*pi**2/360 + 201869389/5400 + 31214*zeta(3)",
+   "0": "-551777*pi**4/180 - 714417991811/3240000 - 72707033*pi**2/10800 + 2440*pi**2*zeta(3) + 6622169*zeta(3)/60 + 408480*zeta(5)"
+  },
+  "1": {
+   "-4": "7/8",
+   "-3": "321629/240 - 265*pi**2/2",
+   "-2": "-39977*pi**2/48 - 429039/400 + 7575*zeta(3)",
+   "-1": "-8257*pi**4/24 - 694231*pi**2/360 - 1782433003/216000 + 50917*zeta(3)",
+   "0": "-1592963*pi**4/576 - 11755*pi**2*zeta(3)/2 + 79411319*pi**2/86400 + 16118707*zeta(3)/240 + 202185*zeta(5)/2 + 19360000747/135000"
+  },
+  "2": {
+   "-4": "363/64",
+   "-3": "-14639/192 + 55*pi**2/8",
+   "-2": "-69119*pi**2/384 + 52972529/80640 + 990*zeta(3)",
+   "-1": "-5627*pi**4/24 - 2900699*pi**2/5760 + 4365832273/2257920 + 682241*zeta(3)/32",
+   "0": "-58752427*pi**4/23040 - 379456581051691/14224896000 - 3653960867*pi**2/2419200 + 3040*pi**2*zeta(3) + 12069803*zeta(3)/240 + 748695*zeta(5)/4"
+  },
+  "3": {
+   "-3": "-35572/15 + 240*pi**2",
+   "-2": "-19680*zeta(3) + 1491654/175 + 4600*pi**2/3",
+   "-1": "-127232*zeta(3) - 27357261377/661500 + 119653*pi**2/45 + 1724*pi**4",
+   "0": "-1048080*zeta(5) - 2469566*zeta(3)/15 - 400*pi**2*zeta(3) - 1548287*pi**2/6300 + 11722913564869/61740000 + 509228*pi**4/45"
+  },
+  "4": {
+   "-3": "6037/30 - 20*pi**2",
+   "-2": "-58078/21 + 407*pi**2/6 + 1740*zeta(3)",
+   "-1": "-153*pi**4 - 964*zeta(3) + 67955422333/10584000 + 35315*pi**2/36",
+   "0": "-2767319*zeta(3)/60 - 235180589185831/4445280000 - 44671*pi**4/180 - 400*pi**2*zeta(3) + 594957691*pi**2/151200 + 94800*zeta(5)"
+  },
+  "5": {},
+  "6": {
+   "-3": "-11839/240 + 5*pi**2",
+   "-2": "-975*zeta(3)/2 + 83*pi**2/8 + 13933841/28800",
+   "-1": "-4647883219/1728000 - 8159*zeta(3)/8 - 167611*pi**2/1440 + 2495*pi**4/48",
+   "0": "-144975*zeta(5)/4 - 16635433*pi**2/43200 - 485*pi**2*zeta(3)/4 + 34003*pi**4/288 + 5600561*zeta(3)/480 + 358692425981/20736000"
+  }
+ },
+ "decimal": {
+  "0": {
+   "-4": "-6.00000000000000000000000000000000000000000000",
+   "-3": "22.6070692679718162032638733407642652145113689",
+   "-2": "-142.593240375555222664828280047682690807989241",
+   "-1": "197.208537532690148763972881021897137004096523",
+   "0": "-361.015582409536311809135349183100589761946428"
+  },
+  "1": {
+   "-4": "0.875000000000000000000000000000000000000000000",
+   "-3": "32.3982501889933163377632758497433079042681619",
+   "-2": "-186.957607365016819454201066176784943630973861",
+   "-1": "407.603630800103746648269099786114459442913593",
+   "0": "-1084.41018719535932884555832980184454468855257"
+  },
+  "2": {
+   "-4": "5.67187500000000000000000000000000000000000000",
+   "-3": "-8.39126140917732616217954104251812761138498324",
+   "-2": "70.4346453163908343761419639452896703269917647",
+   "-1": "-247.188018899902585600593768194844377083828249",
+   "0": "626.577554002391690176604162672634802067688000"
+  },
+  "3": {
+   "-3": "-2.76161040522059814638882669639039419137880893",
+   "-2": "0.650703680010536022229657455238779702266000699",
+   "-1": "-120.395704803956080599391864458096917453554203",
+   "0": "315.846132529091115012004834380175903360130814"
+  },
+  "4": {
+   "-3": "3.84124531154616095664351333581031062705934519",
+   "-2": "-4.55187091412540280780167376419238310443028916",
+   "-1": "40.0143203069544862171551504080383829908471757",
+   "0": "-129.985294707849172737310001660703394634373153"
+  },
+  "5": {},
+  "6": {
+   "-3": "0.0188553387801264275057883327140890099018303695",
+   "-2": "0.208328982110992649146601497994308642059924945",
+   "-1": "-1.23932244964080074375400091871042338164040676",
+   "0": "2.93284577942768407652847748631492720209263082"
+  }
+ },
+ "batches": [
+  {
+   "key": 167,
+   "file": "v20rhard_batch_167.json",
+   "sha256": "91bac13b46a4d0df33f10363593391da0e9723e404009f79ae6a2572afa38275",
+   "members": [
+    167,
+    172,
+    231,
+    236,
+    295,
+    298,
+    301,
+    312,
+    319,
+    331,
+    334,
+    345,
+    359,
+    584
+   ],
+   "branches": 1,
+   "maxrank": 10,
+   "maxkeys": 13909
+  },
+  {
+   "key": 168,
+   "file": "v20rhard_batch_168.json",
+   "sha256": "bd19ce897ed53b3a3e609a321fa5ffa37b395c55ed12ce2038663cf24d70edc5",
+   "members": [
+    168,
+    173,
+    232,
+    237,
+    297,
+    330,
+    358
+   ],
+   "branches": 1,
+   "maxrank": 5,
+   "maxkeys": 860
+  },
+  {
+   "key": 171,
+   "file": "v20rhard_batch_171.json",
+   "sha256": "2aaae77fc6170100c0c7cce9b1db08dc0553a5008ee57098c3f3b8e3b27b504a",
+   "members": [
+    171,
+    174,
+    177,
+    235,
+    238,
+    241,
+    307,
+    311,
+    344,
+    470
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 17442
+  },
+  {
+   "key": 175,
+   "file": "v20rhard_batch_175.json",
+   "sha256": "90c6fe7c297b06a2c9b2afe4f64ed7fc700c29ec8c2f02425460454c019ddd95",
+   "members": [
+    175,
+    239,
+    303,
+    317,
+    352,
+    469
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 2459
+  },
+  {
+   "key": 176,
+   "file": "v20rhard_batch_176.json",
+   "sha256": "7beb20273b63686f85ca0e185996bf2fecc6f2181611d0b7dddd51e992affe56",
+   "members": [
+    176,
+    240,
+    308,
+    318
+   ],
+   "branches": 1,
+   "maxrank": 10,
+   "maxkeys": 5459
+  },
+  {
+   "key": 178,
+   "file": "v20rhard_batch_178.json",
+   "sha256": "84e3ecfa494fadbf81fee8a0d8ae9f8b88c60c72c9a0adf54aa4465c5ff49037",
+   "members": [
+    178,
+    187,
+    242,
+    251
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 820
+  },
+  {
+   "key": 180,
+   "file": "v20rhard_batch_180.json",
+   "sha256": "306efab54c17b8cd47e089e135a030c10b16bdbf463d971d16d9cab4f2bafe8e",
+   "members": [
+    180,
+    244,
+    304,
+    315,
+    325,
+    336,
+    346,
+    353,
+    380,
+    498
+   ],
+   "branches": 1,
+   "maxrank": 42,
+   "maxkeys": 25234
+  },
+  {
+   "key": 181,
+   "file": "v20rhard_batch_181.json",
+   "sha256": "cfe25aa50918f5a9a83b0b8d9f758b506e8b982880fbbae9d876eb81fb524469",
+   "members": [
+    181,
+    245,
+    305,
+    337,
+    381,
+    385
+   ],
+   "branches": 1,
+   "maxrank": 20,
+   "maxkeys": 8171
+  },
+  {
+   "key": 182,
+   "file": "v20rhard_batch_182.json",
+   "sha256": "db1f07edf91b837f29588711d407692bf3294c7c730626dea9eeaa57f915e70d",
+   "members": [
+    182,
+    246,
+    306,
+    338,
+    382,
+    386
+   ],
+   "branches": 1,
+   "maxrank": 32,
+   "maxkeys": 20303
+  },
+  {
+   "key": 183,
+   "file": "v20rhard_batch_183.json",
+   "sha256": "becc1f3a512fb86de587d39f71f48eb0548048f7b03fe9e21f6c3ea555a86a4a",
+   "members": [
+    183,
+    247,
+    309,
+    316,
+    326,
+    339,
+    347,
+    354
+   ],
+   "branches": 1,
+   "maxrank": 59,
+   "maxkeys": 63804
+  },
+  {
+   "key": 184,
+   "file": "v20rhard_batch_184.json",
+   "sha256": "28550d5817bc10e553c638ade2c9210bbea6a49d0f536df84bc2b848b8552575",
+   "members": [
+    184,
+    248,
+    310,
+    340,
+    383,
+    387
+   ],
+   "branches": 1,
+   "maxrank": 20,
+   "maxkeys": 11150
+  },
+  {
+   "key": 185,
+   "file": "v20rhard_batch_185.json",
+   "sha256": "c2e741097dc607b19ba807c83456b494a61e18a6805e5a515525599ce792ede2",
+   "members": [
+    185,
+    249,
+    313,
+    342,
+    499
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 16188
+  },
+  {
+   "key": 186,
+   "file": "v20rhard_batch_186.json",
+   "sha256": "1b2e236ce4deb8aa726fd7b74dd26a6b362e69c084c8f940250336ec35e5d063",
+   "members": [
+    186,
+    250,
+    314,
+    343
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 8368
+  },
+  {
+   "key": 188,
+   "file": "v20rhard_batch_188.json",
+   "sha256": "9a8dbf26f9d4d54b60e5f9f75667beed853e73f44e17ad29d6bf205881872b3b",
+   "members": [
+    188,
+    252
+   ],
+   "branches": 1,
+   "maxrank": 2,
+   "maxkeys": 1025
+  },
+  {
+   "key": 190,
+   "file": "v20rhard_batch_190.json",
+   "sha256": "a2d557f67f3e327f727a02faf4a54b3dfc521f26712b06950f456aa8f3862ced",
+   "members": [
+    190,
+    203,
+    254,
+    267
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 8793
+  },
+  {
+   "key": 192,
+   "file": "v20rhard_batch_192.json",
+   "sha256": "401f3310dea7c8a907c4c6ef614937e08e2f79e70af6bfe19054138cbd1fc90c",
+   "members": [
+    192,
+    199,
+    262
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 8953
+  },
+  {
+   "key": 194,
+   "file": "v20rhard_batch_194.json",
+   "sha256": "222438d6bd29c1430636ea1cacca185dea3a6b38cdd48d25f86b80f564262624",
+   "members": [
+    194,
+    209,
+    258,
+    401
+   ],
+   "branches": 1,
+   "maxrank": 1,
+   "maxkeys": 370
+  },
+  {
+   "key": 195,
+   "file": "v20rhard_batch_195.json",
+   "sha256": "de3a43e592650741913abd8f2743778f70a1ee53fd1377dbb810eb340af2d4cc",
+   "members": [
+    195,
+    260,
+    275,
+    413,
+    454,
+    492
+   ],
+   "branches": 1,
+   "maxrank": 26,
+   "maxkeys": 23909
+  },
+  {
+   "key": 196,
+   "file": "v20rhard_batch_196.json",
+   "sha256": "5590666e023c59a30e718b738d080a800ecd5fac948f4dd71e541e6f6f785f48",
+   "members": [
+    196,
+    211,
+    259,
+    405
+   ],
+   "branches": 1,
+   "maxrank": 26,
+   "maxkeys": 24165
+  },
+  {
+   "key": 197,
+   "file": "v20rhard_batch_197.json",
+   "sha256": "2424c08b1533c106aef01572080f684fe12db287aca0ac1abd31c0a5c28f39e5",
+   "members": [
+    197,
+    218,
+    261,
+    402,
+    457,
+    537,
+    626
+   ],
+   "branches": 1,
+   "maxrank": 6,
+   "maxkeys": 3344
+  },
+  {
+   "key": 198,
+   "file": "v20rhard_batch_198.json",
+   "sha256": "f8b1cd4fe554ba1709328a7ccfe779fe9d0e4e21d150a93128e95472e755c4ee",
+   "members": [
+    198,
+    256,
+    263
+   ],
+   "branches": 1,
+   "maxrank": 10,
+   "maxkeys": 7858
+  },
+  {
+   "key": 200,
+   "file": "v20rhard_batch_200.json",
+   "sha256": "7b85775642cfdab1e909e1a3887a95f88cf585091c69ae30f13c7ddcd278507f",
+   "members": [
+    200,
+    265,
+    276,
+    414,
+    460,
+    493
+   ],
+   "branches": 1,
+   "maxrank": 10,
+   "maxkeys": 4338
+  },
+  {
+   "key": 201,
+   "file": "v20rhard_batch_201.json",
+   "sha256": "7ed7bb00f14818900cfa78ecda2c9b97dd14afa48d18c131b205cc261480e389",
+   "members": [
+    201,
+    214,
+    264,
+    415
+   ],
+   "branches": 1,
+   "maxrank": 18,
+   "maxkeys": 24942
+  },
+  {
+   "key": 202,
+   "file": "v20rhard_batch_202.json",
+   "sha256": "60fc0f46afb7d0ed9cce854037149bc96b665048406b837b37810416448f8e39",
+   "members": [
+    202,
+    266
+   ],
+   "branches": 1,
+   "maxrank": 10,
+   "maxkeys": 8376
+  },
+  {
+   "key": 204,
+   "file": "v20rhard_batch_204.json",
+   "sha256": "fcb3c226204be4214a9e015c7977e4a8e1d966c59c92a2f156c4bfbdb7555eef",
+   "members": [
+    204,
+    268,
+    406,
+    427
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 10304
+  },
+  {
+   "key": 205,
+   "file": "v20rhard_batch_205.json",
+   "sha256": "d8b29cc7bbffdd25611509166ff7ca55b9796bc6e357b682be1b22983baad898",
+   "members": [
+    205,
+    269,
+    416,
+    428
+   ],
+   "branches": 1,
+   "maxrank": 18,
+   "maxkeys": 23295
+  },
+  {
+   "key": 206,
+   "file": "v20rhard_batch_206.json",
+   "sha256": "e3cbfef7a96a4a6afe865cce347258f728cd420b203f55a29bd97e057d534eaa",
+   "members": [
+    206,
+    270
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 9537
+  },
+  {
+   "key": 207,
+   "file": "v20rhard_batch_207.json",
+   "sha256": "0bd932f384f0ab141345c33339dc6f909bf3ea11a49869db40c8ebb667cc5e94",
+   "members": [
+    207,
+    271
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 8430
+  },
+  {
+   "key": 210,
+   "file": "v20rhard_batch_210.json",
+   "sha256": "50e7ec3e82529695e53bcf86c0f958280d44f7412eb9abebd103cfdfdd0ad938",
+   "members": [
+    210,
+    403
+   ],
+   "branches": 1,
+   "maxrank": 1,
+   "maxkeys": 601
+  },
+  {
+   "key": 212,
+   "file": "v20rhard_batch_212.json",
+   "sha256": "0e6b3acd9c3e726bfd6492bb6d513464998a136cbde1c8ca8280975d3a311490",
+   "members": [
+    212,
+    411
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 6782
+  },
+  {
+   "key": 213,
+   "file": "v20rhard_batch_213.json",
+   "sha256": "27b40eb52fcd5617ee084ea2443f3a1038c77e9b9a74f3bb9c94f356d2eefaa8",
+   "members": [
+    213,
+    412
+   ],
+   "branches": 1,
+   "maxrank": 4,
+   "maxkeys": 1042
+  },
+  {
+   "key": 216,
+   "file": "v20rhard_batch_216.json",
+   "sha256": "0c8db082c5d77f0f2b643c5330d10e3ff2e8943b8a97d2bd3d9e6ac1130025cf",
+   "members": [
+    216,
+    228
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 649
+  },
+  {
+   "key": 220,
+   "file": "v20rhard_batch_220.json",
+   "sha256": "2e8e43c07a6f0f0b5d18226d962ed34beec234551563e50a72c5e5ac16ca8239",
+   "members": [
+    220,
+    409,
+    436
+   ],
+   "branches": 4,
+   "maxrank": 10,
+   "maxkeys": 14482
+  },
+  {
+   "key": 221,
+   "file": "v20rhard_batch_221.json",
+   "sha256": "7140348f8fa7be0d3d60a65e98a01e5c0dfcd74bb804f4e7043941d061b05fc4",
+   "members": [
+    221,
+    410,
+    419,
+    437,
+    541,
+    557
+   ],
+   "branches": 1,
+   "maxrank": 52,
+   "maxkeys": 57907
+  },
+  {
+   "key": 222,
+   "file": "v20rhard_batch_222.json",
+   "sha256": "d7a025b3d383a98fb399e49f02f4ec08505280c5a46c638aba629071ebbe73ff",
+   "members": [
+    222,
+    407
+   ],
+   "branches": 4,
+   "maxrank": 10,
+   "maxkeys": 5981
+  },
+  {
+   "key": 223,
+   "file": "v20rhard_batch_223.json",
+   "sha256": "5826c9cb950594115ee0f88614edb2aa3ba9bf793bdae7cc285e06a61177038d",
+   "members": [
+    223,
+    408,
+    548
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 20732
+  },
+  {
+   "key": 225,
+   "file": "v20rhard_batch_225.json",
+   "sha256": "08c818badd57019457d942e27f0bb6c0803439ba2b309077dd5f005ac8b9e7a5",
+   "members": [
+    225,
+    417
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 4815
+  },
+  {
+   "key": 255,
+   "file": "v20rhard_batch_255.json",
+   "sha256": "b8741151a70891be50f3c0820f8b4835a434ab8d0c05a40fc457c0fd3582a7a1",
+   "members": [
+    255,
+    272
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 1689
+  },
+  {
+   "key": 273,
+   "file": "v20rhard_batch_273.json",
+   "sha256": "0d9468a74050bad8edec1435e31e327eb054fcbf7980a5c5c021f4aac4e1cd6a",
+   "members": [
+    273,
+    425,
+    488
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 1492
+  },
+  {
+   "key": 274,
+   "file": "v20rhard_batch_274.json",
+   "sha256": "31f08b4112e6481fd876edf9236594afcb4d3d6829249fbda49c18c477a1044e",
+   "members": [
+    274,
+    426,
+    489
+   ],
+   "branches": 1,
+   "maxrank": 6,
+   "maxkeys": 7525
+  },
+  {
+   "key": 277,
+   "file": "v20rhard_batch_277.json",
+   "sha256": "96d7632b358c5fe08ef20cae887e187277a0c70cc7fe8343892568964f15778b",
+   "members": [
+    277,
+    422
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 10871
+  },
+  {
+   "key": 278,
+   "file": "v20rhard_batch_278.json",
+   "sha256": "3096fbdd6f813a9265b844eba3922925b1736f4b86df3cc4ef3b459053091143",
+   "members": [
+    278,
+    424
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 11174
+  },
+  {
+   "key": 279,
+   "file": "v20rhard_batch_279.json",
+   "sha256": "59cdb43fb2ec46fc60bfaa3a950619f52ed6927ffd2eefa652a3f3722b5d4996",
+   "members": [
+    279,
+    291
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 2154
+  },
+  {
+   "key": 280,
+   "file": "v20rhard_batch_280.json",
+   "sha256": "6f335685755b6c0991d48390b454d8f3dc64104e2434a7378971fb9e7b9a0882",
+   "members": [
+    280,
+    292,
+    472,
+    568
+   ],
+   "branches": 1,
+   "maxrank": 1,
+   "maxkeys": 2209
+  },
+  {
+   "key": 282,
+   "file": "v20rhard_batch_282.json",
+   "sha256": "3e676a1c757f4c36eb2cd080710d2ac659f98b2c14d1b7a520f610b36773e9cf",
+   "members": [
+    282,
+    449,
+    540
+   ],
+   "branches": 1,
+   "maxrank": 22,
+   "maxkeys": 13384
+  },
+  {
+   "key": 283,
+   "file": "v20rhard_batch_283.json",
+   "sha256": "079d08482551ddb9a8178af64034c468bb51c73372e5c8f4d16f2a804138931b",
+   "members": [
+    283,
+    450
+   ],
+   "branches": 1,
+   "maxrank": 32,
+   "maxkeys": 33982
+  },
+  {
+   "key": 284,
+   "file": "v20rhard_batch_284.json",
+   "sha256": "036136624e24d1003b413c8ebe626861cfe29b126e0c7d43af389400ed178589",
+   "members": [
+    284,
+    455,
+    490
+   ],
+   "branches": 4,
+   "maxrank": 10,
+   "maxkeys": 15643
+  },
+  {
+   "key": 285,
+   "file": "v20rhard_batch_285.json",
+   "sha256": "8747517310bce14f3c55ebc84f08a14495a5d1820d53184c344d2a4e25eca355",
+   "members": [
+    285,
+    456,
+    461,
+    491
+   ],
+   "branches": 2,
+   "maxrank": 22,
+   "maxkeys": 34891
+  },
+  {
+   "key": 286,
+   "file": "v20rhard_batch_286.json",
+   "sha256": "f82f4d6dcb2c8c5d3cab349eeaaf5afb78ad0d1ab277724f633b993705a8292b",
+   "members": [
+    286,
+    452,
+    561
+   ],
+   "branches": 1,
+   "maxrank": 34,
+   "maxkeys": 20397
+  },
+  {
+   "key": 287,
+   "file": "v20rhard_batch_287.json",
+   "sha256": "fbd7dbe80c2e0c1a16fb68dec4b7d7a37e7b4a99c8572689306bd5ff055532c4",
+   "members": [
+    287,
+    453
+   ],
+   "branches": 1,
+   "maxrank": 24,
+   "maxkeys": 31260
+  },
+  {
+   "key": 288,
+   "file": "v20rhard_batch_288.json",
+   "sha256": "f116f62cf78d4cb10dcd8a9e23634ccdefafda590d9374069069a2466a76e679",
+   "members": [
+    288,
+    462,
+    494
+   ],
+   "branches": 1,
+   "maxrank": 56,
+   "maxkeys": 13983
+  },
+  {
+   "key": 289,
+   "file": "v20rhard_batch_289.json",
+   "sha256": "edb9db10898763656e372061b92c8ff70ea22977b8be3e96c2f9828dac1c300f",
+   "members": [
+    289,
+    443,
+    458,
+    484,
+    562
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 4731
+  },
+  {
+   "key": 290,
+   "file": "v20rhard_batch_290.json",
+   "sha256": "606d31e50c7693e0656ed1a867bc7a56af69564e454102ea25321c7a608d7ed5",
+   "members": [
+    290,
+    459
+   ],
+   "branches": 1,
+   "maxrank": 20,
+   "maxkeys": 7111
+  },
+  {
+   "key": 293,
+   "file": "v20rhard_batch_293.json",
+   "sha256": "6b9cb1d6f2dce5f44756f4a7356086ee66b22829867a9ec8f5dd2edaf896a947",
+   "members": [
+    293
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 406
+  },
+  {
+   "key": 299,
+   "file": "v20rhard_batch_299.json",
+   "sha256": "85e8dfd0d49037cfd067429085eddfac3ab4c5aa45944396c20bb6ce6ff2e0c0",
+   "members": [
+    299,
+    320,
+    332,
+    360
+   ],
+   "branches": 1,
+   "maxrank": 1,
+   "maxkeys": 1036
+  },
+  {
+   "key": 300,
+   "file": "v20rhard_batch_300.json",
+   "sha256": "1a77520b5c1ad2870c76600fe0ec2f66df25dae9863214fbfbd464481544bfe4",
+   "members": [
+    300,
+    333
+   ],
+   "branches": 1,
+   "maxrank": 5,
+   "maxkeys": 853
+  },
+  {
+   "key": 321,
+   "file": "v20rhard_batch_321.json",
+   "sha256": "79afed69a5d577a001eb8bdaffca0f48685535b5cdbbf190cb6321879e1ac38c",
+   "members": [
+    321,
+    327,
+    348,
+    355,
+    394,
+    396,
+    500
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 5773
+  },
+  {
+   "key": 322,
+   "file": "v20rhard_batch_322.json",
+   "sha256": "bbaad62a68d84ab570bb332f516c55886997acb8c299c9ac65497c43eb9a9ffa",
+   "members": [
+    322,
+    349
+   ],
+   "branches": 1,
+   "maxrank": 20,
+   "maxkeys": 8038
+  },
+  {
+   "key": 323,
+   "file": "v20rhard_batch_323.json",
+   "sha256": "99521b5ce717c8e5e7334fd80a521f6ab01988c62ed39591091e27b3781712c2",
+   "members": [
+    323,
+    350
+   ],
+   "branches": 1,
+   "maxrank": 4,
+   "maxkeys": 6360
+  },
+  {
+   "key": 324,
+   "file": "v20rhard_batch_324.json",
+   "sha256": "a9a41df3bd831852e946a973abd41621f4935b3afd6c06d7a9ee75c46c54aafd",
+   "members": [
+    324,
+    351
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 6159
+  },
+  {
+   "key": 328,
+   "file": "v20rhard_batch_328.json",
+   "sha256": "29a310491354d16e01c5e9a07983b9ff33fd5ba5071c1d52df3f64f7d4c642eb",
+   "members": [
+    328,
+    356,
+    395,
+    397
+   ],
+   "branches": 1,
+   "maxrank": 5,
+   "maxkeys": 11932
+  },
+  {
+   "key": 362,
+   "file": "v20rhard_batch_362.json",
+   "sha256": "523ce4ee5fa562b8be45c401e6e49efc6637cff114b2b7459b23a442de9ee3a0",
+   "members": [
+    362,
+    368,
+    388,
+    390,
+    586
+   ],
+   "branches": 1,
+   "maxrank": 42,
+   "maxkeys": 25542
+  },
+  {
+   "key": 363,
+   "file": "v20rhard_batch_363.json",
+   "sha256": "093ad6387fe48006c08a832f34a94d6773233e1b9b5e397fa56bf4605637f862",
+   "members": [
+    363,
+    369
+   ],
+   "branches": 1,
+   "maxrank": 40,
+   "maxkeys": 10218
+  },
+  {
+   "key": 364,
+   "file": "v20rhard_batch_364.json",
+   "sha256": "87548c4068ca423e153ed835dc0dbd9fd36fb3f71a43ff92dbaa5db8d1dfec9a",
+   "members": [
+    364,
+    370
+   ],
+   "branches": 1,
+   "maxrank": 32,
+   "maxkeys": 14238
+  },
+  {
+   "key": 365,
+   "file": "v20rhard_batch_365.json",
+   "sha256": "77a7f0a314454955c03760c4c71d0b2ae3a5c85dee9f5c14d0d2976a187bb1ba",
+   "members": [
+    365,
+    371,
+    389,
+    391
+   ],
+   "branches": 1,
+   "maxrank": 60,
+   "maxkeys": 66926
+  },
+  {
+   "key": 366,
+   "file": "v20rhard_batch_366.json",
+   "sha256": "ae1099fb558a8a0f4a1413bff98d8e201bc09bd5fef36877456ac847101898a1",
+   "members": [
+    366,
+    372
+   ],
+   "branches": 1,
+   "maxrank": 40,
+   "maxkeys": 44025
+  },
+  {
+   "key": 373,
+   "file": "v20rhard_batch_373.json",
+   "sha256": "afb94712f8def1cb6bb52d23da67b6ebff1a73da2e036452c55ca08bdfb0670a",
+   "members": [
+    373,
+    374
+   ],
+   "branches": 1,
+   "maxrank": 32,
+   "maxkeys": 37949
+  },
+  {
+   "key": 375,
+   "file": "v20rhard_batch_375.json",
+   "sha256": "2017a8481a833ee7f7fddba8b2d1bba442af1d5998f59c0675c1fcc7476a4930",
+   "members": [
+    375,
+    376,
+    392,
+    393
+   ],
+   "branches": 2,
+   "maxrank": 16,
+   "maxkeys": 15139
+  },
+  {
+   "key": 377,
+   "file": "v20rhard_batch_377.json",
+   "sha256": "1e63ea9de5e6bc1e8d09d22e52b8d5e4bc121786aafae0320958c36dc9b9575f",
+   "members": [
+    377,
+    378
+   ],
+   "branches": 1,
+   "maxrank": 12,
+   "maxkeys": 5956
+  },
+  {
+   "key": 398,
+   "file": "v20rhard_batch_398.json",
+   "sha256": "1854855910b6f814d37984c71d366f64498a027fb32f2764c1e5b22d602855d0",
+   "members": [
+    398,
+    399
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 5555
+  },
+  {
+   "key": 421,
+   "file": "v20rhard_batch_421.json",
+   "sha256": "4653d991c5b19075b7a1ce8a625f079d0dec2024a8a37436ab577058e1019723",
+   "members": [
+    421,
+    471,
+    567
+   ],
+   "branches": 1,
+   "maxrank": 1,
+   "maxkeys": 1387
+  },
+  {
+   "key": 423,
+   "file": "v20rhard_batch_423.json",
+   "sha256": "e4bc14dd79e8784a61681dd3cd21eb5051425b8b240eac8edd731a42a85ce3d1",
+   "members": [
+    423
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 2519
+  },
+  {
+   "key": 429,
+   "file": "v20rhard_batch_429.json",
+   "sha256": "d7ebfa0623e65e4107d947265f0b165e27602e6471d1900c2aa0d7eb47b6fa8d",
+   "members": [
+    429,
+    473,
+    563,
+    575
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 2221
+  },
+  {
+   "key": 430,
+   "file": "v20rhard_batch_430.json",
+   "sha256": "8d9eac1e9a1fc318d5e6bb7c2e5ac6f1dda70f4ace2f084c5015df0e79b5a3c6",
+   "members": [
+    430,
+    474,
+    564,
+    576
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 10006
+  },
+  {
+   "key": 431,
+   "file": "v20rhard_batch_431.json",
+   "sha256": "eb6f8bb4a5e28c0ece3501612c420f19e2a39446129a7844691fdf28e9ae879b",
+   "members": [
+    431,
+    442,
+    502,
+    565,
+    577,
+    588,
+    600
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 6747
+  },
+  {
+   "key": 433,
+   "file": "v20rhard_batch_433.json",
+   "sha256": "ad5e17d7c14d22bd71d4bf30f2627ca8c3297c9cf1dbc94740c023794256aec5",
+   "members": [
+    433
+   ],
+   "branches": 4,
+   "maxrank": 10,
+   "maxkeys": 6148
+  },
+  {
+   "key": 434,
+   "file": "v20rhard_batch_434.json",
+   "sha256": "734f85ed1f929cb283d6bc98ec4dab82287cd1a2847e4335294cbda5de273372",
+   "members": [
+    434
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 5351
+  },
+  {
+   "key": 440,
+   "file": "v20rhard_batch_440.json",
+   "sha256": "26351547cbdbeea1121046130048a15e8e9a8ac836bf6950982be4e140f4db39",
+   "members": [
+    440,
+    483
+   ],
+   "branches": 1,
+   "maxrank": 26,
+   "maxkeys": 27283
+  },
+  {
+   "key": 441,
+   "file": "v20rhard_batch_441.json",
+   "sha256": "0c04810c8857568d00087aac5fb9a375d0b823150fc489b8a50d6c4ad7ce9bc0",
+   "members": [
+    441,
+    475
+   ],
+   "branches": 1,
+   "maxrank": 26,
+   "maxkeys": 24051
+  },
+  {
+   "key": 444,
+   "file": "v20rhard_batch_444.json",
+   "sha256": "1cfd41b753ebef290a01700e29e689234a1dd1dd4533bce5100039c2754a7280",
+   "members": [
+    444,
+    479
+   ],
+   "branches": 1,
+   "maxrank": 18,
+   "maxkeys": 22402
+  },
+  {
+   "key": 445,
+   "file": "v20rhard_batch_445.json",
+   "sha256": "5313b7a43cf03d9ae2fdf88d215d199a3166371bbd88035635296026bde195dc",
+   "members": [
+    445
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 34960
+  },
+  {
+   "key": 446,
+   "file": "v20rhard_batch_446.json",
+   "sha256": "961802ddc2da5c516fcc8ba00aa868dbe3cf35769e9df968f7f4f84eb0a99169",
+   "members": [
+    446,
+    487
+   ],
+   "branches": 1,
+   "maxrank": 10,
+   "maxkeys": 9803
+  },
+  {
+   "key": 447,
+   "file": "v20rhard_batch_447.json",
+   "sha256": "3e4b25f38805e08fd1a4ae294acfc8094f22f476626f393b789989df97796070",
+   "members": [
+    447,
+    486
+   ],
+   "branches": 1,
+   "maxrank": 18,
+   "maxkeys": 11808
+  },
+  {
+   "key": 463,
+   "file": "v20rhard_batch_463.json",
+   "sha256": "b54fe112c83ab5b4b0b7c0a2de3384d29d1a965f5f4fc3975844ed421f8c77bc",
+   "members": [
+    463,
+    465
+   ],
+   "branches": 1,
+   "maxrank": 16,
+   "maxkeys": 11005
+  },
+  {
+   "key": 464,
+   "file": "v20rhard_batch_464.json",
+   "sha256": "a572b986b5c2f71ae09acac19507f791ab4a5f21cc151708f045509ee653acf8",
+   "members": [
+    464,
+    466
+   ],
+   "branches": 1,
+   "maxrank": 18,
+   "maxkeys": 21613
+  },
+  {
+   "key": 467,
+   "file": "v20rhard_batch_467.json",
+   "sha256": "265bd551793605cb603b70c235c2aecc40fe2ecddd8c68813055023eddd2a9b2",
+   "members": [
+    467,
+    468
+   ],
+   "branches": 1,
+   "maxrank": 36,
+   "maxkeys": 33539
+  },
+  {
+   "key": 476,
+   "file": "v20rhard_batch_476.json",
+   "sha256": "594c8ac0180c9c7cc4383571b56279bb9366b6ec4ffdafa4673c8e2f3d009bb3",
+   "members": [
+    476,
+    569
+   ],
+   "branches": 1,
+   "maxrank": 5,
+   "maxkeys": 6669
+  },
+  {
+   "key": 477,
+   "file": "v20rhard_batch_477.json",
+   "sha256": "ca4ebbeb0f6d35946746eb4f23cf6c9cce03653852b472b59a2a7c3afc772147",
+   "members": [
+    477
+   ],
+   "branches": 1,
+   "maxrank": 32,
+   "maxkeys": 4450
+  },
+  {
+   "key": 478,
+   "file": "v20rhard_batch_478.json",
+   "sha256": "aaa6f5341773ae8f05dae67e6302bc8601696fbb347d9bad21e958c900d12acc",
+   "members": [
+    478
+   ],
+   "branches": 1,
+   "maxrank": 8,
+   "maxkeys": 1628
+  },
+  {
+   "key": 480,
+   "file": "v20rhard_batch_480.json",
+   "sha256": "93e3447fc7b341046da31de7ee1540465a741455c52571e71ce48d6c9f8a7316",
+   "members": [
+    480,
+    571,
+    580
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 5126
+  },
+  {
+   "key": 481,
+   "file": "v20rhard_batch_481.json",
+   "sha256": "6dd60626a022c27aed744e8e41041fa63945bb51e5153a8d35ab526086cb0d76",
+   "members": [
+    481,
+    570,
+    579
+   ],
+   "branches": 1,
+   "maxrank": 7,
+   "maxkeys": 7642
+  },
+  {
+   "key": 482,
+   "file": "v20rhard_batch_482.json",
+   "sha256": "b921f2e5251743a1bad6a2be158134880b3dda240793d7cace2b7c2d417064b9",
+   "members": [
+    482,
+    572
+   ],
+   "branches": 1,
+   "maxrank": 5,
+   "maxkeys": 3064
+  },
+  {
+   "key": 485,
+   "file": "v20rhard_batch_485.json",
+   "sha256": "87c243ffb27792e6dfd279d28e5aaf10bbfa55593b79bdfa7ef3d83b0a015d73",
+   "members": [
+    485
+   ],
+   "branches": 1,
+   "maxrank": 12,
+   "maxkeys": 1714
+  },
+  {
+   "key": 495,
+   "file": "v20rhard_batch_495.json",
+   "sha256": "2b0271e155973469717f6f0e62611f0e00de6b19a26f6b889b67c8169e6fba57",
+   "members": [
+    495
+   ],
+   "branches": 1,
+   "maxrank": 3,
+   "maxkeys": 276
+  },
+  {
+   "key": 496,
+   "file": "v20rhard_batch_496.json",
+   "sha256": "7ad48e70a40e81057b499af27f98b3ffecffecc5da9d2153b03f27c6c3532a07",
+   "members": [
+    496
+   ],
+   "branches": 1,
+   "maxrank": 6,
+   "maxkeys": 267
+  },
+  {
+   "key": 505,
+   "file": "v20rhard_batch_505.json",
+   "sha256": "151b039929e48a2c38025972ece150d55d61d1550fe5c5ecefadd65463404c63",
+   "members": [
+    505,
+    506,
+    591,
+    603
+   ],
+   "branches": 1,
+   "maxrank": 26,
+   "maxkeys": 18060
+  },
+  {
+   "key": 507,
+   "file": "v20rhard_batch_507.json",
+   "sha256": "a0ba1eae699994004c3d235a868f290334be3c0706de1ce9b5f7bc78a8b86bed",
+   "members": [
+    507,
+    592
+   ],
+   "branches": 1,
+   "maxrank": 32,
+   "maxkeys": 50936
+  },
+  {
+   "key": 508,
+   "file": "v20rhard_batch_508.json",
+   "sha256": "4f7151e736192f9e82e663b078fa8802f13d5921cb7e3888d0c81492b2a8e7e3",
+   "members": [
+    508,
+    542
+   ],
+   "branches": 6,
+   "maxrank": 20,
+   "maxkeys": 11866
+  },
+  {
+   "key": 509,
+   "file": "v20rhard_batch_509.json",
+   "sha256": "164d60a9cbc8bff2d23140f02493b4a3e53de17d4b0b1cfb6372dc8bdddc7ef1",
+   "members": [
+    509,
+    550
+   ],
+   "branches": 1,
+   "maxrank": 52,
+   "maxkeys": 59236
+  },
+  {
+   "key": 510,
+   "file": "v20rhard_batch_510.json",
+   "sha256": "39ab94180d73b66a1a881cb3c697f185072f473fe41ad57ba308319ffd218778",
+   "members": [
+    510
+   ],
+   "branches": 6,
+   "maxrank": 20,
+   "maxkeys": 20457
+  },
+  {
+   "key": 511,
+   "file": "v20rhard_batch_511.json",
+   "sha256": "8cb999fe74ca8fefcea1905538eed490e69a67a92fe8014693b4e1fefa2010d1",
+   "members": [
+    511
+   ],
+   "branches": 1,
+   "maxrank": 40,
+   "maxkeys": 30266
+  },
+  {
+   "key": 512,
+   "file": "v20rhard_batch_512.json",
+   "sha256": "793e09f7f80e9153637d3eff5f406d9e0fa71fb93d1b4dfcae566f6397d131d9",
+   "members": [
+    512,
+    593,
+    610
+   ],
+   "branches": 1,
+   "maxrank": 28,
+   "maxkeys": 55737
+  },
+  {
+   "key": 513,
+   "file": "v20rhard_batch_513.json",
+   "sha256": "aec1714e75304ff51daf2859712713d198f8a280c44a2f1d8541e0840bcab0ee",
+   "members": [
+    513,
+    594
+   ],
+   "branches": 1,
+   "maxrank": 32,
+   "maxkeys": 83831
+  },
+  {
+   "key": 514,
+   "file": "v20rhard_batch_514.json",
+   "sha256": "bf8c11d7caa1d7117fb0bf7f224b631a1b027b27399221d9aa0ef9d4b1defff6",
+   "members": [
+    514,
+    543,
+    615
+   ],
+   "branches": 1,
+   "maxrank": 58,
+   "maxkeys": 96537
+  },
+  {
+   "key": 516,
+   "file": "v20rhard_batch_516.json",
+   "sha256": "b307b1204b60a65668c09fec10345903656454af68336031f46054fca8138c80",
+   "members": [
+    516
+   ],
+   "branches": 1,
+   "maxrank": 56,
+   "maxkeys": 25512
+  },
+  {
+   "key": 520,
+   "file": "v20rhard_batch_520.json",
+   "sha256": "c79d0dddaf528f0e320bca940696e0553fb5424982047d7768358753eeaaa205",
+   "members": [
+    520,
+    544
+   ],
+   "branches": 6,
+   "maxrank": 20,
+   "maxkeys": 10321
+  },
+  {
+   "key": 521,
+   "file": "v20rhard_batch_521.json",
+   "sha256": "9bdb5718c603885e5195fc16defbea00e4e8becefc2808034782a387b7013e43",
+   "members": [
+    521,
+    552
+   ],
+   "branches": 2,
+   "maxrank": 28,
+   "maxkeys": 51150
+  },
+  {
+   "key": 522,
+   "file": "v20rhard_batch_522.json",
+   "sha256": "f8f59718ba0be9faa4d0dac1a21d2a6f4dd5ba971328cbe69ca7d0ac3d716728",
+   "members": [
+    522
+   ],
+   "branches": 6,
+   "maxrank": 20,
+   "maxkeys": 21653
+  },
+  {
+   "key": 523,
+   "file": "v20rhard_batch_523.json",
+   "sha256": "2785fb9a78dc79803db22ac0dc0a7b74f6925a5fbe97f5830730417d4cb862f7",
+   "members": [
+    523
+   ],
+   "branches": 1,
+   "maxrank": 48,
+   "maxkeys": 12970
+  },
+  {
+   "key": 524,
+   "file": "v20rhard_batch_524.json",
+   "sha256": "c8d1f562d89825c1ac21b3f106fa8bbeb4e0f807523e8829d4755182722d3b16",
+   "members": [
+    524,
+    545
+   ],
+   "branches": 4,
+   "maxrank": 18,
+   "maxkeys": 29235
+  },
+  {
+   "key": 525,
+   "file": "v20rhard_batch_525.json",
+   "sha256": "0598e8962cabdfd0056bf57ba7ecc3641fb3900db8ad76c688061c58dc1f01d9",
+   "members": [
+    525,
+    553
+   ],
+   "branches": 1,
+   "maxrank": 56,
+   "maxkeys": 11195
+  },
+  {
+   "key": 526,
+   "file": "v20rhard_batch_526.json",
+   "sha256": "b82c1351fb0768c07e029fac400333cf159fca8af32a51657f557f226b415935",
+   "members": [
+    526
+   ],
+   "branches": 4,
+   "maxrank": 10,
+   "maxkeys": 2486
+  },
+  {
+   "key": 527,
+   "file": "v20rhard_batch_527.json",
+   "sha256": "55c7e0bbc9eaa457c08e3db559522250a0956b3976b445a27d9fe2d612e33d40",
+   "members": [
+    527
+   ],
+   "branches": 1,
+   "maxrank": 40,
+   "maxkeys": 17873
+  },
+  {
+   "key": 528,
+   "file": "v20rhard_batch_528.json",
+   "sha256": "f1f4728180223b2a927b87f55c122557ee457372d3cb4f0942418bf78c6debc9",
+   "members": [
+    528,
+    546,
+    621
+   ],
+   "branches": 2,
+   "maxrank": 30,
+   "maxkeys": 15494
+  },
+  {
+   "key": 529,
+   "file": "v20rhard_batch_529.json",
+   "sha256": "69b83920f1ac954ceb9fed793570d475d3144ca548325a9c7148c32b9af930cb",
+   "members": [
+    529,
+    547
+   ],
+   "branches": 2,
+   "maxrank": 30,
+   "maxkeys": 14689
+  },
+  {
+   "key": 532,
+   "file": "v20rhard_batch_532.json",
+   "sha256": "09553804858ba6e2503277d902dcc15314215fbb9b1a8c87f9b61399a38b8fa5",
+   "members": [
+    532
+   ],
+   "branches": 1,
+   "maxrank": 36,
+   "maxkeys": 30173
+  },
+  {
+   "key": 533,
+   "file": "v20rhard_batch_533.json",
+   "sha256": "87bf21416574cc24e7cde2d695447fac50c3939a675eb6e3d78436c7d8f009e3",
+   "members": [
+    533
+   ],
+   "branches": 1,
+   "maxrank": 20,
+   "maxkeys": 10478
+  },
+  {
+   "key": 604,
+   "file": "v20rhard_batch_604.json",
+   "sha256": "e0eeca63f4940cf4a44d53bb3e8864b11d621b35a3bdab0d73f802666400d1a1",
+   "members": [
+    604
+   ],
+   "branches": 9,
+   "maxrank": 20,
+   "maxkeys": 10330
+  },
+  {
+   "key": 605,
+   "file": "v20rhard_batch_605.json",
+   "sha256": "5f78f209a88de408d45bf1b1c07bd465edad0ba7bf347f11af1c7926ec9bd6ac",
+   "members": [
+    605
+   ],
+   "branches": 6,
+   "maxrank": 76,
+   "maxkeys": 22392
+  },
+  {
+   "key": 606,
+   "file": "v20rhard_batch_606.json",
+   "sha256": "9899ed975bb758452fb62ec4610e05bfb9d36bc10950317b88917e41f16f441a",
+   "members": [
+    606
+   ],
+   "branches": 9,
+   "maxrank": 20,
+   "maxkeys": 21402
+  },
+  {
+   "key": 607,
+   "file": "v20rhard_batch_607.json",
+   "sha256": "50385540a7dc9400ea1434f84e12a1b6c611d0d0be6cc5f3fe30dcc512c22dd7",
+   "members": [
+    607
+   ],
+   "branches": 6,
+   "maxrank": 76,
+   "maxkeys": 36882
+  },
+  {
+   "key": 608,
+   "file": "v20rhard_batch_608.json",
+   "sha256": "4da4d6d838e06b1da1039e82bb1527dfd70447bd24757b325fd29700bb399389",
+   "members": [
+    608
+   ],
+   "branches": 2,
+   "maxrank": 68,
+   "maxkeys": 41587
+  },
+  {
+   "key": 609,
+   "file": "v20rhard_batch_609.json",
+   "sha256": "ef5eb003f7d207f2b74d0ed2e4568a954231540c797228a5bc503dc8cc63d68a",
+   "members": [
+    609
+   ],
+   "branches": 2,
+   "maxrank": 68,
+   "maxkeys": 38848
+  },
+  {
+   "key": 612,
+   "file": "v20rhard_batch_612.json",
+   "sha256": "5058826d527a7e67402b2a69b12c38539cd4e1c8a98f374ab4795ea5cb111cb0",
+   "members": [
+    612
+   ],
+   "branches": 4,
+   "maxrank": 56,
+   "maxkeys": 10519
+  }
+ ]
+}

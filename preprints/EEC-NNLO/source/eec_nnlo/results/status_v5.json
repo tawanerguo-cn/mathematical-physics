@@ -1,0 +1,19 @@
+{
+  "C_total": "INCOMPLETE",
+  "scheme": "MSbar CDR Born dz, mu=Q, a=alpha_s/(2pi)",
+  "endpoint": "Fff distribution, S contacts; full distribution incomplete",
+  "explicit_NS_poles": "analytic matched 3-body and 4-body, all 6 layers",
+  "five_body_overlaps": "partial",
+  "D_point": "INCOMPLETE",
+  "D_probe": "h=1 with raw RR cutoff 1e-8",
+  "D_moments": "j=0,1,2, RR with technical cut",
+  "C_ant": "first moment, finite cuts on RV/RR, external discrepancy",
+  "S": "numerical plus partial analytic",
+  "Fff": "closed",
+  "FFf": "numerical plus partial analytic",
+  "FAf": "three moments, technical RR cut",
+  "FFF": "one moment, technical RV and RR cuts",
+  "FFA": "kernels",
+  "FAA": "kernels",
+  "total_as_zero": false
+}

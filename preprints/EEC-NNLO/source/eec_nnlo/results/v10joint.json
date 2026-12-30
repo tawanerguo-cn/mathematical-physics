@@ -1,0 +1,38 @@
+{
+ "FFA": {
+  "n": 8,
+  "j": 12,
+  "terms": 1474,
+  "equal": true
+ },
+ "FAA": {
+  "n": 8,
+  "j": 12,
+  "terms": 958,
+  "equal": true
+ },
+ "FFF": {
+  "n": 4,
+  "j": 8,
+  "terms": 220,
+  "equal": true
+ },
+ "FFf": {
+  "n": 4,
+  "j": 8,
+  "terms": 550,
+  "equal": true
+ },
+ "S": {
+  "n": 0,
+  "j": 0,
+  "terms": 0,
+  "equal": true
+ },
+ "FAf": {
+  "n": 8,
+  "j": 12,
+  "terms": 476,
+  "equal": true
+ }
+}

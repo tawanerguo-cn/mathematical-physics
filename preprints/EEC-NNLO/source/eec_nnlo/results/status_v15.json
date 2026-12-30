@@ -1,0 +1,13 @@
+{
+ "version":15,"complete":false,"C_point":null,
+ "scheme":"Born CDR dz alpha_s/(2pi) mu=Q","open_interval_complete":["Fff"],
+ "RR":{"integrated_counterterms":"v15forest, v15angles. K through constant, all negative powers agree with v12pair for arbitrary logs.",
+       "joint":"v15joint transition in specified partition. Local lift incomplete",
+       "angular":"v15kernel, v15pivot, v15star. Common kernel for RRg, RRi, RRq, RRs. Only first RRg FFF block pair 12 carried here to a full meromorphic function",
+       "independent_spheres":"v15wall series to constant and I0 moment",
+       "finite_remainder":null},
+ "RV":{"finite_remainder":null},"VV":{"conversion":"v13scheme and v13series"},
+ "Cpar":{"external_gap_resolved":false,"physical_estimate":null,"wide_angle_log_SU3":-184.226756796,"cut":"independent first energy only"},
+ "unresolved":["global integrability of mapped remainder","CDR parameter continuation and finite RR and RV","C parameter combined ten-edge cut","full singlet","endpoints","independent full spectrum validation"],
+ "next":"python src/v15kernel.py && python src/v15pivot.py && python src/v15star.py"
+}

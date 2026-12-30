@@ -1,0 +1,10 @@
+process      = 1
+njets        = 3
+channel      = RV
+colour_layer = 0
+y0           = 1d-6
+sigma_obs    = 0
+moment       = 1
+warmup       = 3
+production   = 10
+shots        = 10000

@@ -1,0 +1,14 @@
+{
+  "input_rows": {
+    "1": 61193,
+    "2": 188094
+  },
+  "angular": {
+    "cases": 51,
+    "comparisons": 153,
+    "scaled_max": 3.2346546696993375e-60,
+    "dps": 65
+  },
+  "complete_q_minus_1": true,
+  "third_direction_matches": 33
+}

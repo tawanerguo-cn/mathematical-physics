@@ -1,0 +1,13 @@
+/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_slice.py:54: RuntimeWarning: invalid value encountered in divide
+  y[j]=np.sum(J*X**2*A/(2*r**3)*(A*A+B*B+2*S)/B*integrated(u/S))*(1+j)
+Traceback (most recent call last):
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_slice.py", line 90, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_slice.py", line 85, in run
+    info=stats(rows)
+         ^^^^^^^^^^^
+  File "/workspace/scratch/aeadd3d88d3e/eec_nnlo/src/primary_fixed_mc.py", line 11, in stats
+    if not np.all(np.isfinite(a)):raise ValueError('nonfinite event average')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: nonfinite event average

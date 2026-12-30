@@ -1,0 +1,3 @@
+diagrams 52 dots 106 lines 1679
+{'tree_projection': np.float64(1.7763568394002505e-14), 'rotation': np.float64(1.5987211554602254e-14), 'permutation': np.float64(7.105427357601002e-15), 'V_pole': np.float64(2.220446049250313e-15), 'scalar_triangle': np.float64(1.0658141036401503e-14), 'unchanged': np.float64(0.0), 'conservation': np.float64(1.1102230246251565e-16), 'mass_shell': np.float64(7.28583859910259e-17), 'collinear_dot': np.float64(5.551115123125783e-17), 'cpp_python': np.float64(1.0769163338864018e-14), 'soft_0.001': np.float64(0.1122358966412429), 'soft_1e-05': np.float64(0.0011324861841230938), 'soft_1e-07': np.float64(1.1325880845403091e-05)}
+CPP_MATCH

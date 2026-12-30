@@ -1,0 +1,16 @@
+18 2 [2.2854906230083383e-16, 1.0809755970761243e-14, 2.2949707971978055e-13]
+18 3 [2.2854906230083383e-16, 1.7685668168303546e-14, 6.031852514554602e-13]
+32 2 [3.5785178834211706e-17, 6.167526899439001e-16, 5.626044955255503e-15]
+32 3 [3.5785178834211706e-17, 9.747030750318046e-16, 1.4048753489300068e-14]
+test_barnes (__main__.TestV20End.test_barnes) ... ok
+test_closure_and_projectors (__main__.TestV20End.test_closure_and_projectors) ... ok
+test_matching (__main__.TestV20End.test_matching) ... ok
+two_tree [4.939285224231987e-15, 9.419102055512161e-15]
+one_one [3.1720657846433046e-15, 5.875641853400828e-15]
+test_pair (__main__.TestV20End.test_pair) ... ok
+test_scale (__main__.TestV20End.test_scale) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 14.111s
+
+OK

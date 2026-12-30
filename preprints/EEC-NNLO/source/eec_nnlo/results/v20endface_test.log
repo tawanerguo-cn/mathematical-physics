@@ -1,0 +1,10 @@
+test_angular_expansion (__main__.TestMellinFace.test_angular_expansion) ... ok
+test_contact_with_two_input_conventions (__main__.TestMellinFace.test_contact_with_two_input_conventions) ... ok
+test_k2_epsilon2 (__main__.TestMellinFace.test_k2_epsilon2) ... ok
+test_physical_pole_identities (__main__.TestMellinFace.test_physical_pole_identities) ... ok
+test_secondary_ss (__main__.TestMellinFace.test_secondary_ss) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 10.536s
+
+OK

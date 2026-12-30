@@ -1,0 +1,15 @@
+{
+ "mixed": {
+  "groups_checked": 40,
+  "rows": {
+   "4": 1591
+  }
+ },
+ "triple": {
+  "groups_checked": 93,
+  "rows": {
+   "4": 489,
+   "3": 4896
+  }
+ }
+}

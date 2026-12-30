@@ -1,0 +1,19 @@
+test_back_kernel (test_endpoints.TestEndpoint.test_back_kernel) ... ok
+test_dmz_28_printed (test_endpoints.TestEndpoint.test_dmz_28_printed) ... ok
+test_emv_tables (test_endpoints.TestEndpoint.test_emv_tables) ... ok
+test_precision (test_endpoints.TestEndpoint.test_precision) ... ok
+test_scale (test_endpoints.TestEndpoint.test_scale) ... ok
+test_singlet (test_endpoints.TestEndpoint.test_singlet) ... ok
+test_timelike_moments_direct (test_endpoints.TestEndpoint.test_timelike_moments_direct) ... ok
+test_top_flavor (test_endpoints.TestEndpoint.test_top_flavor) ... ok
+test_total_normalization (test_endpoints.TestEndpoint.test_total_normalization) ... ok
+test_unknown_forward_contact (test_endpoints.TestEndpoint.test_unknown_forward_contact) ... ok
+test_local_quadrature (test_endpoints_contact.ContactCheck.test_local_quadrature) ... ok
+test_saved_reference (test_endpoints_contact.ContactCheck.test_saved_reference) ... ok
+test_exact (test_endpoints_ps.TestPS.test_exact) ... ok
+test_numerical (test_endpoints_ps.TestPS.test_numerical) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 11.932s
+
+OK

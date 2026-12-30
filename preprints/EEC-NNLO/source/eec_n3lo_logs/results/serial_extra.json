@@ -1,0 +1,13 @@
+{
+  "axes": [
+    "lambda1=0",
+    "lambda2=0"
+  ],
+  "bound": "1e-28",
+  "continued": 10,
+  "energy": 6,
+  "first": 6,
+  "precision": 72,
+  "second": 6,
+  "shell": 189
+}

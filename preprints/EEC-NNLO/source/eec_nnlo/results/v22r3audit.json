@@ -1,0 +1,25 @@
+{
+ "complete": true,
+ "checked_source_hashes": 65,
+ "contraction_coefficients_at_two_points": 10720,
+ "cleared_source_coefficients": 599844,
+ "independent_half_integral_slots": 32,
+ "cross_and_RR3_slots": 88,
+ "RR3_RV3_poles_minus7_to_minus2": 42,
+ "VV_UV_only_checks_minus4_minus3": 14,
+ "formerly_known_RR3_colors": 5,
+ "single_logs": 7,
+ "nonzero_residuals": 0,
+ "zlog_nf5": "-5273685539*zeta(3)/4455 - 8653219950940531/99018612000 + 7179411737*pi**2/22453200 + 41356072*pi**4/2673",
+ "zlog_nf5_numeric": "-98.10497688008936640560412978805624774411",
+ "sha256": {
+  "v22r3cross.json": "a53932f2290ed7b6bc1812a1ac809e942984214ae77fb51eff9617a15547eec3",
+  "v22r3join.json": "7f8c962bf826797adbc9ed371e7264e22be930b3a704e5419c4008d5898422e2",
+  "v22r3words.json": "cfcfd93b31312e158c7d1f42d6feac434bb50517b6d7b6bd0e0b7c313af4f1cf",
+  "v22r3source.json": "d35f18569d97e2e3731dcbbeacf88136aa1afa2c8411e88a5ef8a193b5ba7826",
+  "v22r3tensor_0_1.json": "b2b2ca5adcb70ca107d833014c70a356f482ae7a6daffa015793bb1f0f5a7f78",
+  "v22r3tensor_1_2.json": "f9cda65cfba0bb15bbe9de140459bffd73929550e49eaa208e41c9a794d45492",
+  "v22r3tensor_2_2.json": "2f972e44fb9cab574cb548d43fc52d26d17f47509c7c5e7f4f3cdffe504130df",
+  "v22r3tensor_0_2.json": "6e4250f2d7fff79409b21893d1ed1a94fa7dd03f3d64913bef0442303fcece70"
+ }
+}

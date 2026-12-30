@@ -1,0 +1,78 @@
+{
+  "boundary_weights": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "odd_terms": {
+    "G": 2,
+    "A": 4,
+    "C": 24
+  },
+  "one_gap": {
+    "2": {
+      "FFF": [
+        "0",
+        "37"
+      ],
+      "FFA": [
+        "-42",
+        "107/6"
+      ],
+      "FAA": [
+        "18",
+        "49/2"
+      ],
+      "FFf": [
+        "0",
+        "-116/3"
+      ],
+      "FAf": [
+        "0",
+        "6"
+      ],
+      "Fff": [
+        "0",
+        "0"
+      ],
+      "S": [
+        "0",
+        "0"
+      ]
+    },
+    "3": {
+      "FFF": [
+        "0",
+        "0"
+      ],
+      "FFA": [
+        "12",
+        "-10"
+      ],
+      "FAA": [
+        "0",
+        "0"
+      ],
+      "FFf": [
+        "0",
+        "8"
+      ],
+      "FAf": [
+        "0",
+        "0"
+      ],
+      "Fff": [
+        "0",
+        "0"
+      ],
+      "S": [
+        "0",
+        "0"
+      ]
+    }
+  },
+  "one_gap_check": "Unweighted l^0 coefficient. Values b^-3,b^-2 equal the independent t + m one-gap tables before the common prefactor and inversion."
+}

@@ -1,0 +1,62 @@
+{
+  "rays": 788,
+  "joint_rays": 24,
+  "native": 476,
+  "unique": 499,
+  "classes": [
+    [
+      2,
+      0,
+      10
+    ],
+    [
+      2,
+      1,
+      57
+    ],
+    [
+      2,
+      2,
+      67
+    ],
+    [
+      3,
+      0,
+      37
+    ],
+    [
+      3,
+      1,
+      123
+    ],
+    [
+      3,
+      2,
+      110
+    ],
+    [
+      4,
+      0,
+      32
+    ],
+    [
+      4,
+      1,
+      43
+    ],
+    [
+      4,
+      2,
+      20
+    ]
+  ],
+  "input_sha256": {
+    "short": "c69d861d68eb837a10191c2a6d6accbcc02cb42af13c0687c1a404acf4792e37",
+    "mzv": "1e70b457ab88f58253bba8a5d3c724fa88e13982cc8f485730fd86113476cb91",
+    "pinches": "14324c403e6273fda16236c6cecaa6855cd71b183927613400c0eb809478e4fe",
+    "weight": "b46a13b3b91ce24295de99663dc0da7146ee547ddace4d38de94703123ff1b34"
+  },
+  "outer_maps": 2,
+  "chain_maps": 1,
+  "finite_residue_samples": 280
+}

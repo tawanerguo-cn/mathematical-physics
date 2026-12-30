@@ -1,0 +1,776 @@
+[
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   3,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 250,
+  "chart_terms": 250,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   5,
+   7
+  ],
+  "b": "2/3",
+  "raw_terms": 1167,
+  "chart_terms": 1175,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   5,
+   10
+  ],
+  "b": "2/3",
+  "raw_terms": 456,
+  "chart_terms": 465,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   5,
+   12
+  ],
+  "b": "2/3",
+  "raw_terms": 539,
+  "chart_terms": 553,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   9,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   10,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 127,
+  "chart_terms": 127,
+  "coefficients": 4
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   6,
+   7
+  ],
+  "b": "2/3",
+  "raw_terms": 1217,
+  "chart_terms": 938,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   6,
+   9
+  ],
+  "b": "2/3",
+  "raw_terms": 666,
+  "chart_terms": 666,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   7
+  ],
+  "b": "2/3",
+  "raw_terms": 317,
+  "chart_terms": 319,
+  "coefficients": 5
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   9,
+   13
+  ],
+  "b": "2/3",
+  "raw_terms": 257,
+  "chart_terms": 223,
+  "coefficients": 7
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   12,
+   13
+  ],
+  "b": "2/3",
+  "raw_terms": 257,
+  "chart_terms": 223,
+  "coefficients": 7
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   13
+  ],
+  "b": "2/3",
+  "raw_terms": 127,
+  "chart_terms": 103,
+  "coefficients": 4
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   3,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 250,
+  "chart_terms": 250,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   5,
+   7
+  ],
+  "b": "2/3",
+  "raw_terms": 1167,
+  "chart_terms": 1175,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   5,
+   10
+  ],
+  "b": "2/3",
+  "raw_terms": 456,
+  "chart_terms": 465,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   5,
+   12
+  ],
+  "b": "2/3",
+  "raw_terms": 539,
+  "chart_terms": 553,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   9,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   10,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 127,
+  "chart_terms": 127,
+  "coefficients": 4
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   6,
+   7
+  ],
+  "b": "2/3",
+  "raw_terms": 1217,
+  "chart_terms": 938,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   6,
+   9
+  ],
+  "b": "2/3",
+  "raw_terms": 666,
+  "chart_terms": 666,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   7
+  ],
+  "b": "2/3",
+  "raw_terms": 317,
+  "chart_terms": 319,
+  "coefficients": 5
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   9,
+   13
+  ],
+  "b": "2/3",
+  "raw_terms": 257,
+  "chart_terms": 223,
+  "coefficients": 7
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   12,
+   13
+  ],
+  "b": "2/3",
+  "raw_terms": 257,
+  "chart_terms": 223,
+  "coefficients": 7
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   13
+  ],
+  "b": "2/3",
+  "raw_terms": 127,
+  "chart_terms": 103,
+  "coefficients": 4
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   5,
+   7
+  ],
+  "b": "2/3",
+  "raw_terms": 795,
+  "chart_terms": 802,
+  "coefficients": 11
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   5,
+   10
+  ],
+  "b": "2/3",
+  "raw_terms": 456,
+  "chart_terms": 465,
+  "coefficients": 11
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   9,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   10,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   11
+  ],
+  "b": "2/3",
+  "raw_terms": 127,
+  "chart_terms": 127,
+  "coefficients": 4
+ },
+ {
+  "color": "FFF",
+  "E": [
+   5,
+   7
+  ],
+  "b": "2/3",
+  "raw_terms": 317,
+  "chart_terms": 319,
+  "coefficients": 5
+ },
+ {
+  "color": "FFF",
+  "E": [
+   5,
+   13
+  ],
+  "b": "2/3",
+  "raw_terms": 127,
+  "chart_terms": 103,
+  "coefficients": 4
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   3,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 250,
+  "chart_terms": 250,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   5,
+   7
+  ],
+  "b": "4/3",
+  "raw_terms": 1167,
+  "chart_terms": 1175,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   5,
+   10
+  ],
+  "b": "4/3",
+  "raw_terms": 456,
+  "chart_terms": 465,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   5,
+   12
+  ],
+  "b": "4/3",
+  "raw_terms": 539,
+  "chart_terms": 553,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   9,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   10,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FAA",
+  "E": [
+   3,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 127,
+  "chart_terms": 127,
+  "coefficients": 4
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   6,
+   7
+  ],
+  "b": "4/3",
+  "raw_terms": 1217,
+  "chart_terms": 938,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   6,
+   9
+  ],
+  "b": "4/3",
+  "raw_terms": 666,
+  "chart_terms": 666,
+  "coefficients": 11
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   7
+  ],
+  "b": "4/3",
+  "raw_terms": 317,
+  "chart_terms": 319,
+  "coefficients": 5
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   9,
+   13
+  ],
+  "b": "4/3",
+  "raw_terms": 257,
+  "chart_terms": 223,
+  "coefficients": 7
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   12,
+   13
+  ],
+  "b": "4/3",
+  "raw_terms": 257,
+  "chart_terms": 223,
+  "coefficients": 7
+ },
+ {
+  "color": "FAA",
+  "E": [
+   5,
+   13
+  ],
+  "b": "4/3",
+  "raw_terms": 127,
+  "chart_terms": 103,
+  "coefficients": 4
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   3,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 250,
+  "chart_terms": 250,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   5,
+   7
+  ],
+  "b": "4/3",
+  "raw_terms": 1167,
+  "chart_terms": 1175,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   5,
+   10
+  ],
+  "b": "4/3",
+  "raw_terms": 456,
+  "chart_terms": 465,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   5,
+   12
+  ],
+  "b": "4/3",
+  "raw_terms": 539,
+  "chart_terms": 553,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   9,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   10,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FFA",
+  "E": [
+   3,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 127,
+  "chart_terms": 127,
+  "coefficients": 4
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   6,
+   7
+  ],
+  "b": "4/3",
+  "raw_terms": 1217,
+  "chart_terms": 938,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   6,
+   9
+  ],
+  "b": "4/3",
+  "raw_terms": 666,
+  "chart_terms": 666,
+  "coefficients": 11
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   7
+  ],
+  "b": "4/3",
+  "raw_terms": 317,
+  "chart_terms": 319,
+  "coefficients": 5
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   9,
+   13
+  ],
+  "b": "4/3",
+  "raw_terms": 257,
+  "chart_terms": 223,
+  "coefficients": 7
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   12,
+   13
+  ],
+  "b": "4/3",
+  "raw_terms": 257,
+  "chart_terms": 223,
+  "coefficients": 7
+ },
+ {
+  "color": "FFA",
+  "E": [
+   5,
+   13
+  ],
+  "b": "4/3",
+  "raw_terms": 127,
+  "chart_terms": 103,
+  "coefficients": 4
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   5,
+   7
+  ],
+  "b": "4/3",
+  "raw_terms": 795,
+  "chart_terms": 802,
+  "coefficients": 11
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   5,
+   10
+  ],
+  "b": "4/3",
+  "raw_terms": 456,
+  "chart_terms": 465,
+  "coefficients": 11
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   9,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   10,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 236,
+  "chart_terms": 236,
+  "coefficients": 7
+ },
+ {
+  "color": "FFF",
+  "E": [
+   3,
+   11
+  ],
+  "b": "4/3",
+  "raw_terms": 127,
+  "chart_terms": 127,
+  "coefficients": 4
+ },
+ {
+  "color": "FFF",
+  "E": [
+   5,
+   7
+  ],
+  "b": "4/3",
+  "raw_terms": 317,
+  "chart_terms": 319,
+  "coefficients": 5
+ },
+ {
+  "color": "FFF",
+  "E": [
+   5,
+   13
+  ],
+  "b": "4/3",
+  "raw_terms": 127,
+  "chart_terms": 103,
+  "coefficients": 4
+ }
+]

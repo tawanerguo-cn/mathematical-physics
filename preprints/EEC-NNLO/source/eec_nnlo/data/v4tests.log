@@ -1,0 +1,28 @@
+v4 unified geometry, Laurent mask, all kernels and cuts: ok
+v4q UV, CDR, color, IBP, q and g pole, finite and higher epsilon point checks passed
+scale 13*(83341*D**2 - 320715*D + 164399)/1209600 ratios {'closed_over_W': 2*(D - 4)/((D - 2)*(D - 1)), 'g_plus_ghost_over_fermion': -(3*D - 2)/(4*(D - 2)), 'full_g_plus_ghost_over_projection': 1}
+scale 41*(502934779*D**2 - 2369569422*D + 2524016912)/31513842360 ratios {'closed_over_W': 2*(D - 4)/((D - 2)*(D - 1)), 'g_plus_ghost_over_fermion': -(3*D - 2)/(4*(D - 2)), 'full_g_plus_ghost_over_projection': 1}
+scale 3*(3*D**2 - 12*D + 8)/8 ratios {'closed_over_W': 2*(D - 4)/((D - 2)*(D - 1)), 'g_plus_ghost_over_fermion': -(3*D - 2)/(4*(D - 2)), 'full_g_plus_ghost_over_projection': 1}
+0.5 relative to 1+abs 5.27392302358989633396777395971908949847e-13
+0.9 relative to 1+abs 6.948052041285832924690580553649324253387e-13
+OK
+CDR RV cuts, 120 open-current/4q and 30 singlet box checks passed
+soft 24 collinear 12 uv terms 592 ev terms 124
+CDR -0.95793376101758481637 BDK -0.95793376101758481637 error 2.888761626145721e-69
+....s.
+----------------------------------------------------------------------
+Ran 6 tests in 0.492s
+
+OK (skipped=1)
+..s
+----------------------------------------------------------------------
+Ran 3 tests in 0.298s
+
+OK (skipped=1)
+......
+----------------------------------------------------------------------
+Ran 6 tests in 4.622s
+
+OK
+CDR PP: 43 Laurent pairs, 7 overlaps, 26 meromorphic sectors, 156 fifth-order residues OK
+v4 tests passed

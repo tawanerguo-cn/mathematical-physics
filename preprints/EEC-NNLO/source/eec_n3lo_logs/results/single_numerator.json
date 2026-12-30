@@ -1,0 +1,45 @@
+{
+  "different_directions_example": "x + zeta - 7*b",
+  "directions_checked": 180,
+  "gamma_orders": {
+    "C0": 126,
+    "C1": 64,
+    "D0": 2821,
+    "D1": 659,
+    "D2": 220
+  },
+  "nodes": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "ordinary_node_factor": {
+    "10": -120960,
+    "11": 907200,
+    "8": -30240,
+    "9": 40320
+  },
+  "polynomials": [
+    {
+      "log": 9,
+      "per_slot_scale": "1/362880",
+      "x": 0
+    },
+    {
+      "log": 8,
+      "per_slot_scale": "1/40320",
+      "x": 1
+    },
+    {
+      "log": 7,
+      "per_slot_scale": "1/5040",
+      "x": 2
+    },
+    {
+      "log": 6,
+      "per_slot_scale": "1/720",
+      "x": 3
+    }
+  ]
+}

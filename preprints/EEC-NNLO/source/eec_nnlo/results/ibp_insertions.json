@@ -1,0 +1,72 @@
+{
+  "ordering": [
+    "eps^-4",
+    "eps^-3",
+    "eps^-2",
+    "eps^-1"
+  ],
+  "qqbar_0403057_literal_minus_0505111": "95*nf*(N - 1/N)/(12*eps)",
+  "qqbar": {
+    "J2_inclusive": [
+      "0",
+      "-(N - 1)*(N + 1)*(11*N - 2*nf)/(8*N)",
+      "-(N - 1)*(N + 1)*(3*N*pi2 + 32*N - 8*nf)/(72*N)",
+      "(N - 1)*(N + 1)*(90*N**2*pi2 - 1512*N**2*zeta3 + 2003*N**2 - 36*N*nf*pi2 - 260*N*nf + 108*pi2 - 1296*zeta3 - 81)/(864*N**2)"
+    ],
+    "residual": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "gg": {
+    "J2_inclusive": [
+      "0",
+      "-N*(11*N - 2*nf)/4",
+      "-(3*N**2*pi2 + 54*N**2 - 34*N*nf + 4*nf**2)/36",
+      "-(33*N**3*pi2 + 108*N**3*zeta3 - 1384*N**3 - 6*N**2*nf*pi2 + 310*N**2*nf - 54*nf)/(216*N)"
+    ],
+    "residual": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "qqg": {
+    "Hq_0112081": "CA*CF*(-23*pi2/48 + 13*zeta3/2 + 245/216) + CF**2*(pi2/2 - 6*zeta3 - 3/8) + CF*f*(pi2/12 - 25/54)",
+    "Hg_0112081": "CA**2*(11*pi2/144 + zeta3/2 + 5/12) - CA*f*(pi2/36 + 58/27) + CF*f + 20*f**2/27",
+    "Hg_1606_minus_Hg_0112081": "-f*(89*CA + 108*CF)/54",
+    "literal_1606_residual": [
+      "0",
+      "0",
+      "0",
+      "(-99*CA**2*pi2 - 198*CA*CF*pi2 + 36*CA*f*pi2 + 712*CA*f + 72*CF*f*pi2 + 864*CF*f)/864"
+    ],
+    "Hg_0112081_only_residual": [
+      "0",
+      "0",
+      "0",
+      "pi2*(-11*CA + 4*f)*(CA + 2*CF)/96"
+    ],
+    "common_prefactor_only_residual": [
+      "0",
+      "0",
+      "0",
+      "f*(89*CA + 108*CF)/108"
+    ],
+    "Hg_0112081_and_common_prefactor_residual": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "J2_matched": [
+      "0",
+      "(-11*CA + 4*f)*(CA + 2*CF)/8",
+      "-(3*CA**2*pi2 + 54*CA**2 + 6*CA*CF*pi2 + 64*CA*CF - 66*CA*ell - 68*CA*f - 32*CF*f + 24*ell*f + 16*f**2)/72",
+      "(-33*CA**2*pi2 - 108*CA**2*zeta3 + 1384*CA**2 + 198*CA*CF*pi2 - 2808*CA*CF*zeta3 + 1922*CA*CF + 36*CA*ell*pi2 - 804*CA*ell + 12*CA*f*pi2 - 512*CA*f - 216*CF**2*pi2 + 2592*CF**2*zeta3 + 162*CF**2 - 72*CF*f*pi2 - 736*CF*f + 240*ell*f)/432"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "checked_blocks": {
+  "block0": [
+   104,
+   118433
+  ],
+  "block1": [
+   133,
+   162762
+  ]
+ },
+ "independent_block_sum_shift": "6.3681674961203654954833776843198575231288660869663325701244749215E-24",
+ "rejected": [
+  "primary_duplicate",
+  "missing_color",
+  "missing_finite"
+ ],
+ "interface_imports": [
+  "master_68",
+  "master_anti",
+  "master_one",
+  "pure281",
+  "rb14_243",
+  "rb14_302",
+  "rb14_335",
+  "rb14_361",
+  "rb14_384",
+  "rb14_497",
+  "rb14_585_127",
+  "rb14_83",
+  "rb14_heavy",
+  "rb14_same2",
+  "rb7",
+  "rb7_296",
+  "rb7_329",
+  "rb7_357",
+  "rb7_39",
+  "rb7_48",
+  "rb7_cross",
+  "rb7_equal",
+  "rb7_twelve",
+  "rb7_twin",
+  "rb9_253",
+  "rb9_257",
+  "rb9_439",
+  "rb9_448",
+  "rb9_mass",
+  "rb9_one",
+  "recoil367"
+ ],
+ "missing_adapters": [],
+ "two_squared_7_transports": {
+  "common_validated": 48,
+  "max_shift": "1.1203641427486579764138257489284290430649879291284713894890849371E-20",
+  "excluded_first": 12
+ }
+}

@@ -1,0 +1,48 @@
+[
+ {
+  "cut": "UV",
+  "determinants": [
+   [
+    4,
+    0,
+    11
+   ]
+  ],
+  "simultaneous_masks": {}
+ },
+ {
+  "cut": "RR",
+  "determinants": [
+   [
+    4,
+    -1,
+    45
+   ],
+   [
+    5,
+    -1,
+    44
+   ],
+   [
+    5,
+    0,
+    326
+   ],
+   [
+    6,
+    0,
+    45
+   ],
+   [
+    7,
+    0,
+    178
+   ]
+  ],
+  "simultaneous_masks": {
+   "CB": 36,
+   "BB": 19,
+   "same": 4
+  }
+ }
+]

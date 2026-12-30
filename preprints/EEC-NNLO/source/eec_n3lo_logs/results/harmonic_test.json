@@ -1,0 +1,200 @@
+{
+  "integer_lengths": [
+    1,
+    17
+  ],
+  "seed": 19012026,
+  "tests": {
+    "Y": {
+      "admissible": 14,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "forward": 28,
+      "leaves": 3,
+      "nonunit": 8,
+      "r": 2,
+      "reverse": 8,
+      "trace_sha256": "61d0be4ffa0d3372c2671d85f401343abd51567d8593f5cf493dae67baec1157",
+      "wall_redraws": 0
+    },
+    "bubble": {
+      "admissible": 8,
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "forward": 16,
+      "leaves": 2,
+      "nonunit": 4,
+      "r": 2,
+      "reverse": 4,
+      "trace_sha256": "8abe518a512b23dfe2c5d09696cc5f5beb1e1702cbbc23db4c00386c2a29f476",
+      "wall_redraws": 0
+    },
+    "degree_four": {
+      "admissible": 30,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "forward": 60,
+      "leaves": 4,
+      "nonunit": 16,
+      "r": 3,
+      "reverse": 16,
+      "trace_sha256": "40ddfedbcbfd21ba92ffe1629336aaa3d3fec9da83c1e14b650072a9126b95d2",
+      "wall_redraws": 0
+    },
+    "four_leaves": {
+      "admissible": 48,
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "forward": 96,
+      "leaves": 4,
+      "nonunit": 16,
+      "r": 3,
+      "reverse": 16,
+      "trace_sha256": "96f394409917086c8329cbe3c1e2e0a5d06f394eae29f077b7b0507b9a08b43a",
+      "wall_redraws": 0
+    },
+    "mixed_degrees": {
+      "admissible": 104,
+      "edges": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "forward": 208,
+      "leaves": 5,
+      "nonunit": 32,
+      "r": 4,
+      "reverse": 32,
+      "trace_sha256": "26f66ff30e2635fd082ddbd2f1ecbc54c39c8bf4d750d77d1f407fe3bc7f2e8e",
+      "wall_redraws": 0
+    },
+    "triangle": {
+      "admissible": 32,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "forward": 64,
+      "leaves": 3,
+      "nonunit": 8,
+      "r": 3,
+      "reverse": 8,
+      "trace_sha256": "eb41333f7de30f9be5d7adb45aaccd83e13c240686b86abaaf149b42a4c05c11",
+      "wall_redraws": 0
+    }
+  },
+  "totals": {
+    "admissible": 236,
+    "forward": 472,
+    "nonunit": 84,
+    "reverse": 84,
+    "wall_redraws": 0
+  }
+}

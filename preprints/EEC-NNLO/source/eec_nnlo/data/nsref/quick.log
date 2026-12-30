@@ -1,0 +1,12 @@
+LO passed 3.68276e-61
+Symbolic LO, RG and nf2 pole identities OK
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 1.449s
+
+OK
+{'quadrature': [{'n': 24, 'abs_error': [9.7533796e-16, 2.0775289e-8, 4.3323854e-7]}, {'n': 40, 'abs_error': [2.4662036e-17, 2.3367478e-10, 6.0961190e-9]}, {'n': 64, 'abs_error': [2.4662036e-17, 2.7467767e-12, 8.7048981e-11]}, {'n': 96, 'abs_error': [2.4662036e-17, 5.2776712e-14, 1.9489810e-12]}, {'n': 128, 'abs_error': [2.4662036e-17, 2.7767125e-15, 1.2898101e-13]}], 'angular_max_rel': 3.892286e-17, 'SU3_nf5_Cff': 1136.787182829995324841761}
+{'expr': z*(1 - z)*(2*z - 1)*(7*(2*z - 1)**2 - 3), 'projections': [0, 0, 0], 'unused_z3': 1/630}
+moments passed
+{'tree_projection': np.float64(1.7763568394002505e-14), 'rotation': np.float64(1.5987211554602254e-14), 'permutation': np.float64(7.105427357601002e-15), 'V_pole': np.float64(2.220446049250313e-15), 'scalar_triangle': np.float64(1.0658141036401503e-14), 'unchanged': np.float64(0.0), 'conservation': np.float64(1.1102230246251565e-16), 'mass_shell': np.float64(7.28583859910259e-17), 'collinear_dot': np.float64(5.551115123125783e-17), 'cpp_python': np.float64(1.0769163338864018e-14), 'soft_0.001': np.float64(0.1122358966412429), 'soft_1e-05': np.float64(0.0011324861841230938), 'soft_1e-07': np.float64(1.1325880845403091e-05)}
+all nine nf2 samples and missing-channel guard passed

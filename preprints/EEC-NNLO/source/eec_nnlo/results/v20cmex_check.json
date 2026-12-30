@@ -1,0 +1,39 @@
+{
+ "direct_C_scaled": 1.5296398808231358e-10,
+ "direct_four": {
+  "sample": [
+   0.0833333315672653,
+   1.2063016879788038,
+   -10.923306720538903,
+   -22.473558881660512,
+   -8.130050236301695
+  ],
+  "reference": [
+   0.08333333333333333,
+   1.2068746091765807,
+   -10.934963243820398,
+   -22.48500589107713,
+   -8.129399602014923
+  ],
+  "columns": [
+   "volume",
+   "B",
+   "L_pair",
+   "L_all",
+   "L_same"
+  ]
+ },
+ "analytic": {
+  "tree_max_absolute": 7.993361585591555e-37,
+  "five_body_C_volume_series": 0.004596305328605843
+ },
+ "default_api": {
+  "fixed_angle_shift_max_scaled": 9.782830424712513e-14,
+  "long_double_quad_shift_max_scaled": 1.2671399150873127e-12
+ },
+ "published": {
+  "null_color_cov_max": 1.1496013030409813e-09,
+  "null_color_total_max": 2.7284841053187847e-12,
+  "min_eigenvalue": -7.854101822566478e-13
+ }
+}

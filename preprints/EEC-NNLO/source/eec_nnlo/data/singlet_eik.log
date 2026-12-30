@@ -1,0 +1,12 @@
+test_angle (__main__.TestSinglet.test_angle) ... ok
+test_collinear (__main__.TestSinglet.test_collinear) ... ok
+test_color (__main__.TestSinglet.test_color) ... ok
+test_local_poles (__main__.TestSinglet.test_local_poles) ... ok
+test_map (__main__.TestSinglet.test_map) ... ok
+test_real_soft (__main__.TestSinglet.test_real_soft) ... ok
+test_tree_permutations (__main__.TestSinglet.test_tree_permutations) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.959s
+
+OK

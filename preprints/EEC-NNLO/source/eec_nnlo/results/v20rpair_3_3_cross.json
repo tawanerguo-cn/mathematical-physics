@@ -1,0 +1,10 @@
+{
+  "n": 3,
+  "color": 3,
+  "angular_shapes": 2,
+  "coefficient_range": [
+    -6,
+    0
+  ],
+  "direct_X_over_x_vs_Schur": "identical"
+}

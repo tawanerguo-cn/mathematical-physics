@@ -1,0 +1,10 @@
+(0, 1) 4.40074992292483392423290959880656e-32
+(0, 2) 7.70371977754894341222391177033971e-34
+Integrated poles, angular projection, coupled source derivatives, tensor row and moment passed
+Rank-one Schwinger parameter, two-edge interference and negative Lauricella argument passed
+CDR angular Cauchy [  1.16666667  -1.24686399 -21.6492851 ] [  1.16666667  -1.24686399 -21.6492851 ] 1.4308554341369017e-10
+CDR angular Cauchy [  1.16666667  -2.90086448 -14.97929309] [  1.16666667  -2.90086448 -14.97929309] 1.4979129048242612e-10
+soft-collinear/double-soft joint gates, radial matching, angular contour and open angles passed
+v15wall analytic finite series, Jacobi moments, exact cone cover and 2z(1-z) passed
+A5 B5 wide-angle logarithm, raw callbacks and single-soft complement passed
+v15 fast tests passed

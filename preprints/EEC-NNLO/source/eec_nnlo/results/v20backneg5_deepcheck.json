@@ -1,0 +1,22 @@
+{
+  "faces": {
+    "1": {
+      "rows": 61193,
+      "coefficients": 81,
+      "q1": 28
+    },
+    "2": {
+      "rows": 188094,
+      "coefficients": 78,
+      "q1": 26
+    }
+  },
+  "three_paths": [
+    "5",
+    "-5",
+    "3"
+  ],
+  "complete_poles_unchanged": true,
+  "q_minus_1_matches_E3_through_b0": true,
+  "projection_test": true
+}

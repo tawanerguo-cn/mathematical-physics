@@ -1,0 +1,37 @@
+{
+  "topologies": 105,
+  "groups": 289,
+  "rows": 23410,
+  "colours": {
+    "FFF": {
+      "groups": 95,
+      "rows": 4038,
+      "audited_rays": 1402,
+      "unregulated": 0,
+      "sha256": "d86c9321d61b722dc5de61b86ed6684b87a6cb92baf3be51a2f2ffc78c3b9da6"
+    },
+    "FFA": {
+      "groups": 97,
+      "rows": 8545,
+      "audited_rays": 1463,
+      "unregulated": 0,
+      "sha256": "369c08785b7946f0dd4b3bfc2376dd613f2a86a6846a5a58f6d53637fb7738c9"
+    },
+    "FAA": {
+      "groups": 97,
+      "rows": 10827,
+      "audited_rays": 1487,
+      "unregulated": 0,
+      "sha256": "d88dbe31bffc938b63c5eb18571fb7ec1d2c826c1d80e62914ee5dab11c29a67"
+    }
+  },
+  "sign_and_sum": true,
+  "coordinate_examples": 6,
+  "compression_terms": [
+    504,
+    22
+  ],
+  "recurrence": true,
+  "original_schwinger": true,
+  "FAf_charts": 3
+}

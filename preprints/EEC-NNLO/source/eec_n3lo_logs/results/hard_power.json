@@ -1,0 +1,169 @@
+{
+  "axes": "X,J,T",
+  "fermion_assignments": 8640,
+  "parameter": "b,zeta_s,zeta_h",
+  "summary": {
+    "001": {
+      "counts": [
+        [
+          "boost",
+          2,
+          540
+        ]
+      ],
+      "lowest_twice_power": 2,
+      "parameter": [
+        5,
+        1,
+        0
+      ]
+    },
+    "010": {
+      "counts": [
+        [
+          "power",
+          2,
+          324
+        ],
+        [
+          "power",
+          4,
+          216
+        ]
+      ],
+      "lowest_twice_power": 2,
+      "parameter": [
+        8,
+        1,
+        0
+      ]
+    },
+    "011": {
+      "counts": [
+        [
+          "null",
+          2,
+          48
+        ],
+        [
+          "power",
+          2,
+          180
+        ],
+        [
+          "power",
+          4,
+          216
+        ],
+        [
+          "power",
+          6,
+          96
+        ]
+      ],
+      "lowest_twice_power": 2,
+      "parameter": [
+        13,
+        2,
+        0
+      ]
+    },
+    "100": {
+      "counts": [
+        [
+          "power",
+          4,
+          324
+        ],
+        [
+          "power",
+          6,
+          216
+        ]
+      ],
+      "lowest_twice_power": 4,
+      "parameter": [
+        8,
+        1,
+        1
+      ]
+    },
+    "101": {
+      "counts": [
+        [
+          "power",
+          2,
+          48
+        ],
+        [
+          "power",
+          4,
+          180
+        ],
+        [
+          "power",
+          6,
+          216
+        ],
+        [
+          "power",
+          8,
+          96
+        ]
+      ],
+      "lowest_twice_power": 2,
+      "parameter": [
+        13,
+        2,
+        1
+      ]
+    },
+    "110": {
+      "counts": [
+        [
+          "power",
+          4,
+          192
+        ],
+        [
+          "power",
+          6,
+          216
+        ],
+        [
+          "power",
+          8,
+          108
+        ],
+        [
+          "power",
+          10,
+          24
+        ]
+      ],
+      "lowest_twice_power": 4,
+      "parameter": [
+        10,
+        1,
+        1
+      ]
+    },
+    "111": {
+      "counts": [
+        [
+          "power",
+          6,
+          540
+        ]
+      ],
+      "lowest_twice_power": 6,
+      "parameter": [
+        15,
+        2,
+        1
+      ]
+    }
+  },
+  "templates": 540,
+  "tests": 60480
+}

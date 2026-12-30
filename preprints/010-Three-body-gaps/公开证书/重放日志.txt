@@ -1,0 +1,677 @@
+Replay started UTC 2026-12-29T22:12:10.874672+00:00
+Seidel-Tang-v0.2.zip 8125711 6bece0d974a66db16f33489660a8e4bd47a0f4236a3092b5042bbe1172074f3e
+calm17h.npz 651025906 7da59a876fa9947b12741aed4c3088c736ab157a4cdddbdb122da345265714ca
+> sha256sum --check --strict --quiet SHA256SUMS
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libgmpxx4ldbl
+Suggested packages:
+  gmp-doc libgmp10-doc libmpfr-dev
+The following NEW packages will be installed:
+  libgmp-dev libgmpxx4ldbl
+0 upgraded, 2 newly installed, 0 to remove and 12 not upgraded.
+Need to get 350 kB of archives.
+After this operation, 1,687 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgmpxx4ldbl amd64 2:6.3.0+dfsg-2ubuntu6.1 [9,888 B]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libgmp-dev amd64 2:6.3.0+dfsg-2ubuntu6.1 [340 kB]
+Fetched 350 kB in 1s (235 kB/s)
+Selecting previously unselected package libgmpxx4ldbl:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 88290 files and directories currently installed.)
+Preparing to unpack .../libgmpxx4ldbl_2%3a6.3.0+dfsg-2ubuntu6.1_amd64.deb ...
+Unpacking libgmpxx4ldbl:amd64 (2:6.3.0+dfsg-2ubuntu6.1) ...
+Selecting previously unselected package libgmp-dev:amd64.
+Preparing to unpack .../libgmp-dev_2%3a6.3.0+dfsg-2ubuntu6.1_amd64.deb ...
+Unpacking libgmp-dev:amd64 (2:6.3.0+dfsg-2ubuntu6.1) ...
+Setting up libgmpxx4ldbl:amd64 (2:6.3.0+dfsg-2ubuntu6.1) ...
+Setting up libgmp-dev:amd64 (2:6.3.0+dfsg-2ubuntu6.1) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.13) ...
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_opencl.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_0.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero_v2.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtcm.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libumf.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbb.so.12 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc_proxy.so.2 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_loader.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbmalloc.so.2 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtcm_debug.so.1 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libtbbbind_2_5.so.3 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libur_adapter_level_zero.so.0 is not a symbolic link
+
+/sbin/ldconfig.real: /usr/local/lib/libhwloc.so.15 is not a symbolic link
+
+> uv venv --python /usr/bin/python3.12 /content/verify-st02/py312
+warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+Creating virtual environment at: py312
+Activate with: source py312/bin/activate
+> uv pip install --only-binary :all: --python /content/verify-st02/py312/bin/python -r /content/verify-st02/published/aseidelusa-fermionic-moore-read-gap-af77f55/requirements.txt
+Using Python 3.12.3 environment at: py312
+Resolved 3 packages in 520ms
+Downloading numpy (15.8MiB)
+Downloading scipy (33.4MiB)
+Downloading python-flint (9.7MiB)
+ Downloaded python-flint
+ Downloaded numpy
+ Downloaded scipy
+Prepared 3 packages in 1.55s
+Installed 3 packages in 45ms
+ + numpy==2.3.5
+ + python-flint==0.9.0
+ + scipy==1.17.0
+> setpriv --reuid=65534 --regid=65534 --clear-groups --no-new-privs python -c import sys, numpy, scipy, flint; print(sys.version,numpy.__version__,scipy.__version__,flint.__version__)
+3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0] 2.3.5 1.17.0 0.9.0
+> setpriv --reuid=65534 --regid=65534 --clear-groups --no-new-privs bash verify.sh /content/verify-st02/calm17h.npz 2
+v0.2 distribution checksums match.
+Original calm17h.npz size and SHA-256 verified.
+Replay directory: /content/verify-st02/work/mr-v02.1yYrn1fTAQ
+/content/verify-st02/published/aseidelusa-fermionic-moore-read-gap-af77f55/v0.1/SHA256SUMS: OK
+Distribution checksums match.
+Integrity only. No witness or mathematical checks were performed.
+ideal 17 5 37 480 286 53 13 6.202361583709717
+ideal 17 5 36 427 272 50 13 11.455682277679443
+ideal 17 6 39 532 382 78 49 18.34661555290222
+ideal 17 5 35 377 256 44 12 18.934166193008423
+ideal 17 5 34 333 239 42 12 24.421172618865967
+ideal 17 5 33 291 220 36 11 29.793381452560425
+ideal 17 6 38 454 341 63 43 35.800415992736816
+ideal 17 5 32 255 202 34 11 35.83454489707947
+ideal 17 5 31 221 183 29 10 39.30360531806946
+ideal 17 5 30 192 165 28 10 42.351216077804565
+ideal 17 5 29 164 146 23 9 45.736572265625
+ideal 17 5 28 141 129 22 9 48.63599634170532
+ideal 17 5 27 119 112 18 8 49.877681493759155
+ideal 17 5 26 101 97 17 8 50.86533880233765
+ideal 17 5 25 84 82 14 7 51.626036643981934
+ideal 17 5 24 70 69 13 7 52.219780921936035
+ideal 17 5 23 57 57 10 6 52.6550567150116
+ideal 17 5 22 47 47 10 6 53.16689991950989
+ideal 17 5 21 37 37 7 5 53.46683692932129
+ideal 17 5 20 30 30 7 5 53.745620012283325
+ideal 17 5 19 23 23 5 4 53.912368059158325
+ideal 17 5 18 18 18 5 4 54.0703182220459
+ideal 17 5 17 13 13 3 3 54.165168046951294
+ideal 17 5 16 10 10 3 3 54.25551199913025
+ideal 17 5 15 7 7 2 2 54.30908989906311
+ideal 17 5 14 5 5 2 2 54.36100244522095
+ideal 17 5 13 3 3 1 1 54.3853657245636
+ideal 17 5 12 2 2 1 1 54.40950393676758
+ideal 17 5 11 1 1 0 0 54.41097974777222
+ideal 17 5 10 1 1 1 1 54.434253454208374
+ideal proved 17 5 37 3d7c94826daa0cfc268badc527e08742a9d2b234facaf8017a944d30f280553b 54.61993908882141
+ideal 17 4 35 270 123 21 1 0.9818036556243896
+ideal 17 4 34 249 126 24 1 1.8372385501861572
+ideal 17 4 33 225 123 19 1 2.48773193359375
+ideal 17 4 32 206 123 21 1 3.0448575019836426
+ideal 17 4 31 185 118 16 1 3.717195749282837
+ideal 17 4 30 169 116 19 1 4.593406677246094
+ideal 17 4 29 150 109 14 1 5.092796802520752
+ideal 17 4 28 136 105 16 1 5.620607137680054
+ideal 17 4 27 120 97 12 1 6.0446014404296875
+ideal 17 4 26 108 92 14 1 6.430699825286865
+ideal 17 4 25 94 83 10 1 6.6605494022369385
+ideal 17 4 24 84 77 12 1 6.810992002487183
+ideal 17 4 23 72 68 8 1 6.99544095993042
+ideal 17 4 22 64 62 10 1 7.119139671325684
+ideal 17 4 21 54 53 7 1 7.210700750350952
+ideal 17 4 20 47 47 8 1 7.270006418228149
+ideal 17 4 19 39 39 5 1 7.297068357467651
+ideal 17 4 18 34 34 7 1 7.3209967613220215
+ideal 17 4 17 27 27 4 1 7.336718797683716
+ideal 17 4 16 23 23 5 1 7.350362539291382
+ideal 17 4 15 18 18 3 1 7.360334873199463
+ideal 17 4 14 15 15 4 1 7.371278285980225
+ideal 17 4 13 11 11 2 1 7.379551887512207
+ideal 17 4 12 9 9 3 1 7.386224985122681
+ideal 17 4 11 6 6 1 1 7.390777587890625
+ideal 17 4 10 5 5 2 1 7.395809650421143
+ideal 17 4 9 3 3 1 1 7.399676561355591
+ideal 17 4 8 2 2 1 1 7.403417348861694
+ideal 17 4 7 1 1 0 0 7.404215574264526
+ideal 17 4 6 1 1 1 1 7.4080235958099365
+ideal proved 17 4 35 fbe638bf8c8442774ed59df11d8b74aa4d195b2ab9cac969a9df5d6da1e50c06 7.490539073944092
+ideal 17 6 37 391 308 60 41 64.5807695388794
+ideal 17 6 36 331 271 49 36 79.00961899757385
+ideal 17 6 35 282 240 47 34 87.76111316680908
+ideal 17 6 34 235 206 36 29 93.89557719230652
+ideal 17 6 33 199 180 36 28 98.92967891693115
+ideal 17 6 32 163 151 27 23 103.46644568443298
+ideal 17 6 31 136 129 26 22 106.03389406204224
+ideal 17 6 30 110 106 20 18 107.79079341888428
+ideal 17 6 29 90 88 19 17 109.34514164924622
+ideal 17 6 28 71 70 13 13 110.37794041633606
+ideal 17 6 27 58 58 14 13 111.31618523597717
+ideal 17 6 26 44 44 9 9 112.09061121940613
+ideal 17 6 25 35 35 9 9 112.77310156822205
+ideal 17 6 24 26 26 6 6 113.34415745735168
+ideal 17 6 23 20 20 6 6 113.90585207939148
+ideal 17 6 22 14 14 3 3 114.15723991394043
+ideal 17 6 21 11 11 4 4 114.47546172142029
+ideal 17 6 20 7 7 2 2 114.63302969932556
+ideal 17 6 19 5 5 2 2 114.8164234161377
+ideal 17 6 18 3 3 1 1 114.89468026161194
+ideal 17 6 17 2 2 1 1 114.97075819969177
+ideal 17 6 16 1 1 0 0 114.97209930419922
+ideal 17 6 15 1 1 1 1 115.04651236534119
+ideal proved 17 6 39 e79cee686e90646f5bf94a23c2521562934a2c25a4d9c3cfd050201a9eeb5f52 115.29973363876343
+All three core constructions passed.
+Separable Ward changes 839 on 126 transitions
+Reweighted Ward arrays 117 array digest 0473e5f11a179dff5414f1d3d618fa9ce3fa7f38aa622230bda8538d6d344037
+signed ledger 3bdba9245c7c87b7c09145b2f37e9f2e7f7aa9f716b6da8d81346680b5f199af sum d -0.004387982106328
+alternate adjusted.npz 17733/1000000 d3be208ee1fa5e4cba3fe5a60fbcc438b075ad7c57ead7470807b08b1a768700 640 5.109358787536621
+baseline core_17_4_35.bin fbe638bf8c8442774ed59df11d8b74aa4d195b2ab9cac969a9df5d6da1e50c06
+baseline core_17_5_37.bin 3d7c94826daa0cfc268badc527e08742a9d2b234facaf8017a944d30f280553b
+baseline core_17_6_39.bin e79cee686e90646f5bf94a23c2521562934a2c25a4d9c3cfd050201a9eeb5f52
+signed ledger 3bdba9245c7c87b7c09145b2f37e9f2e7f7aa9f716b6da8d81346680b5f199af off-diagonal pairs 1480
+alternate unit ((9, 77), 1581, 142, 28.295838356018066, 11.547655820846558, 50.84880018234253) 97.09888410568237
+alternate unit ((10, 81), 1430, 142, 2.328403949737549, 8.26102590560913, 42.20280075073242) 992.6750586032867
+alternate unit ((7, 60), 514, 142, 0.6961851119995117, 0.804645299911499, 3.613644599914551) 1513.3489592075348
+alternate unit ((8, 57), 959, 142, 7.320082187652588, 2.937297821044922, 19.56216526031494) 1819.3991935253143
+alternate unit ((11, 84), 799, 142, 0.7369844913482666, 4.725032567977905, 9.354893684387207) 2016.9689536094666
+alternate unit ((8, 53), 661, 142, 5.307439804077148, 1.3920021057128906, 6.556174039840698) 2131.1239693164825
+alternate unit ((11, 80), 563, 142, 0.8547606468200684, 2.565659523010254, 4.305898189544678) 2212.6145384311676
+alternate unit ((6, 61), 16, 142, 0.0031278133392333984, 0.024110078811645508, 0.0027115345001220703) 2267.410956144333
+alternate unit ((11, 111), 327, 142, 0.6001648902893066, 1.0117061138153076, 1.4155471324920654) 2307.8387393951416
+alternate unit ((7, 41), 296, 142, 0.3675816059112549, 0.32770252227783203, 1.1850683689117432) 2330.0659971237183
+alternate unit ((7, 79), 2, 143, 0.0008428096771240234, 0.02616572380065918, 0.0007987022399902344) 2347.5399162769318
+alternate unit ((12, 119), 206, 142, 0.0840299129486084, 0.6515011787414551, 1.0004220008850098) 2361.3649005889893
+alternate unit ((13, 98), 165, 142, 0.08251285552978516, 0.6749489307403564, 0.30133581161499023) 2369.8468511104584
+alternate unit ((14, 119), 126, 142, 0.10040855407714844, 1.0758483409881592, 0.29744744300842285) 2377.0715339183807
+alternate unit ((8, 94), 0, 0, 0, 0, 0) 2381.6618609428406
+alternate unit ((12, 124), 88, 142, 0.00978541374206543, 0.14328813552856445, 0.08299756050109863) 2385.8259332180023
+alternate unit ((5, 61), 0, 0, 0, 0, 0) 2389.231254339218
+alternate unit ((14, 132), 53, 142, 0.00907754898071289, 0.22153401374816895, 0.02744889259338379) 2392.4876475334167
+alternate unit ((4, 49), 0, 0, 0, 0, 0) 2393.7251858711243
+alternate unit ((4, 50), 0, 0, 0, 0, 0) 2395.385892868042
+alternate unit ((11, 123), 7, 142, 0.0007731914520263672, 0.01104736328125, 0.0008263587951660156) 2396.9522018432617
+alternate unit ((10, 117), 0, 0, 0, 0, 0) 2398.100886821747
+alternate unit ((7, 28), 15, 142, 0.0017998218536376953, 0.010816335678100586, 0.0022449493408203125) 2399.0916459560394
+alternate unit ((6, 21), 11, 142, 0.0011217594146728516, 0.005766391754150391, 0.0014221668243408203) 2399.7935099601746
+alternate unit ((3, 10), 1, 142, 0.00029969215393066406, 0.004464387893676758, 0.0003490447998046875) 2400.396462202072
+alternate unit ((11, 127), 0, 0, 0, 0, 0) 2401.1306688785553
+alternate unit ((6, 83), 0, 0, 0, 0, 0) 2401.9936170578003
+alternate unit ((12, 69), 3, 142, 0.026751041412353516, 0.08790302276611328, 0.0009405612945556641) 2402.882833003998
+alternate unit ((12, 68), 2, 142, 0.02079010009765625, 0.07682347297668457, 0.0030221939086914062) 2403.489813566208
+alternate unit ((7, 22), 1, 143, 0.00037789344787597656, 0.0067675113677978516, 0.002505064010620117) 2404.0183222293854
+alternate unit ((17, 139), 1, 142, 0.005330324172973633, 0.06321406364440918, 0.0008597373962402344) 2404.7380270957947
+alternate unit ((17, 151), 1, 142, 0.0012373924255371094, 0.018816709518432617, 0.0007216930389404297) 2405.1044597625732
+alternate complete 936 771 2405.3604757785797
+FULL SIGNED HEAD PASSED 771 196132 81754656
+witness witness.json M 76 packets 130 terms 36417
+alpha, beta 0 0
+polynomial mass three 0.000147002782684830666666667
+combined charge, rounding correction, late tail, single 0.000147002782684830666666667 0 4.70923525751313362054523E-9 1.18507711709464606886433E-10
+Preliminary amounts, units 1e-12. Occupation 147002783 excess 0 gap 21973974495
+(44, 18, 18)
+(43, 18, 18)
+(46, 19, 19)
+(45, 19, 19)
+(47, 20, 20)
+(48, 20, 20)
+(49, 21, 21)
+(42, 17, 17)
+(41, 17, 17)
+(40, 16, 16)
+(39, 16, 16)
+(38, 15, 15)
+(50, 21, 21)
+(37, 15, 15)
+(36, 14, 14)
+(35, 14, 14)
+(51, 22, 22)
+(52, 22, 22)
+(53, 23, 23)
+(54, 23, 23)
+(55, 24, 24)
+(56, 24, 24)
+(57, 25, 25)
+(58, 25, 25)
+(59, 26, 26)
+(60, 26, 26)
+(61, 27, 27)
+(34, 13, 13)
+(33, 13, 13)
+(31, 12, 12)
+(32, 12, 12)
+(62, 27, 27)
+(30, 11, 11)
+(29, 11, 11)
+(28, 10, 10)
+(27, 10, 10)
+(26, 9, 9)
+(25, 9, 9)
+(63, 28, 28)
+(64, 28, 28)
+(65, 29, 29)
+(66, 29, 29)
+(67, 30, 30)
+(68, 30, 30)
+(69, 31, 31)
+(70, 31, 31)
+(71, 32, 32)
+(72, 32, 32)
+(73, 33, 33)
+(74, 33, 33)
+(75, 34, 34)
+(24, 8, 8)
+(23, 8, 8)
+(22, 7, 7)
+(21, 7, 7)
+(19, 6, 6)
+(20, 6, 6)
+(76, 34, 34)
+(18, 5, 5)
+(17, 5, 5)
+(16, 4, 4)
+(15, 4, 4)
+(14, 3, 3)
+(12, 2, 2)
+(13, 3, 3)
+(11, 2, 2)
+(10, 1, 1)
+(8, 0, 0)
+(9, 1, 1)
+(7, 1, 1)
+Matrices 70 positive pivots 1191
+Verified gap, units 1e-12 21973974495
+Retained D >=35, units 1e-12 1000000000000
+planar/witness.json gap 21973974495 retained 1000000000000 excess 0.0 orders 36417 alpha 0.0 beta 0.0 price 0.00014700278268483066 tail 4.709235257513133e-09
+checked 70 sectors 1191 pivots per certificate
+lambda signs [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+s<0 []
+poly lower, upper, width 0.000147002782350313889571595 0.000147002782684830666666667 3.34516777095071882738929E-13
+violated bounds []
+violated rows []
+exact optimum 0.000147002782350313889571595
+infinite dual tail slack at 132 1.09369927962398844738832
+optimal occupation applied to the fixed signed data 0.0219739744962347168878302
+Polished gap in trillionths 21973974496
+Second exact check of explicit primal and dual passed. Price and gap in units of 1e-15 147002782350 21973974496234
+Signed coefficient before mass-three pricing 0.0221209772785850307774018
+Dual tail slack at 77 1.33333333165693405409857
+Minimum diagonal-only price over all degrees 0.00389887009410694056564452
+Best coefficient from this fixed comparison 0.0182221071844780902117573
+Shortfall from 0.02 0.00177789281552190978824275
+Verified H_N^2 >= D_{>=35} + 21973974496/1000000000000 H_N
+d, U 0.01523082313941 0.18123102121775458
+packets 0.005704333874409679 maximum number of pairs 666
+sixth moments, mass 3 and weighted mass 4 13666058.571428856 14032977.767451108
+price, mass 4, D 0.00011145180066182246 2.080288494672e-06 1.7198433662421e-05
+row minors 0.03138031979041779
+core 4 row sum bound 5.774729463571042
+core 5 row sum bound 5.6935412405937935
+core 6 row sum bound 12.238893648855298
+Ward coefficient count, upper bound 81045153 11493566415.546875
+Testing 3 H^2 >= H on the central weight at each L,N
+ L   N   dim   rank   nullity
+ 2   3     1      1      0
+ 3   3     1      1      0
+ 3   4     1      1      0
+ 4   3     2      1      1
+ 4   4     1      1      0
+ 4   5     1      1      0
+ 5   3     3      1      2
+ 5   4     3      2      1
+ 5   5     1      1      0
+ 5   6     1      1      0
+ 6   3     5      1      4
+ 6   4     5      3      2
+ 6   5     3      3      0
+ 6   6     1      1      0
+ 6   7     1      1      0
+ 7   3     6      1      5
+ 7   4     8      4      4
+ 7   5     6      6      0
+ 7   6     4      4      0
+ 7   7     1      1      0
+ 7   8     1      1      0
+ 8   3     8      1      7
+ 8   4    12      5      7
+ 8   5    12     10      2
+ 8   6     8      8      0
+ 8   7     4      4      0
+ 8   8     1      1      0
+ 8   9     1      1      0
+ 9   3    10      1      9
+ 9   4    18      6     12
+ 9   5    20     15      5
+ 9   6    18     17      1
+ 9   7    10     10      0
+ 9   8     5      5      0
+ 9   9     1      1      0
+ 9  10     1      1      0
+10   3    13      1     12
+10   4    24      7     17
+10   5    32     21     11
+10   6    32     30      2
+10   7    24     24      0
+10   8    13     13      0
+10   9     5      5      0
+10  10     1      1      0
+10  11     1      1      0
+11   3    15      1     14
+11   4    33      8     25
+11   5    49     28     21
+11   6    58     50      8
+11   7    49     49      0
+11   8    33     33      0
+11   9    15     15      0
+11  10     6      6      0
+11  11     1      1      0
+11  12     1      1      0
+12   3    18      1     17
+12   4    43      9     34
+12   5    73     36     37
+12   6    94     76     18
+12   7    94     92      2
+12   8    73     73      0
+12   9    43     43      0
+12  10    18     18      0
+12  11     6      6      0
+12  12     1      1      0
+12  13     1      1      0
+13   3    21      1     20
+13   4    55     10     45
+13   5   102     45     57
+13   6   151    111     40
+13   7   169    160      9
+13   8   151    150      1
+13   9   102    102      0
+13  10    55     55      0
+13  11    21     21      0
+13  12     7      7      0
+13  13     1      1      0
+13  14     1      1      0
+14   3    25      1     24
+14   4    69     11     58
+14   5   141     55     86
+14   6   227    154     73
+14   7   289    261     28
+14   8   289    286      3
+14   9   227    227      0
+14  10   141    141      0
+14  11    69     69      0
+14  12    25     25      0
+14  13     7      7      0
+14  14     1      1      0
+14  15     1      1      0
+15   3    28      1     27
+15   4    86     12     74
+15   5   190     66    124
+15   6   338    208    130
+15   7   468    402     66
+15   8   526    513     13
+15   9   468    468      0
+15  10   338    338      0
+15  11   190    190      0
+15  12    86     86      0
+15  13    28     28      0
+15  14     8      8      0
+15  15     1      1      0
+15  16     1      1      0
+16   3    32      1     31
+16   4   104     13     91
+16   5   252     78    174
+16   6   480    272    208
+16   7   734    595    139
+16   8   910    868     42
+16   9   910    907      3
+16  10   734    734      0
+16  11   480    480      0
+16  12   252    252      0
+16  13   104    104      0
+16  14    32     32      0
+16  15     8      8      0
+16  16     1      1      0
+16  17     1      1      0
+17   3    36      1     35
+17   4   126     14    112
+17   5   325     91    234
+17   6   676    349    327
+17   7  1117    851    266
+17   8  1514   1402    112
+17   9  1667   1652     15
+17  10  1514   1513      1
+17  11  1117   1117      0
+17  12   676    676      0
+17  13   325    325      0
+17  14   126    126      0
+17  15    36     36      0
+17  16     9      9      0
+17  17     1      1      0
+17  18     1      1      0
+PASS  L=2..17  N=3..L+1  sectors=136  dim=20457  maxdim=1667  rank=17509  nullity=2948
+Every positive eigenvalue exceeds 1/3. For N<3 the Hamiltonian vanishes.
+Testing 50 H^2 >= H on the central weight at each L,N
+ L   N   dim   rank   nullity
+ 2   3     1      1      0
+ 3   3     1      1      0
+ 3   4     1      1      0
+ 4   3     2      1      1
+ 4   4     1      1      0
+ 4   5     1      1      0
+ 5   3     3      1      2
+ 5   4     3      2      1
+ 5   5     1      1      0
+ 5   6     1      1      0
+ 6   3     5      1      4
+ 6   4     5      3      2
+ 6   5     3      3      0
+ 6   6     1      1      0
+ 6   7     1      1      0
+ 7   3     6      1      5
+ 7   4     8      4      4
+ 7   5     6      6      0
+ 7   6     4      4      0
+ 7   7     1      1      0
+ 7   8     1      1      0
+ 8   3     8      1      7
+ 8   4    12      5      7
+ 8   5    12     10      2
+ 8   6     8      8      0
+ 8   7     4      4      0
+ 8   8     1      1      0
+ 8   9     1      1      0
+ 9   3    10      1      9
+ 9   4    18      6     12
+ 9   5    20     15      5
+ 9   6    18     17      1
+ 9   7    10     10      0
+ 9   8     5      5      0
+ 9   9     1      1      0
+ 9  10     1      1      0
+10   3    13      1     12
+10   4    24      7     17
+10   5    32     21     11
+10   6    32     30      2
+10   7    24     24      0
+10   8    13     13      0
+10   9     5      5      0
+10  10     1      1      0
+10  11     1      1      0
+11   3    15      1     14
+11   4    33      8     25
+11   5    49     28     21
+11   6    58     50      8
+11   7    49     49      0
+11   8    33     33      0
+11   9    15     15      0
+11  10     6      6      0
+11  11     1      1      0
+11  12     1      1      0
+12   3    18      1     17
+12   4    43      9     34
+12   5    73     36     37
+12   6    94     76     18
+12   7    94     92      2
+12   8    73     73      0
+12   9    43     43      0
+12  10    18     18      0
+12  11     6      6      0
+12  12     1      1      0
+12  13     1      1      0
+13   3    21      1     20
+13   4    55     10     45
+13   5   102     45     57
+13   6   151    111     40
+13   7   169    160      9
+13   8   151    150      1
+13   9   102    102      0
+13  10    55     55      0
+13  11    21     21      0
+13  12     7      7      0
+13  13     1      1      0
+13  14     1      1      0
+14   3    25      1     24
+14   4    69     11     58
+14   5   141     55     86
+14   6   227    154     73
+14   7   289    261     28
+14   8   289    286      3
+14   9   227    227      0
+14  10   141    141      0
+14  11    69     69      0
+14  12    25     25      0
+14  13     7      7      0
+14  14     1      1      0
+14  15     1      1      0
+15   3    28      1     27
+15   4    86     12     74
+15   5   190     66    124
+15   6   338    208    130
+15   7   468    402     66
+15   8   526    513     13
+15   9   468    468      0
+15  10   338    338      0
+15  11   190    190      0
+15  12    86     86      0
+15  13    28     28      0
+15  14     8      8      0
+15  15     1      1      0
+15  16     1      1      0
+16   3    32      1     31
+16   4   104     13     91
+16   5   252     78    174
+16   6   480    272    208
+16   7   734    595    139
+16   8   910    868     42
+16   9   910    907      3
+16  10   734    734      0
+16  11   480    480      0
+16  12   252    252      0
+16  13   104    104      0
+16  14    32     32      0
+16  15     8      8      0
+16  16     1      1      0
+16  17     1      1      0
+17   3    36      1     35
+17   4   126     14    112
+17   5   325     91    234
+17   6   676    349    327
+17   7  1117    851    266
+17   8  1514   1402    112
+17   9  1667   1652     15
+17  10  1514   1513      1
+17  11  1117   1117      0
+17  12   676    676      0
+17  13   325    325      0
+17  14   126    126      0
+17  15    36     36      0
+17  16     9      9      0
+17  17     1      1      0
+17  18     1      1      0
+PASS  L=2..17  N=3..L+1  sectors=136  dim=20457  maxdim=1667  rank=17509  nullity=2948
+Every positive eigenvalue exceeds 1/50. For N<3 the Hamiltonian vanishes.
+Testing 50 H^2 >= H by central weight characteristic polynomials
+ L   N   dim   rank   nullity
+ 2   3     1      1      0
+ 3   3     1      1      0
+ 3   4     1      1      0
+ 4   3     2      1      1
+ 4   4     1      1      0
+ 4   5     1      1      0
+ 5   3     3      1      2
+ 5   4     3      2      1
+ 5   5     1      1      0
+ 5   6     1      1      0
+ 6   3     5      1      4
+ 6   4     5      3      2
+ 6   5     3      3      0
+ 6   6     1      1      0
+ 6   7     1      1      0
+ 7   3     6      1      5
+ 7   4     8      4      4
+ 7   5     6      6      0
+ 7   6     4      4      0
+ 7   7     1      1      0
+ 7   8     1      1      0
+ 8   3     8      1      7
+ 8   4    12      5      7
+ 8   5    12     10      2
+ 8   6     8      8      0
+ 8   7     4      4      0
+ 8   8     1      1      0
+ 8   9     1      1      0
+ 9   3    10      1      9
+ 9   4    18      6     12
+ 9   5    20     15      5
+ 9   6    18     17      1
+ 9   7    10     10      0
+ 9   8     5      5      0
+ 9   9     1      1      0
+ 9  10     1      1      0
+10   3    13      1     12
+10   4    24      7     17
+10   5    32     21     11
+10   6    32     30      2
+10   7    24     24      0
+10   8    13     13      0
+10   9     5      5      0
+10  10     1      1      0
+10  11     1      1      0
+11   3    15      1     14
+11   4    33      8     25
+11   5    49     28     21
+11   6    58     50      8
+11   7    49     49      0
+11   8    33     33      0
+11   9    15     15      0
+11  10     6      6      0
+11  11     1      1      0
+11  12     1      1      0
+12   3    18      1     17
+12   4    43      9     34
+12   5    73     36     37
+12   6    94     76     18
+12   7    94     92      2
+12   8    73     73      0
+12   9    43     43      0
+12  10    18     18      0
+12  11     6      6      0
+12  12     1      1      0
+12  13     1      1      0
+PASS  L=2..12  N=3..L+1  sectors=66  dim=1054  maxdim=94  rank=774  nullity=280
+Every positive eigenvalue exceeds 1/50. For N<3 the Hamiltonian vanishes.
+Both flux 2-17 congruence checks and the flux 2-12 characteristic polynomial test match.
+Pre-curvature lower bound in units of 1e-15, rounded down 21973974496234
+Sum of displayed losses multiplied by L, using rounded allowances 3754000010000000000
+Large-flux numerical implication verified for L >= 10^22
+Coverage of recorded low-flux logs agrees, 136 blocks for each congruence run
+v0.2 finite checks passed. See the two proof notes for the analytical implications.
+Verification logs: /content/verify-st02/work/mr-v02.1yYrn1fTAQ
+{"success": true, "started_at": "2026-12-29T22:12:10.874672+00:00", "ended_at": "2026-12-29T23:21:51.123051+00:00"}

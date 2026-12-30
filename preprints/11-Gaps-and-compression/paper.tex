@@ -76,7 +76,7 @@ We study contact interactions in the lowest Landau level on closed surfaces that
 
 On a large flat torus with an even number $L$ of flux quanta, the fermionic Moore–Read interaction admits zero-energy states up to $N=L/2$ electrons. At half filling, one can ask how much energy it costs to excite the system out of the zero-mode space. At fixed flux, one can instead add one electron, or add a number proportional to $L$, and ask for the least possible total energy. Excluding further zero modes at finite size gives no quantitative answer to any of these questions in the thermodynamic limit.
 
-The local constraint comes from antisymmetry. At a triple coincidence the holomorphic wave function contains the product of the three pair differences as a factor. The Moore–Read interaction measures the squared amplitude of this leading cubic term. Seidel and Tang obtained a lower bound of $c_0=0.021973974496$ on the positive spectrum on the plane and the round sphere, in units where the most compact three-electron state on the plane has energy one. We use their finite planar matrix inequalities to obtain the same bound on closed surfaces whose geometry and magnetic field approach the unit-field plane uniformly on each fixed disk. This includes flat tori of unbounded aspect ratio provided their shortest period diverges.
+The local constraint comes from antisymmetry. At a triple coincidence the holomorphic wave function contains the product of the three pair differences as a factor. The Moore–Read interaction measures the squared amplitude of this leading cubic term. In units where the most compact three-electron state on the plane has energy one, Seidel and Tang proved a planar positive-spectrum bound $c_0=0.021973974496$. On the round sphere they obtained a uniform positive gap and a lower limit of at least $c_0$ as the flux tends to infinity. We use their finite planar matrix inequalities to obtain the same bound on closed surfaces whose geometry and magnetic field approach the unit-field plane uniformly on each fixed disk. This includes flat tori of unbounded aspect ratio provided their shortest period diverges.
 
 The main difficulty in transferring a spectral estimate is that local convergence of the interaction kernels gives no lower bound on the energy of a state nearly annihilated by every contact. We expand the square of the Hamiltonian according to the overlap of two triples and control the errors relative to the expectation of the Hamiltonian itself. In the term involving six distinct electrons, we keep a positive operator that measures the contribution from separated contacts. Dropping this term gives the spectral bound. Retaining it allows us to compare energies at different particle numbers.
 
@@ -97,7 +97,7 @@ Write $g$ for the bottom of the strictly positive spectrum. For either many-elec
 
 The bound is uniform in particle number and twist angles. The argument below also covers general sequences of locally flattening surfaces. A change of metric will give the corresponding energy scale for nonuniform fields that vary slowly on the magnetic length scale.
 
-\href{https://doi.org/10.5281/zenodo.25621111}{Seidel and Tang}~\cite{ref1} established this constant on the plane and the round sphere. We use their planar finite-matrix inequalities as external inputs. To verify their hypotheses without global symmetries, we compare local holomorphic projection kernels, drawing on \href{https://hexagonmath.org/pdf/2612.06458v1\#page=5}{Goel’s analysis of the two-body Laughlin operator}~\cite{ref2}.
+\href{https://doi.org/10.5281/zenodo.25621111}{Seidel and Tang}~\cite{ref1} proved the planar bound. In their \href{https://github.com/aseidelusa/fermionic-moore-read-gap/blob/v0.2/sphere/Moore-Read-Spherical-Gap.tex\#L61-L74}{spherical estimate}~\cite{ref2} the explicit coefficient of the Hamiltonian at finite flux $L$ is $c_0-10^{19}/L$. This gives a lower limit of at least $c_0$ uniformly in particle number. We use their planar finite-matrix inequalities as external inputs. To verify their hypotheses without global symmetries, we compare local holomorphic projection kernels, drawing on \href{https://hexagonmath.org/pdf/2612.06458v1\#page=5}{Goel’s analysis of the two-body Laughlin operator}~\cite{ref3}.
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{2.1 Contact map and uniform spectral bound}{2.1 Contact map and uniform spectral bound}}
@@ -283,7 +283,7 @@ Recall that the \hyperlink{sec-2}{square estimate} obtained from the \href{https
 
 The coefficient one in front of the integral is crucial. After removing a triple, we will estimate the remaining energy by the distant contribution plus a small error. A bound of the form $(1+\epsilon)H^2-cH$ on the integrated remaining energy would no longer guarantee an energy decrease at high energies.
 
-\href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{Section 7 of OpenAI’s two-body proof on the sphere}~\cite{ref3} proposed removing particles at a contact and then partially emptying nearby orbitals. To implement this step without rotational symmetry, we use a logarithmic cutoff in position space followed by holomorphic projection. We will control the projection error while keeping the coefficient of $H_{\rm out}$ equal to one.
+\href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{Section 7 of OpenAI’s two-body proof on the sphere}~\cite{ref4} proposed removing particles at a contact and then partially emptying nearby orbitals. To implement this step without rotational symmetry, we use a logarithmic cutoff in position space followed by holomorphic projection. We will control the projection error while keeping the coefficient of $H_{\rm out}$ equal to one.
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{3.3 Local particle removal with a logarithmic cutoff}{3.3 Local particle removal with a logarithmic cutoff}}
@@ -409,7 +409,7 @@ For the Moore–Read interaction, resolving one excess electron required informa
 
 The threshold depends on the penalized channels. For example, penalizing pair relative angular momenta $1$ and $3$ gives a threshold of $1/5$. Penalizing only the lowest antisymmetric degree at a coincidence of four spin-polarized electrons gives $3/5$. Penalizing only the coincidence of four bosons gives $3/2$.
 
-\href{https://arxiv.org/pdf/2612.12659\#page=15}{Liang and Yao (pp. 15 and 21)}~\cite{ref4} introduced a finite orbital window method for fermionic contacts of minimal degree and proved related results on the uniform plane, on spheres of increasing radius, and on the plane with a periodic weight. We use their local degree constraint and triangular change of basis to address the large-torus and multichannel cases of their \href{https://arxiv.org/pdf/2612.12659\#page=40}{Question 1 on p. 40}~\cite{ref4}. For bosons we bound a higher moment of the occupation number by the local energy and a constant. To treat general bounded, uniformly positive weights on surfaces, we estimate the average projection onto the entire local orbital subspace in operator norm.
+\href{https://arxiv.org/pdf/2612.12659\#page=15}{Liang and Yao (pp. 15 and 21)}~\cite{ref5} introduced a finite orbital window method for fermionic contacts of minimal degree and proved related results on the uniform plane, on spheres of increasing radius, and on the plane with a periodic weight. We use their local degree constraint and triangular change of basis to address the large-torus and multichannel cases of their \href{https://arxiv.org/pdf/2612.12659\#page=40}{Question 1 on p. 40}~\cite{ref5}. For bosons we bound a higher moment of the occupation number by the local energy and a constant. To treat general bounded, uniformly positive weights on surfaces, we estimate the average projection onto the entire local orbital subspace in operator norm.
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.1 Contact channels and the filling threshold}{4.1 Contact channels and the filling threshold}}
@@ -449,7 +449,7 @@ To localize (4.2), we test the density against a positive function whose logarit
 
 In particular, we may take $F=e^{-\tau_\epsilon d(\,\cdot\,,\Omega)}$ to probe a given region. Equation (4.2) is the case $F=1$. The comparison with sums of orthogonal projections requires only (4.2). See \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B5\%9D\%E5\%8A\%BF\%E9\%80\%9A\%E9\%81\%93\%E4\%B8\%8E\%E5\%B1\%80\%E9\%83\%A8\%E5\%85\%A8\%E7\%BA\%AF\%E8\%A1\%8C.md}{Pseudopotential channels and local holomorphic rows}.
 
-The constant $\nu_0$ cannot be lowered uniformly. On an unweighted flat torus take $N$ to be a multiple of $k$ and set $L=(M+2/k)N$. For $k\ge2$, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/12-Zero-modes-and-transport/paper.md\#sec-6}{full zero-mode theorem}~\cite{ref5} gives a nontrivial kernel. For $k=1$, take the Slater determinant of a basis of $N$ sections of any line bundle of degree $N$. Raising it to the power $M+2$ gives a nonzero state at the required flux. A prescribed magnetic line bundle admits a root of order $M+2$ because the multiplication map on degree-zero line bundles on a torus is surjective. Changing the weight leaves these vanishing conditions unchanged.
+The constant $\nu_0$ cannot be lowered uniformly. On an unweighted flat torus take $N$ to be a multiple of $k$ and set $L=(M+2/k)N$. For $k\ge2$, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/12-Zero-modes-and-transport/paper.md\#sec-6}{full zero-mode theorem}~\cite{ref6} gives a nontrivial kernel. For $k=1$, take the Slater determinant of a basis of $N$ sections of any line bundle of degree $N$. Raising it to the power $M+2$ gives a nonzero state at the required flux. A prescribed magnetic line bundle admits a root of order $M+2$ because the multiplication map on degree-zero line bundles on a torus is surjective. Changing the weight leaves these vanishing conditions unchanged.
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.2 From orders of vanishing to local occupation constraints}{4.2 From orders of vanishing to local occupation constraints}}
@@ -626,15 +626,18 @@ For the wider class of contact interactions, the error $\epsilon L$ in the parti
 Alexander Seidel, Xiang Tang, \emph{The fermionic Moore–Read spectral gap}, \href{https://doi.org/10.5281/zenodo.25621111}{doi:10.5281/zenodo.25621111} (2026).
 
 \bibitem{ref2}
-Dave Goel, \emph{Laughlin's One-Third Electron Charge and Anyon Braiding Proven Across Closed Surfaces}, \href{https://hexagonmath.org/pdf/2612.06458v1\#page=5}{hexagon:2612.06458v1} (2026).
+A. Seidel, X. Tang, \emph{A uniform Moore–Read gap on the sphere}, \href{https://github.com/aseidelusa/fermionic-moore-read-gap/blob/v0.2/sphere/Moore-Read-Spherical-Gap.tex\#L61-L74}{Spherical estimate, v0.2} (2026).
 
 \bibitem{ref3}
-OpenAI, \href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{\emph{Uniform Stability of the Spherical Laughlin Gap}} (2026).
+Dave Goel, \emph{Laughlin's One-Third Electron Charge and Anyon Braiding Proven Across Closed Surfaces}, \href{https://hexagonmath.org/pdf/2612.06458v1\#page=5}{hexagon:2612.06458v1} (2026).
 
 \bibitem{ref4}
-Bokai Liang, Hong Yao, \emph{Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects}, \href{https://arxiv.org/pdf/2612.12659\#page=15}{arXiv:2612.12659} (2026).
+OpenAI, \href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{\emph{Uniform Stability of the Spherical Laughlin Gap}} (2026).
 
 \bibitem{ref5}
+Bokai Liang, Hong Yao, \emph{Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects}, \href{https://arxiv.org/pdf/2612.12659\#page=15}{arXiv:2612.12659} (2026).
+
+\bibitem{ref6}
 \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/12-Zero-modes-and-transport/paper.md\#sec-6}{\emph{Microscopic zero modes and adiabatic transport in Moore–Read and Read–Rezayi models}}, Mathematical Physics, manuscript 12 (2026).
 \end{thebibliography}
 \end{document}

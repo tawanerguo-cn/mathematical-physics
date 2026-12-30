@@ -2,27 +2,21 @@
 
 [首页](README.zh-CN.md) · [English](CONTENTS.md) · [提要 PDF](overview.zh-CN.pdf) · [版本沿革](history.zh-CN.md)
 
-[自旋链](#spin-chains) · [投影平带](#projected-bands) · [量子霍尔铁磁体与 Hubbard 铁磁体](#ferromagnets) · [Lieb 格子上的超导性](#lieb) · [分数量子霍尔系统](#quantum-hall) · [微扰量子色动力学](#qcd)
+[自旋链](#spin-chains) · [投影平带](#projected-bands) · [量子霍尔铁磁体与 Hubbard 铁磁体](#ferromagnets) · [Lieb 格子上的超导性](#lieb) · [分数量子霍尔系统](#quantum-hall) · [微扰量子色动力学工作稿](#qcd)
 
 <a name="spin-chains"></a>
 
 ## 自旋链
 
-<a name="paper-01"></a>
-
-### 01. [Fredkin 与 Motzkin 自旋链的路径缺陷和低能谱](preprints/01-Path-chain-spectra/README.zh-CN.md)
-
-固定面积形变 $t>1$ 时，峰或平步跨越路径缺陷的代价决定开链的第一正能级。Fredkin 链的前因子依赖奇偶性，Motzkin 链的前因子以四为周期。在临界窗口 $|\log t|\le A_0 N^{-3/2}$ 内，固定颜色数，两种链的能隙都不超过 $C/(N^3\log N)$。
-
-[PDF](preprints/01-Path-chain-spectra/paper.zh-CN.pdf) · [TeX](preprints/01-Path-chain-spectra/paper.zh-CN.tex) · [正文](preprints/01-Path-chain-spectra/paper.zh-CN.md) · [English](preprints/01-Path-chain-spectra/paper.pdf)
-
 <a name="paper-02"></a>
 
-### 02. [Motzkin 链的颜色旋转、谱隙与基态纠缠](preprints/02-Color-rotations-and-entanglement/README.zh-CN.md)
+<a name="paper-01"></a>
 
-对峰的颜色加上不同的局域约束，基态可以唯一，也可以有指数简并。在基态唯一的模型族中，同时旋转各条弧上的颜色对，整个能谱保持不变。固定 $t>1$ 时，这一旋转可使基态纠缠熵从有界变为随链长线性增长。
+### 01. [Fredkin 与 Motzkin 链的路径缺陷、能谱与纠缠](preprints/01-Path-chain-spectra/README.zh-CN.md)
 
-[PDF](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.pdf) · [TeX](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.tex) · [正文](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.md) · [English](preprints/02-Color-rotations-and-entanglement/paper.pdf)
+固定面积权重 $t>1$ 时，峰或平步越过路径缺陷的速率决定能隙及其奇偶效应。对于采用单一成对投影的一类 Motzkin 链，逐弧旋转颜色可使基态熵从有界变为随链长线性增长，同时保持全链能谱不变。
+
+[PDF](preprints/01-Path-chain-spectra/paper.zh-CN.pdf) · [TeX](preprints/01-Path-chain-spectra/paper.zh-CN.tex) · [正文](preprints/01-Path-chain-spectra/paper.zh-CN.md) · [English](preprints/01-Path-chain-spectra/paper.pdf)
 
 <a name="projected-bands"></a>
 
@@ -48,21 +42,15 @@
 
 [PDF](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.pdf) · [TeX](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.tex) · [正文](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.md) · [English](preprints/04-Charge-and-neutral-spectra/paper.pdf)
 
-<a name="paper-05"></a>
-
-### 05. [填充因子为一的量子霍尔铁磁体中的自旋纹理与同号电荷束缚](preprints/05-Skyrmion-binding/README.zh-CN.md)
-
-净电荷固定时，大球面上静电能尺度的自旋纹理由有理映射描述。比较单电荷与双电荷的能量可区分同号电荷分离和束缚的参数区间。在平面上，正塞曼劈裂充分小时，分离出整体磁平移自由度后可得到孤立的束缚能级。
-
-[PDF](preprints/05-Skyrmion-binding/paper.zh-CN.pdf) · [TeX](preprints/05-Skyrmion-binding/paper.zh-CN.tex) · [正文](preprints/05-Skyrmion-binding/paper.zh-CN.md) · [English](preprints/05-Skyrmion-binding/paper.pdf)
-
 <a name="paper-06"></a>
 
-### 06. [量子霍尔铁磁体中带电自旋纹理的弱塞曼劈裂极限](preprints/06-Weak-field-textures/README.zh-CN.md)
+<a name="paper-05"></a>
 
-固定电荷绝对值且至少为二时，有理映射上的变分问题决定弱场首项修正的系数，双电荷的极小形状是二阶极点。单电荷的自旋长尾带来对数修正。对能量接近双电荷极小值的态，还可求出测量所得电荷轮廓的涨落。
+### 05. [量子霍尔铁磁体中的斯格明子束缚与弱场极限](preprints/05-Skyrmion-binding/README.zh-CN.md)
 
-[PDF](preprints/06-Weak-field-textures/paper.zh-CN.pdf) · [TeX](preprints/06-Weak-field-textures/paper.zh-CN.tex) · [正文](preprints/06-Weak-field-textures/paper.zh-CN.md) · [English](preprints/06-Weak-field-textures/paper.pdf)
+电子计数的整数性限制了填充因子为一的量子霍尔铁磁体中的带电自旋纹理。弱场极限下，单电荷的自旋长尾导致对数修正，双电荷则选取二重极点。两种纹理的能量差使同号电荷束缚。在平面上，内部基态与解离谱之间存在正隙。
+
+[PDF](preprints/05-Skyrmion-binding/paper.zh-CN.pdf) · [TeX](preprints/05-Skyrmion-binding/paper.zh-CN.tex) · [正文](preprints/05-Skyrmion-binding/paper.zh-CN.md) · [English](preprints/05-Skyrmion-binding/paper.pdf)
 
 <a name="paper-07"></a>
 
@@ -76,11 +64,13 @@
 
 ## Lieb 格子上的超导性
 
+<a name="paper-10"></a>
+
 <a name="paper-08"></a>
 
-### 08. [二聚化 Lieb 格子上的超流刚度、拆对能隙与磁通周期](preprints/08-Lieb-lattice-superconductivity/README.zh-CN.md)
+### 08. [二聚化 Lieb 格子上的超流响应与单电子激发](preprints/08-Lieb-lattice-superconductivity/README.zh-CN.md)
 
-在弱吸引三带模型中，相应排斥模型的精确磁振子色散在零动量处的海森矩阵决定超流刚度。由此可研究正的横向响应和拆对阈值，并在固定内部填充下得到趋于 $hc/(2e)$ 的磁通周期。
+三带弱吸引模型的超流刚度由对应排斥模型中精确自旋波色散的海森矩阵给出。拆对阈值和渐近半磁通周期的结论适用于固定跃迁比 $0<r<1$。若 $r$ 充分小，单电子极点的最低能量还达到整个奇电子空间的激发阈值。
 
 [PDF](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.pdf) · [TeX](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.tex) · [正文](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.md) · [English](preprints/08-Lieb-lattice-superconductivity/paper.pdf)
 
@@ -91,14 +81,6 @@
 在大正方形环面上，第一中性激发四重简并。自旋选择定则使最低的一批多磁振子态不参与光学吸收。同一低能谱还决定了先取热力学极限后，正则自由能中 $T^2$ 项的系数。
 
 [PDF](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.pdf) · [TeX](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.tex) · [正文](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.md) · [English](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.pdf)
-
-<a name="paper-10"></a>
-
-### 10. [二聚化 Lieb 格子上的单电子极点与单空穴基态](preprints/10-Single-electron-spectrum/README.zh-CN.md)
-
-弱耦合下，虚带间跃迁使单电子极点具有 $U^2/t$ 阶的带宽。二聚化充分强时，极点最低能量等于整个奇粒子数扇区的激发阈值。相应的排斥模型在半填充以下少一个电子时，所有基态多重态的总自旋都为 $(L^2-1)/2$。
-
-[PDF](preprints/10-Single-electron-spectrum/paper.zh-CN.pdf) · [TeX](preprints/10-Single-electron-spectrum/paper.zh-CN.tex) · [正文](preprints/10-Single-electron-spectrum/paper.zh-CN.md) · [English](preprints/10-Single-electron-spectrum/paper.pdf)
 
 <a name="quantum-hall"></a>
 
@@ -154,7 +136,7 @@
 
 <a name="qcd"></a>
 
-## 微扰量子色动力学
+## 微扰量子色动力学工作稿
 
 <a name="paper-17"></a>
 

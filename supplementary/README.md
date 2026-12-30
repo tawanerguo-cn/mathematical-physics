@@ -11,12 +11,12 @@ The directories below contain proof details, scripts and research notes. Several
 | [01](../preprints/01-Path-chain-spectra/) | [Deformed Fredkin chain](Fredkin-chain/) | 形变 Fredkin 链 |
 | [01](../preprints/01-Path-chain-spectra/) | [Deformed Motzkin chain](Motzkin-chain/) | 形变 Motzkin 链 |
 | [01](../preprints/01-Path-chain-spectra/) | [Critical region and periodic chains](Critical-path-chains/) | 临界区和周期链 |
-| [02](../preprints/02-Color-rotations-and-entanglement/) | [Color pairs and degeneracy](Entangled-pair-chains/) | 颜色对和简并度 |
-| [02](../preprints/02-Color-rotations-and-entanglement/) | [Isospectral rotations](Isospectral-spin-chains/) | 等谱旋转 |
+| [01](../preprints/01-Path-chain-spectra/) | [Color pairs and degeneracy](Entangled-pair-chains/) | 颜色对和简并度 |
+| [01](../preprints/01-Path-chain-spectra/) | [Isospectral rotations](Isospectral-spin-chains/) | 等谱旋转 |
 | [03](../preprints/03-Projected-flat-band-superconductivity/) | [Projected interactions](Flat-band-superconductivity/) | 投影相互作用 |
-| [04](../preprints/04-Charge-and-neutral-spectra/), [05](../preprints/05-Skyrmion-binding/), [06](../preprints/06-Weak-field-textures/) | [The Coulomb ferromagnet at filling one](Quantum-Hall-ferromagnets/) | 填充因子为一的库仑铁磁体 |
+| [04](../preprints/04-Charge-and-neutral-spectra/), [05](../preprints/05-Skyrmion-binding/) | [The Coulomb ferromagnet at filling one](Quantum-Hall-ferromagnets/) | 填充因子为一的库仑铁磁体 |
 | [07](../preprints/07-Nearly-flat-band-ferromagnetism/) | [Hopping disorder and spin waves](Nearly-flat-band-ferromagnetism/) | 跃迁无序与自旋波 |
-| [08](../preprints/08-Lieb-lattice-superconductivity/), [09](../preprints/09-Collective-modes-on-the-Lieb-lattice/), [10](../preprints/10-Single-electron-spectrum/) | [Three-band Hubbard model on the Lieb lattice](Lieb-lattice-superconductivity/) | Lieb 格子上的三带 Hubbard 模型 |
+| [08](../preprints/08-Lieb-lattice-superconductivity/), [09](../preprints/09-Collective-modes-on-the-Lieb-lattice/) | [Three-band Hubbard model on the Lieb lattice](Lieb-lattice-superconductivity/) | Lieb 格子上的三带 Hubbard 模型 |
 | [11](../preprints/11-Gaps-and-compression/) | [Three-body gap and external certificates](Three-body-gaps/) | 三体谱隙和外部证书 |
 | [11](../preprints/11-Gaps-and-compression/) | [Compression in the Moore–Read model](Three-body-compression/) | Moore–Read 模型的压缩能 |
 | [11](../preprints/11-Gaps-and-compression/) | [Local occupation bounds](Contact-interaction-compression/) | 局域占据数界 |

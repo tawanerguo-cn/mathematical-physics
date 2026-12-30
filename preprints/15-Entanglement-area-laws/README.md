@@ -18,8 +18,10 @@ We prove two-sided perimeter bounds for the real-space von Neumann entropy of th
 
 - [Real-space cuts](../../supplementary/Quantum-Hall-area-laws/)
 
+[Finite check · Graded dimensions from collision constraints](../../supplementary/Quantum-Hall-area-laws/checks/graded_counts.py)
+
 ## Citation
 
-*A real-space entanglement area law for the densest zero modes of fractional quantum Hall models*. Mathematical Physics, manuscript 15 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/15-Entanglement-area-laws).
+*A real-space entanglement area law for the densest zero modes of fractional quantum Hall models*. Mathematical Physics, manuscript 15 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/15-Entanglement-area-laws).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

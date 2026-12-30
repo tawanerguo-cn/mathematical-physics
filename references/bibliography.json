@@ -48,6 +48,13 @@
     "identifier": "arXiv:1403.2543",
     "verified_from": "https://arxiv.org/abs/1403.2543"
   },
+  "https://arxiv.org/abs/1410.4184": {
+    "authors": "K. Li, A. Winter",
+    "title": "Squashed entanglement, k-extendibility, quantum Markov chains, and recovery maps",
+    "year": "2014",
+    "identifier": "arXiv:1410.4184",
+    "verified_from": "https://arxiv.org/abs/1410.4184"
+  },
   "https://arxiv.org/abs/1509.00907": {
     "authors": "Bruno Nachtergaele, Wolfgang Spitzer, Shannon Starr",
     "title": "Asymptotic Ferromagnetic Ordering of Energy Levels for the Heisenberg Model on Large Boxes",
@@ -125,12 +132,26 @@
     "identifier": "arXiv:2612.18751",
     "verified_from": "https://arxiv.org/abs/2612.18751"
   },
+  "https://arxiv.org/abs/math/0112127": {
+    "authors": "B. Feigin, M. Jimbo, T. Miwa, E. Mukhin",
+    "title": "A differential ideal of symmetric polynomials spanned by Jack polynomials at $\\beta=-(r-1)/(k+1)$",
+    "year": "2001",
+    "identifier": "arXiv:math/0112127",
+    "verified_from": "https://arxiv.org/abs/math/0112127"
+  },
   "https://arxiv.org/abs/quant-ph/0406038": {
     "authors": "Shogo Tanimura, Mikio Nakahara, Daisuke Hayashi",
     "title": "Exact solutions of the isoholonomic problem and the optimal control problem in holonomic quantum computation",
     "year": "2004",
     "identifier": "arXiv:quant-ph/0406038",
     "verified_from": "https://arxiv.org/abs/quant-ph/0406038"
+  },
+  "https://arxiv.org/abs/quant-ph/0507168": {
+    "authors": "M. Hillery, M. S. Zubairy",
+    "title": "Entanglement conditions for two-mode states",
+    "year": "2005",
+    "identifier": "arXiv:quant-ph/0507168",
+    "verified_from": "https://arxiv.org/abs/quant-ph/0507168"
   },
   "https://arxiv.org/abs/quant-ph/0610146": {
     "authors": "Koenraad M. R. Audenaert",
@@ -152,6 +173,13 @@
     "year": "2026",
     "identifier": "arXiv:2610.32037v1",
     "verified_from": "https://arxiv.org/abs/2610.32037v1"
+  },
+  "https://arxiv.org/pdf/0710.1527#page=7": {
+    "authors": "C. Calinescu, J. Lepowsky, A. Milas",
+    "title": "Vertex-algebraic structure of the principal subspaces of certain $A_1^{(1)}$-modules, II: higher level case",
+    "year": "2007",
+    "identifier": "arXiv:0710.1527",
+    "verified_from": "https://arxiv.org/abs/0710.1527"
   },
   "https://arxiv.org/pdf/0802.0675#page=14": {
     "authors": "Eddy Ardonne, Emil J. Bergholtz, Janik Kailasvuori, Emma Wikberg",
@@ -230,6 +258,20 @@
     "identifier": "arXiv:1408.1657v3",
     "verified_from": "https://arxiv.org/abs/1408.1657v3"
   },
+  "https://arxiv.org/pdf/1410.0664#page=15": {
+    "authors": "O. Fawzi, R. Renner",
+    "title": "Quantum conditional mutual information and approximate Markov chains",
+    "year": "2014",
+    "identifier": "arXiv:1410.0664",
+    "verified_from": "https://arxiv.org/abs/1410.0664"
+  },
+  "https://arxiv.org/pdf/1509.02295#page=88": {
+    "authors": "J. K. Asbóth, L. Oroszlány, A. Pályi",
+    "title": "A Short Course on Topological Insulators: Band-structure topology and edge states in one and two dimensions",
+    "year": "2015",
+    "identifier": "arXiv:1509.02295",
+    "verified_from": "https://arxiv.org/abs/1509.02295"
+  },
   "https://arxiv.org/pdf/1509.06425#page=16": {
     "authors": "Prakash Belkale, Najmuddin Fakhruddin",
     "title": "Triviality properties of principal bundles on singular curves",
@@ -300,11 +342,18 @@
     "identifier": "arXiv:1705.08553",
     "verified_from": "https://arxiv.org/abs/1705.08553"
   },
+  "https://arxiv.org/pdf/1712.02694#page=8": {
+    "authors": "J. Z. Boretsky, J. R. Cohn, J. K. Freericks",
+    "title": "Spin and pseudospin towers of the Hubbard model on a bipartite lattice",
+    "year": "2017",
+    "identifier": "arXiv:1712.02694",
+    "verified_from": "https://arxiv.org/abs/1712.02694"
+  },
   "https://arxiv.org/pdf/1901.02617#page=6": {
     "authors": "Hal Tasaki",
     "title": "Stability of Ferromagnetism in Hubbard Models with Nearly-Flat Bands",
-    "year": "2019",
-    "identifier": "arXiv:1901.02617",
+    "year": "1996",
+    "identifier": "J. Stat. Phys. 84, 535–653, arXiv:1901.02617",
     "verified_from": "https://arxiv.org/abs/1901.02617"
   },
   "https://arxiv.org/pdf/1902.03366#page=3": {
@@ -390,6 +439,13 @@
     "year": "2022",
     "identifier": "arXiv:2210.03038",
     "verified_from": "https://arxiv.org/abs/2210.03038"
+  },
+  "https://arxiv.org/pdf/2303.15820#page=7": {
+    "authors": "K. Tamura, H. Katsura",
+    "title": "Flat-band ferromagnetism in the SU($N$) Hubbard and Kondo lattice models",
+    "year": "2023",
+    "identifier": "arXiv:2303.15820",
+    "verified_from": "https://arxiv.org/abs/2303.15820"
   },
   "https://arxiv.org/pdf/2304.14991#page=5": {
     "authors": "Prashant Kumar, F. D. M. Haldane",
@@ -685,12 +741,33 @@
     "identifier": "arXiv:cond-mat/9809267",
     "verified_from": "https://arxiv.org/abs/cond-mat/9809267"
   },
+  "https://arxiv.org/pdf/cond-mat/9910385#page=6": {
+    "authors": "A. Mielke",
+    "title": "Stability of ferromagnetism in Hubbard models with degenerate single-particle ground states",
+    "year": "1999",
+    "identifier": "arXiv:cond-mat/9910385",
+    "verified_from": "https://arxiv.org/abs/cond-mat/9910385"
+  },
+  "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/24732/0000154.pdf#page=74": {
+    "authors": "V. G. Kac, D. H. Peterson",
+    "title": "Infinite-dimensional Lie algebras, theta functions and modular forms",
+    "year": "1984",
+    "identifier": "Adv. Math. 53, 125–264",
+    "verified_from": "https://www-math.mit.edu/~kac/pubs.html"
+  },
   "https://dlmf.nist.gov/20.2": {
     "authors": "W. P. Reinhardt, P. L. Walker",
     "title": "Theta Functions, §20.2. Definitions and Periodic Properties",
     "year": "2026",
     "identifier": "NIST DLMF 1.2.9, §20.2",
     "verified_from": "https://dlmf.nist.gov/20"
+  },
+  "https://doi.org/10.1103/PhysRevB.47.16419": {
+    "authors": "S. L. Sondhi, A. Karlhede, S. A. Kivelson, E. H. Rezayi",
+    "title": "Skyrmions and the crossover from the integer to fractional quantum Hall effect at small Zeeman energies",
+    "year": "1993",
+    "identifier": "Phys. Rev. B 47, 16419",
+    "verified_from": "https://pubmed.ncbi.nlm.nih.gov/10006073/"
   },
   "https://doi.org/10.5281/zenodo.25621111": {
     "authors": "Alexander Seidel, Xiang Tang",
@@ -719,6 +796,34 @@
     "year": "2026",
     "identifier": "",
     "verified_from": "https://github.com/CraneBW/fredkin-gap/blob/main/paper/main.tex#L32-L39"
+  },
+  "https://github.com/OpenRSI-Foundation/physics-commons/issues/5723": {
+    "authors": "yuema137",
+    "title": "The skyrmion charge gap of the $\\nu=1$ quantum Hall ferromagnet",
+    "year": "2026",
+    "identifier": "Physics Commons PC-90734, #5723",
+    "verified_from": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5723"
+  },
+  "https://github.com/OpenRSI-Foundation/physics-commons/issues/6490": {
+    "authors": "QingyunQian",
+    "title": "A uniform positive lower bound for the Coulomb charge gap at filling one",
+    "year": "2026",
+    "identifier": "Physics Commons PC-90734, #6490",
+    "verified_from": "https://github.com/OpenRSI-Foundation/physics-commons/issues/6490"
+  },
+  "https://github.com/OpenRSI-Foundation/physics-commons/issues/6609": {
+    "authors": "QingyunQian",
+    "title": "Coulomb charge gap at filling one is at least 0.471486 in the limit inferior",
+    "year": "2026",
+    "identifier": "Physics Commons PC-90734, #6609",
+    "verified_from": "https://github.com/OpenRSI-Foundation/physics-commons/issues/6609"
+  },
+  "https://github.com/aseidelusa/fermionic-moore-read-gap/blob/v0.2/sphere/Moore-Read-Spherical-Gap.tex#L61-L74": {
+    "authors": "A. Seidel, X. Tang",
+    "title": "A uniform Moore–Read gap on the sphere",
+    "year": "2026",
+    "identifier": "Spherical estimate, v0.2",
+    "verified_from": "https://github.com/aseidelusa/fermionic-moore-read-gap/blob/v0.2/sphere/Moore-Read-Spherical-Gap.tex#L61-L74"
   },
   "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex#L295-L350": {
     "authors": "OpenAI",

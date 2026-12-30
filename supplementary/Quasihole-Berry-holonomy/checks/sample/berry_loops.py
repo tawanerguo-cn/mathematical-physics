@@ -9,7 +9,7 @@ from pathlib import Path
 # Import the existing theta implementation first. It sets BLAS threads to one
 # before importing NumPy. Avoid writing a cache into the other topic's folder.
 sys.dont_write_bytecode = True
-sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "环面三体零模/checks/torus"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "Torus-zero-modes/checks/torus"))
 import check_torus as theta
 import numpy as np
 

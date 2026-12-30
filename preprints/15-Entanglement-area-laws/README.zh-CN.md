@@ -18,8 +18,10 @@
 
 - [实空间切口](../../supplementary/Quantum-Hall-area-laws/)
 
+[有限尺寸检验 · 由碰撞条件复算分次维数](../../supplementary/Quantum-Hall-area-laws/checks/graded_counts.py)
+
 ## 引用
 
-《分数量子霍尔模型中致密零模的实空间纠缠面积律》，数学物理手稿集，第 15 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/15-Entanglement-area-laws)。
+《分数量子霍尔模型中致密零模的实空间纠缠面积律》，数学物理手稿集，第 15 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/15-Entanglement-area-laws)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

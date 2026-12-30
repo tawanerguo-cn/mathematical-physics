@@ -23,6 +23,6 @@
 
 ## 引用
 
-《分数量子霍尔接触模型的零温残余熵与热激活》，数学物理手稿集，第 16 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/16-Entropy-and-thermal-activation)。
+《分数量子霍尔接触模型的零温残余熵与热激活》，数学物理手稿集，第 16 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/16-Entropy-and-thermal-activation)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

@@ -79,6 +79,8 @@
 
 我们考虑球面上的零厚度电子层，库仑势中的距离取三维空间的弦长。磁通量子数为 $m$ 时，最低朗道能级有 $M=m+1$ 个空间轨道。在同一球面上比较 $M-1$、$M$ 和 $M+1$ 个电子的基态能量，取二阶差可消去化学势的贡献，同时保留净电荷的静电能。记 $g=e^2/(\epsilon\ell_B)$，则电荷隙趋于 $g\sqrt{\pi/8}$。电子数固定为 $M$ 时，整个铁磁基态多重态之上的第一激发能，其首项仅为 $g\sqrt{\pi/2}/m$。
 
+\href{https://doi.org/10.1103/PhysRevB.47.16419}{带电自旋纹理的连续理论}~\cite{ref1}已预言这一极限能量，径向试探态则给出相应上界。对相同的微观球面模型和固定磁通二阶差，\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/5723}{Physics Commons 的问题 PC-90734}~\cite{ref2}提出了尚缺的下界问题。在该讨论的\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6490}{一致正下界}~\cite{ref3}基础上，\href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6609}{Qian 的双轨道估计}~\cite{ref4}将结果推进至 $\liminf_m\Delta_m^{\rm c}/g\ge0.471486$。后一工作还算出了径向试探上界，按本文记号，其非常数球谐部分正是式 (3.2) 中的 $m C_m/(2M)$。这里在整个带电空间得到首项相合的下界，并控制扣除常数球谐后的误差。
+
 两项估计都从一个归一化相干轨道的占据数出发。占据数相对于一个电子的偏差只能取 $-1,0,1$。估计密度涨落的角动量分布的二阶矩，就能用库仑能控制这一偏差的平方积分。对 $N$ 个电子，若所用测度的总质量为 $M$，这一积分至少为 $|N-M|$。在中性扇区，同一估计控制局部轨道旋转对多体态的作用。沿大圆逐段施加旋转并取平均，得到正比于总自旋亏损的能量下界，因而激发能乘以 $m/g$ 后，只有有限多个总自旋扇区可能进入给定的低能窗口。
 
 Moon 等人构造的带电自旋纹理给出了达到有效理论预言能标的试探态。要把这一预言确立为对全部多体态取极小的结果，还需给出相应的下界。沿任一量子化轴，按角动量分量从高到低逐个计入空间轨道，累计占据数相对于单占据的偏差始终是整数，每一步至多改变一。因此，相邻两个累计偏差的乘积非负。把库仑核写成预解算子的正组合，就能将这些不等式转化为能量下界，其系数由单粒子交换积分确定。直接计算两个占据空间互补的试探行列式，既得到首项相同的上界，也建立了试探能量与轨道角动量一的自旋波能量之间的关系。
@@ -121,7 +123,7 @@ Moon 等人构造的带电自旋纹理给出了达到有效理论预言能标的
 
 $\mathrm B$ 是欧拉贝塔函数。这个能级的轨道总角动量为 $1$，总自旋为 $M/2-1$，在全部自旋分量合计的重数恰为 $3(M-1)$。\hyperlink{sec-7}{中性低能谱}还给出在 $m(E-E_m(M))/g$ 有界时，全部激发能的渐近值与计数。
 
-\href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{Nakajima 与 Aoki}~\cite{ref1} 已通过角动量重耦合求出球面单自旋波的色散。\href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Wójs 与 Quinn}~\cite{ref2} 研究了小球面体系中的多自旋波。要由单波色散推出式 (2.2) 及其重数，还须证明其他总自旋扇区没有能量更低或相同的激发。下面先用统一下界排除总自旋亏损足够大的扇区。
+\href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{Nakajima 与 Aoki}~\cite{ref5} 已通过角动量重耦合求出球面单自旋波的色散。\href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Wójs 与 Quinn}~\cite{ref6} 研究了小球面体系中的多自旋波。要由单波色散推出式 (2.2) 及其重数，还须证明其他总自旋扇区没有能量更低或相同的激发。下面先用统一下界排除总自旋亏损足够大的扇区。
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{2.2 精确的投影密度表示}{2.2 精确的投影密度表示}}
@@ -255,7 +257,7 @@ $\langle\psi,\mathcal C\psi\rangle$，其中在任意正交轨道基下
 这里 $b_i$ 是空穴算符，与前文的函数 $b(x)$ 分开。粒子空穴变换使原来的自旋翻转算符成为 $J^+_{\rm s}=\sum_i a_i^\dagger b_i^\dagger$ 或其伴随。展开平方并用反对易关系，在 $k$ 个电子、$k$ 个空穴的空间，
 \paperequation{}{\mathcal C=2k(M+1-k)-2J^+_{\rm s}J^-_{\rm s}.}
 
-取自旋分量 $J_{\rm s}^z=k-M/2$。若总自旋为 $S_{\rm tot}=M/2-r$，代入自旋升降公式，得
+取自旋分量 $J_{\rm s}^z=k-M/2$。此处 $k$ 计数向上自旋。整体自旋旋转可交换两个方向，因此第 7 节以 $k$ 计数向下自旋时仍可使用此界。若总自旋为 $S_{\rm tot}=M/2-r$，代入自旋升降公式，得
 \paperequation{}{\mathcal C=2r(M+1-r),\qquad 0\le r\le \min(k,M-k).}
 
 结合 (2.8)、(2.10)，得到严格的全空间界
@@ -422,7 +424,7 @@ $z^{-1/2}=\pi^{-1}\int_0^\infty t^{-1/2}(z+t)^{-1}dt$，
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.1 分离均匀净电荷}{4.1 分离均匀净电荷}}
 
-计算投影核时，本节用 $d\mu=d\Omega/(4\pi)$ 表示前文记为 $d\sigma$ 的概率测度。因此，归一化的轨道函数多出一个因子 $\sqrt M$。这里用单位旋量 $x=(u_x,v_x)$ 表示球面上的点，$u_x$ 指旋量的第一个分量。令
+计算投影核时，本节用 $d\mu=d\Omega/(4\pi)$ 表示前文记为 $d\sigma$ 的概率测度。因此，归一化的轨道函数多出一个因子 $\sqrt M$。按第 2.2 节的约定，本节取 $(u_x,v_x)^{\mathsf T}=\overline{z_x}$。这里的 $u_x$ 是共轭旋量的第一个标量分量，第 2 节的同名符号则表示相干轨道。令
 \paperequation{}{b(x,y)=u_x\bar u_y+v_x\bar v_y,\qquad
 t=|b(x,y)|^2=\cos^2(\theta_{xy}/2).}
 
@@ -448,7 +450,7 @@ W_m&=\frac12\sum_{\ell=1}^{m} c_\ell\sum_r D(A_{\ell r})^2\ \ge 0,\\
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.2 两个互补的占据子空间}{4.2 两个互补的占据子空间}}
 
-\href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{Moon 等的式 (126)–(128)}~\cite{ref3} 已给出这对球面径向纹理的多体波函数，\href{https://arxiv.org/pdf/cond-mat/9407031\#page=25}{同文式 (104)–(106)}~\cite{ref3} 由有效理论讨论了单个大纹理的能量和加减电子时的能量基准。\href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{Fertig 等的附录 A}~\cite{ref4} 写出对应的两个角动量多重态，并在\href{https://arxiv.org/pdf/cond-mat/9612210\#page=21}{附录末段}~\cite{ref4} 指出可减去单个净电荷的球面 Hartree 自能以改善收敛。这里每个净电荷贡献 $a/2$。试探态和极限常数均为已有结果。下面保留两份自能，直接计算固定磁通下二阶差的有限尺寸变分值。
+\href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{Moon 等的式 (126)–(128)}~\cite{ref7} 已给出这对球面径向纹理的多体波函数，\href{https://arxiv.org/pdf/cond-mat/9407031\#page=25}{同文式 (104)–(106)}~\cite{ref7} 由有效理论讨论了单个大纹理的能量和加减电子时的能量基准。\href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{Fertig 等的附录 A}~\cite{ref8} 写出对应的两个角动量多重态，并在\href{https://arxiv.org/pdf/cond-mat/9612210\#page=21}{附录末段}~\cite{ref8} 指出可减去单个净电荷的球面 Hartree 自能以改善收敛。这里每个净电荷贡献 $a/2$。试探态和极限常数均为已有结果。下面保留两份自能，直接计算固定磁通下二阶差的有限尺寸变分值。
 
 令 $j=m/2$，$\mathbf L$ 为 $\mathcal H_m$ 上的轨道角动量，$\boldsymbol\sigma$ 为自旋 Pauli 矩阵。轨道与自旋同时旋转时，单电子空间分成角动量 $j-1/2$ 和 $j+1/2$ 两个不可约分量。相应的正交投影为
 \paperequation{4.4}{P_-=\frac{jI-\mathbf L\cdot\boldsymbol\sigma}{M},\qquad
@@ -681,7 +683,7 @@ $a_l,b_l$ 非负且平方和为 1。记所得全空间投影为 $\Pi_*$，$Y_*=\
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{5.5 多个轨道簇的同时嵌入}{5.5 多个轨道簇的同时嵌入}}
 
-按 \href{https://arxiv.org/pdf/1510.05236\#page=5}{Gigante–Leopardi 定理 2}~\cite{ref5}，单位球可以分成 $d$ 个概率面积均为 $1/d$ 的区域 $B_i$，每个区域包含半径 $c/\sqrt d$ 的球冠且直径至多 $C/\sqrt d$。该定理的假设由单位球连通及半径 $r$ 的小球冠面积与 $r^2$ 同阶满足。有限个小 $d$ 可用等面积经度扇区并调整常数。取内球冠中心 $\xi_i$，则 $\rho(\xi_i,\xi_j)\ge c/\sqrt d$。由面积比较，对每个 $i$，距它在 $[n/\sqrt d,(n+1)/\sqrt d)$ 内的中心数至多 $C(n+1)$。
+按 \href{https://arxiv.org/pdf/1510.05236\#page=5}{Gigante–Leopardi 定理 2}~\cite{ref9}，单位球可以分成 $d$ 个概率面积均为 $1/d$ 的区域 $B_i$，每个区域包含半径 $c/\sqrt d$ 的球冠且直径至多 $C/\sqrt d$。该定理的假设由单位球连通及半径 $r$ 的小球冠面积与 $r^2$ 同阶满足。有限个小 $d$ 可用等面积经度扇区并调整常数。取内球冠中心 $\xi_i$，则 $\rho(\xi_i,\xi_j)\ge c/\sqrt d$。由面积比较，对每个 $i$，距它在 $[n/\sqrt d,(n+1)/\sqrt d)$ 内的中心数至多 $C(n+1)$。
 
 \Needspace{4\baselineskip}
 \subsubsection*{\texorpdfstring{5.5.1 轨道簇之间几乎正交}{5.5.1 轨道簇之间几乎正交}}
@@ -712,7 +714,7 @@ $\|B\|_*=\max_i\sum_j e^{\lambda q s(i,j)}\|B_{ij}\|$。
 是严格的正交投影。各中心只在相互正交的轨道子空间中作替换，故它的秩恰为 $M-d$。用未正交化的 $Y^{(0)}=TYT^\dagger$ 作比较。由 (5.13) 和 $\|Y\|_2^2\le C d(R+1)$，
 \paperequation{}{\|\Pi-\Pi_{\rm F}-Y^{(0)}\|_2^2\le C d R e^{-cq}.}
 
-由 (5.7) 的有界算子范数估计，这个误差在 $\mathscr H_1^{1/2}$ 的范数中也满足同阶上界。这里没有对正交化误差直接求角动量导数。
+由 (5.7) 的有界算子范数估计，对这个误差作用 $\mathscr H_1^{1/2}$ 后，所得向量的范数平方也满足同阶上界。这里没有对正交化误差直接求角动量导数。
 
 对 $Y^{(0)}$ 求 $[J_a,\cdot]$ 时，每个中心的输出都支撑在其扩大至 $R+2$ 个轨道的子空间中。因为旋转到该中心后，$J_a$ 是三个局部生成元的线性组合，一次作用只会改变一个轨道指标至多一格。于是
 \paperequation{5.14}{\sum_a\|[J_a,Y^{(0)}]\|_2^2
@@ -892,7 +894,7 @@ $b_l\le \exp(-\lambda_l/M)$ 和 $1-b_l\le\sum_{r=1}^l 2r/(M+r)\le\lambda_l/M$。
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{6.4 角动量重耦合与平面极限}{6.4 角动量重耦合与平面极限}}
 
-\href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{Nakajima 与 Aoki，第 4 页式 (2)}~\cite{ref1} 已用 Wigner $6j$ 符号给出了整数填充的球面单自旋波。原文的 $2S,L$ 分别对应这里的 $m,l$，$V_J$ 是两电子总轨道角动量 $J$、相对角动量 $m-J$ 的赝势。扣去塞曼项后，原式为
+\href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{Nakajima 与 Aoki，第 4 页式 (2)}~\cite{ref5} 已用 Wigner $6j$ 符号给出了整数填充的球面单自旋波。原文的 $2S,L$ 分别对应这里的 $m,l$，$V_J$ 是两电子总轨道角动量 $J$、相对角动量 $m-J$ 的赝势。扣去塞曼项后，原式为
 \paperequation{6.8}{E_l=\sum_{J=0}^m (2J+1)V_J
 \left[\frac{(-1)^{m-J}}{M}-
 \begin{Bmatrix}j&j&l\\j&j&J\end{Bmatrix}\right].}
@@ -905,7 +907,7 @@ $b_l\le \exp(-\lambda_l/M)$ 和 $1-b_l\le\sum_{r=1}^l 2r/(M+r)\le\lambda_l/M$。
 
 用这个式子独立生成赝势，按式 (6.8) 对 $1\le m\le 9$ 的全部 $54$ 个 $(m,l)$ 作精确运算，除去公共因子 $gC_m$ 后均与式 (6.4) 的有理数相等。
 
-\href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Wójs 与 Quinn，第 3 页图 1 和正文}~\cite{ref2} 同时讨论了球面多自旋波和无限平面的色散。可从式 (6.4) 直接看出平面极限。若 $\lambda_l/m\to u<\infty$，乘积给出 $b_l\to e^{-u}$，对每个固定的 $k$ 有 $p_{l,k}\to e^{-u}u^k/k!$。极限分布总质量为 $1$，故可对有界的 $a_k$ 取期望极限。利用 $a_k=\pi^{-1}\int_0^\pi\cos^{2k}\theta\,d\theta$ 可得
+\href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Wójs 与 Quinn，第 3 页图 1 和正文}~\cite{ref6} 同时讨论了球面多自旋波和无限平面的色散。可从式 (6.4) 直接看出平面极限。若 $\lambda_l/m\to u<\infty$，乘积给出 $b_l\to e^{-u}$，对每个固定的 $k$ 有 $p_{l,k}\to e^{-u}u^k/k!$。极限分布总质量为 $1$，故可对有界的 $a_k$ 取期望极限。利用 $a_k=\pi^{-1}\int_0^\pi\cos^{2k}\theta\,d\theta$ 可得
 \paperequation{}{\lim_{m\to\infty}\frac{E_l}{g}
 =\sqrt{\frac{\pi}{2}}\left(1-e^{-u/2}I_0(u/2)\right),}
 
@@ -1019,7 +1021,7 @@ $\langle B_\alpha,B_\beta\rangle_{\rm HS}=M b_l\delta_{\alpha\beta}$。这里 $b
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{7.3 球面上的短距离差分}{7.3 球面上的短距离差分}}
 
-后文要排除两类遗漏。一类是标号趋于无穷的态，另一类是多个翻转集中在相同位置的态。离散平带中相应的碰撞区估计与紧性论证见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.md\#sec-5}{多对低能谱分析的第 5.5–5.6 节}~\cite{ref6}。这里相干态连续，相邻轨道可以任意接近平行，必须另外控制接近重合的点。
+后文要排除两类遗漏。一类是标号趋于无穷的态，另一类是多个翻转集中在相同位置的态。离散平带中相应的碰撞区估计与紧性论证见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.md\#sec-5}{多对低能谱分析的第 5.5–5.6 节}~\cite{ref10}。这里相干态连续，相邻轨道可以任意接近平行，必须另外控制接近重合的点。
 
 置 $h=m^{-1/2}$。对球面上的函数 $f$ 记
 \paperequation{}{\mathcal G(f)=\int\!\!\int_{\rho(y,z)\le h}
@@ -1128,7 +1130,7 @@ $a$ 与各旋量的相位选择无关。对 $A^\dagger$ 作相同定义，所得
       \int\|A w_{\mathbf x}-f(\mathbf x)w_{\mathbf x}\|^2d\mu^k=0 .
  \end{aligned}}
 
-$\mathcal G_i$ 表示对第 $i$ 个坐标取短距离差分，再积分所有其余坐标。这里利用了半径 $h$ 球冠的 $\mu$ 测度有界，乘上截断函数的额外差分平方至多为 $C h^2/\delta^2$ 乘以原来标量的模方。
+$\mathcal G_i$ 表示对第 $i$ 个坐标取短距离差分，再积分所有其余坐标。固定 $\delta$，取 $m$ 充分大使 $h<\delta$。当一个坐标移动至多 $h$ 时，只要起点或终点的 $\chi\ne0$，两种构型的所有点对距离都大于 $\delta$，故均可应用上面对 $a$ 的估计。这里利用了半径 $h$ 球冠的 $\mu$ 测度有界，乘上截断函数的额外差分平方至多为 $C h^2/\delta^2$ 乘以原来标量的模方。
 
 \Needspace{4\baselineskip}
 \subsubsection*{\texorpdfstring{重建}{重建}}
@@ -1137,7 +1139,7 @@ $\mathcal G_i$ 表示对第 $i$ 个坐标取短距离差分，再积分所有其
 \paperequation{}{\mathcal R(f)=\frac1{k!}\int f(\mathbf x)
                   |w_{\mathbf x}\rangle\langle w_{\mathbf x}|\,d\mu^k .}
 
-由标架恒等式，$\|\mathcal R(f)\|_2\le \|f\|_2/\sqrt{k!}$，且
+定义 $(F\xi)(\mathbf x)=\langle w_{\mathbf x},\xi\rangle/\sqrt{k!}$。标架恒等式给出 $F^*F=I$。以 $(Aw_{\mathbf x}-f(\mathbf x)w_{\mathbf x})/\sqrt{k!}$ 为向量值积分核定义 $Q$，则 $A-\mathcal R(f)=QF$ 且 $\|QF\|_2\le\|Q\|_2$。在这一分解中取 $A=0$，再用 $\|w_{\mathbf x}\|\le1$，便有 $\|\mathcal R(f)\|_2\le\|f\|_2/\sqrt{k!}$。对一般的 $A$，
 \paperequation{}{\|A-\mathcal R(f)\|_2^2\le
  \frac1{k!}\int\|A w_{\mathbf x}-f(\mathbf x)w_{\mathbf x}\|^2d\mu^k.}
 
@@ -1172,21 +1174,33 @@ $\mathcal G_i$ 表示对第 $i$ 个坐标取短距离差分，再积分所有其
 
 \begin{thebibliography}{99}
 \bibitem{ref1}
-T. Nakajima, H. Aoki, \emph{Composite-Fermion Picture for the Spin-Wave Excitation in the fractional quantum Hall system}, \href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{arXiv:cond-mat/9408004} (1994).
+S. L. Sondhi, A. Karlhede, S. A. Kivelson, E. H. Rezayi, \emph{Skyrmions and the crossover from the integer to fractional quantum Hall effect at small Zeeman energies}, \href{https://doi.org/10.1103/PhysRevB.47.16419}{Phys. Rev. B 47, 16419} (1993).
 
 \bibitem{ref2}
-Arkadiusz Wojs, John J. Quinn, \emph{Spin excitation spectra of integral and fractional quantum Hall systems}, \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{arXiv:cond-mat/0109548} (2001).
+yuema137, \emph{The skyrmion charge gap of the $\nu=1$ quantum Hall ferromagnet}, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/5723}{Physics Commons PC-90734, \#5723} (2026).
 
 \bibitem{ref3}
-K. Moon, H. Mori, Kun Yang, S. M. Girvin, A. H. MacDonald, L. Zheng, D. Yoshioka, Shou-Cheng Zhang, \emph{Spontaneous Inter-layer Coherence in Double-Layer Quantum-Hall Systems I: Charged Vortices and Kosterlitz-Thouless Phase Transitions}, \href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{arXiv:cond-mat/9407031} (1994).
+QingyunQian, \emph{A uniform positive lower bound for the Coulomb charge gap at filling one}, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6490}{Physics Commons PC-90734, \#6490} (2026).
 
 \bibitem{ref4}
-H. A. Fertig, L. Brey, R. Cote, A. H. MacDonald, A. Karlhede, S. L. Sondhi, \emph{Hartree-Fock Theory of Skyrmions in Quantum Hall Ferromagnets}, \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{arXiv:cond-mat/9612210} (1996).
+QingyunQian, \emph{Coulomb charge gap at filling one is at least 0.471486 in the limit inferior}, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6609}{Physics Commons PC-90734, \#6609} (2026).
 
 \bibitem{ref5}
-Giacomo Gigante, Paul Leopardi, \emph{Diameter bounded equal measure partitions of Ahlfors regular metric measure spaces}, \href{https://arxiv.org/pdf/1510.05236\#page=5}{arXiv:1510.05236} (2015).
+T. Nakajima, H. Aoki, \emph{Composite-Fermion Picture for the Spin-Wave Excitation in the fractional quantum Hall system}, \href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{arXiv:cond-mat/9408004} (1994).
 
 \bibitem{ref6}
+Arkadiusz Wojs, John J. Quinn, \emph{Spin excitation spectra of integral and fractional quantum Hall systems}, \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{arXiv:cond-mat/0109548} (2001).
+
+\bibitem{ref7}
+K. Moon, H. Mori, Kun Yang, S. M. Girvin, A. H. MacDonald, L. Zheng, D. Yoshioka, Shou-Cheng Zhang, \emph{Spontaneous Inter-layer Coherence in Double-Layer Quantum-Hall Systems I: Charged Vortices and Kosterlitz-Thouless Phase Transitions}, \href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{arXiv:cond-mat/9407031} (1994).
+
+\bibitem{ref8}
+H. A. Fertig, L. Brey, R. Cote, A. H. MacDonald, A. Karlhede, S. L. Sondhi, \emph{Hartree-Fock Theory of Skyrmions in Quantum Hall Ferromagnets}, \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{arXiv:cond-mat/9612210} (1996).
+
+\bibitem{ref9}
+Giacomo Gigante, Paul Leopardi, \emph{Diameter bounded equal measure partitions of Ahlfors regular metric measure spaces}, \href{https://arxiv.org/pdf/1510.05236\#page=5}{arXiv:1510.05236} (2015).
+
+\bibitem{ref10}
 \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/03-Projected-flat-band-superconductivity/paper.zh-CN.md\#sec-5}{\emph{两种投影平带超导体的多体能隙与有限磁通响应}}, 数学物理手稿集，主文 03 (2026).
 \end{thebibliography}
 \end{document}

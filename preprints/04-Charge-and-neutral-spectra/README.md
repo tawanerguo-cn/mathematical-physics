@@ -21,8 +21,10 @@ We study the Coulomb interaction projected onto the lowest Landau level of a sph
 
 - [The Coulomb ferromagnet at filling one](../../supplementary/Quantum-Hall-ferromagnets/)
 
+[Finite check · Resolvent identities](../../supplementary/Quantum-Hall-ferromagnets/checks/resolvent.py)
+
 ## Citation
 
-*The charge gap and neutral excitation spectrum of the quantum Hall ferromagnet at filling one*. Mathematical Physics, manuscript 04 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/04-Charge-and-neutral-spectra).
+*The charge gap and neutral excitation spectrum of the quantum Hall ferromagnet at filling one*. Mathematical Physics, manuscript 04 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/04-Charge-and-neutral-spectra).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

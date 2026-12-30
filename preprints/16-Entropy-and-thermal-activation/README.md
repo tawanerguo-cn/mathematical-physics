@@ -23,6 +23,6 @@ The full entropy curve for paired states remains open. See the [working notes](.
 
 ## Citation
 
-*Residual entropy and thermal activation in fractional quantum Hall contact models*. Mathematical Physics, manuscript 16 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/16-Entropy-and-thermal-activation).
+*Residual entropy and thermal activation in fractional quantum Hall contact models*. Mathematical Physics, manuscript 16 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/16-Entropy-and-thermal-activation).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

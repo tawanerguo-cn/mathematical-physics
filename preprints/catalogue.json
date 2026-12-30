@@ -9,11 +9,14 @@
       "002.01",
       "002.02",
       "003.01",
-      "003.02"
+      "003.02",
+      "004.01",
+      "004.02",
+      "005.01"
     ],
     "en": {
-      "title": "Path defects and low-energy spectra of Fredkin and Motzkin spin chains",
-      "abstract": "We determine the lowest excitations of open Fredkin and Motzkin spin chains with $s$ colors, unit boundary penalties and fixed area deformation $t>1$. For a Fredkin chain of length $2n$, the gap satisfies $-\\log_t\\Delta=n^2/2+n+O_t(1)$ uniformly in $s$. We compute the parity-dependent prefactor. For sufficiently large $n$, the first positive level has multiplicity $2s^2$, and a further $s^2-1$ states have energies asymptotic to twice the gap. For the Motzkin chain of length $N$ and fixed $s$, the gap is $(K_N+o(1))t^{-N^2/4-N-1/2}$, where $K_N$ has least period four. A single unmatched step accounts for the $2s$ lowest excitations. For $s\\ge2$ we also determine the half-chain entropy of the lowest excitation at zero magnetization in every color, including the constant term. The prefactors follow from the conductances of paths that transfer a peak or a flat step past a defect. For fixed $s,A_0$ and $|\\log t|\\le A_0N^{-3/2}$, averaging over separated arc scales bounds both open-chain gaps by $C_{s,A_0}/(N^3\\log N)$. For $s\\ge2$ this bound also holds at zero magnetization in every color. For two excess down-steps on a critical ring we obtain the same order at momentum $\\pi$ in Fredkin and at momentum zero in Motzkin with distinct defect colors.",
+      "title": "Path defects, spectra, and entanglement in Fredkin and Motzkin chains",
+      "abstract": "We decompose colored Fredkin and Motzkin chains by matching the steps of a path and resolving the color state of each pair. For open chains with unit boundary penalties and fixed area deformation $t>1$, the lowest excitations have two unmatched steps in Fredkin and one in Motzkin. At length $2n$ the Fredkin gap satisfies $-\\log_t\\Delta=n^2/2+n+O_t(1)$ uniformly in the number $s$ of colors. We determine its parity-dependent prefactor. At length $N$ and fixed $s$, the Motzkin gap is $(K_N+o(1))t^{-N^2/4-N-1/2}$ with $K_N$ of least period four. The respective multiplicities are $2s^2$ and $2s$ for sufficiently long chains. For fixed $s,A_0$ and $|\\log t|\\le A_0N^{-3/2}$, nested arcs give an upper bound $C_{s,A_0}/(N^3\\log N)$ on both gaps. For $s\\ge2$, replacing the separate Motzkin pairing terms by one projector can leave exponentially many zero modes. Even when extra penalties restore uniqueness, the spectrum does not determine ground-state entanglement. A rotation on each arc conjugates every bond projector simultaneously while the half-chain entropy at fixed $t>1$ varies from bounded to extensive.",
       "sections": [
         "Area loss and the Fredkin gap",
         "Parity and multiplicities of the lowest Fredkin levels",
@@ -21,16 +24,19 @@
         "Neutral Motzkin excitations and half-chain entropy",
         "Arc spans and low-energy states in the critical window",
         "A logarithmic improvement from nested arcs",
-        "Two distinguishable unmatched steps on a critical ring"
+        "Two distinguishable unmatched steps on a critical ring",
+        "The Motzkin gap with a single pair projector",
+        "Ground-state degeneracy and entanglement",
+        "Color rotations at fixed spectrum"
       ],
       "file": "paper.md",
       "pdf": "paper.pdf",
       "tex": "paper.tex",
-      "synopsis": "In open chains with a fixed area deformation $t>1$, moving a peak or a flat step past a path defect determines the first positive energy. The Fredkin prefactor depends on parity, and the Motzkin prefactor has period four. In the separate critical window $|\\log t|\\le A_0 N^{-3/2}$ we obtain the upper bound $C/(N^3\\log N)$ at fixed color number."
+      "synopsis": "For fixed area weight $t>1$, the rate at which a peak or flat step crosses a path defect determines the gap and its parity dependence. For Motzkin chains with a single pairing projector, a rotation of the colors on each matched arc can change the ground-state entropy from bounded to extensive while preserving the spectrum of the whole chain."
     },
     "zh": {
-      "title": "Fredkin 与 Motzkin 自旋链的路径缺陷和低能谱",
-      "abstract": "我们研究具有 $s$ 种颜色的 Fredkin 与 Motzkin 开链，取单位边界罚并固定面积形变参数 $t>1$。对长 $2n$ 的 Fredkin 链，全空间能隙满足 $-\\log_t\\Delta=n^2/2+n+O_t(1)$，余项对颜色数一致有界。我们求出依赖于 $n$ 奇偶性的首项系数。充分长时，第一正能级恰有 $2s^2$ 重，另有 $s^2-1$ 个态的能量渐近为能隙的两倍。对长 $N$ 的 Motzkin 链，固定 $s$ 时能隙为 $(K_N+o(1))t^{-N^2/4-N-1/2}$，其中 $K_N$ 的最小周期为四。最低的 $2s$ 个激发态各有一个未配对步。若要求每种颜色的磁化分别为零，$s\\ge2$ 时最低激发的结构随之改变，我们求出其半链熵直至常数项。两种链的能隙系数均由峰或平步越过缺陷时的路径电导给出。固定 $s,A_0$，在 $|\\log t|\\le A_0N^{-3/2}$ 内，选取彼此分开的弧跨度区间构造试探态并取平均，得到两种开链能隙的一致上界 $C_{s,A_0}/(N^3\\log N)$。对 $s\\ge2$，逐色零磁化扇区也满足这个界。在 $t=1$ 的环上，多出两个下降步时，Fredkin 链在动量 $\\pi$ 处、两个缺陷颜色不同的 Motzkin 链在动量零处均有同阶上界。",
+      "title": "Fredkin 与 Motzkin 链的路径缺陷、能谱与纠缠",
+      "abstract": "我们在着色 Fredkin 链和 Motzkin 链上匹配升降步，按匹配弧两端的颜色态分解自旋空间。取单位边界罚，固定面积形变参数 $t>1$，两种开链的最低激发分别含有两个和一个未配对步。长 $2n$ 的 Fredkin 链能隙满足 $-\\log_t\\Delta=n^2/2+n+O_t(1)$，余项对颜色数 $s$ 一致有界。我们求出依赖于 $n$ 奇偶性的首项系数。长 $N$ 的 Motzkin 链在固定 $s$ 时能隙为 $(K_N+o(1))t^{-N^2/4-N-1/2}$，其中 $K_N$ 的最小周期为四。链充分长时，两种链的第一正能级分别为 $2s^2$ 重和 $2s$ 重。固定 $s,A_0$，在 $|\\log t|\\le A_0N^{-3/2}$ 内，利用嵌套弧得到两种能隙的上界 $C_{s,A_0}/(N^3\\log N)$。对 $s\\ge2$，将 Motzkin 链逐色施加的配对项改为单个投影，可能留下指数多个零模。即使再加惩罚使基态唯一，能谱仍不能确定基态纠缠。逐弧旋转颜色态可同时共轭所有键投影，固定 $t>1$ 时，半链熵却可从一致有界变为随链长线性增长。",
       "sections": [
         "面积损失与 Fredkin 链的能隙",
         "Fredkin 链低能级的奇偶效应与重数",
@@ -38,12 +44,15 @@
         "Motzkin 链的中性激发和半链熵",
         "临界窗口内的弧跨度与低能态",
         "用嵌套弧改进临界能隙上界",
-        "临界环上两个可区分的未配对步"
+        "临界环上两个可区分的未配对步",
+        "单个配对投影下的 Motzkin 链能隙",
+        "基态简并度与纠缠",
+        "保持能谱不变的颜色旋转"
       ],
       "file": "paper.zh-CN.md",
       "pdf": "paper.zh-CN.pdf",
       "tex": "paper.zh-CN.tex",
-      "synopsis": "固定面积形变 $t>1$ 时，峰或平步跨越路径缺陷的代价决定开链的第一正能级。Fredkin 链的前因子依赖奇偶性，Motzkin 链的前因子以四为周期。在临界窗口 $|\\log t|\\le A_0 N^{-3/2}$ 内，固定颜色数，两种链的能隙都不超过 $C/(N^3\\log N)$。"
+      "synopsis": "固定面积权重 $t>1$ 时，峰或平步越过路径缺陷的速率决定能隙及其奇偶效应。对于采用单一成对投影的一类 Motzkin 链，逐弧旋转颜色可使基态熵从有界变为随链长线性增长，同时保持全链能谱不变。"
     },
     "extra_section": {
       "section": 7,
@@ -52,7 +61,9 @@
     "supplements": [
       "supplementary/Fredkin-chain",
       "supplementary/Motzkin-chain",
-      "supplementary/Critical-path-chains"
+      "supplementary/Critical-path-chains",
+      "supplementary/Entangled-pair-chains",
+      "supplementary/Isospectral-spin-chains"
     ],
     "section_sources": [
       "001.01",
@@ -61,49 +72,7 @@
       "002.02",
       "003.01",
       "supplementary/Critical-path-chains/复核/进一步幂次.md",
-      "003.02"
-    ]
-  },
-  {
-    "id": "02",
-    "group": "Spin chains",
-    "path": "preprints/02-Color-rotations-and-entanglement",
-    "sources": [
-      "004.01",
-      "004.02",
-      "005.01"
-    ],
-    "en": {
-      "title": "Color rotations, spectral gaps, and ground-state entanglement in Motzkin chains",
-      "abstract": "We study open Motzkin spin chains in which a single local projector couples two flat steps to a normalized color pair. A joint color basis on each matching arc reduces the Hamiltonian to graph Laplacians with diagonal penalties. For a maximally entangled pair of $s\\ge2$ colors, penalizing only mismatched peaks in addition to the pairing, exchange, and boundary constraints leaves exponentially many ground states. We bound the first positive energy between $cN^{-15/2}$ and $C/(N^3\\log N)$ for chain length $N$, with constants independent of $s$. The normalized projection of the vacuum has half-chain entropy $(2\\log s/\\sqrt{3\\pi})\\sqrt N+\\tfrac12\\log N+O(1)$, whereas a Haar-typical pure ground state obeys a volume law. Penalizing the entire orthogonal complement of the pair state $e$ gives a unique ground state. In this family a single unitary rotates $e$ on every arc and conjugates all bond projectors simultaneously. At fixed area deformation $t>1$, the entropy across cut $k$ is $\\min(k,N-k)S(e)+O_{s,t}(1)$, where $S(e)$ is the pair entanglement. The spectrum stays fixed as the optimal matrix product bond dimension at fixed global fidelity varies from bounded to exponential in $N$.",
-      "sections": [
-        "The gap above the full ground space",
-        "Ground-state degeneracy and entanglement",
-        "Isospectral chains with unique ground states"
-      ],
-      "file": "paper.md",
-      "pdf": "paper.pdf",
-      "tex": "paper.tex",
-      "synopsis": "A local constraint on the colors of a peak determines whether the ground state is unique or exponentially degenerate. In the family with a unique ground state, rotating the color pair on every arc preserves the full spectrum. At fixed $t>1$ this rotation can change the ground-state entropy from bounded to extensive."
-    },
-    "zh": {
-      "title": "Motzkin 链的颜色旋转、谱隙与基态纠缠",
-      "abstract": "我们研究一类开边界 Motzkin 自旋链，其中单个局域投影将两个平步与一个归一化的颜色配对态耦合。为每条匹配弧的两端选取联合颜色基后，哈密顿量分解成带对角惩罚项的图拉普拉斯算子。若配对态是 $s\\ge2$ 种颜色的最大纠缠态，在成对、交换和边界约束之外只惩罚异色峰，则基态简并度随链长 $N$ 指数增长。第一正能量介于 $cN^{-15/2}$ 和 $C/(N^3\\log N)$ 之间，常数与 $s$ 无关。全空态投影到基态空间并归一化后，半链熵为 $(2\\log s/\\sqrt{3\\pi})\\sqrt N+\\tfrac12\\log N+O(1)$，按 Haar 测度抽取的典型纯基态则满足体积律。对配对态 $e$ 的整个颜色正交补施加正的能量惩罚后，基态唯一。在相应的投影链族中，逐弧旋转 $e$ 得到的同一个酉算子可同时共轭所有键投影。固定面积形变参数 $t>1$ 时，第 $k$ 格后切口的熵为 $\\min(k,N-k)S(e)+O_{s,t}(1)$，其中 $S(e)$ 是单对纠缠熵。在能谱保持不变的条件下，以固定全态保真度逼近基态所需的最小矩阵乘积态键维数可从一致有界变到随 $N$ 指数增长。",
-      "sections": [
-        "整个基态空间上方的谱隙",
-        "基态简并度与纠缠",
-        "基态唯一的等谱链"
-      ],
-      "file": "paper.zh-CN.md",
-      "pdf": "paper.zh-CN.pdf",
-      "tex": "paper.zh-CN.tex",
-      "synopsis": "对峰的颜色加上不同的局域约束，基态可以唯一，也可以有指数简并。在基态唯一的模型族中，同时旋转各条弧上的颜色对，整个能谱保持不变。固定 $t>1$ 时，这一旋转可使基态纠缠熵从有界变为随链长线性增长。"
-    },
-    "supplements": [
-      "supplementary/Entangled-pair-chains",
-      "supplementary/Isospectral-spin-chains"
-    ],
-    "section_sources": [
+      "003.02",
       "004.01",
       "004.02",
       "005.01"
@@ -222,54 +191,7 @@
       "007.08",
       "007.09",
       "007.10",
-      "007.11"
-    ],
-    "en": {
-      "title": "Spin textures and binding of like charges in a quantum Hall ferromagnet at filling one",
-      "abstract": "We study the quantum Hall ferromagnet at filling one with Coulomb repulsion projected onto the lowest Landau level in a layer of zero thickness. On a sphere with $m$ flux quanta, write $M=m+1$ and $g=e^2/(\\epsilon\\ell_B)$. For one added or removed electron at zero Zeeman splitting, all limits of macroscopic spin moments within $o(g/\\sqrt m)$ of the ground energy are mixtures of moments of rotated radial textures. At the electrostatic scale $g/\\sqrt m$, integer electron counts and local spin constraints yield a variational limit over rational or antirational maps at each fixed charge. Their Jacobians determine the conditional charge density. For one charge, the electrostatic cost is strictly convex in the magnetization. With splitting $2hg/(M\\sqrt{2m})$ and fixed $h$, two like charges favor separate spheres for $0\\le h\\le1$ and a common sphere for $h\\ge100$ as $m\\to\\infty$. A separate lower bound proves binding at fixed sufficiently small positive splitting. On the infinite plane in this regime, removing overall magnetic translations yields isolated ground levels for net charges $\\pm e,\\pm2e,\\pm3e$, with exponential localization in relative distances. In the direct sum over spin-flip numbers, the internal essential spectrum fills the half-line starting one splitting above the ground energy.",
-      "sections": [
-        "Radial rigidity for a single charge",
-        "Conformal textures and the magnetization curve",
-        "Fixed charge and binding at the electrostatic scale",
-        "Binding at fixed Zeeman splitting",
-        "Bound states and dissociation on the infinite plane"
-      ],
-      "file": "paper.md",
-      "pdf": "paper.pdf",
-      "tex": "paper.tex",
-      "synopsis": "At fixed excess charge, rational maps describe spin textures at the electrostatic scale on a large sphere. A comparison of one- and two-charge energies gives distinct binding regimes. On the plane, sufficiently small positive Zeeman splitting gives isolated bound levels after removal of the common magnetic translation."
-    },
-    "zh": {
-      "title": "填充因子为一的量子霍尔铁磁体中的自旋纹理与同号电荷束缚",
-      "abstract": "我们研究填充因子为一的量子霍尔铁磁体，取零层厚，将库仑排斥投影到最低朗道能级。球面有 $m$ 个磁通量子，记 $M=m+1$，$g=e^2/(\\epsilon\\ell_B)$。在零塞曼劈裂下，增减一个电子后，若能量高出相应基态 $o(g/\\sqrt m)$，则宏观自旋各阶矩的极限只能来自径向纹理经整体旋转后的概率混合。在 $g/\\sqrt m$ 的静电能尺度上，利用电子计数的整数性和局域自旋约束，对每个固定净电荷数得到有理或反有理映射上的变分极限。映射的面积雅可比决定给定自旋场时的条件电荷密度。单电荷的静电能是磁化强度的严格凸函数。取塞曼劈裂为 $2hg/(M\\sqrt{2m})$，固定 $h$ 令 $m\\to\\infty$，当 $0\\le h\\le1$ 时，两个同号电荷分置两球更有利，当 $h\\ge100$ 时则同处一球更有利。另一个单电荷下界证明，固定充分小的正劈裂也会发生束缚。此时在无穷平面上分离整体磁平移，净电荷为 $\\pm e,\\pm2e,\\pm3e$ 的内部基态能级均为孤立本征值，基态在相对距离上指数局域。在所有翻转数扇区的直和中，内部本质谱从基态能量上方一次劈裂处起覆盖整条半直线。",
-      "sections": [
-        "单电荷径向纹理的刚性",
-        "共形纹理与磁化曲线",
-        "固定净电荷的变分极限与球面静电尺度上的束缚",
-        "固定塞曼劈裂下的束缚",
-        "无穷平面上的束缚态与解离阈值"
-      ],
-      "file": "paper.zh-CN.md",
-      "pdf": "paper.zh-CN.pdf",
-      "tex": "paper.zh-CN.tex",
-      "synopsis": "净电荷固定时，大球面上静电能尺度的自旋纹理由有理映射描述。比较单电荷与双电荷的能量可区分同号电荷分离和束缚的参数区间。在平面上，正塞曼劈裂充分小时，分离出整体磁平移自由度后可得到孤立的束缚能级。"
-    },
-    "supplements": [
-      "supplementary/Quantum-Hall-ferromagnets"
-    ],
-    "section_sources": [
-      "007.07",
-      "007.08",
-      "007.09",
-      "007.10",
-      "007.11"
-    ]
-  },
-  {
-    "id": "06",
-    "group": "Quantum Hall ferromagnets",
-    "path": "preprints/06-Weak-field-textures",
-    "sources": [
+      "007.11",
       "007.12",
       "007.13",
       "007.16",
@@ -279,10 +201,15 @@
       "007.15"
     ],
     "en": {
-      "title": "Charged spin textures in a quantum Hall ferromagnet at weak Zeeman splitting",
-      "abstract": "We study a quantum Hall ferromagnet near filling one in a layer of zero thickness with unscreened Coulomb repulsion projected onto the lowest Landau level. We measure energies in units of $g=e^2/(\\epsilon\\ell_B)$ and take the Zeeman splitting $\\tau g$ to zero on the plane and on spheres with $M\\tau^{2/3}\\to\\infty$, where $M$ is the orbital degeneracy per spin. For each fixed charge magnitude $k\\ge2$, a variational problem over rational maps gives the exact coefficient of the $\\tau^{1/3}$ correction to the spectral minimum. At charge two the unique minimizing shape is a double pole, with coefficient $2.868899484129\\ldots$. For a single charge the long spin tail changes the energy scale. On the plane the excess $e_1$ above $\\sqrt{\\pi/2}/4+\\tau/2$ in the filled-band vacuum satisfies $e_1^3/(C_1^3\\tau)=\\ell+2\\log\\ell-3.4415224628\\ldots+o(1)$, where $\\ell=\\log(1/\\tau)$ and $C_1=(3\\pi)^{4/3}/32$. Microscopic lower bounds determine the exchange cost of truncating the tail, the crossover on finite spheres, and the first two terms of the binding energy of two like charges. For charge-two states within $o(g\\tau^{1/3})$ of the minimum, smooth charge probes centered using the measured spin-down positions have a Gaussian limit with an annular mean and protocol-dependent covariance.",
+      "title": "Skyrmion binding and the weak-field limit in a quantum Hall ferromagnet",
+      "abstract": "We study charged spin textures near filling one for the unscreened Coulomb interaction projected onto the lowest Landau level in a layer of zero thickness. Write $g=e^2/(\\epsilon\\ell_B)$. On a sphere with $m$ flux quanta, at fixed net charge and on the electrostatic scale $g/\\sqrt m$, integer electron counts force the limiting texture to carry the full charge. A variational problem over rational or antirational maps then compares the energies of two like charges on separate spheres and on a common sphere. On the infinite plane at sufficiently small Zeeman splitting $\\tau g>0$, the internal ground levels at charge magnitudes one, two and three are isolated. As $\\tau\\downarrow0$, the cost of splitting a pair into two unit charges is $g[2C_1(\\tau\\log(1/\\tau))^{1/3}-\\mathfrak e_2\\tau^{1/3}+o(\\tau^{1/3})]$, where $C_1=(3\\pi)^{4/3}/32$ and $\\mathfrak e_2=2.868899484129\\ldots$. The logarithm comes from the spin tail of a unit charge. At charge two the limiting functional has a unique minimizing shape up to symmetries, a double pole. For states of net charge $+2e$ within $o(g\\tau^{1/3})$ of the minimum, we locate the center from the measured spin-down electron positions. Smooth, compactly supported charge probes about this center have a joint Gaussian limit with an annular mean and a covariance that depends on the position measurement.",
       "sections": [
-        "The leading energy at charge two and above",
+        "Radial rigidity for a single charge",
+        "Conformal textures and the magnetization curve",
+        "Fixed charge and binding at the electrostatic scale",
+        "Binding at fixed Zeeman splitting",
+        "Bound states and dissociation on the infinite plane",
+        "The weak-splitting energy at charge two and above",
         "The unique minimizing shape at charge two",
         "The single-charge tail and the binding energy of two like charges",
         "Far-field exchange and the constant in the single-charge energy",
@@ -293,13 +220,18 @@
       "file": "paper.md",
       "pdf": "paper.pdf",
       "tex": "paper.tex",
-      "synopsis": "At fixed charge magnitude at least two, minimizing an energy over rational maps gives the coefficient of the first weak-field correction. A double pole minimizes it at charge two. For a single charge the long spin tail introduces logarithms. The analysis also determines the fluctuations of the measured charge profile near the two-charge minimum."
+      "synopsis": "Integer occupation constraints restrict the spin textures of a charged quantum Hall ferromagnet at filling one. A single charge has a logarithmic spin tail, whereas a pair selects a double pole in the weak-field limit. The resulting energy difference binds like charges. On the plane, the internal ground state is isolated from the dissociation spectrum."
     },
     "zh": {
-      "title": "量子霍尔铁磁体中带电自旋纹理的弱塞曼劈裂极限",
-      "abstract": "我们研究填充因子接近一、电子层厚度为零的量子霍尔铁磁体，将未屏蔽的库仑相互作用投影到最低朗道能级。以 $g=e^2/(\\epsilon\\ell_B)$ 为能量单位，令塞曼劈裂 $\\tau g$ 趋于零。体系取无穷平面，或取满足 $M\\tau^{2/3}\\to\\infty$ 的球面，其中 $M$ 为每个自旋分量的轨道简并度。对每个固定的净电荷绝对值 $k\\ge2$，有理映射的变分问题给出谱底中 $\\tau^{1/3}$ 阶修正的精确系数。双电荷的唯一最优形状为二重极点，相应系数为 $2.868899484129\\ldots$。单电荷的自旋长尾改变了能量尺度。在平面上以满带为真空，谱底扣除 $\\sqrt{\\pi/2}/4+\\tau/2$ 后的修正 $e_1$ 满足 $e_1^3/(C_1^3\\tau)=\\ell+2\\log\\ell-3.4415224628\\ldots+o(1)$，其中 $\\ell=\\log(1/\\tau)$，$C_1=(3\\pi)^{4/3}/32$。通过微观能量下界，我们确定了截短长尾的交换能代价、有限球面上的过渡规律以及两个同号电荷束缚能的前两项。对能量仅比最低值高 $o(g\\tau^{1/3})$ 的双电荷态，用测得的自旋向下电子位置确定中心后，光滑探针测得的净电荷服从高斯极限律。两种位置测量给出相同的环形均值轮廓，协方差则取决于测量方式。",
+      "title": "量子霍尔铁磁体中的斯格明子束缚与弱场极限",
+      "abstract": "我们研究填充因子接近一的量子霍尔铁磁体，取零层厚，将无屏蔽库仑相互作用投影到最低朗道能级。记 $g=e^2/(\\epsilon\\ell_B)$。在有 $m$ 个磁通量子的球面上，固定净电荷，考察静电能尺度 $g/\\sqrt m$。电子计数的整数性迫使极限自旋纹理携带全部净电荷。由此得到有理或反有理映射上的变分问题，可据以比较两个同号电荷分置两球和同处一球的能量。在无穷平面上，当塞曼劈裂 $\\tau g>0$ 充分小时，净电荷绝对值为一、二、三个单位的内部基态能级均为孤立本征值。当 $\\tau\\downarrow0$ 时，将双电荷拆成两个单电荷所需的能量为 $g[2C_1(\\tau\\log(1/\\tau))^{1/3}-\\mathfrak e_2\\tau^{1/3}+o(\\tau^{1/3})]$，其中 $C_1=(3\\pi)^{4/3}/32$，$\\mathfrak e_2=2.868899484129\\ldots$。对数因子来自单电荷的自旋长尾。双电荷极限泛函的极小纹理在对称变换下形状唯一，具有二重极点。对净电荷为 $+2e$、能量只高出基态 $o(g\\tau^{1/3})$ 的态，我们用测得的向下自旋电子位置确定纹理中心。以此为中心的光滑紧支撑电荷探针具有联合高斯极限律，均值呈环形，协方差取决于位置测量方式。",
       "sections": [
-        "双电荷及更高电荷的能量首项",
+        "单电荷径向纹理的刚性",
+        "共形纹理与磁化曲线",
+        "固定净电荷的变分极限与球面静电尺度上的束缚",
+        "固定塞曼劈裂下的束缚",
+        "无穷平面上的束缚态与解离阈值",
+        "双电荷及更高电荷在弱劈裂下的能量首项",
         "双电荷的唯一最优形状",
         "单电荷的长尾与同号双电荷的束缚能",
         "远场交换能与单电荷能量的常数项",
@@ -310,12 +242,17 @@
       "file": "paper.zh-CN.md",
       "pdf": "paper.zh-CN.pdf",
       "tex": "paper.zh-CN.tex",
-      "synopsis": "固定电荷绝对值且至少为二时，有理映射上的变分问题决定弱场首项修正的系数，双电荷的极小形状是二阶极点。单电荷的自旋长尾带来对数修正。对能量接近双电荷极小值的态，还可求出测量所得电荷轮廓的涨落。"
+      "synopsis": "电子计数的整数性限制了填充因子为一的量子霍尔铁磁体中的带电自旋纹理。弱场极限下，单电荷的自旋长尾导致对数修正，双电荷则选取二重极点。两种纹理的能量差使同号电荷束缚。在平面上，内部基态与解离谱之间存在正隙。"
     },
     "supplements": [
       "supplementary/Quantum-Hall-ferromagnets"
     ],
     "section_sources": [
+      "007.07",
+      "007.08",
+      "007.09",
+      "007.10",
+      "007.11",
       "007.12",
       "007.13",
       "007.16",
@@ -377,35 +314,41 @@
       "009.01",
       "009.02",
       "009.03",
-      "009.04"
+      "009.04",
+      "009.07",
+      "009.08"
     ],
     "en": {
-      "title": "Superfluid stiffness, pair breaking, and flux periodicity on the dimerized Lieb lattice",
-      "abstract": "We study the attractive Hubbard model on the two-dimensional Lieb lattice at zero temperature, retaining all three bands. The intracell and intercell hoppings are $t$ and $rt$, with $0<r<1$ fixed and $U/t>0$ sufficiently small. At balanced filling $0<\\nu<1$ of the middle band, the stiffness for an electron twist equals $4\\nu(1-\\nu)$ times the zero-momentum Hessian of the exact one-magnon dispersion in the half-filled repulsive model. The Hessian has a positive definite leading term linear in $U$. A finite-volume gauge identity yields a positive static transverse response in every long-wavelength direction. With the interaction centered at half filling, adding or removing one electron costs $U/4+O_r(U^2/t)$ and breaking a pair at fixed particle number costs $U/2+O_r(U^2/t)$, uniformly in volume. For arbitrary twists we obtain two-sided quadratic bounds on the energy above the nearest half-flux minimum. At fixed interior filling the barrier remains of order $U$, while a flux shift of $hc/(2e)$ changes the energy by an amount tending uniformly to zero. The proof combines a single spectral flow for two spin sectors with an operator comparison on the full Fock space.",
+      "title": "Superfluid response and single-electron excitations on the dimerized Lieb lattice",
+      "abstract": "We study the three-band attractive Hubbard model on the two-dimensional Lieb lattice at zero temperature. We fix the ratio $0<r<1$ of intercell to intracell hopping and take the attraction $U$ sufficiently small compared with the intracell hopping $t$. At balanced flat-band filling $0<\\nu<1$, the electron-twist stiffness equals $4\\nu(1-\\nu)$ times the zero-momentum Hessian of the exact one-magnon dispersion in the half-filled repulsive model. Differentiating first at finite volume gives a positive static transverse response in every long-wavelength direction. At half filling a variational bound rules out this positive value for the reversed order of limits. A flux shift of $hc/(2e)$ changes the energy by an amount tending uniformly to zero, while the barrier between adjacent minima remains of order $U$. With the interaction centered at half filling, the minimum costs of adding or removing an electron and of breaking a pair at fixed particle number are $U/4+O_r(U^2/t)$ and $U/2+O_r(U^2/t)$, respectively, uniformly in volume. Each addition and removal spectrum has one low-energy pole per momentum and spin, with positive limiting weight and bandwidth of order $U^2/t$. For sufficiently small fixed $r>0$, the dispersion has exactly two nondegenerate global minima. In this regime, on every sufficiently large torus the lowest pole energy equals the full odd-particle threshold. All ground multiplets of the repulsive model one electron below half filling then have spin $(M-1)/2$ for $M$ cells.",
       "sections": [
         "Superfluid stiffness and static transverse response",
         "Proof of the two-body reduction",
         "Single-electron and pair-breaking thresholds",
-        "Finite-flux barriers and asymptotic half-periodicity"
+        "Finite-flux barriers and asymptotic half-periodicity",
+        "Single-electron poles and their dispersion",
+        "A variational bound in the full one-hole sector"
       ],
       "file": "paper.md",
       "pdf": "paper.pdf",
       "tex": "paper.tex",
-      "synopsis": "In the weakly attractive three-band model, the Hessian of the exact magnon dispersion in the repulsive model determines the superfluid stiffness. The analysis gives a positive transverse response, a pair-breaking threshold and a flux period approaching $hc/(2e)$ at fixed interior filling."
+      "synopsis": "In the weakly attractive three-band model, the Hessian of the exact spin-wave dispersion in the corresponding repulsive system gives the superfluid stiffness. The pair-breaking threshold and the asymptotic half-flux period hold at fixed hopping ratio $0<r<1$. For sufficiently small $r$ the lowest single-electron pole reaches the full odd-particle threshold."
     },
     "zh": {
-      "title": "二聚化 Lieb 格子上的超流刚度、拆对能隙与磁通周期",
-      "abstract": "我们研究二维二聚化 Lieb 格子上吸引 Hubbard 模型的零温性质，保留全部三条能带。胞内和跨胞跃迁振幅分别为 $t$ 和 $rt$，固定 $0<r<1$，取充分小的 $U/t>0$。在两自旋粒子数相等、中间平带填充分数为 $0<\\nu<1$ 时，以电子扭角定义的超流刚度等于半填充排斥模型中精确单自旋波色散在零动量处的 Hessian 乘以 $4\\nu(1-\\nu)$。该 Hessian 关于 $U$ 的线性首项正定。有限体积的规范恒等式表明，沿任一方向取长波极限，静态横向响应均为正。将相互作用在半填充处中心化后，加减单个电子和固定总粒子数拆开一对电子的最低代价分别为 $U/4+O_r(U^2/t)$ 和 $U/2+O_r(U^2/t)$，余项对体积一致。对任意扭角，能量相对最近半磁通极小点的增量满足双边二次界。固定内部填充分数时，能垒保持在 $U$ 量级，而磁通平移 $hc/(2e)$ 引起的能量差一致趋于零。证明用同一谱流处理两个自旋扇区，并在全 Fock 空间上比较能量算符。",
+      "title": "二聚化 Lieb 格子上的超流响应与单电子激发",
+      "abstract": "我们研究二维二聚化 Lieb 格子上三带吸引 Hubbard 模型的零温性质。固定跨胞与胞内跃迁振幅之比 $0<r<1$，取吸引强度 $U$ 相对于胞内跃迁振幅 $t$ 充分小。当两种自旋的电子数相等、平带填充分数为 $0<\\nu<1$ 时，电子扭角下的超流刚度等于半填充排斥模型中精确单自旋波色散在零动量处的 Hessian 乘以 $4\\nu(1-\\nu)$。先在有限体积求导，再沿任一方向取长波极限，静态横向响应均为正。半填充时，变分上界排除了交换极限次序后仍取这一正值的可能。磁通平移 $hc/(2e)$ 引起的能量差一致趋于零，而相邻极小点之间的能垒仍为 $U$ 量级。将相互作用在半填充处中心化后，加减单个电子和固定总粒子数拆开一对电子的最低代价分别为 $U/4+O_r(U^2/t)$ 和 $U/2+O_r(U^2/t)$，余项对体积一致。对每个动量和自旋，加、减电子谱各有一个低能极点，极限谱重为正，带宽为 $U^2/t$ 量级。若固定的 $r>0$ 充分小，色散恰有两个非退化全局极小点。在这一参数范围内，对每个充分大的环面，最低极点能量等于整个奇电子扇区的激发阈值。此时，对含 $M$ 个晶胞的排斥模型，从半填充移去一个电子后，每个基态多重态的总自旋均为 $(M-1)/2$。",
       "sections": [
         "超流刚度与静态横向响应",
         "两体表示的证明",
         "单电子激发与拆对的能量阈值",
-        "有限磁通下的能垒与渐近半周期"
+        "有限磁通下的能垒与渐近半周期",
+        "单电子极点及其色散",
+        "整个单空穴扇区的变分下界"
       ],
       "file": "paper.zh-CN.md",
       "pdf": "paper.zh-CN.pdf",
       "tex": "paper.zh-CN.tex",
-      "synopsis": "在弱吸引三带模型中，相应排斥模型的精确磁振子色散在零动量处的海森矩阵决定超流刚度。由此可研究正的横向响应和拆对阈值，并在固定内部填充下得到趋于 $hc/(2e)$ 的磁通周期。"
+      "synopsis": "三带弱吸引模型的超流刚度由对应排斥模型中精确自旋波色散的海森矩阵给出。拆对阈值和渐近半磁通周期的结论适用于固定跃迁比 $0<r<1$。若 $r$ 充分小，单电子极点的最低能量还达到整个奇电子空间的激发阈值。"
     },
     "supplements": [
       "supplementary/Lieb-lattice-superconductivity"
@@ -414,7 +357,9 @@
       "009.01",
       "009.02",
       "009.03",
-      "009.04"
+      "009.04",
+      "009.07",
+      "009.08"
     ]
   },
   {
@@ -459,46 +404,6 @@
       "009.05",
       "009.06",
       "009.09"
-    ]
-  },
-  {
-    "id": "10",
-    "group": "Quantum magnetism and superconductivity",
-    "path": "preprints/10-Single-electron-spectrum",
-    "sources": [
-      "009.07",
-      "009.08"
-    ],
-    "en": {
-      "title": "Single-electron poles and the one-hole ground state on the dimerized Lieb lattice",
-      "abstract": "A single-electron probe can miss the lowest excitation if the electron or hole binds a spin fluctuation. We determine when the pole minimum gives the exact excitation threshold in the three-band Hubbard model on the dimerized Lieb lattice. For any fixed ratio $0<r<1$ of intercell to intracell hopping and sufficiently weak on-site interaction $U$ relative to the intracell hopping $t$, the attractive model at interior flat-band filling has one low-energy pole per momentum and spin in each of the addition and removal spectra. The poles have the same energy, positive thermodynamic weights, and a bandwidth of order $U^2/t$ generated by virtual interband transitions. For sufficiently small fixed $r>0$, the dispersion has exactly two nondegenerate global minima. On every sufficiently large torus of $M=L^2$ cells, the minimum over allowed momenta equals the full odd-particle threshold. In the repulsive model one electron below half filling, every ground-state multiplet has spin $(M-1)/2$. We prove the comparison by extending the exact dispersion above its minimum to a positive sum of local squares and bounding the remaining interactions relative to the energy of spin and charge fluctuations.",
-      "sections": [
-        "Single-electron poles and their dispersion",
-        "A variational bound in the full one-hole sector"
-      ],
-      "file": "paper.md",
-      "pdf": "paper.pdf",
-      "tex": "paper.tex",
-      "synopsis": "Virtual transitions between bands give the single-electron pole a bandwidth of order $U^2/t$ at weak coupling. For sufficiently strong dimerization its lowest energy is the threshold in the full odd-particle sector. In the repulsive model one hole below half filling, every ground multiplet then has spin $(L^2-1)/2$."
-    },
-    "zh": {
-      "title": "二聚化 Lieb 格子上的单电子极点与单空穴基态",
-      "abstract": "当电子或空穴与自旋涨落形成束缚态时，单电子探针可能看不到最低激发。我们研究二聚化 Lieb 格子上的三带 Hubbard 模型，确定单电子极点的最低能量在什么条件下给出整个奇电子空间的激发阈值。记胞内跃迁为 $t$，在位相互作用强度为 $U$。固定胞间与胞内跃迁之比 $0<r<1$，取 $U/t$ 充分小。在平带填充率介于 0 和 1 之间时，吸引模型的加、减电子谱对每个动量和自旋各有一个低能极点，峰位相同，谱重在热力学极限下保持为正。带间虚跃迁产生 $U^2/t$ 阶的带宽。若固定的 $r>0$ 充分小，色散恰有两个非退化全局极小点。在含 $M=L^2$ 个晶胞的充分大环面上，允许动量中的最低谱线能量等于整个奇电子空间的激发阈值。对排斥模型，从半填充移去一个电子后，每个基态多重态的总自旋都是 $(M-1)/2$。证明将精确色散高于最低值的部分延拓为局域算符的平方和，再用自旋和电荷涨落的能量控制剩余相互作用。",
-      "sections": [
-        "单电子极点及其色散",
-        "整个单空穴扇区的变分下界"
-      ],
-      "file": "paper.zh-CN.md",
-      "pdf": "paper.zh-CN.pdf",
-      "tex": "paper.zh-CN.tex",
-      "synopsis": "弱耦合下，虚带间跃迁使单电子极点具有 $U^2/t$ 阶的带宽。二聚化充分强时，极点最低能量等于整个奇粒子数扇区的激发阈值。相应的排斥模型在半填充以下少一个电子时，所有基态多重态的总自旋都为 $(L^2-1)/2$。"
-    },
-    "supplements": [
-      "supplementary/Lieb-lattice-superconductivity"
-    ],
-    "section_sources": [
-      "009.07",
-      "009.08"
     ]
   },
   {

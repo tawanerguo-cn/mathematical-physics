@@ -10,6 +10,8 @@ At filling one, the lowest Landau level contains one electron per spatial orbita
 
 We consider a layer of zero thickness on a sphere, with the Coulomb potential evaluated at the three-dimensional chord distance. The lowest Landau level at flux $m$ contains $M=m+1$ spatial orbitals. We compare $M-1$, $M$, and $M+1$ electrons on the same sphere. This comparison removes the contribution of any chemical potential and retains the electrostatic energy of the net charge. With $g=e^2/(\epsilon\ell_B)$, the charge gap tends to $g\sqrt{\pi/8}$. At $M$ electrons the first excitation above the entire ground multiplet costs only $g\sqrt{\pi/2}/m$ to leading order.
 
+The value of the limiting energy was anticipated in the [continuum theory of charged spin textures](https://doi.org/10.1103/PhysRevB.47.16419) and follows as an upper bound from radial trial states. For the same microscopic sphere and fixed-flux second difference, the [Physics Commons problem PC-90734](https://github.com/OpenRSI-Foundation/physics-commons/issues/5723) formulates the missing lower bound. The [first uniform bound](https://github.com/OpenRSI-Foundation/physics-commons/issues/6490) in that discussion was improved by [Qian's two-orbital estimate](https://github.com/OpenRSI-Foundation/physics-commons/issues/6609) to $\liminf_m\Delta_m^{\rm c}/g\ge0.471486$. The latter calculation also evaluates the radial upper bound. In our notation its nonuniform part is $m C_m/(2M)$, as in (3.2). We obtain the matching leading lower bound in the entire charged space and control the error after subtracting the constant harmonic.
+
 Both estimates start with the occupation of a normalized coherent orbital. Its deviation from one electron takes the values $-1,0,1$. We bound the second moment of the angular momentum distribution of this fluctuation. The bound ensures that the Coulomb energy controls the integral of the squared deviation. For $N$ electrons this integral is at least $|N-M|$ when the integration measure has mass $M$. In the neutral sector the same estimate controls the action of local orbital rotations. Averaging products of these rotations along great circles gives an energy lower bound proportional to the loss of total spin. This limits the number of spin sectors in a fixed window of excitation energies scaled by $m/g$.
 
 The charged spin textures of Moon and collaborators give trial states at the energy scale predicted by the effective theory. The issue is to match that prediction when minimizing over all many-body states. Along each quantization axis we successively include orbitals in order of decreasing angular momentum projection. The cumulative excess occupation is integer valued and changes by at most one at each step. Adjacent values therefore have nonnegative product. A resolvent decomposition converts these inequalities into a lower bound with a coefficient given by a one-particle exchange integral. Evaluating the two complementary trial determinants supplies the matching upper bound and relates their energy to the angular-momentum-one spin wave.
@@ -205,7 +207,7 @@ Here $b_i$ denotes a hole operator, distinct from the function $b(x)$ above. Und
 $$
  \mathcal C=2k(M+1-k)-2J^+_{\rm s}J^-_{\rm s}.
 $$
-Take the spin projection $J_{\rm s}^z=k-M/2$. For total spin $S_{\rm tot}=M/2-r$, the spin ladder formulas give
+Take the spin projection $J_{\rm s}^z=k-M/2$. Here $k$ counts up spins. A global spin rotation interchanges the two orientations, so the estimate also applies when $k$ counts down spins as in Sec. 7. For total spin $S_{\rm tot}=M/2-r$, the spin ladder formulas give
 $$
  \mathcal C=2r(M+1-r),\qquad 0\le r\le \min(k,M-k).
 $$
@@ -392,7 +394,7 @@ The first term is the energy of the uniform net charges. The second tends to $g\
 
 ### 4.1 Separation of the uniform charge
 
-For this kernel calculation we write $d\mu=d\Omega/(4\pi)$ for the probability measure, previously denoted by $d\sigma$. Thus each normalized orbital function acquires a factor $\sqrt M$. Here $x=(u_x,v_x)$ denotes a unit spinor representing a point on the sphere, with $u_x$ its first component. Set
+For this kernel calculation we write $d\mu=d\Omega/(4\pi)$ for the probability measure, previously denoted by $d\sigma$. Thus each normalized orbital function acquires a factor $\sqrt M$. In this section $(u_x,v_x)^{\mathsf T}=\overline{z_x}$ in the convention of Sec. 2.2. Thus $u_x$ here is the first scalar coordinate of the conjugate spinor, while in Sec. 2 it denotes a coherent orbital. Set
 
 $$
 b(x,y)=u_x\bar u_y+v_x\bar v_y,\qquad
@@ -1258,7 +1260,7 @@ $$
       \int\|A w_{\mathbf x}-f(\mathbf x)w_{\mathbf x}\|^2d\mu^k=0 .
  \end{aligned} \tag{7.15}
 $$
-Here $\mathcal G_i$ denotes the short-distance difference form in coordinate $i$, integrated over all remaining coordinates. We used the bounded $\mu$-measure of a cap of radius $h$ and the fact that the extra squared difference due to the cutoff is bounded by $C h^2/\delta^2$ times the squared modulus of the original scalar.
+Here $\mathcal G_i$ denotes the short-distance difference form in coordinate $i$, integrated over all remaining coordinates. At fixed $\delta$, take $m$ large enough that $h<\delta$. If either endpoint of a one-coordinate step of length at most $h$ has $\chi\ne0$, both configurations have all mutual distances greater than $\delta$, where the preceding estimate for $a$ applies. We used the bounded $\mu$-measure of a cap of radius $h$ and the fact that the extra squared difference due to the cutoff is bounded by $C h^2/\delta^2$ times the squared modulus of the original scalar.
 
 #### Reconstruction
 
@@ -1267,7 +1269,7 @@ $$
  \mathcal R(f)=\frac1{k!}\int f(\mathbf x)
                   |w_{\mathbf x}\rangle\langle w_{\mathbf x}|\,d\mu^k .
 $$
-The frame identity gives $\|\mathcal R(f)\|_2\le \|f\|_2/\sqrt{k!}$ and
+Define $(F\xi)(\mathbf x)=\langle w_{\mathbf x},\xi\rangle/\sqrt{k!}$. The frame identity gives $F^*F=I$. Let $Q$ have vector kernel $(Aw_{\mathbf x}-f(\mathbf x)w_{\mathbf x})/\sqrt{k!}$. Then $A-\mathcal R(f)=QF$ and $\|QF\|_2\le\|Q\|_2$. Applying this factorization with $A=0$ and using $\|w_{\mathbf x}\|\le1$ also gives $\|\mathcal R(f)\|_2\le\|f\|_2/\sqrt{k!}$. In general,
 $$
  \|A-\mathcal R(f)\|_2^2\le
  \frac1{k!}\int\|A w_{\mathbf x}-f(\mathbf x)w_{\mathbf x}\|^2d\mu^k.

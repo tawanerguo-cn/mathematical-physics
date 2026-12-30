@@ -19,6 +19,6 @@
 
 ## 引用
 
-《环面上移动一枚 Moore–Read 准空穴的局部 Berry 群与闭路长度》，数学物理手稿集，第 13 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/13-Local-Berry-holonomy)。
+《环面上移动一枚 Moore–Read 准空穴的局部 Berry 群与闭路长度》，数学物理手稿集，第 13 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/13-Local-Berry-holonomy)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

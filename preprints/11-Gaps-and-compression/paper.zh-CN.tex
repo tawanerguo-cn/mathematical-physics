@@ -77,7 +77,7 @@
 
 在磁通量子数 $L$ 为偶数的大平坦环面上，费米 Moore–Read 相互作用允许的零能态最多容纳 $N=L/2$ 个电子。在半填充时，使体系激发到零空间的正交补需要多少能量？若保持磁通不变，再加入一个电子，或加入与 $L$ 成正比的电子，最低总能量又是多少？在每个有限体系中排除额外的零模，仍不足以确定这些能量在热力学极限中的大小。
 
-局部约束来自反对称性。三个电子重合时，全纯波函数含有三个两两坐标差的乘积，Moore–Read 相互作用度量的正是这一三次首项的振幅模方。以平面上最紧凑三电子态的能量为一，Seidel 与 Tang 已在平面和圆球上得到正谱下界 $c_0=0.021973974496$。我们利用他们的平面有限矩阵不等式，在闭曲面上得到同一下界。所需条件是任意固定大小的圆盘内，几何和磁场对所有中心一致趋于单位磁场下的平面。对平坦环面，只要最短周期趋于无穷，长宽比就可以无界增长。
+局部约束来自反对称性。三个电子重合时，全纯波函数含有三个两两坐标差的乘积，Moore–Read 相互作用度量的正是这一三次首项的振幅模方。以平面上最紧凑三电子态的能量为一，Seidel 与 Tang 已在平面上得到正谱下界 $c_0=0.021973974496$。他们在圆球上证明了统一正隙，且磁通趋于无穷时谱隙的下极限至少为 $c_0$。我们利用他们的平面有限矩阵不等式，在闭曲面上得到同一下界。所需条件是任意固定大小的圆盘内，几何和磁场对所有中心一致趋于单位磁场下的平面。对平坦环面，只要最短周期趋于无穷，长宽比就可以无界增长。
 
 把谱估计移到曲面上，困难在于一列态可能几乎被所有接触算符湮灭，此时核的局部收敛本身无法给出能量下界。我们按两个三元组共有的电子数展开哈密顿量的平方，以哈密顿量自身的期望值为尺度控制误差。在涉及六个不同电子的项中，我们保留一个正算符，度量相隔较远的两次接触的贡献。舍去该项即可得到正谱下界，保留它还能比较不同粒子数下的能量。
 
@@ -98,7 +98,7 @@
 
 该下界对粒子数和扭角一致。以下论证也适用于一般的局部趋平曲面序列。对磁长尺度上缓变的非均匀磁场，随后通过改变度量确定相应的能量尺度。
 
-\href{https://doi.org/10.5281/zenodo.25621111}{Seidel 与 Tang}~\cite{ref1} 已在平面和圆球上得到这一常数。我们以他们的平面有限矩阵不等式为外部输入。为在缺少整体对称性的曲面上验证这些不等式的适用条件，我们借鉴 \href{https://hexagonmath.org/pdf/2612.06458v1\#page=5}{Goel 对两体 Laughlin 算符的分析}~\cite{ref2}，比较局部全纯投影核。
+\href{https://doi.org/10.5281/zenodo.25621111}{Seidel 与 Tang}~\cite{ref1} 已在平面上得到这一常数。他们的\href{https://github.com/aseidelusa/fermionic-moore-read-gap/blob/v0.2/sphere/Moore-Read-Spherical-Gap.tex\#L61-L74}{球面估计}~\cite{ref2}中，有限磁通 $L$ 对应的哈密顿量系数为 $c_0-10^{19}/L$，故对粒子数一致的下极限至少为 $c_0$。我们以他们的平面有限矩阵不等式为外部输入。为在缺少整体对称性的曲面上验证这些不等式的适用条件，我们借鉴 \href{https://hexagonmath.org/pdf/2612.06458v1\#page=5}{Goel 对两体 Laughlin 算符的分析}~\cite{ref3}，比较局部全纯投影核。
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{2.1 接触映射与一致谱下界}{2.1 接触映射与一致谱下界}}
@@ -284,7 +284,7 @@ $d$ 是曲面距离。由\href{https://github.com/tawanerguo-cn/mathematical-phy
 
 式 (3.4) 中积分项的系数必须保持为一。移除一个三元组后，我们将用远处的贡献加一个小误差来估计剩余能量。若积分后的能量上界为 $(1+\epsilon)H^2-cH$，初始能量较大时就无法保证能量下降。
 
-\href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{OpenAI 的球面两体证明第 7 节}~\cite{ref3}已提出在接触处移走粒子，再部分清空附近的轨道。为在缺少旋转对称性的曲面上实现这一步，我们在位置空间作对数截断，再投回全纯空间。下面的估计在控制投影误差的同时，将 $H_{\rm out}$ 前的系数保持为一。
+\href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{OpenAI 的球面两体证明第 7 节}~\cite{ref4}已提出在接触处移走粒子，再部分清空附近的轨道。为在缺少旋转对称性的曲面上实现这一步，我们在位置空间作对数截断，再投回全纯空间。下面的估计在控制投影误差的同时，将 $H_{\rm out}$ 前的系数保持为一。
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{3.3 用对数截断局部移除电子}{3.3 用对数截断局部移除电子}}
@@ -411,7 +411,7 @@ $h(y)^2-h(z)^2=2h(z)(h(y)-h(z))+(h(y)-h(z))^2$，有
 
 临界填充取决于受罚的通道。例如，同时惩罚粒子对的相对角动量 $1$ 和 $3$ 时，临界填充为 $1/5$。仅惩罚四个自旋极化电子重合时的最低反对称阶，临界填充为 $3/5$。仅惩罚四个玻色子在同一点出现，临界填充为 $3/2$。
 
-\href{https://arxiv.org/pdf/2612.12659\#page=15}{Liang 与 Yao（第 15、21 页）}~\cite{ref4}针对最低阶费米接触提出有限轨道窗口法，证明了均匀平面、半径增大的球面及周期加权平面上的相关结果。我们沿用他们的局部次数限制和三角基变换，处理其\href{https://arxiv.org/pdf/2612.12659\#page=40}{第 40 页问题 1}~\cite{ref4}中的大环面和多通道情形。对玻色子，我们用局部能量加上一个常数控制占据数的高阶矩。对曲面上具有一致正下界和有限上界的一般权重，我们把整个局部轨道子空间的投影取平均，并估计所得算符的范数。
+\href{https://arxiv.org/pdf/2612.12659\#page=15}{Liang 与 Yao（第 15、21 页）}~\cite{ref5}针对最低阶费米接触提出有限轨道窗口法，证明了均匀平面、半径增大的球面及周期加权平面上的相关结果。我们沿用他们的局部次数限制和三角基变换，处理其\href{https://arxiv.org/pdf/2612.12659\#page=40}{第 40 页问题 1}~\cite{ref5}中的大环面和多通道情形。对玻色子，我们用局部能量加上一个常数控制占据数的高阶矩。对曲面上具有一致正下界和有限上界的一般权重，我们把整个局部轨道子空间的投影取平均，并估计所得算符的范数。
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.1 接触通道与临界填充}{4.1 接触通道与临界填充}}
@@ -451,7 +451,7 @@ $h(y)^2-h(z)^2=2h(z)(h(y)-h(z))+(h(y)-h(z))^2$，有
 
 特别可以取 $F=e^{-\tau_\epsilon d(\,\cdot\,,\Omega)}$ 来检验某一片区域。式 (4.2) 是 $F=1$ 的情形。对正交投影之和的比较只需式 (4.2)，见\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Contact-interaction-compression/\%E5\%A4\%8D\%E6\%A0\%B8/\%E8\%B5\%9D\%E5\%8A\%BF\%E9\%80\%9A\%E9\%81\%93\%E4\%B8\%8E\%E5\%B1\%80\%E9\%83\%A8\%E5\%85\%A8\%E7\%BA\%AF\%E8\%A1\%8C.md}{赝势通道与局部全纯行}。
 
-常数 $\nu_0$ 无法统一降低。无权平坦环面上取 $N$ 为 $k$ 的倍数，$L=(M+2/k)N$。$k\ge2$ 时有\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/12-Zero-modes-and-transport/paper.zh-CN.md\#sec-6}{完整零模定理}~\cite{ref5}的非零核。$k=1$ 时，取任意次数 $N$ 线丛的 $N$ 个基截面的 Slater 行列式，升到 $M+2$ 次幂，便是相应磁通上的非零态。给定磁线丛时可对其取 $M+2$ 次根，因为环面上次数零线丛的乘法映射满射。改变权重不改变这些零点条件。
+常数 $\nu_0$ 无法统一降低。无权平坦环面上取 $N$ 为 $k$ 的倍数，$L=(M+2/k)N$。$k\ge2$ 时有\href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/12-Zero-modes-and-transport/paper.zh-CN.md\#sec-6}{完整零模定理}~\cite{ref6}的非零核。$k=1$ 时，取任意次数 $N$ 线丛的 $N$ 个基截面的 Slater 行列式，升到 $M+2$ 次幂，便是相应磁通上的非零态。给定磁线丛时可对其取 $M+2$ 次根，因为环面上次数零线丛的乘法映射满射。改变权重不改变这些零点条件。
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.2 从消失阶得到局部占据限制}{4.2 从消失阶得到局部占据限制}}
@@ -628,15 +628,18 @@ $\kappa=0$ 按极限解释。对每个固定 $\epsilon$ 在式 (4.3) 取 $\Omega
 Alexander Seidel, Xiang Tang, \emph{The fermionic Moore–Read spectral gap}, \href{https://doi.org/10.5281/zenodo.25621111}{doi:10.5281/zenodo.25621111} (2026).
 
 \bibitem{ref2}
-Dave Goel, \emph{Laughlin's One-Third Electron Charge and Anyon Braiding Proven Across Closed Surfaces}, \href{https://hexagonmath.org/pdf/2612.06458v1\#page=5}{hexagon:2612.06458v1} (2026).
+A. Seidel, X. Tang, \emph{A uniform Moore–Read gap on the sphere}, \href{https://github.com/aseidelusa/fermionic-moore-read-gap/blob/v0.2/sphere/Moore-Read-Spherical-Gap.tex\#L61-L74}{Spherical estimate, v0.2} (2026).
 
 \bibitem{ref3}
-OpenAI, \href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{\emph{Uniform Stability of the Spherical Laughlin Gap}} (2026).
+Dave Goel, \emph{Laughlin's One-Third Electron Charge and Anyon Braiding Proven Across Closed Surfaces}, \href{https://hexagonmath.org/pdf/2612.06458v1\#page=5}{hexagon:2612.06458v1} (2026).
 
 \bibitem{ref4}
-Bokai Liang, Hong Yao, \emph{Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects}, \href{https://arxiv.org/pdf/2612.12659\#page=15}{arXiv:2612.12659} (2026).
+OpenAI, \href{https://github.com/openai/math/blob/main/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/07-energy.tex}{\emph{Uniform Stability of the Spherical Laughlin Gap}} (2026).
 
 \bibitem{ref5}
+Bokai Liang, Hong Yao, \emph{Microscopic Organization of Fractional Chern and Quantum Hall Fluids: Quantum Geometry, Bulk Compression, and Fractional Defects}, \href{https://arxiv.org/pdf/2612.12659\#page=15}{arXiv:2612.12659} (2026).
+
+\bibitem{ref6}
 \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/12-Zero-modes-and-transport/paper.zh-CN.md\#sec-6}{\emph{Moore–Read 与 Read–Rezayi 模型的微观零模和绝热输运}}, 数学物理手稿集，主文 12 (2026).
 \end{thebibliography}
 \end{document}

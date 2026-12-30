@@ -11,6 +11,20 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/tawanerguo-cn/mathematical-physics'
 ARCHIVE = BASE + '/tree/manuscripts-2026-12-30'
 V2 = BASE + '/releases/tag/papers-v2'
+EDITION = 'papers-v3'
+DOWNLOAD = BASE + '/releases/tag/' + EDITION
+# Retired second-edition identifiers are stable aliases for the new sections.
+MERGED = {
+    '02': ('01', 9, 11, '02-Color-rotations-and-entanglement'),
+    '06': ('05', 7, 13, '06-Weak-field-textures'),
+    '10': ('08', 6, 7, '10-Single-electron-spectrum'),
+}
+TESTS = {
+    '04': ('Quantum-Hall-ferromagnets', 'resolvent.py', 'Resolvent identities', '预解式恒等式'),
+    '07': ('Nearly-flat-band-ferromagnetism', 'complex_projection.py', 'Complex hopping on a two-band torus', '双带环面上的复跃迁'),
+    '08': ('Lieb-lattice-superconductivity', 'ward.py', 'Mixed response and the Ward identity', '混合响应和 Ward 恒等式'),
+    '15': ('Quantum-Hall-area-laws', 'graded_counts.py', 'Graded dimensions from collision constraints', '由碰撞条件复算分次维数'),
+}
 EEC = BASE + '/releases/tag/eec-v20'
 CAT = 'preprints/catalogue.json'
 GROUPS = {
@@ -19,7 +33,7 @@ GROUPS = {
     '04': ('ferromagnets', 'Quantum Hall and Hubbard ferromagnets', '量子霍尔铁磁体与 Hubbard 铁磁体'),
     '08': ('lieb', 'Superconductivity on the Lieb lattice', 'Lieb 格子上的超导性'),
     '11': ('quantum-hall', 'Fractional quantum Hall systems', '分数量子霍尔系统'),
-    '17': ('qcd', 'Perturbative quantum chromodynamics', '微扰量子色动力学'),
+    '17': ('qcd', 'Working paper in perturbative QCD', '微扰量子色动力学工作稿'),
 }
 LABELS = {
     'Fredkin-chain': ('Deformed Fredkin chain', '形变 Fredkin 链'),
@@ -71,11 +85,11 @@ def home(data, zh):
     lang = '.zh-CN' if zh else ''
     title = '数学物理' if zh else 'Mathematical Physics'
     if zh:
-        lead = (f'[English](README.md) · [论文提要](overview.zh-CN.pdf) · [分篇目录](CONTENTS.zh-CN.md) · [整套下载]({V2}) · [版本沿革](history.zh-CN.md)\n\n'
-                f'本集收录 {len(data)} 篇数学物理研究手稿，均有完整的中英文正文。点击题目阅读中文 PDF，点击编号查看各节与补充材料。')
+        lead = (f'[English](README.md) · [论文提要](overview.zh-CN.pdf) · [分篇目录](CONTENTS.zh-CN.md) · [整套下载]({DOWNLOAD}) · [版本沿革](history.zh-CN.md)\n\n'
+                f'本集收录 {len(data)-1} 篇量子多体研究手稿及 1 篇微扰量子色动力学工作稿，均有中英文版。题目链接至中文 PDF，编号链接至各节与补充材料。旧稿 02、06、10 分别并入 01、05、08，详见[章节对照](history.zh-CN.md)。')
         notes = f"""## 版本和复现
 
-[附证与复算程序](supplementary/)按研究对象归档。[配对态零温熵](drafts/Paired-state-entropy/)仍有未证步骤，单列为工作草稿。AI 系统参与了推导、写作、翻译和核验。各篇的证明与原创性尚未经过统一的独立审查。
+[附证与复算程序](supplementary/)按研究对象归档。[配对态零温熵](drafts/Paired-state-entropy/)仍有未证步骤，单列为工作草稿。AI 系统参与了推导、写作、翻译和核验。本版对 04、07、08 和 15 的证明作了独立的模型辅助复核，并附[可复算的有限尺寸检验](BUILD.md#selected-scientific-checks)。文稿未经正式同行评议。
 
 [第 17 篇](preprints/EEC-NNLO/)保留了 [EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO) 的源码和提交历史。[复算说明](preprints/EEC-NNLO/REPRODUCE.md)区分了小角系数、对数上界和需另行下载的 [v20 数值档案]({EEC})。
 
@@ -85,11 +99,11 @@ def home(data, zh):
 
 原创内容按 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE) 发布。第三方材料沿用各自条款，见 [Seidel 与 Tang 的证书归档](supplementary/Three-body-gaps/公开证书/)、[EEC 许可](preprints/EEC-NNLO/source/LICENSE)和[第三方软件声明](preprints/EEC-NNLO/source/eec_nnlo/refs/NOTICE.md)。"""
     else:
-        lead = (f'[中文](README.zh-CN.md) · [Overview (PDF)](overview.pdf) · [Catalogue](CONTENTS.md) · [Downloads]({V2}) · [History](history.md)\n\n'
-                f'This collection contains {len(data)} research manuscripts in mathematical physics. Each title opens the English PDF. Each number opens a guide to the paper, its two language versions and the supporting material.')
+        lead = (f'[中文](README.zh-CN.md) · [Overview (PDF)](overview.pdf) · [Catalogue](CONTENTS.md) · [Downloads]({DOWNLOAD}) · [History](history.md)\n\n'
+                f'This collection contains {len(data)-1} manuscripts on quantum many-body systems and a working paper on perturbative QCD. Each title links to the English PDF and each number to the bilingual text and supporting material. Papers 02, 06 and 10 are now part of 01, 05 and 08 respectively. See the [section concordance](history.md).')
         notes = f"""## Sources and reproduction
 
-[Supplementary material](supplementary/) includes longer proofs, computer checks and research notes. The [draft on paired-state entropy](drafts/Paired-state-entropy/README.en.md) has an open proof step and is listed separately. AI systems contributed to the derivations, writing, translation and checks. The collection has not undergone a uniform independent review of the proofs or priority claims.
+[Supplementary material](supplementary/) includes longer proofs, computer checks and research notes. The [draft on paired-state entropy](drafts/Paired-state-entropy/README.en.md) has an open proof step and is listed separately. AI systems contributed to the derivations, writing, translation and checks. Separate AI-assisted reviews of proofs in 04, 07, 08 and 15 are accompanied by [finite checks](BUILD.md#selected-scientific-checks). The manuscripts have not undergone formal peer review.
 
 [Paper 17](preprints/EEC-NNLO/) preserves the files and Git history of [EEC-NNLO](https://github.com/tawanerguo-cn/EEC-NNLO). Its [reproduction guide](preprints/EEC-NNLO/REPRODUCE.md) distinguishes coefficient tests, logarithmic bounds and the regression using the [v20 data archives]({EEC}).
 
@@ -125,6 +139,9 @@ def contents(data, zh):
         entry = p[key]
         root = p['path'] + '/'
         alt = p['en' if zh else 'zh']
+        for previous, (target, _, _, _) in MERGED.items():
+            if target == n:
+                rows.append(f'<a name="paper-{previous}"></a>')
         rows.extend([f'<a name="paper-{n}"></a>\n\n### {n}. [{entry["title"]}]({root}README{lang}.md)',
                      entry['synopsis'],
                      f"[PDF]({root}{entry['pdf']}) · [TeX]({root}{entry['tex']}) · "
@@ -155,17 +172,21 @@ def guide(p, zh):
             out.append(f"""[复算说明](REPRODUCE.md)列出各项检验所需的输入。原 [EEC-NNLO 源码](source/)保留在提交 c78d590 的状态。
 
 - [NNLO 计算记录](source/eec_nnlo/STATUS_v20.md)列出全角分布的求值限制及 C 参数矩的数值差异。[恢复程序](fetch_results.py)可从 [v20 的 30 个分卷]({EEC})恢复原始数值文件。
-- [小角系数表](source/eec_nnlo/results/v22rjoin.json)给出第二个幂修正的 21 个系数。复算这一部分无需下载 v20 分卷。
+- [小角系数表](source/eec_nnlo/results/v22rjoin.json)给出第二个幂修正的 21 个系数。[四粒子簇检验](rr3/check.py)用[补齐的十张分项表](rr3/inputs/)复算其中一个双实发射分支。这两项复算均无需下载 v20 分卷。
 - [高阶推导](source/eec_n3lo_logs/INDEX.md)逐项说明哪些对数次数界已经得到，哪些依赖附加假设。任意阶全色上界仍未解决。""")
         else:
             out.append(f"""The [reproduction guide](REPRODUCE.md) lists the inputs for each test. The [original EEC-NNLO tree](source/) retains the files from revision c78d590.
 
 - The [NNLO calculation notes](source/eec_nnlo/STATUS_v20.md) describe the limitations of the numerical evaluation and the discrepancy in the C-parameter moment. The [loader](fetch_results.py) restores the [30 v20 archives]({EEC}).
-- The [coefficient table](source/eec_nnlo/results/v22rjoin.json) contains the 21 coefficients of the second power correction. Its regression runs without the v20 archives.
+- The [coefficient table](source/eec_nnlo/results/v22rjoin.json) contains the 21 coefficients of the second power correction. The [four-parton cluster check](rr3/check.py) reassembles one double-real branch from [ten restored tables](rr3/inputs/). Both tests run without the v20 archives.
 - The [higher-order derivations](source/eec_n3lo_logs/INDEX.md) specify the hypotheses on logarithmic degree. The full-color bound $k-1$ at arbitrary order $k$ remains open.""")
     else:
         out.append('## 补充材料' if zh else '## Supplementary material')
         out.append('\n'.join(f"- [{LABELS[Path(d).name][int(zh)]}](../../{d}/)" for d in p['supplements']))
+        if number in TESTS:
+            folder, script, english, chinese = TESTS[number]
+            check = f'../../supplementary/{folder}/checks/{script}'
+            out.append(f'[{"有限尺寸检验" if zh else "Finite check"} · {chinese if zh else english}]({check})')
         if number == '11':
             out.append('平面不等式及其证书来自 [Seidel 和 Tang](../../supplementary/Three-body-gaps/公开证书/)。本篇第一部分研究如何把该估计转移到闭曲面。' if zh else
                        'The planar inequalities and certificates are due to [Seidel and Tang](../../supplementary/Three-body-gaps/公开证书/). Section 2 studies their transfer to closed surfaces.')
@@ -173,8 +194,8 @@ def guide(p, zh):
             out.append('[配对态的完整熵曲线](../../drafts/Paired-state-entropy/)尚待证明。' if zh else
                        'The full entropy curve for paired states remains open. See the [working notes](../../drafts/Paired-state-entropy/README.en.md).')
     out.append(('## 引用' if zh else '## Citation'))
-    out.append((f"《{file['title']}》，数学物理手稿集，第 {number} 篇（2026）。[合订版]({BASE}/tree/papers-v2/{p['path']})。" if zh else
-               f"*{file['title']}*. Mathematical Physics, manuscript {number} (2026). [Second edition]({BASE}/tree/papers-v2/{p['path']})."))
+    out.append((f"《{file['title']}》，数学物理手稿集，第 {number} 篇（2026）。[第三版]({BASE}/tree/{EDITION}/{p['path']})。" if zh else
+               f"*{file['title']}*. Mathematical Physics, manuscript {number} (2026). [Third edition]({BASE}/tree/{EDITION}/{p['path']})."))
     out.append(('[编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)' if zh else
                 '[Compilation](../../BUILD.md) · [Edition concordance](../../history.md)'))
     return '\n\n'.join(out)
@@ -185,17 +206,44 @@ def history(data, zh):
             '[首页](README.zh-CN.md) · [目录](CONTENTS.zh-CN.md) · [English](history.md)' if zh else
             '[Home](README.md) · [Catalogue](CONTENTS.md) · [中文](history.zh-CN.md)']
     if zh:
-        rows.append(f"""## 合订版，2026 年 12 月 30 日
+        rows.append(f"""## 第三版
 
-[本版]({V2})按物理问题编为 17 篇中英文手稿。同一论证中的模型定义、引理、主定理、推广和数值核对共同构成一篇文章。第 01 篇第 7 节还纳入了原放在附证中的多尺度证明。新公式号的第一部分为所在节号，例如 (5.3) 表示第 5 节的第 3 式。
+[本版]({DOWNLOAD})保留第二版的引用编号。原 02、06、10 的主要定理、推导和附证并入下表所列章节。量子多体部分现有 {len(data)-1} 篇手稿。第 17 篇作为 QCD 工作稿单列，C 参数矩的数值偏差仍待解释。
 
-[第一版]({ARCHIVE})按推导阶段形成 22 个专题下的 68 份文稿。[第一版 PDF 和 TeX]({BASE}/releases/tag/manuscripts-2026-12-30)及旧版引文均可追溯。对照表按本版正文顺序排列，每个旧编号指向新稿中的对应节。引言、结论和若干证明已重写，故两版公式号不能直接互换。""")
+第 04 篇区分了已有的电荷隙下界与本文的尖锐下界。第 07 篇明确低能逼近所需的尺寸阈值。第 08 篇补充了混合场导数及半填充下极限次序的变分比较。第 15 篇给出致密磁通的适用范围和从双模矩到熵下界的推导。""")
     else:
-        rows.append(f"""## Second edition, December 30, 2026
+        rows.append(f"""## Third edition
+
+The [third edition]({DOWNLOAD}) retains the second-edition identifiers. The table locates the results, proofs and supplements of the three merged manuscripts. The many-body collection now comprises {len(data)-1} papers. Paper 17 remains a separate QCD working paper with an unresolved numerical discrepancy in the C-parameter moment.
+
+Paper 04 distinguishes the sharp charge-gap bound from earlier lower bounds. Paper 07 specifies the size threshold in the low-energy approximation. Paper 08 includes the mixed field derivatives and a variational comparison of the two orders of limits at half filling. Paper 15 gives the range of minimal fluxes and the argument from two-mode moments to the entropy bound.""")
+    current = {item["id"]: item for item in data}
+    changes = [("| 第二版 | 第三版 | 章节 |" if zh else "| Second edition | Third edition | Sections |"),
+               "| --- | --- | --- |"]
+    for old, (target, lo, hi, folder) in MERGED.items():
+        entry = current[target]
+        lang = entry["zh" if zh else "en"]
+        source = entry["path"] + "/" + lang["file"]
+        earlier = f"{BASE}/tree/papers-v2/preprints/{folder}"
+        links = []
+        for sec in range(lo, hi+1):
+            links.append(f"[{sec-lo+2} → {sec}]({source}#sec-{sec})")
+        changes.append(f"| [{old}]({earlier}) | [{target}. {lang['title']}]({source}) | " + " · ".join(links) + " |")
+    rows.append("\n".join(changes))
+    rows.append("旧 10 的式 (3.1) 归入新 08 的式 (4.5)，新 (7.1) 给出三个算子的动量表示。" if zh else
+                "Equation (3.1) of the former paper 10 is incorporated in (4.5) of paper 08. Its new (7.1) gives the momentum representation of three operators.")
+    if zh:
+        rows.append(f"""## 第二版与第一版
+
+[第二版]({V2})按物理问题编为 17 篇中英文手稿。同一论证中的模型定义、引理、主定理、推广和数值核对共同构成一篇文章。第 01 篇第 7 节还纳入了原放在附证中的多尺度证明。新公式号的第一部分为所在节号，例如 (5.3) 表示第 5 节的第 3 式。
+
+[第一版]({ARCHIVE})按推导阶段形成 22 个专题下的 68 份文稿。[第一版 PDF 和 TeX]({BASE}/releases/tag/manuscripts-2026-12-30)及旧版引文均可追溯。对照表按第三版正文顺序排列，每个旧编号指向新稿中的对应节。引言、结论和若干证明已重写，故两版公式号不能直接互换。""")
+    else:
+        rows.append(f"""## Second and first editions
 
 The [second edition]({V2}) organizes the material around 17 physical questions. Each manuscript integrates the model, estimates and applications that enter its main argument. Section 7 of paper 01 incorporates a multiscale proof previously found in the supplements. In an equation number such as (5.3), the first integer identifies the section.
 
-The [first edition]({ARCHIVE}) recorded the derivations as 68 texts in 22 groups. The [original PDFs and TeX sources]({BASE}/releases/tag/manuscripts-2026-12-30) remain available. The entries in each row below follow the new argument. Each earlier identifier links to its corresponding section in the second edition. Introductions, conclusions and parts of the proofs have been rewritten, so equation numbers need to be checked in the cited edition.""")
+The [first edition]({ARCHIVE}) recorded the derivations as 68 texts in 22 groups. The [original PDFs and TeX sources]({BASE}/releases/tag/manuscripts-2026-12-30) remain available. The entries below follow the order in the third edition. Each first-edition identifier links to its corresponding section in the current text. Introductions, conclusions and parts of the proofs have been rewritten, so equation numbers need to be checked in the cited edition.""")
     table = (['| 本版 | 旧编号对应的新稿章节 |', '| --- | --- |'] if zh else
              ['| Paper | Earlier identifiers linked to the corresponding sections |', '| --- | --- |'])
     for p in data:
@@ -263,8 +311,8 @@ def overview(data, zh):
 \usepackage{lmodern}
 \frenchspacing""")
     name = '数学物理手稿提要' if zh else 'Mathematical physics manuscripts'
-    lead = ('本文概述十七篇研究手稿的主要结论和适用条件。前十六篇讨论量子多体问题，从自旋链的低能谱、晶格电子的磁性和超导性，到量子霍尔态的压缩能、绝热输运和纠缠。最后一篇研究无质量量子色动力学中的小角能量关联。点击各篇标题可阅读原文。' if zh else
-            'This overview gives the principal results and assumptions of seventeen manuscripts. The first sixteen concern low-energy spectra in quantum spin chains, magnetism and superconductivity in lattice models, and the energy, transport and entanglement of quantum Hall states. The final paper treats the small-angle energy–energy correlation in massless quantum chromodynamics. Each title links to the full paper.')
+    lead = ('本集收录十三篇量子多体研究手稿和一篇微扰量子色动力学工作稿。多体部分讨论自旋链的低能谱、晶格电子的磁性和超导性，以及量子霍尔态的压缩能、绝热输运、纠缠和热力学。题目链接至全文，编号沿用第二版。' if zh else
+            'Thirteen manuscripts address spectra of spin chains, magnetism and superconductivity in lattice models, and the energy, transport, entanglement and thermodynamics of quantum Hall systems. A separate working paper concerns the small-angle energy–energy correlation in massless QCD. Each title links to the full text. The numbering follows the second edition.')
     top = r"""% !TeX program = @ENGINE@
 \documentclass[aps,prb,preprint,tightenlines,notitlepage,amsmath,amssymb,nofootinbib]{revtex4-2}
 @FONTS@

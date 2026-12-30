@@ -21,6 +21,6 @@ We study two attractive Hubbard models projected onto a dispersionless band on a
 
 ## Citation
 
-*Many-body gaps and finite-flux response in two projected flat-band superconductors*. Mathematical Physics, manuscript 03 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/03-Projected-flat-band-superconductivity).
+*Many-body gaps and finite-flux response in two projected flat-band superconductors*. Mathematical Physics, manuscript 03 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/03-Projected-flat-band-superconductivity).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

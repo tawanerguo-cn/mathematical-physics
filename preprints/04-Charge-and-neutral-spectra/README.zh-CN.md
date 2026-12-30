@@ -21,8 +21,10 @@
 
 - [填充因子为一的库仑铁磁体](../../supplementary/Quantum-Hall-ferromagnets/)
 
+[有限尺寸检验 · 预解式恒等式](../../supplementary/Quantum-Hall-ferromagnets/checks/resolvent.py)
+
 ## 引用
 
-《填充因子为一的量子霍尔铁磁体的电荷隙与中性激发谱》，数学物理手稿集，第 04 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/04-Charge-and-neutral-spectra)。
+《填充因子为一的量子霍尔铁磁体的电荷隙与中性激发谱》，数学物理手稿集，第 04 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/04-Charge-and-neutral-spectra)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

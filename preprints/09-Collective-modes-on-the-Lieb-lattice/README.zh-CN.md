@@ -20,6 +20,6 @@
 
 ## 引用
 
-《二聚化 Lieb 格子上的中性激发、光学吸收与低温自由能》，数学物理手稿集，第 09 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/09-Collective-modes-on-the-Lieb-lattice)。
+《二聚化 Lieb 格子上的中性激发、光学吸收与低温自由能》，数学物理手稿集，第 09 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/09-Collective-modes-on-the-Lieb-lattice)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

@@ -19,11 +19,11 @@ We study the inclusive energy–energy correlation produced by an electromagneti
 The [reproduction guide](REPRODUCE.md) lists the inputs for each test. The [original EEC-NNLO tree](source/) retains the files from revision c78d590.
 
 - The [NNLO calculation notes](source/eec_nnlo/STATUS_v20.md) describe the limitations of the numerical evaluation and the discrepancy in the C-parameter moment. The [loader](fetch_results.py) restores the [30 v20 archives](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20).
-- The [coefficient table](source/eec_nnlo/results/v22rjoin.json) contains the 21 coefficients of the second power correction. Its regression runs without the v20 archives.
+- The [coefficient table](source/eec_nnlo/results/v22rjoin.json) contains the 21 coefficients of the second power correction. The [four-parton cluster check](rr3/check.py) reassembles one double-real branch from [ten restored tables](rr3/inputs/). Both tests run without the v20 archives.
 - The [higher-order derivations](source/eec_n3lo_logs/INDEX.md) specify the hypotheses on logarithmic degree. The full-color bound $k-1$ at arbitrary order $k$ remains open.
 
 ## Citation
 
-*Power corrections and logarithmic bounds for the small-angle energy–energy correlation in massless QCD*. Mathematical Physics, manuscript 17 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/EEC-NNLO).
+*Power corrections and logarithmic bounds for the small-angle energy–energy correlation in massless QCD*. Mathematical Physics, manuscript 17 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/EEC-NNLO).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

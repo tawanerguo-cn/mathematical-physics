@@ -24,6 +24,6 @@
 
 ## 引用
 
-《闭曲面最低朗道能级中的 Moore–Read 谱隙与压缩能》，数学物理手稿集，第 11 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/11-Gaps-and-compression)。
+《闭曲面最低朗道能级中的 Moore–Read 谱隙与压缩能》，数学物理手稿集，第 11 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/11-Gaps-and-compression)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

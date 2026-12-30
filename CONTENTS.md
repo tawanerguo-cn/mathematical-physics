@@ -2,27 +2,21 @@
 
 [Home](README.md) · [中文](CONTENTS.zh-CN.md) · [Overview (PDF)](overview.pdf) · [Version history](history.md)
 
-[Spin chains](#spin-chains) · [Projected flat bands](#projected-bands) · [Quantum Hall and Hubbard ferromagnets](#ferromagnets) · [Superconductivity on the Lieb lattice](#lieb) · [Fractional quantum Hall systems](#quantum-hall) · [Perturbative quantum chromodynamics](#qcd)
+[Spin chains](#spin-chains) · [Projected flat bands](#projected-bands) · [Quantum Hall and Hubbard ferromagnets](#ferromagnets) · [Superconductivity on the Lieb lattice](#lieb) · [Fractional quantum Hall systems](#quantum-hall) · [Working paper in perturbative QCD](#qcd)
 
 <a name="spin-chains"></a>
 
 ## Spin chains
 
-<a name="paper-01"></a>
-
-### 01. [Path defects and low-energy spectra of Fredkin and Motzkin spin chains](preprints/01-Path-chain-spectra/README.md)
-
-In open chains with a fixed area deformation $t>1$, moving a peak or a flat step past a path defect determines the first positive energy. The Fredkin prefactor depends on parity, and the Motzkin prefactor has period four. In the separate critical window $|\log t|\le A_0 N^{-3/2}$ we obtain the upper bound $C/(N^3\log N)$ at fixed color number.
-
-[PDF](preprints/01-Path-chain-spectra/paper.pdf) · [TeX](preprints/01-Path-chain-spectra/paper.tex) · [Text](preprints/01-Path-chain-spectra/paper.md) · [中文](preprints/01-Path-chain-spectra/paper.zh-CN.pdf)
-
 <a name="paper-02"></a>
 
-### 02. [Color rotations, spectral gaps, and ground-state entanglement in Motzkin chains](preprints/02-Color-rotations-and-entanglement/README.md)
+<a name="paper-01"></a>
 
-A local constraint on the colors of a peak determines whether the ground state is unique or exponentially degenerate. In the family with a unique ground state, rotating the color pair on every arc preserves the full spectrum. At fixed $t>1$ this rotation can change the ground-state entropy from bounded to extensive.
+### 01. [Path defects, spectra, and entanglement in Fredkin and Motzkin chains](preprints/01-Path-chain-spectra/README.md)
 
-[PDF](preprints/02-Color-rotations-and-entanglement/paper.pdf) · [TeX](preprints/02-Color-rotations-and-entanglement/paper.tex) · [Text](preprints/02-Color-rotations-and-entanglement/paper.md) · [中文](preprints/02-Color-rotations-and-entanglement/paper.zh-CN.pdf)
+For fixed area weight $t>1$, the rate at which a peak or flat step crosses a path defect determines the gap and its parity dependence. For Motzkin chains with a single pairing projector, a rotation of the colors on each matched arc can change the ground-state entropy from bounded to extensive while preserving the spectrum of the whole chain.
+
+[PDF](preprints/01-Path-chain-spectra/paper.pdf) · [TeX](preprints/01-Path-chain-spectra/paper.tex) · [Text](preprints/01-Path-chain-spectra/paper.md) · [中文](preprints/01-Path-chain-spectra/paper.zh-CN.pdf)
 
 <a name="projected-bands"></a>
 
@@ -48,21 +42,15 @@ For the spherical Coulomb problem at filling one and zero Zeeman splitting, the 
 
 [PDF](preprints/04-Charge-and-neutral-spectra/paper.pdf) · [TeX](preprints/04-Charge-and-neutral-spectra/paper.tex) · [Text](preprints/04-Charge-and-neutral-spectra/paper.md) · [中文](preprints/04-Charge-and-neutral-spectra/paper.zh-CN.pdf)
 
-<a name="paper-05"></a>
-
-### 05. [Spin textures and binding of like charges in a quantum Hall ferromagnet at filling one](preprints/05-Skyrmion-binding/README.md)
-
-At fixed excess charge, rational maps describe spin textures at the electrostatic scale on a large sphere. A comparison of one- and two-charge energies gives distinct binding regimes. On the plane, sufficiently small positive Zeeman splitting gives isolated bound levels after removal of the common magnetic translation.
-
-[PDF](preprints/05-Skyrmion-binding/paper.pdf) · [TeX](preprints/05-Skyrmion-binding/paper.tex) · [Text](preprints/05-Skyrmion-binding/paper.md) · [中文](preprints/05-Skyrmion-binding/paper.zh-CN.pdf)
-
 <a name="paper-06"></a>
 
-### 06. [Charged spin textures in a quantum Hall ferromagnet at weak Zeeman splitting](preprints/06-Weak-field-textures/README.md)
+<a name="paper-05"></a>
 
-At fixed charge magnitude at least two, minimizing an energy over rational maps gives the coefficient of the first weak-field correction. A double pole minimizes it at charge two. For a single charge the long spin tail introduces logarithms. The analysis also determines the fluctuations of the measured charge profile near the two-charge minimum.
+### 05. [Skyrmion binding and the weak-field limit in a quantum Hall ferromagnet](preprints/05-Skyrmion-binding/README.md)
 
-[PDF](preprints/06-Weak-field-textures/paper.pdf) · [TeX](preprints/06-Weak-field-textures/paper.tex) · [Text](preprints/06-Weak-field-textures/paper.md) · [中文](preprints/06-Weak-field-textures/paper.zh-CN.pdf)
+Integer occupation constraints restrict the spin textures of a charged quantum Hall ferromagnet at filling one. A single charge has a logarithmic spin tail, whereas a pair selects a double pole in the weak-field limit. The resulting energy difference binds like charges. On the plane, the internal ground state is isolated from the dissociation spectrum.
+
+[PDF](preprints/05-Skyrmion-binding/paper.pdf) · [TeX](preprints/05-Skyrmion-binding/paper.tex) · [Text](preprints/05-Skyrmion-binding/paper.md) · [中文](preprints/05-Skyrmion-binding/paper.zh-CN.pdf)
 
 <a name="paper-07"></a>
 
@@ -76,11 +64,13 @@ A connected lowest-band projector with positive diagonal protects saturated ferr
 
 ## Superconductivity on the Lieb lattice
 
+<a name="paper-10"></a>
+
 <a name="paper-08"></a>
 
-### 08. [Superfluid stiffness, pair breaking, and flux periodicity on the dimerized Lieb lattice](preprints/08-Lieb-lattice-superconductivity/README.md)
+### 08. [Superfluid response and single-electron excitations on the dimerized Lieb lattice](preprints/08-Lieb-lattice-superconductivity/README.md)
 
-In the weakly attractive three-band model, the Hessian of the exact magnon dispersion in the repulsive model determines the superfluid stiffness. The analysis gives a positive transverse response, a pair-breaking threshold and a flux period approaching $hc/(2e)$ at fixed interior filling.
+In the weakly attractive three-band model, the Hessian of the exact spin-wave dispersion in the corresponding repulsive system gives the superfluid stiffness. The pair-breaking threshold and the asymptotic half-flux period hold at fixed hopping ratio $0<r<1$. For sufficiently small $r$ the lowest single-electron pole reaches the full odd-particle threshold.
 
 [PDF](preprints/08-Lieb-lattice-superconductivity/paper.pdf) · [TeX](preprints/08-Lieb-lattice-superconductivity/paper.tex) · [Text](preprints/08-Lieb-lattice-superconductivity/paper.md) · [中文](preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.pdf)
 
@@ -91,14 +81,6 @@ In the weakly attractive three-band model, the Hessian of the exact magnon dispe
 The first neutral excitation is fourfold degenerate on a large square torus. A spin selection rule excludes the lowest multimagnon states from optical absorption. The same low-energy spectrum determines the coefficient of the $T^2$ term in the canonical free energy after the thermodynamic limit.
 
 [PDF](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.pdf) · [TeX](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.tex) · [Text](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.md) · [中文](preprints/09-Collective-modes-on-the-Lieb-lattice/paper.zh-CN.pdf)
-
-<a name="paper-10"></a>
-
-### 10. [Single-electron poles and the one-hole ground state on the dimerized Lieb lattice](preprints/10-Single-electron-spectrum/README.md)
-
-Virtual transitions between bands give the single-electron pole a bandwidth of order $U^2/t$ at weak coupling. For sufficiently strong dimerization its lowest energy is the threshold in the full odd-particle sector. In the repulsive model one hole below half filling, every ground multiplet then has spin $(L^2-1)/2$.
-
-[PDF](preprints/10-Single-electron-spectrum/paper.pdf) · [TeX](preprints/10-Single-electron-spectrum/paper.tex) · [Text](preprints/10-Single-electron-spectrum/paper.md) · [中文](preprints/10-Single-electron-spectrum/paper.zh-CN.pdf)
 
 <a name="quantum-hall"></a>
 
@@ -154,7 +136,7 @@ Local collision constraints bound the entropy carried by states of subextensive 
 
 <a name="qcd"></a>
 
-## Perturbative quantum chromodynamics
+## Working paper in perturbative QCD
 
 <a name="paper-17"></a>
 

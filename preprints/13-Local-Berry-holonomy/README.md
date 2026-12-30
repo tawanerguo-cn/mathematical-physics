@@ -19,6 +19,6 @@ We study Berry transport in the fermionic Moore–Read model on a finite flat to
 
 ## Citation
 
-*Local Berry holonomy and path lengths for a moving Moore–Read quasihole on a torus*. Mathematical Physics, manuscript 13 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/13-Local-Berry-holonomy).
+*Local Berry holonomy and path lengths for a moving Moore–Read quasihole on a torus*. Mathematical Physics, manuscript 13 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/13-Local-Berry-holonomy).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

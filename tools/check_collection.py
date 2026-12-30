@@ -7,7 +7,7 @@ import subprocess
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from update_catalogue import documents, refresh
+from update_catalogue import MERGED, documents, refresh
 
 ROOT = Path(__file__).resolve().parents[1]
 EEC = "preprints/EEC-NNLO/source/"
@@ -86,7 +86,16 @@ def check_documents(files):
             if a != b:
                 require(re.search(r"[\u3400-\u9fff]", b), "display mismatch " + p["id"])
                 labels += 1
-    require(len(previous) == len(set(previous)), "a first-edition entry occurs twice")
+    require(len(previous) == len(set(previous)) == 68, "expected 68 distinct first-edition entries")
+    active = {p["id"] for p in catalog}
+    require(active.isdisjoint(MERGED) and active | set(MERGED) == {f"{n:02d}" for n in range(1, 18)},
+            "incomplete second-edition concordance")
+    for ext in ("", ".zh-CN"):
+        index = read("CONTENTS" + ext + ".md")
+        for old, (current, start, end, _) in MERGED.items():
+            paper = next(p for p in catalog if p["id"] == current)
+            require(f'name="paper-{old}"' in index and 2 <= start <= end <= 1 + len(paper["en"]["sections"]),
+                    f"invalid merged section range for {old}")
     print(f"Checked {len(catalog)} papers in two languages and {len(previous)} earlier entries.")
     print(f"Compared {formulas} display pairs including {labels} with translated labels and {tag_count} tags.")
 

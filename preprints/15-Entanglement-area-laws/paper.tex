@@ -95,7 +95,7 @@ On the sphere, rotational invariance fixes the mean occupation of every orbital.
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{2.1 Densest zero modes and two cuts}{2.1 Densest zero modes and two cuts}}
 
-On a sphere threaded by $L$ flux quanta, the lowest Landau level is a one-particle space of dimension $D=L+1$. Setting the conventional magnetic length to one gives the sphere radius $\sqrt{L/2}$. In affine coordinates, the holomorphic part of an $N$-particle wave function is a polynomial of degree at most $L$ in each variable. We consider the densest zero-energy states of the following two families of positive contact Hamiltonians, with all model parameters fixed. A zero of order at least $b$ when a cluster of particles coincides means that, at fixed cluster center and spectator coordinates, all terms of total degree below $b$ in the relative coordinates vanish.
+On a sphere threaded by $L\ge1$ flux quanta, the lowest Landau level is a one-particle space of dimension $D=L+1$. Setting the conventional magnetic length to one gives the sphere radius $\sqrt{L/2}$. In affine coordinates, the holomorphic part of an $N$-particle wave function is a polynomial of degree at most $L$ in each variable. We consider the densest zero-energy states of the following two families of positive contact Hamiltonians, with all model parameters fixed. A zero of order at least $b$ when a cluster of particles coincides means that, at fixed cluster center and spectator coordinates, all terms of total degree below $b$ in the relative coordinates vanish.
 
 \papertable{\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.203\linewidth}>{\raggedright\arraybackslash}p{0.276\linewidth}>{\raggedright\arraybackslash}p{0.237\linewidth}>{\raggedright\arraybackslash}p{0.214\linewidth}@{}}
 \textbf{Model} & \textbf{Vanishing conditions at coincidences} & \textbf{Admissible particle numbers and fluxes} & \textbf{$\nu,\gamma$} \\
@@ -145,7 +145,7 @@ The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supple
  \qquad
  s=\begin{cases}k,&\text{first family},\\2,&\text{second family}.\end{cases}}
 
-In fact the count is coefficientwise. At excess degree $e$ the multiplicity is bounded by the number of partitions of $e$ with $s$ colors. In the Read–Rezayi case the admissible partitions of Feigin, Jimbo, Miwa and Mukhin obey $\lambda_i-\lambda_{i+k}\ge2$ after the common pair factors are removed. Separating the indices into residue classes modulo $k$ and subtracting the minimum staircase in each class leaves $k$ ordinary partitions of total size $e$. For Laughlin states the quotient by all pair factors is simply a symmetric polynomial. For the Haffnian, the count separates paired and unpaired particles, giving the two colors in (2.4).
+In fact the count is coefficientwise. At excess degree $e$ the multiplicity is bounded by the number of partitions of $e$ with $s$ colors. In the Read–Rezayi case the admissible partitions of \href{https://arxiv.org/abs/math/0112127}{Feigin, Jimbo, Miwa and Mukhin}~\cite{ref7} obey $\lambda_i-\lambda_{i+k}\ge2$ after the common pair factors are removed. Separating the indices into residue classes modulo $k$ and subtracting the minimum staircase in each class leaves $k$ ordinary partitions of total size $e$. For Laughlin states the quotient by all pair factors is simply a symmetric polynomial. For the Haffnian, the count separates paired and unpaired particles, giving the two colors in (2.4).
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{2.3 Mean particle number and total degree}{2.3 Mean particle number and total degree}}
@@ -206,7 +206,7 @@ We apply the Jacobi triple product identity and use the fact that the value of t
 The last step follows by expanding the logarithm and summing the alternating series of reciprocal squares. The Gibbs variational principle yields $S\le\lambda\gamma_* a+s\pi^2/(6\lambda)$. Optimizing gives the explicit bound, valid at every system size,
 \paperequation{2.9}{\boxed{\displaystyle S\le\pi\sqrt{\tfrac23 s\gamma_* Np(1-p)} .}}
 
-For the Read–Rezayi family, Eq. (14) of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Quantum-Hall-area-laws/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BB\%BF\%E5\%B0\%84\%E7\%89\%B9\%E5\%BE\%81\%E6\%A0\%87\%E4\%B8\%8E\%E7\%86\%B5\%E7\%9A\%84\%E4\%B8\%8A\%E7\%95\%8C.md}{estimate using affine characters} further shows that we can replace $s=k$ by $s=3k/(k+2)$ in (2.9) and in the perimeter bound below, uniformly over all system sizes. This refinement uses a joint sum over particle-number sectors. Equation (2.4) still uses the original value of $s$.
+For the Read–Rezayi family, Eq. (14) of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Quantum-Hall-area-laws/\%E5\%A4\%8D\%E6\%A0\%B8/\%E4\%BB\%BF\%E5\%B0\%84\%E7\%89\%B9\%E5\%BE\%81\%E6\%A0\%87\%E4\%B8\%8E\%E7\%86\%B5\%E7\%9A\%84\%E4\%B8\%8A\%E7\%95\%8C.md}{estimate using affine characters} further shows that we can replace $s=k$ by $s=3k/(k+2)$ in (2.9) and in the perimeter bound below, uniformly over all system sizes. This refinement uses a joint sum over particle-number sectors. Equation (2.4) still uses the original value of $s$. The refinement uses the \href{https://arxiv.org/pdf/0710.1527\#page=7}{presentation of the principal subspace}~\cite{ref8} and the \href{https://deepblue.lib.umich.edu/bitstream/handle/2027.42/24732/0000154.pdf\#page=74}{modular transformation of affine characters}~\cite{ref9}.
 
 By (2.1), $N/L\to\nu$, so the upper bound scales with the perimeter. In real space we obtain
 \paperequation{}{\limsup_{B\to\infty}\frac{S_{\rm real}}{B}
@@ -255,7 +255,20 @@ At least $c B$ disjoint pairs of small disks fit along the cut, with the two mem
 
 To see why a finite moment detects entanglement, write $\Psi$ for the normalized zero mode and $K$ for the occupation bound. Divide the coherent-mode annihilation operator at a point $x$ by $\sqrt K$ and denote it by $c_x$. The moments $M_j=\|c_x^j\Psi\|^2$ belong to $[0,1]$, with $M_1$ bounded below by a positive constant and $M_j=0$ for $j>K$. Let $h=\lceil\log_2(K+1)\rceil$. If $M_d^2-M_{2d}\le\epsilon$ for every $d=2^j$ with $0\le j<h$, iteration gives $0=M_{2^h}\ge M_1^{2^h}-(2^h-1)\epsilon$. Thus one of these differences has a uniform positive lower bound.
 
-Holomorphicity transfers this strict inequality to sufficiently close disk centers. As shown in the two-mode estimate, normalized powers $X,Y$ of the respective local annihilation operators then satisfy the Hillery–Zubairy criterion $|\langle X^\dagger Y\rangle|^2-\langle X^\dagger X Y^\dagger Y\rangle\ge\varepsilon>0$. Applying the Fawzi–Renner recovery theorem to this moment bound gives a uniform positive lower bound on the conditional mutual information of the two physical modes for every finite-dimensional extension of their state.
+On the span of the state and all its annihilation descendants the occupation ceiling still holds. Thus the normalized coherent annihilators are contractions there. In a local holomorphic frame the Cauchy estimate on a fixed disk bounds their variation in operator norm by a constant times the distance between centers, after a choice of phases. The estimate is independent of $N$ precisely because it holds on this smaller invariant space. Angular averaging on each small disk gives a factor bounded away from zero at fixed disk radius. Hence for sufficiently close centers, normalized powers $X,Y$ of the two physical annihilators, restricted to occupations $0,\ldots,K$, are contractions with a uniform positive \href{https://arxiv.org/abs/quant-ph/0507168}{Hillery–Zubairy witness}~\cite{ref10}
+\paperequation{}{W(\rho)=|\langle X^\dagger Y\rangle_\rho|^2-
+      \langle X^\dagger X Y^\dagger Y\rangle_\rho\ge\varepsilon>0 .}
+
+Here is the quantitative step from this witness to entropy. Let $U,V$ be the modes, let $\omega_{UVE}$ extend their state $\rho$, and put $I=I(U:V\mid E)_\omega$ in nats. The \href{https://arxiv.org/pdf/1410.0664\#page=15}{Fawzi–Renner recovery theorem}~\cite{ref11} gives a channel $E\to VE$ recovering $\omega_{UVE}$ from $\omega_{UE}$ with trace-norm error at most $2\sqrt I$. Starting with $V_1=V$, apply the channel repeatedly on $E$ to produce $V_2,\ldots,V_q$ as in the \href{https://arxiv.org/abs/1410.4184}{extension argument of Li and Winter}~\cite{ref12}. Earlier $UV_j$ marginals are unchanged. Contractivity bounds the error in the $j$th marginal by $2(j-1)\sqrt I$, so their average $\bar\rho$ differs from $\rho$ in trace norm by at most $(q-1)\sqrt I$.
+
+For $\bar Y=q^{-1}\sum_jY_j$ acting on the copies, operators on distinct copies commute. Thus
+\paperequation{}{[\bar Y,\bar Y^\dagger]\le q^{-1}\mathbf 1,\qquad
+ \bar Y^\dagger\bar Y\le q^{-1}\sum_j Y_j^\dagger Y_j .}
+
+Cauchy–Schwarz in the extended state gives $|\langle X^\dagger\bar Y\rangle|^2\le\langle X^\dagger X\bar Y\bar Y^\dagger\rangle$. The two operator bounds imply $W(\bar\rho)\le1/q$. As the witness changes by at most three times the trace-norm distance,
+\paperequation{}{\varepsilon\le 1/q+3(q-1)\sqrt I .}
+
+Choosing $q=\lceil 2/\varepsilon\rceil$ gives $I\ge\varepsilon^2/[36(q-1)^2]$ for every finite-dimensional extension.
 
 The relevant modes and the restrictions of the lowest Landau level span a finite-dimensional one-particle space on each side, and the total particle number is fixed. Thus we may condition each pair on all preceding pairs. The chain rule and strong subadditivity bound the sum of these conditional mutual informations by the mutual information of the two sides, equal to $2S_{\rm real}$ by purity. This gives $S_{\rm real}\ge c' B$ without assuming independence and proves Theorem 2.1. $\square$
 
@@ -270,6 +283,15 @@ Use the oscillator coordinate $z=(x_{\rm phys}+iy_{\rm phys})/\sqrt2$ and measur
  \qquad\text{or}\qquad L=RN .}
 
 Thus $\nu=N/L$, and $\gamma$ retains the value in the table for the sphere. For the Haffnian family the result also applies if adding positive terms to the Hamiltonian leaves a nonzero kernel at the same particle number and flux.
+
+Here the flux is minimal among zero modes at fixed $N$ for $N>k$ in the Read–Rezayi family and $N>2$ in the Haffnian family. These conditions are automatic for sufficiently large disks. To see the finite-size restriction, note that for $N=k$ and $M=0$, or $N=2$ and $R=2$, the cluster constraint is empty and flux one already suffices.
+
+We give the degree argument for minimality. Write $J_N$ for the product of odd theta functions of the pair differences, with a simple zero on each diagonal. At a candidate flux $L'$ divide the wave function by $J_N^m$, with $m=M$ or $m=R-2$. The quotient is symmetric and holomorphic. By the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Quantum-Hall-area-laws/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%8E\%AF\%E9\%9D\%A2\%E9\%9B\%B6\%E7\%A9\%BA\%E9\%97\%B4\%E7\%9A\%84\%E5\%85\%B1\%E5\%90\%8C\%E5\%B9\%B3\%E7\%A7\%BB\%E5\%91\%A8\%E6\%9C\%9F.md}{translation multipliers, Eq. (3)}, its bundle has degree $b=L'-mN$ in each factor apart from a line bundle pulled back by the sum of the coordinates. Let $i$ be the greatest number of particles that can coincide without making the quotient identically zero. Then $i\le k$ or $i\le2$, respectively. Start with a nonzero value at $(u^i,y_1,\ldots,y_{N-i})$ with distinct centers. Translate the cluster by $(N-i)t$ and each other point by $-it$, with $t\in X$. The sum stays fixed. The nonzero pullback has degree $bNi(N-i)$, since multiplication by an integer $j$ has degree $j^2$.
+
+Each equation $Nt=y_j-u$ has $N^2$ distinct solutions, disjoint for different $j$. At each such collision the quotient vanishes to order at least $q=2$ by symmetry and maximality of $i$. Indeed, the first derivatives in the coinciding variables agree and sum to zero. For the Haffnian with $i=2$, the residual triple zero has order at least $q=3R-2-3(R-2)=4$. Thus
+\paperequation{}{bNi(N-i)\ge qN^2(N-i),\qquad L'\ge (m+q/i)N .}
+
+This proves the two lower bounds. At equality, the Haffnian constraint admits $J_N^R$ times a degree-$R$ theta function of the sum. For Read–Rezayi, multiply $J_N^M$ and a degree-$M$ theta factor of the sum by the symmetrized product of $k$ Laughlin factors $J_A^2\Theta_2(\sum_{j\in A}z_j)$ on groups $A$ of size $N/k$. Use the constant factor for $M=0$ and put the remaining twist in the same degree-two section $\Theta_2$ for every group. After division by $J_N^M$, evaluate on $N/k$ generic clusters of size $k$. Each surviving grouping takes one particle from each cluster, so the nonzero summands coincide. For target multipliers $(\alpha,\beta)$, take the Haffnian center-of-mass twist to be $(-1)^{R(N-1)}(\alpha,\beta)$. In the Read–Rezayi construction take the degree-$M$ factor with trivial twist and the degree-two factors with twist $(-1)^{M(N-1)}(\alpha,\beta)$, as follows from the odd theta multipliers. Positive-degree sections exist by Riemann–Roch on the torus.
 
 \textbf{Theorem (torus disks).} Let $\Psi$ be any normalized pure state in the full zero-energy subspace of the corresponding model. Let $A$ be an open disk with arbitrary center and radius $r$ in oscillator coordinates, with $2r\le a$. For sufficiently large $r$, the von Neumann entropy of the real-space cut satisfies
 \paperequation{3.1}{\boxed{\ c r\ \le\ S_A(\Psi)\ \le\ C r .\ }}
@@ -297,7 +319,7 @@ We need not assume in advance that the entropy is finite after removing the off-
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{3.2 Computing the total degree from the local density}{3.2 Computing the total degree from the local density}}
 
-Let $\rho(z)d\mu(z)$ be the expected particle-number measure in position space. The \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Quantum-Hall-area-laws/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%8E\%AF\%E9\%9D\%A2\%E9\%9B\%B6\%E7\%A9\%BA\%E9\%97\%B4\%E7\%9A\%84\%E5\%85\%B1\%E5\%90\%8C\%E5\%B9\%B3\%E7\%A7\%BB\%E5\%91\%A8\%E6\%9C\%9F.md}{common translation periods} give
+Let $\rho(z)d\mu(z)$ be the expected particle-number measure in position space. For sufficiently large $a$, the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Quantum-Hall-area-laws/\%E5\%A4\%8D\%E6\%A0\%B8/\%E7\%8E\%AF\%E9\%9D\%A2\%E9\%9B\%B6\%E7\%A9\%BA\%E9\%97\%B4\%E7\%9A\%84\%E5\%85\%B1\%E5\%90\%8C\%E5\%B9\%B3\%E7\%A7\%BB\%E5\%91\%A8\%E6\%9C\%9F.md}{common translation periods} give
 \paperequation{3.3}{\|\rho-\nu\|_\infty\le C e^{-c a^2} .}
 
 For each period $\omega\in\Lambda$, simultaneous magnetic translation of all particles by $b\omega/L$ acts by a scalar on the entire zero-mode space. One can take $b=kM+2$ for Read–Rezayi states and $b=2R$ for Haffnian states of either parity. In the first case, after division by the common pair factors, restriction to configurations of complete $k$-particle clusters is injective. The translation phase can then be read off on these configurations. In the second case the scalar action follows from the Haffnian momentum classification. Thus even an arbitrary superposition has density periodic under $(b/L)\Lambda$. Its nonconstant Fourier modes have wave numbers at least $2a/b$, and the Gaussian form factor of the lowest Landau level gives (3.3). An error of order $O(a^{-3})$ suffices for (3.1), whereas the $o(1)$ remainder in (3.5) uses the exponential estimate.
@@ -347,7 +369,10 @@ This follows from the Cauchy estimate for holomorphic one-particle functions on 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{3.4 Matching boundary points and detecting a singlet}{3.4 Matching boundary points and detecting a singlet}}
 
-Write $Y=\sum_i d_i^*d_i$ and $K_{ij}=\{d_i,d_j^*\}$. The separation of the centers and Eq. (6) of the \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/supplementary/Haffnian-low-energy-spectrum/\%E5\%A4\%8D\%E6\%A0\%B8/\%E6\%9C\%89\%E9\%99\%90\%E7\%95\%99\%E6\%95\%B0\%E5\%B1\%82\%E7\%9A\%84\%E7\%B2\%92\%E5\%AD\%90\%E5\%AF\%B9\%E4\%BC\%B0\%E8\%AE\%A1.md}{bound on the periodized Gaussian kernel} give $\|K\|\le C$. Indeed, the collection of all points and their periodic images on the covering plane still has a fixed minimum separation, so the absolute row sum at each center is uniformly bounded. By (3.3), $\langle Y\rangle\ge\nu m/2$. Normal ordering gives
+Write $Y=\sum_i d_i^*d_i$ and $K_{ij}=\{d_i,d_j^*\}$. The evaluation map $Tv=(v(x_i))_i$ on the lowest Landau level satisfies $K=TT^*$. Take the normalized constant modes $h_i$ on the unit disks centered at $x_i$ as in the preceding construction. These disks are disjoint. Angular averaging and Bessel's inequality give
+\paperequation{}{(1-e^{-1})\sum_i |v(x_i)|^2=\sum_i|\langle h_i,v\rangle|^2\le\|v\|^2 .}
+
+Consequently $\|K\|\le(1-e^{-1})^{-1}$. By (3.3), $\langle Y\rangle\ge\nu m/2$. Normal ordering gives
 \paperequation{}{\sum_{i,j}\|d_j d_i\Psi\|^2
  =\langle Y^2\rangle-\sum_{i,j}K_{ij}\langle d_i^*d_j\rangle
  \ge\langle Y\rangle^2-C\langle Y\rangle\ge c m^2 .}
@@ -473,7 +498,7 @@ Since the separation is at least four, the number of points within distance $j+1
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.5 A shape-independent upper bound for convex cuts}{4.5 A shape-independent upper bound for convex cuts}}
 
-\textbf{Corollary 4.2.} On the flat torus above, let $K$ be any planar convex body of diameter $R\ge1$. Suppose that some point of $K$ is the center of a planar chart of radius $20R$ that embeds in the torus. Then
+\textbf{Corollary 4.2.} On the flat torus above, let $K$ be any planar convex body of diameter $R\ge1$. Suppose that some point of $K$ is the center of an isometric planar chart of radius $20R$ that embeds in the torus. Then
 \paperequation{}{S(K)\le C R\le C'\operatorname{Per}(K)}
 
 \noindent with constants depending only on the model. This includes sequences with interior angles tending to zero, progressively flatter shapes, or unbounded numbers of corners. We make no claim of a corresponding uniform lower bound for arbitrarily thin convex bodies.
@@ -513,5 +538,23 @@ A. Chandran, M. Hermanns, N. Regnault, B. A. Bernevig, \emph{Bulk-Edge Correspon
 
 \bibitem{ref6}
 A. Sterdyniak, A. Chandran, N. Regnault, B. A. Bernevig, Parsa Bonderson, \emph{Real-Space Entanglement Spectrum of Quantum Hall States}, \href{https://arxiv.org/abs/1111.2810}{arXiv:1111.2810} (2011).
+
+\bibitem{ref7}
+B. Feigin, M. Jimbo, T. Miwa, E. Mukhin, \emph{A differential ideal of symmetric polynomials spanned by Jack polynomials at $\beta=-(r-1)/(k+1)$}, \href{https://arxiv.org/abs/math/0112127}{arXiv:math/0112127} (2001).
+
+\bibitem{ref8}
+C. Calinescu, J. Lepowsky, A. Milas, \emph{Vertex-algebraic structure of the principal subspaces of certain $A_1^{(1)}$-modules, II: higher level case}, \href{https://arxiv.org/pdf/0710.1527\#page=7}{arXiv:0710.1527} (2007).
+
+\bibitem{ref9}
+V. G. Kac, D. H. Peterson, \emph{Infinite-dimensional Lie algebras, theta functions and modular forms}, \href{https://deepblue.lib.umich.edu/bitstream/handle/2027.42/24732/0000154.pdf\#page=74}{Adv. Math. 53, 125–264} (1984).
+
+\bibitem{ref10}
+M. Hillery, M. S. Zubairy, \emph{Entanglement conditions for two-mode states}, \href{https://arxiv.org/abs/quant-ph/0507168}{arXiv:quant-ph/0507168} (2005).
+
+\bibitem{ref11}
+O. Fawzi, R. Renner, \emph{Quantum conditional mutual information and approximate Markov chains}, \href{https://arxiv.org/pdf/1410.0664\#page=15}{arXiv:1410.0664} (2014).
+
+\bibitem{ref12}
+K. Li, A. Winter, \emph{Squashed entanglement, k-extendibility, quantum Markov chains, and recovery maps}, \href{https://arxiv.org/abs/1410.4184}{arXiv:1410.4184} (2014).
 \end{thebibliography}
 \end{document}

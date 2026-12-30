@@ -237,7 +237,7 @@ class Paper:
             ("17", 3): [0.379, 0.235, 0.333],
         }.get((self.topic, len(columns)))
         if self.language == "en":
-            if self.topic == "02" and len(columns) == 4:
+            if self.topic == "01" and len(columns) == 4:
                 mixed = [0.201, 0.173, 0.295, 0.257]
             if self.topic == "12" and len(columns) == 5:
                 mixed = [0.141, 0.291, 0.138, 0.142, 0.213]

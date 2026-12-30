@@ -19,11 +19,11 @@
 [复算说明](REPRODUCE.md)列出各项检验所需的输入。原 [EEC-NNLO 源码](source/)保留在提交 c78d590 的状态。
 
 - [NNLO 计算记录](source/eec_nnlo/STATUS_v20.md)列出全角分布的求值限制及 C 参数矩的数值差异。[恢复程序](fetch_results.py)可从 [v20 的 30 个分卷](https://github.com/tawanerguo-cn/mathematical-physics/releases/tag/eec-v20)恢复原始数值文件。
-- [小角系数表](source/eec_nnlo/results/v22rjoin.json)给出第二个幂修正的 21 个系数。复算这一部分无需下载 v20 分卷。
+- [小角系数表](source/eec_nnlo/results/v22rjoin.json)给出第二个幂修正的 21 个系数。[四粒子簇检验](rr3/check.py)用[补齐的十张分项表](rr3/inputs/)复算其中一个双实发射分支。这两项复算均无需下载 v20 分卷。
 - [高阶推导](source/eec_n3lo_logs/INDEX.md)逐项说明哪些对数次数界已经得到，哪些依赖附加假设。任意阶全色上界仍未解决。
 
 ## 引用
 
-《无质量 QCD 中小角能量关联的幂修正与对数次数上界》，数学物理手稿集，第 17 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/EEC-NNLO)。
+《无质量 QCD 中小角能量关联的幂修正与对数次数上界》，数学物理手稿集，第 17 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/EEC-NNLO)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

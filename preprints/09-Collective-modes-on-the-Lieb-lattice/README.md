@@ -20,6 +20,6 @@ We study the three-band attractive Hubbard model on the dimerized Lieb lattice a
 
 ## Citation
 
-*Neutral excitations, optical absorption and low-temperature free energy on the dimerized Lieb lattice*. Mathematical Physics, manuscript 09 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/09-Collective-modes-on-the-Lieb-lattice).
+*Neutral excitations, optical absorption and low-temperature free energy on the dimerized Lieb lattice*. Mathematical Physics, manuscript 09 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/09-Collective-modes-on-the-Lieb-lattice).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

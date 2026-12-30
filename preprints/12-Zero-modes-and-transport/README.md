@@ -26,6 +26,6 @@ We give sufficient conditions for the full zero-energy space of a lowest-Landau-
 
 ## Citation
 
-*Microscopic zero modes and adiabatic transport in Moore–Read and Read–Rezayi models*. Mathematical Physics, manuscript 12 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/12-Zero-modes-and-transport).
+*Microscopic zero modes and adiabatic transport in Moore–Read and Read–Rezayi models*. Mathematical Physics, manuscript 12 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/12-Zero-modes-and-transport).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

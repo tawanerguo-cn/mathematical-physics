@@ -22,6 +22,6 @@
 
 ## 引用
 
-《Haffnian 模型及其多体变形的低能态与热力学界》，数学物理手稿集，第 14 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/14-Haffnian-low-energy-states)。
+《Haffnian 模型及其多体变形的低能态与热力学界》，数学物理手稿集，第 14 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/14-Haffnian-low-energy-states)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

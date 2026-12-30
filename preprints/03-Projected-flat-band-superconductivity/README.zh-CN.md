@@ -21,6 +21,6 @@
 
 ## 引用
 
-《两种投影平带超导体的多体能隙与有限磁通响应》，数学物理手稿集，第 03 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/03-Projected-flat-band-superconductivity)。
+《两种投影平带超导体的多体能隙与有限磁通响应》，数学物理手稿集，第 03 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/03-Projected-flat-band-superconductivity)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

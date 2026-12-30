@@ -18,8 +18,10 @@
 
 - [跃迁无序与自旋波](../../supplementary/Nearly-flat-band-ferromagnetism/)
 
+[有限尺寸检验 · 双带环面上的复跃迁](../../supplementary/Nearly-flat-band-ferromagnetism/checks/complex_projection.py)
+
 ## 引用
 
-《近乎平带 Hubbard 铁磁体的稳定性与自旋波谱》，数学物理手稿集，第 07 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/07-Nearly-flat-band-ferromagnetism)。
+《近乎平带 Hubbard 铁磁体的稳定性与自旋波谱》，数学物理手稿集，第 07 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/07-Nearly-flat-band-ferromagnetism)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

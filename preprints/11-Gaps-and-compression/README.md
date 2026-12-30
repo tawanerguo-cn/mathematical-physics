@@ -24,6 +24,6 @@ The planar inequalities and certificates are due to [Seidel and Tang](../../supp
 
 ## Citation
 
-*The Moore–Read gap and compression energy in the lowest Landau level on closed surfaces*. Mathematical Physics, manuscript 11 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/11-Gaps-and-compression).
+*The Moore–Read gap and compression energy in the lowest Landau level on closed surfaces*. Mathematical Physics, manuscript 11 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/11-Gaps-and-compression).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

@@ -78,6 +78,8 @@ At filling one, the lowest Landau level contains one electron per spatial orbita
 
 We consider a layer of zero thickness on a sphere, with the Coulomb potential evaluated at the three-dimensional chord distance. The lowest Landau level at flux $m$ contains $M=m+1$ spatial orbitals. We compare $M-1$, $M$, and $M+1$ electrons on the same sphere. This comparison removes the contribution of any chemical potential and retains the electrostatic energy of the net charge. With $g=e^2/(\epsilon\ell_B)$, the charge gap tends to $g\sqrt{\pi/8}$. At $M$ electrons the first excitation above the entire ground multiplet costs only $g\sqrt{\pi/2}/m$ to leading order.
 
+The value of the limiting energy was anticipated in the \href{https://doi.org/10.1103/PhysRevB.47.16419}{continuum theory of charged spin textures}~\cite{ref1} and follows as an upper bound from radial trial states. For the same microscopic sphere and fixed-flux second difference, the \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/5723}{Physics Commons problem PC-90734}~\cite{ref2} formulates the missing lower bound. The \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6490}{first uniform bound}~\cite{ref3} in that discussion was improved by \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6609}{Qian's two-orbital estimate}~\cite{ref4} to $\liminf_m\Delta_m^{\rm c}/g\ge0.471486$. The latter calculation also evaluates the radial upper bound. In our notation its nonuniform part is $m C_m/(2M)$, as in (3.2). We obtain the matching leading lower bound in the entire charged space and control the error after subtracting the constant harmonic.
+
 Both estimates start with the occupation of a normalized coherent orbital. Its deviation from one electron takes the values $-1,0,1$. We bound the second moment of the angular momentum distribution of this fluctuation. The bound ensures that the Coulomb energy controls the integral of the squared deviation. For $N$ electrons this integral is at least $|N-M|$ when the integration measure has mass $M$. In the neutral sector the same estimate controls the action of local orbital rotations. Averaging products of these rotations along great circles gives an energy lower bound proportional to the loss of total spin. This limits the number of spin sectors in a fixed window of excitation energies scaled by $m/g$.
 
 The charged spin textures of Moon and collaborators give trial states at the energy scale predicted by the effective theory. The issue is to match that prediction when minimizing over all many-body states. Along each quantization axis we successively include orbitals in order of decreasing angular momentum projection. The cumulative excess occupation is integer valued and changes by at most one at each step. Adjacent values therefore have nonnegative product. A resolvent decomposition converts these inequalities into a lower bound with a coefficient given by a one-particle exchange integral. Evaluating the two complementary trial determinants supplies the matching upper bound and relates their energy to the angular-momentum-one spin wave.
@@ -120,7 +122,7 @@ With the uniform net charge retained, the first \href{https://github.com/tawaner
 
 Here $\mathrm B$ is Euler's beta function. This level has total orbital angular momentum $1$ and total spin $M/2-1$. Its multiplicity, summed over all spin projections, is exactly $3(M-1)$. The \hyperlink{sec-7}{low-energy neutral spectrum} also gives the asymptotic values and multiplicities of all excitation energies for which $m(E-E_m(M))/g$ remains bounded.
 
-\href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{Nakajima and Aoki}~\cite{ref1} obtained the single-spin-wave dispersion on the sphere by angular momentum recoupling. \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Wójs and Quinn}~\cite{ref2} studied multiple spin waves in small spherical systems. To deduce (2.2) from the one-wave dispersion, one must exclude lower or coincident levels in every other total spin sector. We first obtain a bound that does this for sufficiently large spin deficits.
+\href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{Nakajima and Aoki}~\cite{ref5} obtained the single-spin-wave dispersion on the sphere by angular momentum recoupling. \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Wójs and Quinn}~\cite{ref6} studied multiple spin waves in small spherical systems. To deduce (2.2) from the one-wave dispersion, one must exclude lower or coincident levels in every other total spin sector. We first obtain a bound that does this for sufficiently large spin deficits.
 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{2.2 An exact representation in terms of projected densities}{2.2 An exact representation in terms of projected densities}}
@@ -251,7 +253,7 @@ By (2.3), the left-hand side of (2.10) equals $\langle\psi,\mathcal C\psi\rangle
 Here $b_i$ denotes a hole operator, distinct from the function $b(x)$ above. Under the particle–hole transformation the original spin-flip operators become $J^+_{\rm s}=\sum_i a_i^\dagger b_i^\dagger$ and its adjoint. Expanding the square and using the anticommutation relations on the space of $k$ electrons and $k$ holes gives
 \paperequation{}{\mathcal C=2k(M+1-k)-2J^+_{\rm s}J^-_{\rm s}.}
 
-Take the spin projection $J_{\rm s}^z=k-M/2$. For total spin $S_{\rm tot}=M/2-r$, the spin ladder formulas give
+Take the spin projection $J_{\rm s}^z=k-M/2$. Here $k$ counts up spins. A global spin rotation interchanges the two orientations, so the estimate also applies when $k$ counts down spins as in Sec. 7. For total spin $S_{\rm tot}=M/2-r$, the spin ladder formulas give
 \paperequation{}{\mathcal C=2r(M+1-r),\qquad 0\le r\le \min(k,M-k).}
 
 Combining this with (2.8) and (2.10) yields the rigorous bound on the full space
@@ -414,7 +416,7 @@ The first term is the energy of the uniform net charges. The second tends to $g\
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.1 Separation of the uniform charge}{4.1 Separation of the uniform charge}}
 
-For this kernel calculation we write $d\mu=d\Omega/(4\pi)$ for the probability measure, previously denoted by $d\sigma$. Thus each normalized orbital function acquires a factor $\sqrt M$. Here $x=(u_x,v_x)$ denotes a unit spinor representing a point on the sphere, with $u_x$ its first component. Set
+For this kernel calculation we write $d\mu=d\Omega/(4\pi)$ for the probability measure, previously denoted by $d\sigma$. Thus each normalized orbital function acquires a factor $\sqrt M$. In this section $(u_x,v_x)^{\mathsf T}=\overline{z_x}$ in the convention of Sec. 2.2. Thus $u_x$ here is the first scalar coordinate of the conjugate spinor, while in Sec. 2 it denotes a coherent orbital. Set
 \paperequation{}{b(x,y)=u_x\bar u_y+v_x\bar v_y,\qquad
 t=|b(x,y)|^2=\cos^2(\theta_{xy}/2).}
 
@@ -440,7 +442,7 @@ This also explains why the second difference retains $a$ even when both charged 
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{4.2 Two complementary occupied subspaces}{4.2 Two complementary occupied subspaces}}
 
-\href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{Equations (126)–(128) of Moon et al.}~\cite{ref3} already give the many-body wave functions of this pair of radial textures on the sphere. \href{https://arxiv.org/pdf/cond-mat/9407031\#page=25}{Equations (104)–(106) of the same paper}~\cite{ref3} use effective theory to discuss the energy of a single large texture and the energy reference for adding and removing electrons. \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{Appendix A of Fertig et al.}~\cite{ref4} describes the two corresponding angular momentum multiplets. Its \href{https://arxiv.org/pdf/cond-mat/9612210\#page=21}{final paragraph}~\cite{ref4} points out that subtracting the spherical Hartree self-energy of a single net charge can improve convergence. Here each net charge contributes $a/2$. The trial states and the limiting constant are known. We keep both self-energies in computing the finite-size second difference.
+\href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{Equations (126)–(128) of Moon et al.}~\cite{ref7} already give the many-body wave functions of this pair of radial textures on the sphere. \href{https://arxiv.org/pdf/cond-mat/9407031\#page=25}{Equations (104)–(106) of the same paper}~\cite{ref7} use effective theory to discuss the energy of a single large texture and the energy reference for adding and removing electrons. \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{Appendix A of Fertig et al.}~\cite{ref8} describes the two corresponding angular momentum multiplets. Its \href{https://arxiv.org/pdf/cond-mat/9612210\#page=21}{final paragraph}~\cite{ref8} points out that subtracting the spherical Hartree self-energy of a single net charge can improve convergence. Here each net charge contributes $a/2$. The trial states and the limiting constant are known. We keep both self-energies in computing the finite-size second difference.
 
 Let $j=m/2$, let $\mathbf L$ be the orbital angular momentum on $\mathcal H_m$, and let $\boldsymbol\sigma$ denote the spin Pauli matrices. Under simultaneous orbital and spin rotations the one-electron space decomposes into two irreducible components of angular momenta $j-1/2$ and $j+1/2$. The corresponding orthogonal projections are
 \paperequation{4.4}{P_-=\frac{jI-\mathbf L\cdot\boldsymbol\sigma}{M},\qquad
@@ -671,7 +673,7 @@ The smooth cutoff in this construction avoids an additional cost of order $m$ at
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{5.5 Simultaneous placement of the orbital clusters}{5.5 Simultaneous placement of the orbital clusters}}
 
-By \href{https://arxiv.org/pdf/1510.05236\#page=5}{Theorem 2 of Gigante and Leopardi}~\cite{ref5}, the unit sphere admits a partition into $d$ regions $B_i$ of probability measure $1/d$, each containing a spherical cap of radius $c/\sqrt d$ and having diameter at most $C/\sqrt d$. The unit sphere satisfies the hypotheses of the theorem since it is connected and the area of a small cap of radius $r$ is comparable to $r^2$. For the finitely many small values of $d$, one can use equal-area longitudinal sectors and adjust the constants. Let $\xi_i$ be the centers of the inscribed caps. Then $\rho(\xi_i,\xi_j)\ge c/\sqrt d$. By area comparison, for each $i$ there are at most $C(n+1)$ centers at distances in $[n/\sqrt d,(n+1)/\sqrt d)$ from it.
+By \href{https://arxiv.org/pdf/1510.05236\#page=5}{Theorem 2 of Gigante and Leopardi}~\cite{ref9}, the unit sphere admits a partition into $d$ regions $B_i$ of probability measure $1/d$, each containing a spherical cap of radius $c/\sqrt d$ and having diameter at most $C/\sqrt d$. The unit sphere satisfies the hypotheses of the theorem since it is connected and the area of a small cap of radius $r$ is comparable to $r^2$. For the finitely many small values of $d$, one can use equal-area longitudinal sectors and adjust the constants. Let $\xi_i$ be the centers of the inscribed caps. Then $\rho(\xi_i,\xi_j)\ge c/\sqrt d$. By area comparison, for each $i$ there are at most $C(n+1)$ centers at distances in $[n/\sqrt d,(n+1)/\sqrt d)$ from it.
 
 \Needspace{4\baselineskip}
 \subsubsection*{\texorpdfstring{5.5.1 Near orthogonality of the orbital clusters}{5.5.1 Near orthogonality of the orbital clusters}}
@@ -876,7 +878,7 @@ Multiplying the two expansions gives (6.2). For $l=1$, only $p_{1,1}=2/(m+2)$ co
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{6.4 Angular momentum recoupling and the planar limit}{6.4 Angular momentum recoupling and the planar limit}}
 
-In \href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{equation (2) on page 4}~\cite{ref1}, Nakajima and Aoki obtained the spherical single-spin-wave spectrum at integer filling in terms of Wigner $6j$ symbols. Their $2S,L$ correspond to our $m,l$, respectively, and $V_J$ is the pseudopotential for a pair of electrons of total orbital angular momentum $J$ and relative angular momentum $m-J$. After subtraction of the Zeeman term, their formula reads
+In \href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{equation (2) on page 4}~\cite{ref5}, Nakajima and Aoki obtained the spherical single-spin-wave spectrum at integer filling in terms of Wigner $6j$ symbols. Their $2S,L$ correspond to our $m,l$, respectively, and $V_J$ is the pseudopotential for a pair of electrons of total orbital angular momentum $J$ and relative angular momentum $m-J$. After subtraction of the Zeeman term, their formula reads
 \paperequation{6.8}{E_l=\sum_{J=0}^m (2J+1)V_J
 \left[\frac{(-1)^{m-J}}{M}-
 \begin{Bmatrix}j&j&l\\j&j&J\end{Bmatrix}\right].}
@@ -889,7 +891,7 @@ The inputs to (6.8) can also be computed directly from two-electron states. Fix 
 
 We used this two-electron expression to generate the pseudopotentials independently. For $1\le m\le 9$, we evaluated (6.8) in exact arithmetic for all $54$ pairs $(m,l)$. After removal of the common factor $gC_m$, every result agreed with the rational number in (6.4).
 
-In \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Figure 1 and the accompanying text on page 3}~\cite{ref2}, Wójs and Quinn discuss both multiple spin waves on the sphere and the dispersion on the infinite plane. The planar limit follows directly from (6.4). If $\lambda_l/m\to u<\infty$, the product gives $b_l\to e^{-u}$, and for each fixed $k$ we have $p_{l,k}\to e^{-u}u^k/k!$. The limiting distribution has total mass $1$, so we may pass to the limit in the expectation of the bounded sequence $a_k$. Using $a_k=\pi^{-1}\int_0^\pi\cos^{2k}\theta\,d\theta$ yields
+In \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{Figure 1 and the accompanying text on page 3}~\cite{ref6}, Wójs and Quinn discuss both multiple spin waves on the sphere and the dispersion on the infinite plane. The planar limit follows directly from (6.4). If $\lambda_l/m\to u<\infty$, the product gives $b_l\to e^{-u}$, and for each fixed $k$ we have $p_{l,k}\to e^{-u}u^k/k!$. The limiting distribution has total mass $1$, so we may pass to the limit in the expectation of the bounded sequence $a_k$. Using $a_k=\pi^{-1}\int_0^\pi\cos^{2k}\theta\,d\theta$ yields
 \paperequation{}{\lim_{m\to\infty}\frac{E_l}{g}
 =\sqrt{\frac{\pi}{2}}\left(1-e^{-u/2}I_0(u/2)\right),}
 
@@ -1002,7 +1004,7 @@ Thus each multiset contributes at least one direction. Estimate (7.8) alone does
 \Needspace{4\baselineskip}
 \subsection*{\texorpdfstring{7.3 Short-distance differences on the sphere}{7.3 Short-distance differences on the sphere}}
 
-We must rule out two types of states that the construction might miss. The first consists of states whose labels diverge. The second consists of states with several spin flips concentrated at the same point. For the corresponding collision and compactness estimates in a discrete flat band, see \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/03-Projected-flat-band-superconductivity/paper.md\#sec-5}{Sections 5.5–5.6 of the analysis of multipair states}~\cite{ref6}. Here the coherent states form a continuous family, and nearby orbitals can be arbitrarily close to parallel. We therefore need separate estimates for nearly coincident points.
+We must rule out two types of states that the construction might miss. The first consists of states whose labels diverge. The second consists of states with several spin flips concentrated at the same point. For the corresponding collision and compactness estimates in a discrete flat band, see \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/03-Projected-flat-band-superconductivity/paper.md\#sec-5}{Sections 5.5–5.6 of the analysis of multipair states}~\cite{ref10}. Here the coherent states form a continuous family, and nearby orbitals can be arbitrarily close to parallel. We therefore need separate estimates for nearly coincident points.
 
 Set $h=m^{-1/2}$. For a function $f$ on the sphere, write
 \paperequation{}{\mathcal G(f)=\int\!\!\int_{\rho(y,z)\le h}
@@ -1111,7 +1113,7 @@ Let $\chi$ be zero when the minimum pairwise distance is at most $2\delta$, equa
       \int\|A w_{\mathbf x}-f(\mathbf x)w_{\mathbf x}\|^2d\mu^k=0 .
  \end{aligned}}
 
-Here $\mathcal G_i$ denotes the short-distance difference form in coordinate $i$, integrated over all remaining coordinates. We used the bounded $\mu$-measure of a cap of radius $h$ and the fact that the extra squared difference due to the cutoff is bounded by $C h^2/\delta^2$ times the squared modulus of the original scalar.
+Here $\mathcal G_i$ denotes the short-distance difference form in coordinate $i$, integrated over all remaining coordinates. At fixed $\delta$, take $m$ large enough that $h<\delta$. If either endpoint of a one-coordinate step of length at most $h$ has $\chi\ne0$, both configurations have all mutual distances greater than $\delta$, where the preceding estimate for $a$ applies. We used the bounded $\mu$-measure of a cap of radius $h$ and the fact that the extra squared difference due to the cutoff is bounded by $C h^2/\delta^2$ times the squared modulus of the original scalar.
 
 \Needspace{4\baselineskip}
 \subsubsection*{\texorpdfstring{Reconstruction}{Reconstruction}}
@@ -1120,7 +1122,7 @@ Define
 \paperequation{}{\mathcal R(f)=\frac1{k!}\int f(\mathbf x)
                   |w_{\mathbf x}\rangle\langle w_{\mathbf x}|\,d\mu^k .}
 
-The frame identity gives $\|\mathcal R(f)\|_2\le \|f\|_2/\sqrt{k!}$ and
+Define $(F\xi)(\mathbf x)=\langle w_{\mathbf x},\xi\rangle/\sqrt{k!}$. The frame identity gives $F^*F=I$. Let $Q$ have vector kernel $(Aw_{\mathbf x}-f(\mathbf x)w_{\mathbf x})/\sqrt{k!}$. Then $A-\mathcal R(f)=QF$ and $\|QF\|_2\le\|Q\|_2$. Applying this factorization with $A=0$ and using $\|w_{\mathbf x}\|\le1$ also gives $\|\mathcal R(f)\|_2\le\|f\|_2/\sqrt{k!}$. In general,
 \paperequation{}{\|A-\mathcal R(f)\|_2^2\le
  \frac1{k!}\int\|A w_{\mathbf x}-f(\mathbf x)w_{\mathbf x}\|^2d\mu^k.}
 
@@ -1155,21 +1157,33 @@ At $N=M$ the entire ferromagnetic multiplet has zero excitation energy. Above it
 
 \begin{thebibliography}{99}
 \bibitem{ref1}
-T. Nakajima, H. Aoki, \emph{Composite-Fermion Picture for the Spin-Wave Excitation in the fractional quantum Hall system}, \href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{arXiv:cond-mat/9408004} (1994).
+S. L. Sondhi, A. Karlhede, S. A. Kivelson, E. H. Rezayi, \emph{Skyrmions and the crossover from the integer to fractional quantum Hall effect at small Zeeman energies}, \href{https://doi.org/10.1103/PhysRevB.47.16419}{Phys. Rev. B 47, 16419} (1993).
 
 \bibitem{ref2}
-Arkadiusz Wojs, John J. Quinn, \emph{Spin excitation spectra of integral and fractional quantum Hall systems}, \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{arXiv:cond-mat/0109548} (2001).
+yuema137, \emph{The skyrmion charge gap of the $\nu=1$ quantum Hall ferromagnet}, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/5723}{Physics Commons PC-90734, \#5723} (2026).
 
 \bibitem{ref3}
-K. Moon, H. Mori, Kun Yang, S. M. Girvin, A. H. MacDonald, L. Zheng, D. Yoshioka, Shou-Cheng Zhang, \emph{Spontaneous Inter-layer Coherence in Double-Layer Quantum-Hall Systems I: Charged Vortices and Kosterlitz-Thouless Phase Transitions}, \href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{arXiv:cond-mat/9407031} (1994).
+QingyunQian, \emph{A uniform positive lower bound for the Coulomb charge gap at filling one}, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6490}{Physics Commons PC-90734, \#6490} (2026).
 
 \bibitem{ref4}
-H. A. Fertig, L. Brey, R. Cote, A. H. MacDonald, A. Karlhede, S. L. Sondhi, \emph{Hartree-Fock Theory of Skyrmions in Quantum Hall Ferromagnets}, \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{arXiv:cond-mat/9612210} (1996).
+QingyunQian, \emph{Coulomb charge gap at filling one is at least 0.471486 in the limit inferior}, \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6609}{Physics Commons PC-90734, \#6609} (2026).
 
 \bibitem{ref5}
-Giacomo Gigante, Paul Leopardi, \emph{Diameter bounded equal measure partitions of Ahlfors regular metric measure spaces}, \href{https://arxiv.org/pdf/1510.05236\#page=5}{arXiv:1510.05236} (2015).
+T. Nakajima, H. Aoki, \emph{Composite-Fermion Picture for the Spin-Wave Excitation in the fractional quantum Hall system}, \href{https://arxiv.org/pdf/cond-mat/9408004\#page=4}{arXiv:cond-mat/9408004} (1994).
 
 \bibitem{ref6}
+Arkadiusz Wojs, John J. Quinn, \emph{Spin excitation spectra of integral and fractional quantum Hall systems}, \href{https://arxiv.org/pdf/cond-mat/0109548\#page=3}{arXiv:cond-mat/0109548} (2001).
+
+\bibitem{ref7}
+K. Moon, H. Mori, Kun Yang, S. M. Girvin, A. H. MacDonald, L. Zheng, D. Yoshioka, Shou-Cheng Zhang, \emph{Spontaneous Inter-layer Coherence in Double-Layer Quantum-Hall Systems I: Charged Vortices and Kosterlitz-Thouless Phase Transitions}, \href{https://arxiv.org/pdf/cond-mat/9407031\#page=29}{arXiv:cond-mat/9407031} (1994).
+
+\bibitem{ref8}
+H. A. Fertig, L. Brey, R. Cote, A. H. MacDonald, A. Karlhede, S. L. Sondhi, \emph{Hartree-Fock Theory of Skyrmions in Quantum Hall Ferromagnets}, \href{https://arxiv.org/pdf/cond-mat/9612210\#page=20}{arXiv:cond-mat/9612210} (1996).
+
+\bibitem{ref9}
+Giacomo Gigante, Paul Leopardi, \emph{Diameter bounded equal measure partitions of Ahlfors regular metric measure spaces}, \href{https://arxiv.org/pdf/1510.05236\#page=5}{arXiv:1510.05236} (2015).
+
+\bibitem{ref10}
 \href{https://github.com/tawanerguo-cn/mathematical-physics/blob/main/preprints/03-Projected-flat-band-superconductivity/paper.md\#sec-5}{\emph{Many-body gaps and finite-flux response in two projected flat-band superconductors}}, Mathematical Physics, manuscript 03 (2026).
 \end{thebibliography}
 \end{document}

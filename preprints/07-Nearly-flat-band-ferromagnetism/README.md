@@ -18,8 +18,10 @@ We study the repulsive Hubbard model at one electron per orbital of an isolated 
 
 - [Hopping disorder and spin waves](../../supplementary/Nearly-flat-band-ferromagnetism/)
 
+[Finite check · Complex hopping on a two-band torus](../../supplementary/Nearly-flat-band-ferromagnetism/checks/complex_projection.py)
+
 ## Citation
 
-*Stability and spin waves in nearly flat-band Hubbard ferromagnets*. Mathematical Physics, manuscript 07 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/07-Nearly-flat-band-ferromagnetism).
+*Stability and spin waves in nearly flat-band Hubbard ferromagnets*. Mathematical Physics, manuscript 07 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/07-Nearly-flat-band-ferromagnetism).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

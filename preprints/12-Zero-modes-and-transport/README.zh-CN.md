@@ -26,6 +26,6 @@
 
 ## 引用
 
-《Moore–Read 与 Read–Rezayi 模型的微观零模和绝热输运》，数学物理手稿集，第 12 篇（2026）。[合订版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/12-Zero-modes-and-transport)。
+《Moore–Read 与 Read–Rezayi 模型的微观零模和绝热输运》，数学物理手稿集，第 12 篇（2026）。[第三版](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/12-Zero-modes-and-transport)。
 
 [编译说明](../../BUILD.md) · [版本对照](../../history.zh-CN.md)

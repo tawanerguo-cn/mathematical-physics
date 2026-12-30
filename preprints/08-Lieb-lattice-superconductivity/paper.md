@@ -1,22 +1,24 @@
-# Superfluid stiffness, pair breaking, and flux periodicity on the dimerized Lieb lattice
+# Superfluid response and single-electron excitations on the dimerized Lieb lattice
 
-**Abstract.** We study the attractive Hubbard model on the two-dimensional Lieb lattice at zero temperature, retaining all three bands. The intracell and intercell hoppings are $t$ and $rt$, with $0<r<1$ fixed and $U/t>0$ sufficiently small. At balanced filling $0<\nu<1$ of the middle band, the stiffness for an electron twist equals $4\nu(1-\nu)$ times the zero-momentum Hessian of the exact one-magnon dispersion in the half-filled repulsive model. The Hessian has a positive definite leading term linear in $U$. A finite-volume gauge identity yields a positive static transverse response in every long-wavelength direction. With the interaction centered at half filling, adding or removing one electron costs $U/4+O_r(U^2/t)$ and breaking a pair at fixed particle number costs $U/2+O_r(U^2/t)$, uniformly in volume. For arbitrary twists we obtain two-sided quadratic bounds on the energy above the nearest half-flux minimum. At fixed interior filling the barrier remains of order $U$, while a flux shift of $hc/(2e)$ changes the energy by an amount tending uniformly to zero. The proof combines a single spectral flow for two spin sectors with an operator comparison on the full Fock space.
+**Abstract.** We study the three-band attractive Hubbard model on the two-dimensional Lieb lattice at zero temperature. We fix the ratio $0<r<1$ of intercell to intracell hopping and take the attraction $U$ sufficiently small compared with the intracell hopping $t$. At balanced flat-band filling $0<\nu<1$, the electron-twist stiffness equals $4\nu(1-\nu)$ times the zero-momentum Hessian of the exact one-magnon dispersion in the half-filled repulsive model. Differentiating first at finite volume gives a positive static transverse response in every long-wavelength direction. At half filling a variational bound rules out this positive value for the reversed order of limits. A flux shift of $hc/(2e)$ changes the energy by an amount tending uniformly to zero, while the barrier between adjacent minima remains of order $U$. With the interaction centered at half filling, the minimum costs of adding or removing an electron and of breaking a pair at fixed particle number are $U/4+O_r(U^2/t)$ and $U/2+O_r(U^2/t)$, respectively, uniformly in volume. Each addition and removal spectrum has one low-energy pole per momentum and spin, with positive limiting weight and bandwidth of order $U^2/t$. For sufficiently small fixed $r>0$, the dispersion has exactly two nondegenerate global minima. In this regime, on every sufficiently large torus the lowest pole energy equals the full odd-particle threshold. All ground multiplets of the repulsive model one electron below half filling then have spin $(M-1)/2$ for $M$ cells.
 
 <a name="sec-1"></a>
 
 ## 1. Introduction
 
-A flat band has no one-electron dispersion. In a partially filled flat band, the energy cost of carrying a supercurrent must therefore be understood in terms of the interacting states. Even when the pair density matrix exhibits long-range order, the energy response poses a separate question. A uniform twist of the boundary conditions can give a nonzero curvature in an ideal conductor. A more discriminating test is the static current induced by a transverse vector potential of long but finite wavelength. There is also a global question. As flux threads a hole of the torus, the minimizing state can change, and the curvature at zero flux alone gives no bound on the energy between neighboring minima.
+In a partially filled flat band, an electron has no kinetic-energy dispersion within the band. An attractive interaction can nevertheless give a pair a finite energy cost for carrying current. What sets that cost, and how does an unpaired electron move through the same system? We study both questions in the attractive Hubbard model on the two-dimensional dimerized Lieb lattice. The superfluid stiffness is linear in the attraction to leading order. The first momentum dependence of the single-electron energy appears one order later and comes from virtual transitions to the two dispersive bands.
 
-We address these questions for the two-dimensional attractive Hubbard model on the dimerized Lieb lattice. The ratio $r$ of intercell to intracell hopping is fixed in $(0,1)$. The middle band lies at zero energy and is separated from the two dispersive bands by a gap of at least $\sqrt{2}\,t(1-r)$. This separation suggests projecting onto the flat band at weak attraction. The difficulty is that the norm of the interaction grows with the area, while neutral excitations occur at energies that vanish with increasing system size. We keep the attraction $U>0$ fixed and sufficiently small as we increase the volume, and include virtual transitions to both dispersive bands.
+Each of the $M=L^2$ cells has one central site and two edge sites. For hopping amplitudes $t$ within a cell and $rt$ between cells, the middle band lies at zero energy, at least $\sqrt2\,t(1-r)$ from either dispersive band. We fix $0<r<1$ and a sufficiently small $u=U/t>0$ before letting $L$ grow. The one-particle gap alone does not justify a perturbation expansion uniform in volume. The interaction norm grows with the area, and neutral excitations can have energies tending to zero. We retain all three bands and use a common unitary spectral flow to compare several particle-number and spin sectors.
 
-The filling dependence of the stiffness follows from a spin symmetry. A particle–hole transformation on the down spins maps balanced populations in the attractive model to different spin weights of the half-filled repulsive model. On the ground-state spin multiplet, the second derivative in any real field direction is affine in the square of the spin weight. It therefore suffices to compare the highest weight with the weight one step below it. The corresponding excitation has a spin-up hole and a spin-down particle as its two coordinates. Both acquire the same gauge phase. Together with the spin identity, the resulting shift of the total momentum gives the factor $4\nu(1-\nu)$ multiplying the exact one-magnon curvature, where $\nu$ is the filling per spin measured from the filled lower band.
+A particle–hole transformation on the down spins maps balanced populations to spin weights of a single ground multiplet of the repulsive model at half filling. Its spin is $S=M/2$ for both parities of $L$, as proved in [Section 2.2](#sec-2). Within the multiplet the second derivative of the energy in any real field direction is affine in the square of the spin weight. It suffices to compare the highest weight and the next one. The latter contains a spin-up hole and a spin-down particle that acquire the same gauge phase. Their total momentum shift gives the exact one-magnon curvature in the stiffness formula, with the factor $4\nu(1-\nu)$ at flat-band filling $\nu$ per spin.
 
-At nonzero wave vector, the lowest magnon branch enters the energy Hessian with a denominator that vanishes in the long-wavelength limit. The two intermediate momenta contribute a single matrix of rank at most one. Gauge invariance fixes that matrix from the regular part of the response before any limit is taken. This gives a positive transverse response even along sequences of nonzero torus momenta tending to zero. The proof requires local bounds on the two-body operator and its field derivatives. We first derive the response from these bounds and then prove them by transporting the reference state and the whole low-energy one-spin-flip subspace with the same unitary spectral flow.
+The curvature at zero twist alone determines neither the static transverse response nor the energy between neighboring flux minima. At nonzero wave vector a small magnon energy occurs in the denominator of the response. A finite-volume gauge identity fixes this contribution from the regular part of the response and leaves a positive transverse eigenvalue in the long-wavelength limit. [Section 2](#sec-2) derives both responses using the two-body reduction proved in [Section 3](#sec-3). For finite flux the minimizing state can change. We compare the energies directly in [Section 5](#sec-5) by estimating the cost of exchanging opposite spins along paths that differ by one winding. The relative phase $e^{\pm2i\theta_i}$ for electron twist $\theta_i$ produces a barrier of order $U\nu(1-\nu)$.
 
-Changing the spin balance in the attractive model changes the total charge in the repulsive model. To obtain the corresponding energy thresholds, we use the spectral flow on the full Fock space and compare the transformed interaction with a sum of squared deviations of local orbital occupancies from one. This positive operator bounds both the charge deviation and the cost of departures from locally symmetric spin states. The first bound gives the leading energy cost $U/4$ per unit of population imbalance. One spin flip at fixed particle number changes this imbalance by two and costs $U/2$ to leading order. The second bound controls the coupling to the dispersive bands even in the presence of arbitrarily many neutral excitations.
+The local comparison underlying the flux bound also controls the energy at unequal spin populations. Their difference becomes the charge deviation from half filling in the repulsive model. [Section 4](#sec-4) bounds the cost per unit of imbalance by $U/4+O_r(U^2/t)$ uniformly in volume. Adding or removing an electron changes the imbalance by one unit. Breaking a pair by flipping a spin at fixed particle number changes it by two.
 
-The local comparison also permits a finite twist, for which one must minimize over all competing states at each flux. In the repulsive model, exchanging opposite spins along two paths that differ by one winding in direction $i$ gives a relative phase $e^{\pm 2i\theta_i}$ for electron twist $\theta_i$. The energy cost of these exchanges yields a barrier of order $U\nu(1-\nu)$ between adjacent half-flux points at fixed filling. A separate estimate on the symmetric second difference under a twist common to both spin species compares successive segments of the energy curve. After subtraction of their respective minimum energies, the segments agree at every nonzero displacement from a minimum up to a relative error of order $L^{-2}$ on a torus of side $L$.
+The odd-particle minimum is taken over all states at the new particle number. An electron probe samples only those with a nonzero matrix element. In the repulsive model the probe connects spin $S$ only to $S\pm1/2$, so a hole bound to a spin fluctuation could lie below the observed line. [Section 6](#sec-6) isolates the one-hole band at spin projection $S-1/2$ and proves that its spectral weight stays positive at interior filling. This gives a pole for every fixed $0<r<1$ at sufficiently weak coupling.
+
+To compare the pole with all other spin sectors we impose the additional condition of strong dimerization. We first fix a sufficiently small $r>0$ and then choose $u$ small enough at that $r$. Two isolated minima of the dispersion allow us to extend the energy above the continuous minimum to a sum of local squares. In [Section 7](#sec-7) this construction keeps the exact dispersion in the comparison. Restricting the minimum to the momentum grid costs at most $C_r U^2/(tL^2)$, whereas states orthogonal to the one-hole multiplets cost at least $c_r U/L^2$ above the continuous minimum. Both estimates retain the same power of $L$, so the coupling can be fixed independently of the volume.
 
 <a name="sec-2"></a>
 
@@ -41,12 +43,20 @@ $$
 $$
 Here $a$ runs over all physical sites. Fix $N_\uparrow=N_\downarrow=M+\ell$ with $0\le\ell\le M$. Let $E_{\ell,L}(A)$ be the ground-state energy in this sector. For the thermodynamic response we take $\ell/M\to\nu\in(0,1)$, where $\nu=1/2$ corresponds to one electron per site on average.
 
-**Response conventions.** For electron twist angles $\theta$ in the two directions, set $A_i(z)=\theta_i/L$. We use units in which the magnitude of the electron charge, $\hbar$, and the side length of a unit cell are all 1. Let $F_{i,q}(z)=e_i e^{iq\cdot z}$ for $q\in(2\pi/L)\mathbb Z^2$ and define the static kernel
+**Response conventions.** For electron twist angles $\theta$ in the two directions, set $A_i(z)=\theta_i/L$. We use units in which the magnitude of the electron charge, $\hbar$, and the side length of a unit cell are all 1. Let $F_{i,q}(z)=e_i e^{iq\cdot z}$ for $q\in(2\pi/L)\mathbb Z^2/(2\pi\mathbb Z^2)$ and define the static kernel
 $$
  \mathsf K_{\ell,L}(q)_{ij}=
  \frac1M \,\mathrm d^2 E_{\ell,L}(0)[F_{i,-q},F_{j,q}] . \tag{2.2}
 $$
-Here we extend the Hessian for real fields by complex bilinearity, equivalently computing the responses to sine and cosine fields separately. The current response is $-\mathsf K A$. In two dimensions, $\mathsf K_{\ell,L}(0)$ is exactly the Hessian of $E_{\ell,L}(\theta/L)$ with respect to $\theta$. We take all derivatives first at finite volume with both particle numbers fixed. If the variable is the pair twist $2\theta$, the curvature must be divided by 4.
+We extend the real Hessian $B=\mathrm d^2 E_{\ell,L}(0)$ by complex bilinearity. With $C_j(z)=e_j\cos(q\cdot z)$ and $S_j(z)=e_j\sin(q\cdot z)$, this gives
+$$
+ \begin{aligned}
+ M\,\mathsf K_{\ell,L}(q)_{ij}
+ &=B(C_i,C_j)+B(S_i,S_j)\\
+ &\quad+i\bigl[B(C_i,S_j)-B(S_i,C_j)\bigr].
+ \end{aligned}
+$$
+The mixed terms can be nonzero at finite wave vector. The current response is $-\mathsf K A$. In two dimensions, $\mathsf K_{\ell,L}(0)$ is exactly the Hessian of $E_{\ell,L}(\theta/L)$ with respect to $\theta$. We take all derivatives first at finite volume with both particle numbers fixed. If the variable is the pair twist $2\theta$, the curvature must be divided by 4.
 
 **Theorem (static response).** For each fixed $0<r<1$, there exists $u_*(r)>0$ such that the following statements hold for every fixed $0<U/t<u_*(r)$.
 
@@ -100,9 +110,9 @@ $$
 $$
 Since each bond joins different sublattices, the minus sign from anticommutation cancels the sublattice sign, and the spin-down hopping amplitudes are complex conjugated. The particle number becomes $3M$ and the spin weight becomes $m=\ell-S$, where $S=M/2$. Denote the ground-state energy in this weight space by $E_m^+(A)$. Then $E_{\ell,L}(A)=E_m^+(A)$.
 
-At zero field the ground space is a single multiplet of total spin $S$. For even $L$ this follows directly from [Lieb's Theorem 2](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.62.1201). The real hopping graph is connected, the two sublattices have sizes $M,2M$, and the repulsion is positive. To include both parities of $L$, we use Lieb’s Theorem 1 for the attractive model, as in the [spin-rotation argument](../../supplementary/Lieb-lattice-superconductivity/复核/自旋旋转与响应.md). For any allowed $m$, the inverse transformation gives a spin-balanced attractive model with an even number of electrons. In the same real configuration basis for both spins, its ground state can be represented by a strictly positive definite coefficient matrix. Fix a real orthonormal basis of the flat band. Fill the negative-energy band with both spins, occupy the same $\ell$-element subset of the flat-band basis with both spins, and sum with equal weights over all such subsets. The coefficient matrix of this trial vector is a nonzero positive semidefinite projection, so its overlap with the ground state is nonzero.
+At zero field the ground space is a single multiplet of total spin $S$. For even $L$ this follows directly from [Lieb's Theorem 2](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.62.1201). The real hopping graph is connected, the two sublattices have sizes $M,2M$, and the repulsion is positive. To include both parities of $L$, we use Lieb’s Theorem 1 for the attractive model, as in the [spin-rotation argument](../../supplementary/Lieb-lattice-superconductivity/复核/自旋旋转与响应.md). For every weight $-S\le m\le S$, the inverse transformation gives a spin-balanced attractive model with an even number of electrons. In the same real configuration basis for both spins, its ground state can be represented by a [strictly positive definite coefficient matrix](https://arxiv.org/pdf/1712.02694#page=8). Fix a real orthonormal basis of the flat band. Fill the negative-energy band with both spins, occupy the same $\ell$-element subset of the flat-band basis with both spins, and sum with equal weights over all such subsets. The coefficient matrix of this trial vector is a nonzero positive semidefinite projection, so its overlap with the ground state is nonzero.
 
-After the particle–hole transformation the trial vector has total spin $S$, since the negative-energy band is doubly occupied and the flat-band spins are in a fully symmetric state. Specifically, $\eta^+=\sum_a\tau_a c_{a\uparrow}^\dagger c_{a\downarrow}^\dagger$ becomes the total spin-raising operator under the transformation. Multiplication by the sublattice sign maps the negative-energy band to the positive-energy band and is constant on the flat band supported on the edge sites. Thus $\eta^-$ annihilates the state with the negative-energy band doubly filled. When $(\eta^+)^\ell$ acts on this state, the Pauli principle eliminates the creation terms involving the negative-energy band. What remains is precisely a nonzero multiple of the equal-weight sum of flat-band pair configurations. Uniqueness of the ground state at each fixed weight and conservation of total spin imply that the exact ground state also has total spin $S$.
+After the particle–hole transformation the trial vector has total spin $S$, since the negative-energy band is doubly occupied and the flat-band spins are in a fully symmetric state. Specifically, $\eta^+=\sum_a\tau_a c_{a\uparrow}^\dagger c_{a\downarrow}^\dagger$ becomes the total spin-raising operator under the transformation. Multiplication by the sublattice sign maps the negative-energy band to the positive-energy band and is constant on the flat band supported on the edge sites. Thus $\eta^-$ annihilates the state with the negative-energy band doubly filled. When $(\eta^+)^\ell$ acts on this state, the Pauli principle eliminates the creation terms involving the negative-energy band. What remains is precisely a nonzero multiple of the equal-weight sum of flat-band pair configurations. Uniqueness of the ground state at each fixed weight and conservation of total spin imply that the exact ground state also has total spin $S$. Every spin multiplet with $3M$ electrons contains weight $m_*=0$ for even $M$ or $m_*=1/2$ for odd $M$. Uniqueness at this weight therefore excludes a second ground multiplet of any spin.
 
 Set $b_a=c_{a\downarrow}c_{a\uparrow}$. The total spin-raising operator corresponds to $\sum_a \tau_a b_a^\dagger$ in the attractive model. Hence
 $$
@@ -142,7 +152,7 @@ $$
 $$
 The operator $T_L$ acts on two cell coordinates $(x,y)$. The label $x$ denotes a spin-up hole in the flat band, and $y$ a spin-down particle in the flat band. These coordinates merely parametrize the low-energy subspace. The exact eigenstates also include arbitrary virtual excitations in the dispersive bands on either side.
 
-The common spectral flow isolates the reference state at weight $S$ and a band of $M^2$ states at weight $S-1$. An auxiliary Zeeman field opens the gaps used to define this continuation. The field is constant in each sector and is removed in (2.8). After subtraction of the vacuum energy, the transformed interaction is bounded in quadratic form by $Cu N_{\rm ex}$, where $N_{\rm ex}$ counts excitations above the reference vacuum. This estimate keeps the two gaps open uniformly in the volume.
+The same spectral flow separates the reference state at weight $S$ and the $M^2$ low-energy states at weight $S-1$. At zero interaction, isolation within each sector comes from the gap to the dispersive bands. The auxiliary Zeeman term is a scalar within each sector. It makes the reference vacuum unique in the free Fock space and gives $H_0\ge bN_{\rm ex}$, with $N_{\rm ex}$ counting excitations above it. In the notation of Section 3, (3.16) bounds the complete difference $Y_s^\dagger H_sY_s-H_0-c_s I$ between $-CsN_{\rm ex}$ and $CsN_{\rm ex}$ as quadratic forms. This bound maintains both gaps uniformly in volume. We remove the auxiliary term in (2.8).
 
 We use four properties of the construction.
 
@@ -285,9 +295,38 @@ For a fixed small nonzero wave vector, first take the limit using (2.17), (2.12)
 
 The coupling threshold can depend on $r$. The proof supplies no practical numerical value for it. At $r=0$ the cells decouple, and at $r=1$ the single-particle bands touch. Neither endpoint is included.
 
-Equation (2.2) uses a complex Fourier basis. For a real transverse cosine field of unit peak amplitude with $q\ne -q$, the second derivative per unit area is half the corresponding complex quadratic form because the spatial average of $\cos^2$ is $1/2$. Placing the phases on intercell bonds fixes a unit-cell gauge for both the uniform and the spatially varying fields.
+Equation (2.2) uses a complex Fourier basis. For a real transverse cosine field of unit peak amplitude with $2q\not\equiv0$ modulo $2\pi\mathbb Z^2$, the second derivative per unit area is half the corresponding complex quadratic form because the spatial average of $\cos^2$ is $1/2$. Placing the phases on intercell bonds fixes a unit-cell gauge for both the uniform and the spatially varying fields.
 
 Both spin populations are fixed when taking the derivatives. At half filling, minimizing anew across sectors of different total particle number as the field varies would define a different variational problem. The response theorem makes no assertion about its second derivative.
+
+**Order of the limits at half filling.** Even with both particle numbers fixed, one cannot interchange the field derivative and the thermodynamic limit in (2.5). To see this, take a nonzero commensurate wave vector $q$, with $2q\not\equiv0$ modulo $2\pi\mathbb Z^2$, a real transverse unit vector $v$, and $G_q(z)=v\cos(q\cdot z)$. Write
+$$
+ e_{\nu,L}(a)=L^{-2}E_{\nu L^2,L}(aG_q),\qquad
+ \delta_a^2 e=\frac{e(a)+e(-a)-2e(0)}{a^2}.
+$$
+Take $L$ through multiples of the period of the field. The following upper bound needs no assumption that the thermodynamic energy density is twice differentiable. Indeed,
+$$
+ \limsup_{q\to0}\ \limsup_{a\to0}\ \limsup_{L\to\infty}
+       \delta_a^2 e_{1/2,2L}\ \le\ 0 . \tag{2.18}
+$$
+
+The simultaneous particle–hole transformation of both spins sends $A$ to $-A$ in (2.1) and exchanges the two end fillings. Complex conjugation reverses the field, hence $e_{0,L}(a)=e_{1,L}(a)$. Partition the torus of side $2L$ into four squares of side $L$. Put the ground state at filling zero in two squares and that at filling one in the other two, using periodic boundary conditions in each square before taking their product. These labels refer to the middle band. The product has exactly the two prescribed particle numbers at half filling. Replacing the four periodic hopping graphs by the original torus changes only $O(L)$ bonds of bounded norm, uniformly in $a$. The variational principle gives
+$$
+ e_{1/2,2L}(a)\le e_{0,L}(a)+O(t/L).
+$$
+At $a=0$ the spin multiplet gives $e_{1/2,2L}(0)=e_{0,2L}(0)$, and the endpoint energy per cell has a limit by Section 2.3. More explicitly,
+$$
+ \delta_a^2 e_{1/2,2L}\le \delta_a^2e_{0,L}
+ +\frac{2[e_{0,L}(0)-e_{0,2L}(0)]+O(t/L)}{a^2}.
+$$
+For each fixed $a\ne0$ the last fraction vanishes as $L\to\infty$.
+
+The endpoint response is $\mathsf I_L(q)$ by (2.7). Its energy density has uniformly bounded third derivatives along $G_q$ by Sections 2.3 and 3. Thus
+$$
+ \limsup_{L\to\infty}\delta_a^2 e_{1/2,2L}
+ \le \tfrac12 v^{\mathsf T}\mathsf I(q)v+O(|a|).
+$$
+Equation (2.12) proves (2.18). Taking $a\to0$ first at each finite volume gives the strictly positive transverse quadratic form of (2.5), with the factor $1/2$ for the real cosine. The interface cost in the trial state vanishes per cell at fixed field. The bound on its contribution to the difference quotient is of order $t/(La^2)$ and is not uniform as $a\to0$.
 
 The [small-torus calculations with all bands retained](../../supplementary/Lieb-lattice-superconductivity/checks/full/README.md) check the particle–hole transformation, the curvature interpolation, and the first-order expansion. The [geometric coefficient checks](../../supplementary/Lieb-lattice-superconductivity/checks/geometry/README.md) compute finite-size coefficients independently from the real-space projection and in momentum space. These calculations play no role in taking the thermodynamic limit or establishing the uniform remainder in (2.8).
 
@@ -502,7 +541,7 @@ $$
 $$
 Thus the second difference of the energy with respect to charge at half filling is $U/2+O_r(U^2/t)$. This gives a weak-coupling charge gap uniform in the volume for arbitrarily small fixed positive repulsion. The filling remains pinned at half filling at least throughout the interval $|\mu|<U/4-CU^2/t$ around zero chemical potential.
 
-[Grover](https://arxiv.org/pdf/2612.19847#page=1) gives a bound for all particle numbers on general graphs at strong coupling. The lower bound of [Goto, Koma, and Yoshida](https://arxiv.org/pdf/2509.19780#page=19) for a class of single-fermion excitations on the Lieb lattice assumes strong coupling and low density. The difficulty here is the abundance of low-energy neutral fluctuations at very weak coupling. We compare two operators directly on the full Fock space, allowing arbitrarily many such fluctuations.
+[Grover](https://arxiv.org/pdf/2612.19847#page=1) gives a bound for all particle numbers on general graphs at strong coupling. At strong coupling and low density on the Lieb lattice, [Goto, Koma, and Yoshida, Theorem 6.4](https://arxiv.org/pdf/2509.19780#page=19) bound $\|(H-E)A_\uparrow\Phi\|/\|A_\uparrow\Phi\|$ from below for a class of particle-addition probes. The threshold considered here is a minimum over the entire odd-particle sector. The difficulty here is the abundance of low-energy neutral fluctuations at very weak coupling. We compare two operators directly on the full Fock space, allowing arbitrarily many such fluctuations.
 
 ### 4.2 Spin symmetry of the zero-field spectral flow
 
@@ -671,7 +710,7 @@ More explicitly, suppose that both spin populations in the repulsive model lie i
 
 For an odd total electron number, every division into spin populations satisfies $|n_\uparrow-n_\downarrow|\ge1$. At the interior fillings in question we can attain equality, proving the result for the full odd-particle sector. At fixed even total electron number, suppose we require nonzero total spin. By spin-rotation symmetry, every allowed nonzero integer-spin multiplet contains weight 1, so the corresponding minimum energy is precisely the energy in the $S^z=1$ sector given above. At interior fillings, adding or removing an entire pair costs exactly zero energy because the neighboring balanced particle numbers remain in the same pseudospin multiplet.
 
-These are bounds on minimum energies. They give a positive gap and a first-order expansion uniform in the volume. They do not imply a pole of the single-electron Green function or convergence of the even–odd energy difference at fixed $U$ as $L\to\infty$. Hopping that breaks the bipartite structure or the band touching at $r=1$ would require a separate argument for the spin symmetry or the auxiliary gap.
+The bounds (4.1)–(4.2) leave a window of order $U^2/t$ for the odd-particle threshold. They give no information about the matrix element of an electron operator at that threshold. We use the comparison in two ways. At balanced populations we extend it to finite twists in [Section 5](#sec-5). Returning to zero field in [Section 6](#sec-6), we use (4.11)–(4.12) to isolate a spectral line whose dispersion lies on the scale of this window. Identifying its minimum with the full threshold requires a sharper comparison, given in [Section 7](#sec-7) for sufficiently small fixed $r$.
 
 <a name="sec-5"></a>
 
@@ -914,8 +953,367 @@ At either twist the phases can be moved to a seam with real hopping amplitudes. 
 
 <a name="sec-6"></a>
 
-## 6. Conclusions
+## 6. Single-electron poles and their dispersion
 
-At fixed dimerization and sufficiently weak attraction, the three-band model has a positive zero-temperature stiffness and a positive static transverse response at every fixed interior filling. The stiffness is determined by the exact one-magnon curvature after the particle–hole transformation. Only its leading weak-coupling coefficient is computed by flat-band projection. The same transformation relates the cost of breaking a pair to the charge gap of the half-filled repulsive system. The bounds on these thresholds are uniform in volume and allow low-energy neutral fluctuations.
+We now set the field to zero. The flux comparison concerned the lowest energy at fixed balanced populations. An electron probe changes the particle number and assigns a spectral weight to each final state. We first determine the low-energy part of this measure, then ask whether its lowest point is the minimum over all final states.
 
-The finite-flux result concerns the minimum energy at fixed spin populations for each twist. At fixed interior filling a barrier of order $U$ persists even as the energy difference under a shift by $hc/(2e)$ tends uniformly to zero. The estimates allow unequal depths at finite size and do not determine an exact parabolic profile. They concern a prescribed static field, with no dynamical electromagnetic field. The argument does not cover decoupled cells at $r=0$, band touching at $r=1$, or a transition at positive temperature.
+### 6.1 Pole energies and odd-particle thresholds
+
+Use the centered Hamiltonians $H_\pm=H_\pm(0)$ of Sections 2.1–2.2. Extending the notation of [Section 4.1](#sec-4), let $E_\pm(N)$ denote the minimum at total particle number $N$, with the spin populations free. The balanced initial state has $n=M+\ell$ electrons of each spin and energy $E_*=E_+(3M)$. We measure both the addition and removal costs from $E_*$.
+
+By the calculation preceding (4.6), the flat-band projection has diagonal weight $1/2$ on each edge site and zero weight at the center. The uniform pairing condition therefore applies to the projected model, whose single-electron line is flat at $U/4$ by [Eq. (9) of Herzog-Arbeitman et al.](https://arxiv.org/pdf/2209.00007#page=2). We retain both dispersive bands and distinguish the low-energy support of the electron spectral measure from the bottom of the spectrum at fixed particle number.
+
+**Theorem 6.1 (Single-electron poles).** For every fixed $0<r<1$ there are constants $u_0(r)>0$ and $c_r>0$. Fix $0<u<u_0(r)$ and let $\ell/M\to\nu\in(0,1)$. At each crystal momentum $k$ and for each spin, trace the electron-addition and electron-removal spectral measures of the balanced attractive ground state over the three orbitals. The restriction of each limiting measure to $0<\omega<c_rt$ consists of a single point mass. In terms of the positive energy cost, the two peaks have the common position
+$$
+ \varepsilon(k)=\frac U4+\frac{U^2}{t}g_u(k),\qquad
+ g_u(k)=\xi_r(k)+O_r(u). \tag{6.1}
+$$
+The error bound also holds after taking momentum derivatives of any fixed order. For every such $r$, the function $\xi_r$ is nonconstant, so the exact spectral line has strictly positive bandwidth $\Theta_r(U^2/t)$. The weights of the addition and removal lines are, respectively,
+$$
+ W_+(k)=(1-\nu)\,[1-O_r(u^2)],\qquad
+ W_-(k)=\nu\,[1-O_r(u^2)] . \tag{6.2}
+$$
+Both bracketed factors lie in $[1-C_ru^2,1]$. More precisely, for every $\varphi\in C_c((0,c_rt))$ and every sequence of allowed momenta $k_L\to k$, the finite-volume measures satisfy $\int\varphi\,d{\cal A}_{\pm,L}(k_L)\to W_\pm(k)\varphi(\varepsilon(k))$. This positive point mass gives a zero-width pole. A many-body level with vanishing matrix element for the probe would be absent from the measure, irrespective of its energy.
+
+**Theorem 6.2 (Ground states at fixed particle number).** There exists $r_0>0$ such that for every fixed $0<r<r_0$ the following holds for sufficiently small $u>0$, with the upper bound on $u$ independent of $L$. On every sufficiently large finite torus, each ground-state multiplet of the repulsive model at $N=3M\pm1$ has total spin
+$$
+ \boxed{\qquad S'=(M-1)/2 .\qquad} \tag{6.3}
+$$
+Let $\varepsilon_L(k)$ denote the finite-volume pole energy in Theorem 6.1 and $\Gamma_L$ the set of allowed momenta. For $1\le\ell\le M-1$,
+$$
+ \boxed{\quad
+ E_-(2n\pm1)-E_*=E_+(3M\pm1)-E_*=
+ \min_{k\in\Gamma_L}\varepsilon_L(k)
+ \ \longrightarrow\ \min_{k\in\mathbb T^2}\varepsilon(k).
+ \quad} \tag{6.4}
+$$
+The four energy differences agree already at finite $L$. The limit is taken at fixed $r,u$ for any sequence with $1\le\ell\le M-1$. Each minimizing grid momentum gives one ground-state multiplet in the repulsive model. At either odd particle number in the attractive model it gives one physical spin-$1/2$ doublet accessible from the balanced ground state by the corresponding single-electron process. These exhaust the ground states. In the repulsive model, every other total spin costs at least $c_r U/L^2$ above (6.4).
+
+**Theorem 6.3 (Motion of the unpaired electron).** In the parameter range of Theorem 6.2, the exact thermodynamic dispersion $\varepsilon(k)$ has exactly two nondegenerate global minima,
+$$
+ \pm(q_*,-q_*),\qquad
+ q_*=q_r+O_r(u),\qquad q_r=\pi/2+r+O(r^3) .
+$$
+The bandwidth and the limit in (6.4) are
+$$
+ \begin{aligned}
+ \max\varepsilon-\min\varepsilon
+   &=\frac{U^2}{t}\left[\frac{3r^2}{32\sqrt2}
+                  +O(r^4)+O_r(u)\right],\\
+ \min\varepsilon
+   &=\frac U4+\frac{U^2}{t}\left[-\frac{59r^2}{256\sqrt2}
+                  +O(r^4)+O_r(u)\right].
+ \end{aligned} \tag{6.5}
+$$
+The two error terms in (6.5) are used in order. First fix a sufficiently small $r>0$, then take $u$ small enough at that $r$. Interband processes give the unpaired electron a positive bandwidth and lower the threshold strictly below $U/4$. The allowed upper bound on $u$ may shrink as $r\to0$. Of the three results in this section, Theorem 6.1 alone applies to every fixed $0<r<1$.
+
+### 6.2 Isolation of the one-hole band at fixed spin projection
+
+We work in the repulsive model. The argument in [Section 2.2](#sec-2) gives the half-filled ground spin $S=M/2$ for even and odd $L$. At zero field the spectral flow $Y_u$ of [Section 3.4](#sec-3) sends $\Omega$ to the highest-weight ground state. By [Section 4.2](#sec-4) it commutes with spin rotations and conserves particle number. It also commutes with translations and preserves the real structure. Indeed, complex conjugation reverses the time variable in (3.12), so the oddness of the real kernel makes $iD_s$ real.
+
+For the dispersive bands keep the localized orbitals of Section 3.2. To estimate the cost of a vacancy in Section 7, choose the following equivalent gauge for the flat band, with zero central component and edge components
+$$
+ p(k)=\frac{(D_2,-D_1)^{\mathsf T}}{\sqrt{|D_1|^2+|D_2|^2}},
+ \qquad D_i=1+r e^{ik_i} .
+$$
+This choice differs from $V_0$ in Section 3.2 by a band unitary with an exponentially decaying kernel. Both frames are periodic, analytic near the real momentum torus and real in position space. The change of basis is independent of $u$, so it conjugates the full flow and leaves the locality bounds (3.13) intact. Write $b_{x\sigma}$ for the annihilation operator of the corresponding flat-band orbital in cell $x$.
+
+Consider $\mathcal K_u$ in (4.5), in units of $t$. At $(N_\uparrow,N_\downarrow)=(2M-1,M)$ the subspace with no dispersive-band excitations is spanned by
+$$
+ |x\rangle=b_{x\uparrow}\Omega\quad(x\in V_L) .
+$$
+Denote the projection onto this $M$-dimensional space by $P_1$. These free ground states at the specified weight have total spin $S'=S-1/2$. The flat band has one vacancy and no spin-down electrons. Thus $G=1/4$ on the range of $P_1$ by (4.6).
+
+The [charge estimates (4.11) and (4.12)](#sec-4) allow a min–max argument before invariance of $P_1$ has been proved. On its range $\langle \mathcal K_u\rangle=u/4+O_r(u^2)$ for normalized vectors. On its orthogonal complement at the same weight, every basis vector contains at least one dispersive-band excitation, and the quadratic form is bounded below by $\Delta/2$, where $\Delta=\sqrt2(1-r)$. For sufficiently small $u$, the lowest $M$ levels thus remain separated from the others in this weight space by at least $\Delta/4$ along the entire path from 0 to $u$. The spectral flow requires a gap of only $\Delta/16$, and its auxiliary Zeeman term is constant at fixed weight. By the [spectral-flow identity (3.12)](#sec-3), the same $Y_u$ maps the range of $P_1$ exactly onto these $M$ levels. Hence
+$$
+ [\mathcal K_u,P_1]=0,\qquad
+ P_1 \mathcal K_u P_1=(u/4)P_1+u^2 P_1 R_u P_1,
+ \tag{6.6}
+$$
+where $R_u$ is the second-order remainder in the [expansion (4.5)](#sec-4). We use $P_1$ both for the projection within this weight space and for its extension by zero to all other weights.
+
+In the range of $P_1$ there is just one basis vector for each crystal momentum relative to the reference state,
+$$
+ |k\rangle=\frac1{\sqrt M}\sum_x e^{ik\cdot x}|x\rangle .
+$$
+Set $g_{u,L}(k)=\langle k|R_u|k\rangle$ and $\varepsilon_L(k)=t(u/4+u^2g_{u,L}(k))$. Translation symmetry, the real structure, and interchange of the axes make $g_{u,L}$ real, even, and invariant under exchange of its two coordinates. In the flat-band gauge, interchanging the axes may give each electron a fixed minus sign, which does not affect the energy. Applying the particle–hole transformation with a sublattice-dependent sign to both spins and then interchanging the spins preserves $H_+$, maps $(2M-1,M)$ to $(2M,M+1)$, and preserves the highest weight at the reference half filling. We therefore obtain the same spectrum with one extra electron. Reversing the momentum leaves the result unchanged.
+
+**Thermodynamic limit and smoothness.** Subtracting from each local term of $R_u$ its expectation in $\Omega$ leaves the sum unchanged. Only terms whose support contains both $x,y$ contribute to $\langle x|R_u|y\rangle$. A diagonal element also requires the support to contain $x$. This follows because $\Omega$ is a product reference state in the band basis and all terms are even operators. By [Locality and parameter derivatives](../../supplementary/Lieb-lattice-superconductivity/复核/局域性与参数导数.md), these matrix elements and their derivatives of every fixed order in $u$ decay faster than any inverse power of $|x-y|$ and have limits at fixed positions. We can write $R_u$ as a weighted integral of the second derivative of $\mathcal K_u$, so the same estimates hold at $u=0$.
+
+Form a Fourier polynomial from the kernel using shortest displacements on the torus. If a coordinate equals half a period, split the coefficient equally between its two representatives in that coordinate. This extension preserves inversion and interchange of the axes, has uniform derivative bounds in $C^n(\mathbb T^2)$ for every fixed order, and converges in the same norm to a limit $g_u$. To see this, first use the decay estimates to truncate the terms far from the origin uniformly, then apply convergence at fixed positions. The uniform bound on the derivative with respect to $u$ also gives
+$$
+ \|g_{u,L}-g_{0,L}\|_{C^n}\le C_{r,n}u,\qquad
+ \|g_{0,L}-\xi_r\|_{C^n}\longrightarrow0,\qquad
+ \xi_r:=g_0 .
+ \tag{6.7}
+$$
+This joint convergence as $u\to0$ and $L\to\infty$ will control the minima in the [comparison of all spin sectors](#sec-7). The argument so far uses a gap only within one weight space. It leaves the ordering of levels at different weights undetermined.
+
+### 6.3 Selection rules for the single-electron spectrum
+
+The invariant subspace gives candidate energies. To identify the states visible to a physical electron, we also need their matrix elements. Set $c_{k\alpha\sigma}=M^{-1/2}\sum_z e^{-ik\cdot z}c_{z\alpha\sigma}$. For the spin-balanced ground state $|g\rangle$ of the attractive model, define the spectral measure for electron removal by
+$$
+ {\cal A}_{-,L}(k,d\omega)=
+ \sum_{\alpha=c,x,y}\sum_f|\langle f|c_{k\alpha\uparrow}|g\rangle|^2
+                   \delta_{E_f-E_*}(d\omega).
+$$
+For electron addition, use $c^\dagger_{k\alpha\uparrow}$ in the corresponding particle-number sector. Physical spin-rotation symmetry makes the two spins equivalent.
+
+The particle–hole transformation with a sublattice-dependent sign on the spin-down electrons leaves the spin-up probe unchanged. The initial state corresponds to the ground state of $H_+$ with quantum numbers $(S,m)$, where $m=\ell-S$. The single-electron creation operators and annihilation operators each form a spin-$1/2$ tensor, so final states can have only total spin $S\pm1/2$ in the repulsive model. These labels refer to the transformed spin. In the attractive model the spin gap of Section 4.6 forces the balanced ground state to be a physical spin singlet, so the probe creates physical spin $1/2$. In the $3M-1$ electron sector, a multiplet of total spin $S+1/2$ must have at least one higher-band excitation at weight $S+1/2$, since the number of spin-down electrons is then only $M-1$. In the $3M+1$ electron sector the same weight has $2M+1$ spin-up electrons and also requires at least one higher-band excitation. The [operator lower bound (4.11)](#sec-4) therefore places this entire channel above $c_rt$. In the other channel, $S'=S-1/2$, it suffices to consider the highest weight of Section 6.2, where there is exactly one state at each momentum below $c_rt$. We may fix $c_r$ below $\Delta/4$ and then restrict $u$ accordingly.
+
+More explicitly, the squared modulus of the matrix element for removing a spin-up electron differs from that for the same operation at the initial highest weight $m=S$ by a factor of
+$$
+ \frac{S+m}{2S}=\frac{\ell}{M}.
+ \tag{6.8}
+$$
+For adding a spin-up electron, the corresponding factor relative to adding a spin-down electron at the highest weight is $(S-m)/(2S)=(M-\ell)/M$. These are ratios of squared Clebsch–Gordan coefficients for $S\otimes\tfrac12\to S-\tfrac12$. Alternatively, insert the projection onto the entire final spin multiplet between the two operators. The diagonal matrix element in the ground-state multiplet is affine in $m$ because $\tfrac12\otimes\tfrac12$ contains only ranks 0 and 1. It vanishes at the endpoint from which the final multiplet is inaccessible. Normalization at the other endpoint using the highest weight or the lowest weight obtained by rotation gives the two factors.
+
+### 6.4 A uniform lower bound on the pole residue
+
+The spin coefficients fix the filling dependence, but leave a reduced matrix element that could in principle vanish with volume. For removal at the highest weight, write
+$$
+ z_{L,\alpha}(k,u)=
+ \langle -k|Y_u^\dagger c_{k\alpha\uparrow}Y_u|\Omega\rangle
+ =\sum_x e^{ik\cdot x}
+          \langle x|Y_u^\dagger c_{0\alpha\uparrow}^{\rm loc}Y_u|\Omega\rangle .
+ \tag{6.9}
+$$
+Here $c_{0\alpha\uparrow}^{\rm loc}$ denotes the orbital operator in the cell at the origin, already expressed in the band basis. The second equality uses translation invariance. Fixing the cell at the origin cancels the two normalization factors, and the translation phases of the reference state cancel.
+
+The transformed local operator decomposes into terms supported in balls about the origin, with norms decaying faster than any inverse power of the radius. The same holds for derivatives of any fixed order in $u$. The fact that $c^{\rm loc}$ is an odd fermionic operator does not affect the [locality proof](../../supplementary/Lieb-lattice-superconductivity/复核/局域性与参数导数.md). First decompose the exponentially localized band transformation into a sum over successive ball truncations. Then evolve the odd operator in each ball both with the full generator and with the generator restricted to a larger ball. The Duhamel formula for the difference involves only ordinary commutators of the operator with exterior **even** interaction terms. These vanish for disjoint supports, so the propagation estimate and the proof for parameter derivatives still apply. Taking differences of successive truncations gives the stated local decomposition. Each term must contain $x$ in its support to create a hole there. Hence the sum in (6.9) has uniformly bounded absolute displacement moments, and its summands have limits at fixed positions. This gives a limit along every sequence $k_L\to k$ and uniform bounds on derivatives through second order in $u$.
+
+By the canonical anticommutation relations, the electron annihilation operator for any normalized superposition of orbitals has norm 1. Thus
+$$
+ Z_L(k,u)=\sum_\alpha|z_{L,\alpha}(k,u)|^2\le1.
+$$
+Indeed, the Euclidean norm of the amplitude vector is the supremum over normalized orbital superpositions. At $u=0$ the flat-band orbital is normalized, so $Z_L(k,0)=1$. The differential equation for the flow gives a unitary on both sides of zero. Thus the norm bound holds also for negative $u$, without any assumption on the spectrum there. The maximum at zero implies $\partial_u Z_L(k,0)=0$, and the uniform bound on the second derivative gives
+$$
+ 1-C_r u^2\le Z_L(k,u)\le1. \tag{6.10}
+$$
+When a spin-down electron is added at the highest weight, the particle–hole transformation on both spins followed by spin interchange gives the same orbital trace of the weight as for electron removal. The sublattice signs of the orbitals leave this sum unchanged, and the real structure removes the effect of momentum inversion. Combining (6.8) with its addition counterpart gives the exact finite-volume weights $\ell Z_L/M$ and $(1-\ell/M)Z_L$, respectively, for removal and addition. Together with the energy convergence in Section 6.2, this proves the assertions of Theorem 6.1 concerning the spectral measures and weights.
+
+### 6.5 Second-order self-energy and the two momentum minima
+
+To determine the bandwidth we now calculate $\xi_r$, the first coefficient that can depend on momentum. In the two-dimensional space of edge orbitals introduce
+$$
+ d(k)=(1+r e^{ik_1},1+r e^{ik_2}),\qquad
+ E(k)=\sqrt{d(k)d(k)^\dagger},\qquad Q(k)=d(k)^\dagger d(k)/E(k)^2,\qquad
+ P(k)=I_2-Q(k).
+$$
+Here $P$ is the edge-orbital block of the flat-band projection, and $Q/2$ is the corresponding block of each dispersive-band projection. Let $\circ$ denote entrywise multiplication and $\langle\cdot\rangle$ normalized integration over the Brillouin zone, with $p,q$ independent and $s=k-p-q$. Then
+$$
+ \begin{aligned}
+ A(k)&=\left\langle
+ \frac{P(p)\circ P(q)\circ Q(s)}{2E(s)}
+ +\frac{P(p)\circ Q(q)\circ Q(s)}{4(E(q)+E(s))}
+              \right\rangle_{p,q},\\
+ \xi_r(k)&=\frac1{32}\left\langle\frac1E\right\rangle
+                     -\operatorname{tr}[P(k)A(k)] .
+ \end{aligned}\tag{6.11}
+$$
+Replacing all averages by the corresponding grid averages gives exactly the values of $g_{0,L}$ at the allowed momenta.
+
+The [derivation of the second-order self-energy](../../supplementary/Lieb-lattice-superconductivity/复核/单空穴的二阶自能.md) computes the second-order energies of the half-filled and one-hole Slater determinants separately at fixed momentum. Removing a flat-band electron changes the diagonal potential felt by the opposite spin. The cross term of this change with the original potential gives the constant in (6.11). The square of the change cancels exactly against the repeated-orbital terms excluded from the double transitions. The remaining contributions, with one transition for each spin, split according to their two energy denominators and give the two terms in $A$. Section 6.2 gives a volume-independent remainder, so the finite-lattice coefficients determine the expansion at fixed nonzero $u$.
+
+For every $0<r<1$ the function $\xi_r$ is nonconstant. [Section 6 of the self-energy proof](../../supplementary/Lieb-lattice-superconductivity/复核/单空穴的二阶自能.md) gives a test independent of the numerical value of the bandwidth. Shift both coordinates by $\pi$ and let $G_n$ be the Fourier coefficient of the shifted $1/E^2$ at $(n,-n)$. We have $G_n>0$, while the coefficient of $E^2\operatorname{tr}(P A)$ at the same displacement divided by $\sqrt n\,G_n^3$ tends to a strictly negative constant. If $\xi_r$ were constant, (6.11) would force this function to be a constant multiple of $E^2$, with all coefficients at these large displacements equal to zero. Thus for sufficiently small nonzero $u$ the exact spectral line has bandwidth
+$$
+ \frac{U^2}{t}\big[\max\xi_r-\min\xi_r+O_r(u)\big]>0.
+$$
+
+This proves the remaining assertion of Theorem 6.1. To locate the minima we now restrict to strong dimerization. For small $r$,
+$$
+ \xi_r(k)=\frac{r^2}{256\sqrt2}\,[12\cos(k_1-k_2)-47]+O(r^3).
+ \tag{6.12}
+$$
+The term of order $r^2$ has a whole line of minima at $k_1-k_2=\pi$ modulo $2\pi$. To resolve the degeneracy, set $k=(p+z,p-z)$ and $\gamma=3/(32\sqrt2)$. At fixed $p$ we first minimize over $z\in[0,\pi)$, in the direction normal to this line. The [expansion of the minimizing coordinate in Eqs. (6)–(9)](../../supplementary/Lieb-lattice-superconductivity/复核/二阶色散的两个极小点.md) gives $z_r(p)=\pi/2+r\cos p+O(r^3)$. It is the minimized energy $\xi_r(p+z_r(p),p-z_r(p))$ that first varies with $p$ through the term $\gamma r^4\sin^2p$. This term selects $p=0,\pi$, hence two opposite momenta. Subtracting the constant and this term leaves an $O(r^6)$ remainder in $C^2$. The two opposite minima have leading curvatures $\gamma r^4$ along $(1,1)/\sqrt2$ and $\gamma r^2$ along $(1,-1)/\sqrt2$.
+
+The quadratic term of $\min\xi_r$ is $-59r^2/(256\sqrt2)$. Here the $O(r^3)$ error obtained by evaluating (6.12) at the minimum improves to $O(r^4)$. Indeed, the coordinates of the minimum are given by the analytic implicit function above, so the minimum value is analytic in $r$. The transformation $r\mapsto-r$ is equivalent to shifting the entire momentum variable by $(\pi,\pi)$, making the minimum value even. The same [proof of the location of the minima](../../supplementary/Lieb-lattice-superconductivity/复核/二阶色散的两个极小点.md) gives the bandwidth through fourth order.
+
+Fix such an $r$ and use (6.7) to treat the change at the two minima as a small perturbation in $C^2$. Choose two disjoint small disks on which the Hessian is uniformly positive definite and outside which the energy stays a positive distance above the minimum. For sufficiently small $u$, the exact function $g_u$ has a unique minimum in each disk and no global minimum outside them. Inversion makes the two values equal. The transformation $(k_1,k_2)\mapsto(-k_2,-k_1)$ preserves each disk, so uniqueness keeps each minimizer on $k_1=-k_2$. The first-derivative error bounds the displacement by $O_r(u)$. This proves the claims of Theorem 6.3 about the dispersion. On sufficiently large finite lattices the smooth extension of $g_{u,L}$ likewise has exactly two nondegenerate global minima $\pm(q_{u,L},-q_{u,L})$, where $q_{u,L}\to q_*$. The grid itself need not contain the minimizers.
+
+### 6.6 Reduction of the ground-state problem to a variational bound
+
+Let $\mathcal P$ be the span of the range of $P_1$ and all its descendants under total spin lowering. The invariance proved in Section 6.2 and spin symmetry give $[\mathcal K_u,\Pi]=0$, where $\Pi$ projects onto $\mathcal P$. The spectrum in $\mathcal P$ is now known exactly. To prove Theorem 6.2 we must compare its lowest energy with the entire orthogonal complement, including the states that a single electron cannot excite.
+
+For strong dimerization the [variational argument below](#sec-7) will use two local estimates. A [lower bound on flat-band repulsion](../../supplementary/Lieb-lattice-superconductivity/复核/单空穴的平带排斥下界.md) controls double occupancy and neighboring spin singlets in the presence of a hole. A [decomposition into terms annihilating both the filled band and the one-hole states](../../supplementary/Lieb-lattice-superconductivity/复核/同时湮灭满带与单空穴.md) controls the remainder after the exact dispersion has been extracted. The required bound, in physical units, is
+$$
+ \min\operatorname{spec}(t\mathcal K_u|_{\mathcal P^\perp})
+     \ge\min_{k\in\Gamma_L}\varepsilon_L(k)+c'_r U/L^2
+       \quad(N=3M-1).
+ \tag{6.13}
+$$
+We first derive the consequences of (6.13). It places every one-hole ground state in $\mathcal P$, where each grid minimizer contributes exactly one spin-$S'$ multiplet. Particle–hole symmetry on both spins gives the same result at $N=3M+1$, yielding (6.3).
+
+In the attractive model with $2n\pm1$ electrons, the [spin-imbalance bound in Eq. (4.1)](#sec-4) puts the energy at least $3(U/4-C_r U^2/t)$ above $E_*$ if $|N_\uparrow-N_\downarrow|\ge3$. This exceeds the single-electron cost. For the remaining imbalances $\pm1$, a particle–hole transformation on spin down gives the repulsive model with $3M\pm1$ electrons, where the sign is that of the imbalance. The total particle number on the attractive side fixes the spin projection on the repulsive side,
+$$
+ m_{\rm f}=m+\tfrac12\quad(2n+1),\qquad
+ m_{\rm f}=m-\tfrac12\quad(2n-1).
+$$
+For $1\le\ell\le M-1$, both weights lie in $[-S',S']$. Each repulsive ground multiplet therefore contributes exactly one state of the required weight. A physical spin greater than $1/2$ on the attractive side would give a degenerate state with imbalance of magnitude at least 3, which has just been excluded. Equations (6.8) and (6.10) give nonzero single-electron weight for each resulting doublet. Finally, the uniform convergence $g_{u,L}\to g_u$ and the density of the momentum grids give the limit in (6.4). This reduces Theorem 6.2 to (6.13).
+
+### 6.7 Numerical checks and the scale of the comparison
+
+[Independent numerical calculations](../../supplementary/Lieb-lattice-superconductivity/checks/hole/README.md) evaluated the single and double transitions of the original three-band Hamiltonian on 87 finite-size samples and compared the results with (6.11). Two sets of grids were used to test the shifts of the minima and the bandwidth coefficients. These calculations test the second-order dispersion. The thresholds for $r$ and $u$ have not been optimized, and a sufficient constant in any one lemma need not apply to all three theorems. In particular, testing the dispersion on a sequence of finite lattices leaves open the essential comparison in (6.13). Its right-hand side involves the minimum of the exact dispersion and an energy difference that vanishes as $L^{-2}$.
+
+<a name="sec-7"></a>
+
+## 7. A variational bound in the full one-hole sector
+
+We prove (6.13) in the repulsive model at $N=3M-1$. Fix a sufficiently small $0<r<r_0$, choose $u>0$ sufficiently small at that $r$, and take $L$ sufficiently large. We work in units of $t$. An additive error of any fixed order in $u$ could exceed the required separation of order $u/L^2$. We therefore keep the exact dispersion on $\mathcal P$ and bound the remaining terms by operators vanishing on that subspace.
+
+### 7.1 The invariant subspace and its dispersion
+
+In the flat-band basis of [Section 6.2](#sec-6), the vectors $|x\rangle=b_{x\uparrow}\Omega$ span the range of $P_1$ and generate $\mathcal P$ by spin lowering. By (6.6) the range of $P_1$ is invariant under $\mathcal K_u$ throughout the coupling interval. Differentiating (4.5) at zero and using (4.6) gives $BP_1=P_1/4$. Subtracting the free and linear terms then gives the invariance under $R_u$. In the momentum basis we obtain
+$$
+ H_{\rm b}|k\rangle=0,\qquad B|k\rangle=\tfrac14|k\rangle,\qquad
+ R_u|k\rangle=g_{u,L}(k)|k\rangle . \tag{7.1}
+$$
+Thus the dimensionless excitation energy $e_L(k)=\varepsilon_L(k)/t$ is
+$$
+ e_L(k)=u/4+u^2g_{u,L}(k),\qquad k\in\Gamma_L=(2\pi/L)\mathbb Z_L^2 .
+ \tag{7.2}
+$$
+
+Use the smooth extension of $g_{u,L}$ from Section 6.2. The [derivative bounds (6.7)](#sec-6) and the [analysis of the minima](../../supplementary/Lieb-lattice-superconductivity/复核/二阶色散的两个极小点.md) in Section 6.5 allow us to fix two disjoint disks, independent of $u,L$, on which the Hessian is uniformly positive definite. Each disk contains one minimizer. Inversion gives equality of their values, and the energy off the disks stays uniformly above the minimum. These properties follow from the isolated band alone, before any comparison with other spin sectors.
+
+### 7.2 A positive local extension of the dispersion
+
+Subtract the minimum of the smooth extension before restricting to the grid. The continuous and grid minima satisfy
+$$
+ m_{u,L}=\min_{k\in\mathbb T^2}g_{u,L}(k),\qquad
+ 0\le\min_{\Gamma_L}g_{u,L}-m_{u,L}\le C_r L^{-2}.
+ \tag{7.3}
+$$
+Rounding a continuous minimizer to the nearest allowed momentum costs at most the stated amount by the uniform bound on the Hessian. The discrepancy is retained until the last step.
+
+**Lemma 7.1.** There exists a positive operator $T$ that conserves particle number and spin, admits a uniformly rapidly decaying local decomposition as in (3.13), and satisfies $T\Omega=0$. It preserves $\mathcal P$ and acts on its highest-weight space as the Fourier multiplier $g_{u,L}-m_{u,L}$.
+
+**Proof.** Write $g=g_{u,L}$ and $m=m_{u,L}$. Near each minimizer $k_0$ we have the exact decomposition
+$$
+ g(k)-m=(k-k_0)^{\mathsf T} A(k)(k-k_0),\qquad
+ A(k)=\int_0^1(1-s)\,\nabla^2g(k_0+s(k-k_0))\,ds .
+$$
+On the disks of Section 7.1, $A(k)$ is uniformly positive definite and has bounded derivatives of all orders. Its positive square root has the same properties. Away from both minima we can simply take $\sqrt{g-m}$. We combine these three local expressions using smooth real cutoff functions whose squares sum to 1. For instance, start with a nonnegative smooth partition of unity and divide each function by the square root of the sum of their squares. The neighborhoods and cutoffs can be chosen independently of $L,u$. On each disk multiply the two components of $A^{1/2}(k)(k-k_0)$ by the corresponding cutoff, and multiply $\sqrt{g-m}$ by the exterior cutoff. This gives
+$$
+ g(k)-m=\sum_{\alpha=1}^5|f_\alpha(k)|^2,\qquad
+ \|f_\alpha\|_{C^n}\le C_{r,n}\quad(n\ge0). \tag{7.4}
+$$
+Consequently, when we write $f_\alpha(k)=\sum_{d\in V_L}a_\alpha(d)e^{ik\cdot d}$ for $k\in\Gamma_L$, the coefficients $a_\alpha$ are the periodizations of the continuous Fourier coefficients. They decay faster than any power of the torus distance, with uniform constants.
+
+Let $h_x,s_x$ denote the projections onto zero and single occupancy, respectively, of the zero-band orbital $x$. Set
+$$
+ V_{zx}=
+ \begin{cases}
+ h_x,&z=x,\\
+ -\displaystyle\sum_\sigma b^\dagger_{x\sigma} b_{z\sigma}h_x s_z,&z\ne x.
+ \end{cases}
+$$
+This two-site operator moves a hole from $x$ to $z$. The minus sign follows from the convention $|x\rangle=b_{x\uparrow}\Omega$, since $-b^\dagger_{x\uparrow}b_{z\uparrow}b_{x\uparrow}\Omega=b_{z\uparrow}\Omega$. Thus $V_{zx}$ acts as the matrix unit $|z\rangle\langle x|$ on the highest-weight one-hole space. On the entire Fock space, $V_{zx}^\dagger=V_{xz}$ because the projections restrict the initial and final occupations to an exchange of a singly occupied site and a vacancy. The operator is spin invariant and annihilates $\Omega$. Define
+$$
+ C_{\alpha,z}=\sum_x a_\alpha(x-z)V_{zx},\qquad
+ T=\sum_{\alpha,z} C_{\alpha,z}^\dagger C_{\alpha,z}. \tag{7.5}
+$$
+On the highest-weight one-hole state with coefficients $M^{-1/2}e^{ik\cdot x}$, the output of $C_{\alpha,z}$ is $M^{-1/2}e^{ik\cdot z} f_\alpha(k)|z\rangle$. Hence the multiplier of $T$ is exactly (7.4). In each product $C_{\alpha,z}^\dagger C_{\alpha,z}$, group the terms by the larger of the two displacement lengths. The uniform norm bound on $V_{zx}$ and the decay of the coefficients faster than any power imply the locality bounds of (3.13) for the resulting groups. This proves the lemma.
+
+The sum of squares in (7.5) addresses a difficulty with moving holes. A change in the position of a vacancy changes the set of sites carrying the background spins. Positivity of a scalar Fourier multiplier alone gives no positivity statement for the corresponding hopping operator on those spin spaces. The construction enforces positivity on the full Fock space while reproducing the multiplier exactly on the fully symmetric one-hole multiplets.
+
+### 7.3 Relative bounds on the remaining interaction
+
+We next need an estimate that vanishes on $\mathcal P$. Keep the number operators $N_0,N_{\rm h}$ of Section 4.2 and let $D$ count doubly occupied flat-band orbitals. Write $S_{\rm nn}=\sum_{x\sim y}P^-_{xy}$, summing each undirected nearest-neighbor bond once. Here $P^-_{xy}$ projects onto configurations with both orbitals singly occupied and their spins in a singlet. Define
+$$
+ \mathcal Q=N_{\rm h}+D+S_{\rm nn} .
+$$
+In the sector with $3M-1$ electrons, $N_{\rm h}=D=0$ forces exactly one zero-band vacancy. We therefore assign no cost to a single vacancy in $\mathcal Q$.
+
+Two local bounds play distinct roles. The first controls $\mathcal Q$ by positive terms already present at first order. The second controls the signed remainder by $\mathcal Q$.
+
+**Lemma 7.2.** Let $f_a$ be the unnormalized column of the flat-band projection corresponding to the physical edge site $a$, and set $A_a=b_\downarrow(f_a)b_\uparrow(f_a)$ and $\mathcal A=\sum_a A_a^\dagger A_a$. Then
+$$
+ G=\mathbb E_{\rm h} B=\tfrac14(M-N_0)+\mathcal A,\qquad
+ \mathcal Q\le C_r (N_{\rm h}+\mathcal A) \quad (N=3M-1).
+ \tag{7.6}
+$$
+The first identity follows by expanding the square in [Eq. (4.6)](#sec-4). On a normalized orbital, $(n_\uparrow+n_\downarrow-1)^2=1-n_\uparrow-n_\downarrow+2n_\uparrow n_\downarrow$. The weight of each edge site in the flat band is $1/2$.
+
+For the second inequality the [local repulsion estimate](../../supplementary/Lieb-lattice-superconductivity/复核/单空穴的平带排斥下界.md) gives $D+r^2 S_{\rm nn}\le C\mathcal A+C r^2 N_{\rm h}$ for $0<r\le1/4096$. The constant $1/4096$ is sufficient for this estimate and does not specify $r_0$ in the ground-state theorem. To see the role of the vacancy, subtract the two pair annihilation operators for the two edge sites of one cell. Their common intracell term cancels. The leading difference measures the difference of singlet amplitudes on the two outgoing bonds. Projecting the output onto states with exactly one of the two neighbors vacant separates the amplitudes whenever the other neighbor was occupied.
+
+Different initial hole positions can give the same three-vacancy output. For a single initial hole, the singlet on an affected bond is bounded by those on a three-edge detour around the plaquette on the opposite side. This follows by expressing the exchange of its endpoints as successive exchanges along the detour and back. With two or more initial vacancies, their number is controlled by $D+N_{\rm h}$. These estimates avoid charging the one vacancy that is already present in every state of $\mathcal P$.
+
+**Lemma 7.3.** Let $F$ be a Hermitian, particle-number-conserving, spin-invariant operator with the rapid spatial decay specified in (3.13). If $F\Omega=F|x\rangle=0$ for every $x$, then on every unit vector in the sector $N=3M-1$,
+$$
+ |\langle F\rangle|\le C\langle\mathcal Q\rangle,\qquad
+ |\langle F-\mathbb E_{\rm h}F\rangle|
+     \le C\sqrt{\langle N_{\rm h}\rangle\langle\mathcal Q\rangle}.
+ \tag{7.7}
+$$
+The [local decomposition for zero and one hole](../../supplementary/Lieb-lattice-superconductivity/复核/同时湮灭满带与单空穴.md) uses both annihilation conditions. First regroup the local terms so that each annihilates the fully symmetric spin multiplet with the reference occupations in its support. The local one-hole matrix elements then sum to zero for every fixed pair of hole positions $x,y$. Subtracting these matrix elements times the operators $\delta_{yx}I-\sum_\sigma b^\dagger_{x\sigma}b_{y\sigma}$ leaves the total operator unchanged. These operators act as matrix units on the one-hole highest weights and annihilate $\Omega$. For each input position $x$, the remaining amplitudes into the dispersive bands cancel upon summing over supports. Grouping the terms in order of increasing support radius transfers this cancellation to each local term while retaining rapid decay.
+
+Each resulting term annihilates the local states with no dispersive-band excitation, zero or one vacancy in the flat band, and a fully symmetric spin state on the remaining singly occupied orbitals. Its expectation is therefore bounded by the probability of a dispersive-band excitation, double occupancy, at least two vacancies, or a departure from spin symmetry on its support, times its norm. The weighted sum of these probabilities is controlled by $\langle\mathcal Q\rangle$. After subtracting the partial expectation, every surviving matrix element also has a dispersive-band excitation on at least one side. Cauchy–Schwarz gives the second bound in (7.7) without an additive constant.
+
+**Application.** The operator $B-G$ satisfies the hypotheses of Lemma 7.3, and its partial expectation over the high-energy bands vanishes. Indeed, $B$ and $G$ both annihilate $\Omega$ and both map $|x\rangle$ to $|x\rangle/4$. For $G$ this follows directly from (7.6). For $B$ this is (7.1) in the position basis. Now define
+$$
+ F_u=R_u-m_{u,L}(M-N_0)-T .
+$$
+By (7.2), (7.4), and (7.5), $F_u$ also satisfies the hypotheses of Lemma 7.3. This remains true when $m_{u,L}$ is negative, since this scalar is bounded independently of volume. Substituting these decompositions into (4.5) gives
+$$
+ \mathcal K_u=H_{\rm b}+(u/4+u^2m_{u,L})(M-N_0)
+    +u\mathcal A+u^2T+u(B-G)+u^2 F_u. \tag{7.8}
+$$
+
+For $N=3M-1$ we have $|(M-N_0)-1|\le N_{\rm h}$. Write $a=\langle N_{\rm h}\rangle$ and $d=\langle\mathcal Q\rangle$. By (7.7), the absolute value of the sum of the expectations of the last two terms is at most
+$$
+ C_r u\sqrt{ad}+C_r u^2 d\le(\Delta/4)a+C'_r u^2 d .
+$$
+Combining this estimate with (7.6), fixing $r$, and taking $u$ sufficiently small gives the quadratic form lower bound on the full space
+$$
+ \boxed{\quad
+ \mathcal K_u-(u/4+u^2m_{u,L})\ge
+       (\Delta/4)N_{\rm h}+c_r u\mathcal Q+u^2 T
+       \qquad (N=3M-1).
+ \quad}\tag{7.9}
+$$
+In (7.9), $m_{u,L}$ and $T$ retain the entire exact dispersion on $\mathcal P$. The right-hand side contains no volume-independent additive error. It remains to bound $\mathcal Q$ from below on the orthogonal complement.
+
+### 7.4 The cost of spin fluctuations with one vacancy
+
+**Lemma 7.4.** In the sector $N=3M-1$, let $\Pi$ be the projection onto $\mathcal P$. Then
+$$
+ \mathcal Q\ge c L^{-2}(1-\Pi). \tag{7.10}
+$$
+
+**Proof.** The operator $\mathcal Q$ commutes with the number of high-energy excitations and with the occupation number of every zero-band orbital. The bound is immediate in the presence of a high-energy excitation or a doubly occupied orbital. In the remaining sector, fix the unique vacancy $v$. There are $n=M-1$ spins of magnitude $1/2$ left. Denote the exchange of two such spins by $\tau_{ij}$. For any pair of remaining sites we have
+$\|(\tau_{ij}-1)\psi\|^2=4\langle P^-_{ij}\rangle_\psi$.
+On the full torus with no vacancy, assign to each pair of endpoints a shortest path that runs first horizontally and then vertically, with a fixed choice of direction in case of a tie. The paths of at most $C L^3$ pairs of endpoints use any given edge. For instance, a horizontal edge fixes the row of the horizontal segment, and there are at most $L$ choices each for the initial horizontal coordinate and the two final coordinates. If a path passes through $v$, reroute it along the perimeter of the $3\times3$ square centered at $v$. Only the traffic from a bounded number of edges is combined, so the new paths have length at most $CL$, and each edge still appears in at most $CL^3$ paths. We can erase any loops.
+
+We can exchange the two endpoints of each path by successive nearest-neighbor exchanges along the path and back, using each path edge at most twice. Telescoping the product of unitaries, applying the Cauchy–Schwarz inequality, and summing over all pairs of endpoints gives
+$$
+ \sum_{i<j}P^-_{ij}\le C L^4 S_{\rm nn}.
+$$
+The left-hand side equals $n(n+2)/8-\mathbf S^2/2$, which is at least $n/2$ on the orthogonal complement of the fully symmetric spin space. The sum of the fully symmetric spaces over all vacancy positions is precisely $\mathcal P$. This proves (7.10).
+
+### 7.5 Ground-state comparison on the momentum grid
+
+By (7.9), (7.10), and $T\ge0$, on $\mathcal P^\perp$ we have
+$$
+ \mathcal K_u\ge u/4+u^2m_{u,L}+c_r u L^{-2}
+ \ge \min_{k\in\Gamma_L}e_L(k)+(c_r u-C_r u^2)L^{-2}.
+$$
+The second inequality uses the rounding estimate (7.3). Its cost is proportional to $u^2L^{-2}$, so the spin bound of order $uL^{-2}$ absorbs it for sufficiently small $u$, independently of $L$. For all sufficiently large $L$ this gives
+$$
+ \boxed{\quad
+ \min\operatorname{spec} \mathcal K_u=\min_{k\in\Gamma_L}e_L(k),\qquad
+ \mathcal K_u|_{\mathcal P^\perp}\ge \min_{k\in\Gamma_L}e_L(k)+c'_r u L^{-2}
+ \quad (N=3M-1).
+ \quad}\tag{7.11}
+$$
+The exact invariance of $\mathcal P$ excludes any coupling to $\mathcal P^\perp$. Within $\mathcal P$, each minimizing grid momentum yields one multiplet of spin $(M-1)/2$, and the direct sum of these multiplets is the entire ground space. No coincidence between a continuous minimum and a grid momentum is required. Restoring the factor $t$ gives (6.13). The argument of Section 6.6 now proves Theorem 6.2, including the equality and limit in (6.4).
+
+<a name="sec-8"></a>
+
+## 8. Conclusions
+
+At every fixed $0<r<1$ and sufficiently weak attraction, the same three-band Hamiltonian gives a positive superfluid stiffness and a nonzero pair-breaking threshold at interior filling. The long-wavelength transverse response is positive when the field derivatives are taken at finite volume. At half filling (2.18) precludes the same value when volume tends to infinity first. The stiffness is set by the exact one-magnon curvature. At finite twist the energy need not follow a parabola, and adjacent minima can differ at finite size. The energy difference under a flux shift of $hc/(2e)$ tends uniformly to zero even as a barrier of order $U$ persists between the minima.
+
+At zero field the lowest odd-particle energy and the single-electron pole both start at $U/4$ above the balanced ground state. Their comparison requires resolving the dispersion generated at order $U^2/t$. For sufficiently small fixed $r>0$, the minimum pole energy equals the full odd-particle threshold by (6.4). Every minimizing grid momentum gives one physical spin doublet at either adjacent odd particle number and one spin-$(M-1)/2$ multiplet in the repulsive one-hole sector. The positive spectral weight at fixed interior filling makes these ground states accessible to an electron probe.
+
+The equality concerns the minimum over momenta. At a prescribed nonminimizing momentum other states may lie below the pole. The lower bound of order $U/L^2$ separates the orthogonal complement of the one-hole multiplets from the ground energy and gives no spacing between neighboring values of the dispersion. Whether the lowest pole gives the full threshold for all $0<r<1$ remains open. Our results concern a prescribed static field at zero temperature. They do not address a dynamical electromagnetic field, a finite-temperature transition, the decoupled limit $r=0$ or the band touching at $r=1$.

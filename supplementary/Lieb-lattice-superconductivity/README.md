@@ -1,6 +1,6 @@
 # 补充材料　二聚化 Lieb 格子上的三带 Hubbard 超导
 
-相关论文见[第 08 篇](../../preprints/08-Lieb-lattice-superconductivity/README.zh-CN.md)、[第 09 篇](../../preprints/09-Collective-modes-on-the-Lieb-lattice/README.zh-CN.md)、[第 10 篇](../../preprints/10-Single-electron-spectrum/README.zh-CN.md)。本页保留初版的推导记录。按旧文节号或式号引用的链接可结合[版本对照](../../history.zh-CN.md)查阅。
+相关论文见[第 08 篇](../../preprints/08-Lieb-lattice-superconductivity/README.zh-CN.md)、[第 09 篇](../../preprints/09-Collective-modes-on-the-Lieb-lattice/README.zh-CN.md)。本页保留初版的推导记录。按旧文节号或式号引用的链接可结合[版本对照](../../history.zh-CN.md)查阅。
 
 每个方形晶胞有一个中心位置和两个边位置。胞内跃迁为 $t$，跨胞跃迁为 $rt$，$0<r<1$。格点上有吸引作用 $-U(n_\uparrow-1/2)(n_\downarrow-1/2)$。取 $M=L^2$ 个晶胞，固定两个自旋的电子数均为 $M+\ell$，$\ell/M\to\nu\in(0,1)$。保留全部三条带，先固定充分小的 $U/t>0$ 再取大体积。
 
@@ -70,7 +70,7 @@ $$
 
 对每个固定 $0<r<1$，在动量确定时，低能单电子谱只有一个极点。加、减电子的峰位相同。两条色散带的虚跃迁使平带内的未配对电子得到严格为正的 $U^2/t$ 阶带宽。在强二聚化区间 $0<r<r_0$，该支的最低值恰为整个奇电子空间的阈值，动量空间有两个相反的非退化极小点。等价地，排斥模型从半填充多或少一个电子后，所有基态的总自旋精确为 $(M-1)/2$。
 
-[单电子谱与单空穴基态](../../preprints/10-Single-electron-spectrum/paper.zh-CN.md#sec-2)给出极点的热力学权重、色散与能隙系数。[全空间比较](../../preprints/10-Single-electron-spectrum/paper.zh-CN.md#sec-3)解释了能量低至 $U/L^2$ 的附加自旋波为何不能降低阈值。另见[选题](单空穴选题.md)、[先例](单空穴查新.md)、[二阶自能](复核/单空穴的二阶自能.md)、[极小点](复核/二阶色散的两个极小点.md)、[一孔下界](复核/单空穴的平带排斥下界.md)、[局域重分解](复核/同时湮灭满带与单空穴.md)与[数值核对](checks/hole/README.md)。
+[单电子谱与单空穴基态](../../preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.md#sec-6)给出极点的热力学权重、色散与能隙系数。[全空间比较](../../preprints/08-Lieb-lattice-superconductivity/paper.zh-CN.md#sec-7)解释了能量低至 $U/L^2$ 的附加自旋波为何不能降低阈值。另见[选题](单空穴选题.md)、[先例](单空穴查新.md)、[二阶自能](复核/单空穴的二阶自能.md)、[极小点](复核/二阶色散的两个极小点.md)、[一孔下界](复核/单空穴的平带排斥下界.md)、[局域重分解](复核/同时湮灭满带与单空穴.md)与[数值核对](checks/hole/README.md)。
 
 ## 热力学极限后的低温自由能
 

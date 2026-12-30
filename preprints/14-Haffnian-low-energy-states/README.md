@@ -22,6 +22,6 @@ We study the positive spectrum of the $N$-particle Haffnian parent Hamiltonian $
 
 ## Citation
 
-*Low-energy states and thermal bounds for the Haffnian model and its many-body deformations*. Mathematical Physics, manuscript 14 (2026). [Second edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v2/preprints/14-Haffnian-low-energy-states).
+*Low-energy states and thermal bounds for the Haffnian model and its many-body deformations*. Mathematical Physics, manuscript 14 (2026). [Third edition](https://github.com/tawanerguo-cn/mathematical-physics/tree/papers-v3/preprints/14-Haffnian-low-energy-states).
 
 [Compilation](../../BUILD.md) · [Edition concordance](../../history.md)

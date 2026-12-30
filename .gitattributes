@@ -1,0 +1,6 @@
+* -text
+*.zip binary
+*.pdf binary
+*.gz binary
+*.png binary
+preprints/EEC-NNLO/source/** -text

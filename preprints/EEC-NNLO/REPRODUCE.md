@@ -22,6 +22,14 @@ python -m pip install -r preprints/EEC-NNLO/source/eec_nnlo/requirements.txt
 python -B preprints/EEC-NNLO/source/eec_nnlo/tests/v22_small_angle.py
 ```
 
+One earlier step can also be replayed. The [four-parton cluster check](rr3/check.py) reads the [v22 branch record](source/eec_nnlo/results/v22r3join.json). Eight of its 18 direct inputs are part of the original tree. The [other ten tables](rr3/inputs/) come from the same calculation and match the SHA-256 values published in that record. They are supplied separately to preserve the imported tree.
+
+```sh
+python -B preprints/EEC-NNLO/rr3/check.py
+```
+
+The test checks all 18 digests. It compares the counts in each of the ten tables, by color, with the partition of 8,148 support keys covering 11,694,826 records. It reassembles the seven Laurent rows of the double-real contribution proportional to `z^(1+3b)`, with `b = -epsilon`, and recomputes the single logarithm using pole cancellation. With five flavors its coefficient is −98.104976880089. The test starts from support sums. It does not reconstruct the individual integrals or address the C-parameter discrepancy.
+
 ### The v20 data release
 
 The full-angle series representation leaves practical evaluation issues and a discrepancy in the C-parameter moment. See the [v20 status report](source/eec_nnlo/STATUS_v20.md).

@@ -4,3 +4,5 @@
 *.gz binary
 *.png binary
 preprints/EEC-NNLO/source/** -text
+# These exact bytes (including line endings) are committed by the archived manifest.
+preprints/EEC-NNLO/rr3/inputs/*.json -text whitespace=cr-at-eol
